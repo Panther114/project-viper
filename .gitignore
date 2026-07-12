@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+*.tsbuildinfo
+
+# env / local
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# tooling caches
+.playwright-mcp/
+scripts/__pycache__/
+__pycache__/
+*.pyc
+.eslintcache
+
+# local QA screenshots / experimental outputs (not source)
+qa/

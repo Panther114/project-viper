@@ -1,0 +1,36 @@
+{
+  "name": "project-viper",
+  "private": true,
+  "version": "3.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 4200 --strictPort",
+    "build": "tsc -b && vite build",
+    "start": "node scripts/start.mjs",
+    "lint": "eslint .",
+    "validate": "node scripts/validate-data.mjs && node scripts/validate-relationships.mjs && node scripts/build-search-index.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4200 --strictPort"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "serve-handler": "latest",
+    "typescript": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@eslint/js": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "eslint": "latest",
+    "eslint-plugin-react-hooks": "latest",
+    "eslint-plugin-react-refresh": "latest",
+    "globals": "latest",
+    "typescript-eslint": "latest"
+  }
+}
