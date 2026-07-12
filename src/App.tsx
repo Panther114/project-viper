@@ -727,6 +727,23 @@ export default function App() {
     }
   }, [theme])
 
+  /** Warm the browser cache for every airframe PNG on production hosts only. */
+  useEffect(() => {
+    if (!import.meta.env.PROD) return
+    const urls = new Set<string>()
+    for (const a of aircraft) {
+      if (a.images.top) urls.add(a.images.top)
+      if (a.images.threeQuarter) urls.add(a.images.threeQuarter)
+    }
+    urls.add('/brand/project-viper-dark.png')
+    urls.add('/brand/project-viper-light.png')
+    for (const url of urls) {
+      const img = new Image()
+      img.decoding = 'async'
+      img.src = url
+    }
+  }, [])
+
   const mobileList = useMemo(
     () => [...filtered].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)),
     [filtered],
