@@ -6,23 +6,22 @@ Concise context for the next pass. Prefer small diffs; do not rewrite core data 
 
 - Usability-first fighter lineage explorer (not spectacle landing).
 - Dual theme; fixed right drawer rail; 7×2 detail matrix on the record page.
-- Operators + airframes built are curated facts (`fleet-facts.ts`), always concrete (numbers / country lists).
+- Operators + airframes built are curated facts in `src/data/aircraft-catalog.json`, always concrete (numbers / country lists).
 
 ## Safe edit zones
 
 | Change | Touch |
 |--------|--------|
 | UI chrome / theme / layout | `App.tsx`, `styles.css` |
-| Tree column / mission placement | `treePlacement` in `data.ts` |
+| Aircraft details / mission placement / asset paths | `src/data/aircraft-catalog.json` |
 | Lineage links | `relationships.ts` |
-| Built counts / operators / flags | `fleet-facts.ts` |
-| Spec text | `research/*.json` + merge path in `data.ts` |
+| Flag-code mapping | `fleet-facts.ts` |
 | Assets | `public/aircraft/`, `public/brand/` |
 
 ## Do not casually change
 
 - Relationship graph rules without validating both endpoints exist.
-- Image key numbering / filename contract used by `imageUrls`.
+- Image paths and paired asset filename numbering in `src/data/aircraft-catalog.json`.
 - Port **4200** + `strictPort` / `quickrun.bat` kill scope (4200 only).
 
 ## Open / deferred

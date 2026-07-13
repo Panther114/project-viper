@@ -136,7 +136,7 @@ function Logo({ theme }: { theme: 'dark' | 'light' }) {
   return (
     <div className="brand">
       <img
-        src={`/brand/project-viper-${theme === 'dark' ? 'light' : 'dark'}.png`}
+        src={`/brand/project-viper-${theme === 'dark' ? 'light' : 'dark'}.webp`}
         alt=""
         width={28}
         height={28}
@@ -612,22 +612,6 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
         ))}
       </section>
 
-      {item.configs && item.configs.length > 0 && (
-        <section className="config-block" aria-label="Configurations">
-          <h2>Configurations</h2>
-          <div className="config-grid">
-            {item.configs.map((cfg) => (
-              <article key={cfg.name}>
-                <header>
-                  <b>{cfg.name}</b>
-                  <span>{cfg.period}</span>
-                </header>
-                <p>{cfg.note}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-      )}
     </main>
   )
 }
@@ -727,7 +711,7 @@ export default function App() {
     }
   }, [theme])
 
-  /** Warm the browser cache for every airframe PNG on production hosts only. */
+  /** Warm the browser cache for every local image after the first render. */
   useEffect(() => {
     if (!import.meta.env.PROD) return
     const urls = new Set<string>()
@@ -735,12 +719,33 @@ export default function App() {
       if (a.images.top) urls.add(a.images.top)
       if (a.images.threeQuarter) urls.add(a.images.threeQuarter)
     }
-    urls.add('/brand/project-viper-dark.png')
-    urls.add('/brand/project-viper-light.png')
-    for (const url of urls) {
-      const img = new Image()
-      img.decoding = 'async'
-      img.src = url
+    urls.add('/brand/project-viper-dark.webp')
+    urls.add('/brand/project-viper-light.webp')
+    for (const a of aircraft) {
+      for (const { iso } of operatorFlags(a.id)) urls.add(flagImageUrl(iso))
+    }
+
+    let cancelled = false
+    let cursor = 0
+    let active = 0
+    const queue = [...urls]
+    const pump = () => {
+      if (cancelled) return
+      while (active < 4 && cursor < queue.length) {
+        const img = new Image()
+        active += 1
+        img.decoding = 'async'
+        img.onload = img.onerror = () => {
+          active -= 1
+          pump()
+        }
+        img.src = queue[cursor++]
+      }
+    }
+    const schedule = window.setTimeout(pump, 250)
+    return () => {
+      cancelled = true
+      window.clearTimeout(schedule)
     }
   }, [])
 

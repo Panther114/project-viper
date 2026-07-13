@@ -40,19 +40,24 @@ npm run validate
 |------|------|
 | `src/App.tsx` | Tree, drawer, record page, search/filters |
 | `src/styles.css` | Layout + dual-theme tokens |
-| `src/data.ts` | Canonical aircraft + tree placement + image keys |
+| `src/data/aircraft-catalog.json` | Single canonical database for every displayed aircraft and its details |
+| `src/data.ts` | Typed adapter for the canonical aircraft catalog |
 | `src/relationships.ts` | Lineage edges (predecessor / related) |
-| `src/fleet-facts.ts` | Airframes built + operator countries (+ flag ISO map) |
-| `src/provenance.ts` | Claim provenance helpers |
+| `src/fleet-facts.ts` | Catalog lookup helpers + flag ISO map |
 | `public/aircraft/` | Planform + three-quarter PNGs |
-| `research/` | Spec JSON sources |
 | `scripts/` | Validate, search index, bg-removal, start server |
 | `design-research/` | Design notes (historical) |
 | `design-system/` | Design tokens / MASTER |
 
+The catalog uses one production field (`built`) and one structured operator field
+(`operatorCountries`). First-flight dates use `YYYY-MM-DD`. Legacy duplicate fields
+(`produced`, `operators`, `sourceCount`, and `configs`) are rejected by validation.
+
 ## Operator flags
 
-Record page **Operators** cell renders country flags (`flagcdn.com`) from curated names in `fleet-facts.ts`. Names must stay in `COUNTRY_ISO` for a flag to resolve; unknown codes fall back to a short ISO label.
+Record page **Operators** cell renders locally served country flag assets from curated names in `fleet-facts.ts`. Names must stay in `COUNTRY_ISO` for a flag to resolve; unknown codes fall back to a short ISO label.
+
+Aircraft and brand imagery is served as local WebP with the original PNGs retained as source assets. Production warms the local image cache in a bounded queue after the first render so navigation between records does not trigger repeated image downloads.
 
 ## Image background removal
 
