@@ -10,12 +10,14 @@ import {
   Sun,
   X,
 } from 'lucide-react'
-import { aircraft, categories, type Aircraft, type Category } from './data'
+import { type Aircraft, type Category } from './data'
 import { flagImageUrl, formatBuilt, operatorFlags } from './fleet-facts'
-import { buildRelationships, type Relationship } from './relationships'
+import type { Relationship } from './relationships'
+import { defaultSheet, sheets, type LineageSheet, type SheetId } from './sheets'
 
 /* ── layout geometry (chronology canvas, 0–1000 x-space) ─────────── */
-const years = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]
+/** Shared timeline shown by every lineage sheet. */
+const TIMELINE_DECADES = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]
 /** Minimum vertical gap between stacked nodes in a column (global anti-collision). */
 const MIN_NODE_GAP = 38
 const Y_SCALE_EARLY = 20
@@ -26,34 +28,58 @@ const yFor = (year: number) =>
     ? TREE_TOP + (year - 1940) * Y_SCALE_EARLY
     : TREE_TOP + (1980 - 1940) * Y_SCALE_EARLY + (year - 1980) * Y_SCALE_LATE
 
-const nodeY = new Map<string, number>()
-let treeContentBottom = TREE_TOP
-categories.forEach((category) => {
-  let last = 50
-  aircraft
-    .filter((a) => a.category === category)
-    .sort((a, b) => a.year - b.year || a.name.localeCompare(b.name))
-    .forEach((a) => {
-      const y = Math.max(yFor(a.year), last + MIN_NODE_GAP)
-      nodeY.set(a.id, y)
-      last = y
-      treeContentBottom = Math.max(treeContentBottom, y + 48)
-    })
-})
-const TREE_H = Math.max(1320, Math.ceil(treeContentBottom + 40))
-
 /** Left gutter for decade labels; remaining width split evenly across columns. */
 const GUTTER = 42
-const COL_COUNT = categories.length
-const COL_W = (1000 - GUTTER) / COL_COUNT
-/** Center-x of a mission column in the 1000-unit canvas. */
-const colCenter = (category: Category) => GUTTER + (categories.indexOf(category) + 0.5) * COL_W
-/** Left edge of node (node width ≈ 0.78 of column). */
-const NODE_W = COL_W * 0.78
-const xFor = (category: Category) => colCenter(category) - NODE_W / 2
 
-const allRelationships = buildRelationships(aircraft)
-const nodeWidthPct = (NODE_W / 1000) * 100
+const SHEET_TAB_META: Record<SheetId, { shortLabel: string; flagIso: string }> = {
+  'united-states': { shortLabel: 'USAF', flagIso: 'us' },
+  'soviet-russian': { shortLabel: 'VVS/VKS', flagIso: 'ru' },
+  plaaf: { shortLabel: 'PLAAF', flagIso: 'cn' },
+  'royal-air-force': { shortLabel: 'RAF', flagIso: 'gb' },
+  'french-air-force': { shortLabel: 'AAE', flagIso: 'fr' },
+  'indian-air-force': { shortLabel: 'IAF', flagIso: 'in' },
+}
+
+type TreeLayout = {
+  nodeY: Map<string, number>
+  height: number
+  columnWidth: number
+  nodeWidthPct: number
+  colCenter: (category: Category) => number
+  xFor: (category: Category) => number
+}
+
+function createTreeLayout(columns: Category[], items: Aircraft[]): TreeLayout {
+  const nodeY = new Map<string, number>()
+  let treeContentBottom = TREE_TOP
+
+  columns.forEach((category) => {
+    let last = 50
+    items
+      .filter((item) => item.category === category)
+      .sort((a, b) => a.year - b.year || a.name.localeCompare(b.name))
+      .forEach((item) => {
+        const y = Math.max(yFor(item.year), last + MIN_NODE_GAP)
+        nodeY.set(item.id, y)
+        last = y
+        treeContentBottom = Math.max(treeContentBottom, y + 48)
+      })
+  })
+
+  const columnWidth = (1000 - GUTTER) / Math.max(columns.length, 1)
+  const nodeWidth = columnWidth * 0.78
+  const colCenter = (category: Category) =>
+    GUTTER + (Math.max(columns.indexOf(category), 0) + 0.5) * columnWidth
+
+  return {
+    nodeY,
+    height: Math.max(1320, Math.ceil(treeContentBottom + 40)),
+    columnWidth,
+    nodeWidthPct: (nodeWidth / 1000) * 100,
+    colCenter,
+    xFor: (category) => colCenter(category) - nodeWidth / 2,
+  }
+}
 
 /* ── helpers ─────────────────────────────────────────────────────── */
 function conciseMetric(label: string, value: string) {
@@ -88,8 +114,8 @@ function conciseMetric(label: string, value: string) {
   return text.split(';')[0].replace(/\.$/, '')
 }
 
-function OperatorFlags({ aircraftId }: { aircraftId: string }) {
-  const flags = operatorFlags(aircraftId)
+function OperatorFlags({ item }: { item: Aircraft }) {
+  const flags = operatorFlags(item)
   const names = flags.map((f) => f.name).join(', ')
   return (
     <ul className="operator-flags" aria-label={`Operators: ${names}`}>
@@ -147,26 +173,50 @@ function Logo({ theme }: { theme: 'dark' | 'light' }) {
 }
 
 function Header({
+  activeSheet,
   theme,
+  onSelectSheet,
   onToggleTheme,
   onOpenSearch,
 }: {
+  activeSheet: LineageSheet
   theme: 'dark' | 'light'
+  onSelectSheet: (id: SheetId) => void
   onToggleTheme: () => void
   onOpenSearch: () => void
 }) {
   return (
     <header className="app-header">
       <Logo theme={theme} />
-      <div className="header-copy">
-        <h1>United States fighter lineage</h1>
-        <p>Chronology of U.S. combat aircraft by mission type</p>
-      </div>
+      <nav className="sheet-tabs" aria-label="Fighter lineage sheets">
+        {sheets.map((sheet) => {
+          const tab = SHEET_TAB_META[sheet.id]
+          return (
+            <button
+              type="button"
+              key={sheet.id}
+              className={sheet.id === activeSheet.id ? 'active' : undefined}
+              aria-current={sheet.id === activeSheet.id ? 'page' : undefined}
+              aria-label={sheet.title}
+              title={sheet.title}
+              onClick={() => onSelectSheet(sheet.id)}
+            >
+              <span
+                className="sheet-tab-flag"
+                aria-hidden="true"
+                style={{ backgroundImage: `url(${flagImageUrl(tab.flagIso)})` }}
+              />
+              <span className="sheet-tab-label">{tab.shortLabel}</span>
+            </button>
+          )
+        })}
+      </nav>
       <div className="header-actions">
         <button
           type="button"
           className="icon-btn"
           onClick={onOpenSearch}
+          disabled={activeSheet.aircraft.length === 0}
           aria-label="Search aircraft"
           title="Search (Ctrl+K)"
         >
@@ -182,7 +232,7 @@ function Header({
           {theme === 'dark' ? <Sun size={16} strokeWidth={1.75} /> : <Moon size={16} strokeWidth={1.75} />}
         </button>
         <div className="era" aria-hidden="true">
-          1942—PRESENT
+          {activeSheet.eraLabel}
         </div>
       </div>
     </header>
@@ -191,12 +241,14 @@ function Header({
 
 function Node({
   item,
+  layout,
   selected,
   dimmed,
   related,
   onSelect,
 }: {
   item: Aircraft
+  layout: TreeLayout
   selected: boolean
   dimmed: boolean
   related: boolean
@@ -215,9 +267,9 @@ function Node({
         .filter(Boolean)
         .join(' ')}
       style={{
-        left: `${(xFor(item.category) / 1000) * 100}%`,
-        top: nodeY.get(item.id),
-        width: `${nodeWidthPct}%`,
+        left: `${(layout.xFor(item.category) / 1000) * 100}%`,
+        top: layout.nodeY.get(item.id),
+        width: `${layout.nodeWidthPct}%`,
       }}
       onClick={(e) => {
         e.stopPropagation()
@@ -234,6 +286,8 @@ function Node({
 }
 
 function Tree({
+  sheet,
+  layout,
   items,
   selected,
   relatedIds,
@@ -241,6 +295,8 @@ function Tree({
   onSelect,
   onDeselect,
 }: {
+  sheet: LineageSheet
+  layout: TreeLayout
   items: Aircraft[]
   selected: Aircraft | null
   relatedIds: Set<string> | null
@@ -258,49 +314,49 @@ function Tree({
         onDeselect()
       }}
     >
-      <div className="tree" id="lineage" style={{ height: TREE_H }}>
+      <div className="tree" id="lineage" style={{ height: layout.height }}>
         <div className="type-row">
-          {categories.map((c) => (
+          {sheet.columns.map((c) => (
             <span
               key={c}
               style={{
-                left: `${(colCenter(c) / 1000) * 100}%`,
-                width: `${(COL_W / 1000) * 100}%`,
+                left: `${(layout.colCenter(c) / 1000) * 100}%`,
+                width: `${(layout.columnWidth / 1000) * 100}%`,
               }}
             >
               {c}
             </span>
           ))}
         </div>
-        {categories.map((c) => (
+        {sheet.columns.map((c) => (
           <i
             className="type-line"
             key={c}
-            style={{ left: `${(colCenter(c) / 1000) * 100}%`, height: TREE_H - 36 }}
+            style={{ left: `${(layout.colCenter(c) / 1000) * 100}%`, height: layout.height - 36 }}
             aria-hidden="true"
           />
         ))}
-        {years.map((y) => (
+        {TIMELINE_DECADES.map((y) => (
           <div className="year-band" key={y} style={{ top: yFor(y) }}>
             <b>{y}s</b>
           </div>
         ))}
         <svg
           className="connections"
-          viewBox={`0 0 1000 ${TREE_H}`}
+          viewBox={`0 0 1000 ${layout.height}`}
           preserveAspectRatio="none"
-          style={{ height: TREE_H }}
+          style={{ height: layout.height }}
           aria-hidden="true"
         >
           {relationships.map((rel, index) => {
-            const p = aircraft.find((x) => x.id === rel.from)!
-            const a = aircraft.find((x) => x.id === rel.to)!
+            const p = sheet.aircraft.find((x) => x.id === rel.from)!
+            const a = sheet.aircraft.find((x) => x.id === rel.to)!
             const active = selected && (a.id === selected.id || p.id === selected.id)
             const bothVisible = visible.has(a.id) && visible.has(p.id)
-            const px = colCenter(p.category)
-            const py = (nodeY.get(p.id) ?? 0) + 34
-            const ax = colCenter(a.category)
-            const ay = nodeY.get(a.id) ?? 0
+            const px = layout.colCenter(p.category)
+            const py = (layout.nodeY.get(p.id) ?? 0) + 34
+            const ax = layout.colCenter(a.category)
+            const ay = layout.nodeY.get(a.id) ?? 0
             const mid = py + Math.max(8, (ay - py) / 2)
             const d =
               Math.abs(px - ax) < 0.5
@@ -322,7 +378,7 @@ function Tree({
             )
           })}
         </svg>
-        {aircraft.map((a) => {
+        {sheet.aircraft.map((a) => {
           const isVisible = visible.has(a.id)
           const isRelated = relatedIds ? relatedIds.has(a.id) : false
           const dimmed = !isVisible || (relatedIds !== null && !isRelated)
@@ -330,6 +386,7 @@ function Tree({
             <Node
               key={a.id}
               item={a}
+              layout={layout}
               selected={selected?.id === a.id}
               related={isRelated && selected?.id !== a.id}
               dimmed={dimmed}
@@ -352,6 +409,8 @@ function DetailDrawer({
   onOpen: () => void
 }) {
   const properName = item.fullName.replace(item.name, '').replace(/\s+/g, ' ').trim()
+  const previewImage = item.images.top || item.images.threeQuarter
+  const [failedPreviewImage, setFailedPreviewImage] = useState<string | null>(null)
   return (
     <aside className="drawer" aria-label={`${item.name} preview`}>
       <div className="drawer-head">
@@ -384,19 +443,13 @@ function DetailDrawer({
         </div>
       </dl>
       <div className="silhouette">
-        {item.images.top ? (
+        {previewImage && failedPreviewImage !== previewImage ? (
           <img
-            src={item.images.top}
+            src={previewImage}
             alt={`${item.name} planform`}
             loading="lazy"
             decoding="async"
-          />
-        ) : item.images.threeQuarter ? (
-          <img
-            src={item.images.threeQuarter}
-            alt={`${item.name} three-quarter view`}
-            loading="lazy"
-            decoding="async"
+            onError={() => setFailedPreviewImage(previewImage)}
           />
         ) : (
           <div className="silhouette-empty">No planform image</div>
@@ -411,12 +464,14 @@ function DetailDrawer({
 }
 
 function FilterPanel({
+  columns,
   category,
   setCategory,
   status,
   setStatus,
   onClose,
 }: {
+  columns: Category[]
   category: string
   setCategory: (s: string) => void
   status: string
@@ -438,7 +493,7 @@ function FilterPanel({
         onChange={(e) => setCategory(e.target.value)}
       >
         <option>All categories</option>
-        {categories.map((c) => (
+        {columns.map((c) => (
           <option key={c}>{c}</option>
         ))}
       </select>
@@ -526,12 +581,19 @@ function SearchOverlay({
   )
 }
 
-function BlueprintPlaceholder({ item }: { item: Aircraft }) {
-  const view = (src: string, label: string) => (
+function BlueprintView({ src, label, itemName }: { src: string; label: string; itemName: string }) {
+  const [failedImage, setFailedImage] = useState<string | null>(null)
+
+  return (
     <div className="blueprint-cell">
       <span>{label}</span>
-      {src ? (
-        <img src={src} alt={`${item.name} ${label.toLowerCase()}`} loading="lazy" />
+      {src && failedImage !== src ? (
+        <img
+          src={src}
+          alt={`${itemName} ${label.toLowerCase()}`}
+          loading="lazy"
+          onError={() => setFailedImage(src)}
+        />
       ) : (
         <svg viewBox="0 0 320 150" aria-hidden="true">
           <path d="M160 12 184 67 298 82 299 94 190 96 177 139 143 139 130 96 21 94 22 82 136 67Z" />
@@ -539,16 +601,23 @@ function BlueprintPlaceholder({ item }: { item: Aircraft }) {
       )}
     </div>
   )
+}
+
+function BlueprintPlaceholder({ item }: { item: Aircraft }) {
   return (
     <section className="blueprint-stage" aria-label={`Blueprint views for ${item.name}`}>
-      {view(item.images.top, 'TOP VIEW')}
-      {view(item.images.threeQuarter, 'THREE-QUARTER VIEW')}
+      <BlueprintView src={item.images.top} label="TOP VIEW" itemName={item.name} />
+      <BlueprintView
+        src={item.images.threeQuarter}
+        label="THREE-QUARTER VIEW"
+        itemName={item.name}
+      />
     </section>
   )
 }
 
 function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) {
-  /** Unified 7×2 matrix (14 cells). Operators + airframes built are curated facts. */
+  /** Unified 8×2 matrix (16 cells). Operators + airframes built are curated facts. */
   const details: [string, string][] = [
     ['Manufacturer', item.maker],
     ['Designation', item.name],
@@ -563,10 +632,19 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
     ['RCS estimate', item.rcsEstimate],
     ['Engine', item.engine],
     ['Operators', ''],
-    ['Airframes built', formatBuilt(item.id)],
+    ['Airframes built', formatBuilt(item)],
+    ['Loadout', item.loadout],
+    ['Aliases', item.aliases?.join(' · ') || 'None'],
   ]
 
-  const plainLabels = new Set(['Manufacturer', 'Designation', 'Status', 'Airframes built'])
+  const plainLabels = new Set([
+    'Manufacturer',
+    'Designation',
+    'Status',
+    'Airframes built',
+    'Loadout',
+    'Aliases',
+  ])
 
   return (
     <main className="record-page" id="aircraft">
@@ -604,7 +682,7 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
           <div key={label} className={label === 'Operators' ? 'detail-operators' : undefined}>
             <span>{label}</span>
             {label === 'Operators' ? (
-              <OperatorFlags aircraftId={item.id} />
+              <OperatorFlags item={item} />
             ) : (
               <strong>{plainLabels.has(label) ? value : conciseMetric(label, value)}</strong>
             )}
@@ -618,6 +696,7 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
 
 /* ── app root ────────────────────────────────────────────────────── */
 export default function App() {
+  const [activeSheetId, setActiveSheetId] = useState<SheetId>(defaultSheet.id)
   const [selected, setSelected] = useState<Aircraft | null>(null)
   const [record, setRecord] = useState<Aircraft | null>(null)
   const [filterOpen, setFilterOpen] = useState(false)
@@ -633,31 +712,37 @@ export default function App() {
     }
   })
 
+  const activeSheet = sheets.find((sheet) => sheet.id === activeSheetId) ?? defaultSheet
+  const treeLayout = useMemo(
+    () => createTreeLayout(activeSheet.columns, activeSheet.aircraft),
+    [activeSheet],
+  )
+
   const filtered = useMemo(
     () =>
-      aircraft.filter(
+      activeSheet.aircraft.filter(
         (a) =>
           (category === 'All categories' || a.category === category) &&
           (status === 'All statuses' || a.status === status),
       ),
-    [category, status],
+    [activeSheet, category, status],
   )
 
   const relatedIds = useMemo(() => {
     if (!selected) return null
     const set = new Set<string>([selected.id])
-    for (const rel of allRelationships) {
+    for (const rel of activeSheet.relationships) {
       if (rel.from === selected.id) set.add(rel.to)
       if (rel.to === selected.id) set.add(rel.from)
     }
     return set
-  }, [selected])
+  }, [activeSheet, selected])
 
   const searchResults = useMemo(() => {
     const q = searchQuery.trim().toLowerCase()
-    if (!q) return aircraft.slice(0, 16)
-    return aircraft.filter((a) => matchesQuery(a, q))
-  }, [searchQuery])
+    if (!q) return activeSheet.aircraft.slice(0, 16)
+    return activeSheet.aircraft.filter((a) => matchesQuery(a, q))
+  }, [activeSheet, searchQuery])
 
   const isFiltered = category !== 'All categories' || status !== 'All statuses'
 
@@ -671,6 +756,17 @@ export default function App() {
     setSelected(null)
     setFilterOpen(false)
     setSearchOpen(false)
+  }, [])
+
+  const selectSheet = useCallback((id: SheetId) => {
+    setActiveSheetId(id)
+    setSelected(null)
+    setRecord(null)
+    setFilterOpen(false)
+    setSearchOpen(false)
+    setSearchQuery('')
+    setCategory('All categories')
+    setStatus('All statuses')
   }, [])
 
   useEffect(() => {
@@ -715,14 +811,14 @@ export default function App() {
   useEffect(() => {
     if (!import.meta.env.PROD) return
     const urls = new Set<string>()
-    for (const a of aircraft) {
+    for (const a of sheets.flatMap((sheet) => sheet.aircraft)) {
       if (a.images.top) urls.add(a.images.top)
       if (a.images.threeQuarter) urls.add(a.images.threeQuarter)
     }
     urls.add('/brand/project-viper-dark.webp')
     urls.add('/brand/project-viper-light.webp')
-    for (const a of aircraft) {
-      for (const { iso } of operatorFlags(a.id)) urls.add(flagImageUrl(iso))
+    for (const a of sheets.flatMap((sheet) => sheet.aircraft)) {
+      for (const { iso } of operatorFlags(a)) urls.add(flagImageUrl(iso))
     }
 
     let cancelled = false
@@ -757,7 +853,13 @@ export default function App() {
   if (record) {
     return (
       <>
-        <Header theme={theme} onToggleTheme={toggleTheme} onOpenSearch={() => setSearchOpen(true)} />
+        <Header
+          activeSheet={activeSheet}
+          theme={theme}
+          onSelectSheet={selectSheet}
+          onToggleTheme={toggleTheme}
+          onOpenSearch={() => setSearchOpen(true)}
+        />
         <AircraftPage item={record} onBack={() => setRecord(null)} />
         {searchOpen && (
           <SearchOverlay
@@ -777,18 +879,34 @@ export default function App() {
 
   return (
     <div className="app">
-      <Header theme={theme} onToggleTheme={toggleTheme} onOpenSearch={() => setSearchOpen(true)} />
+      <Header
+        activeSheet={activeSheet}
+        theme={theme}
+        onSelectSheet={selectSheet}
+        onToggleTheme={toggleTheme}
+        onOpenSearch={() => setSearchOpen(true)}
+      />
 
       <div className="workspace">
         <div className="lineage-stage">
-          <Tree
-            items={filtered}
-            selected={selected}
-            relatedIds={relatedIds}
-            relationships={allRelationships}
-            onSelect={setSelected}
-            onDeselect={() => setSelected(null)}
-          />
+          {activeSheet.aircraft.length > 0 ? (
+            <Tree
+              sheet={activeSheet}
+              layout={treeLayout}
+              items={filtered}
+              selected={selected}
+              relatedIds={relatedIds}
+              relationships={activeSheet.relationships}
+              onSelect={setSelected}
+              onDeselect={() => setSelected(null)}
+            />
+          ) : (
+            <section className="sheet-empty" aria-labelledby="empty-sheet-title">
+              <span>Sheet ready</span>
+              <h1 id="empty-sheet-title">{activeSheet.title}</h1>
+              <p>{activeSheet.subtitle}</p>
+            </section>
+          )}
         </div>
 
         <aside className={`drawer-rail${selected ? ' is-active' : ''}`} aria-live="polite">
@@ -810,6 +928,7 @@ export default function App() {
 
         {filterOpen && (
           <FilterPanel
+            columns={activeSheet.columns}
             category={category}
             setCategory={setCategory}
             status={status}
@@ -821,16 +940,30 @@ export default function App() {
 
       <section className="mobile-list" aria-label="Aircraft list">
         <div className="mobile-filters">
-          <button type="button" onClick={() => setFilterOpen(true)}>
+          <button
+            type="button"
+            disabled={activeSheet.aircraft.length === 0}
+            onClick={() => setFilterOpen(true)}
+          >
             <SlidersHorizontal size={14} strokeWidth={1.75} />
             Filter
             {isFiltered ? ` · ${filtered.length}` : ''}
           </button>
-          <button type="button" onClick={() => setSearchOpen(true)}>
+          <button
+            type="button"
+            disabled={activeSheet.aircraft.length === 0}
+            onClick={() => setSearchOpen(true)}
+          >
             <Search size={14} strokeWidth={1.75} />
             Search
           </button>
         </div>
+        {mobileList.length === 0 && (
+          <div className="mobile-sheet-empty">
+            <b>{activeSheet.title}</b>
+            <span>{activeSheet.subtitle}</span>
+          </div>
+        )}
         {mobileList.map((a) => (
           <button type="button" key={a.id} onClick={() => openRecord(a)}>
             <em>{a.year}</em>
@@ -849,10 +982,11 @@ export default function App() {
         <div className="footer-count">
           <Command size={13} strokeWidth={1.75} aria-hidden="true" />
           <b>{filtered.length}</b>
-          <span>of {aircraft.length} nodes</span>
+          <span>of {activeSheet.aircraft.length} nodes</span>
           <button
             type="button"
             className={`footer-filter${isFiltered ? ' active' : ''}`}
+            disabled={activeSheet.aircraft.length === 0}
             onClick={() => setFilterOpen(true)}
           >
             <SlidersHorizontal size={12} strokeWidth={1.75} />

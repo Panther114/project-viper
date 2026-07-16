@@ -1,6 +1,6 @@
 # Project Viper
 
-Interactive USAF / USN fighter lineage tech tree — research UI for airframe relationships, specs, and operators.
+Interactive multi-sheet fighter lineage tech tree — research UI for United States, Soviet-Russian, People's Liberation Army Air Force, Royal Air Force, French Air Force, and Indian Air Force airframe relationships, specs, and operators.
 
 ## Quick start
 
@@ -38,19 +38,25 @@ npm run validate
 
 | Path | Role |
 |------|------|
-| `src/App.tsx` | Tree, drawer, record page, search/filters |
+| `src/App.tsx` | Sheet selector, tree, drawer, record page, search/filters |
 | `src/styles.css` | Layout + dual-theme tokens |
-| `src/data/aircraft-catalog.json` | Single canonical database for every displayed aircraft and its details |
-| `src/data.ts` | Typed adapter for the canonical aircraft catalog |
-| `src/relationships.ts` | Lineage edges (predecessor / related) |
+| `src/data/aircraft-library.json` | Unified aircraft identity/facts database shared by every tree |
+| `src/data/aircraft-research.json` | Sources and field-level provenance claims |
+| `src/data/tech-trees.json` | Per-tree metadata, columns, aircraft references, and timeline positions |
+| `src/relationships.ts` | All tree-specific lineage edges |
+| `src/sheets.ts` | Resolves tree references into UI-ready sheets |
+| `src/data.ts` | Shared schemas + library/tree join adapter |
 | `src/fleet-facts.ts` | Catalog lookup helpers + flag ISO map |
 | `public/aircraft/` | Planform + three-quarter PNGs |
 | `scripts/` | Validate, search index, bg-removal, start server |
 | `design-research/` | Design notes (historical) |
 | `design-system/` | Design tokens / MASTER |
 
-The catalog uses one production field (`built`) and one structured operator field
-(`operatorCountries`). First-flight dates use `YYYY-MM-DD`. Legacy duplicate fields
+See [docs/DATA_MODEL.md](docs/DATA_MODEL.md) for the definitions of **sheet** and **column**, the multi-sheet contract, and the authoritative database-file map.
+See [docs/TECH_TREE_SCOPE_AND_ISSUES.md](docs/TECH_TREE_SCOPE_AND_ISSUES.md) for aircraft inclusion scope, service boundaries, and the detailed remediation backlog.
+
+The shared library uses one production field (`built`) and one structured operator field
+(`operatorCountries`). First-flight dates preserve known precision as `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Legacy duplicate fields
 (`produced`, `operators`, `sourceCount`, and `configs`) are rejected by validation.
 
 ## Operator flags

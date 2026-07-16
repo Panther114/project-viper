@@ -1,4 +1,10 @@
-import type { Aircraft } from './data'
+export type TechTreeId =
+  | 'united-states'
+  | 'soviet-russian'
+  | 'plaaf'
+  | 'royal-air-force'
+  | 'french-air-force'
+  | 'indian-air-force'
 
 export type RelationshipType =
   | 'direct_development'
@@ -12,96 +18,223 @@ export type RelationshipType =
   | 'converted_from'
 
 export type Relationship = { from: string; to: string; type: RelationshipType }
+export type RelationshipMap = Record<TechTreeId, Relationship[]>
 
 /**
- * Lineage edges for the displayed combat-service set.
- * Types:
- *  - direct_development: same program family / clear redesign
- *  - variant_of: block/variant within a family
- *  - derived_from: substantial redesign from a prior type
- *  - converted_from: airframe conversion to a new mission
- *  - mission_successor: next type that took over the mission class
- *  - operational_replacement: formally replaced in inventory
- *  - technology_influence: design influence without direct succession
+ * Every tree-specific lineage edge. Aircraft identities live in the unified
+ * library; the same aircraft ID may be referenced by more than one tree.
  */
-export function buildRelationships(items: Aircraft[]): Relationship[] {
-  const ids = new Set(items.map((item) => item.id))
-
-  const base = items
-    .filter((item) => item.predecessor && ids.has(item.predecessor))
-    .map((item) => ({
-      from: item.predecessor!,
-      to: item.id,
-      type: (item.category === 'Electronic warfare' || item.category === 'Recon / EW'
-        ? 'converted_from'
-        : 'variant_of') as RelationshipType,
-    }))
-
-  const contextual = [
-    // ── Air superiority ────────────────────────────────────────────
-    { from: 'f-80abc', to: 'f-86aef', type: 'mission_successor' }, // day-fighter jet progression (Korea)
-    { from: 'f-15ab', to: 'f-15cd', type: 'variant_of' }, // Eagle single/two-seat growth
-    { from: 'f-15cd', to: 'f-22a', type: 'operational_replacement' }, // Raptor replaces F-15C air dominance
-    { from: 'f-106ab', to: 'f-15ab', type: 'operational_replacement' }, // Eagle ends dedicated interceptor role
-
-    // ── Interceptors ───────────────────────────────────────────────
-    { from: 'f-94-series', to: 'f-102a', type: 'mission_successor' }, // all-weather interceptor path
+export const relationshipsByTree = {
+  'united-states': [
+    { from: 'f-80abc', to: 'f-86aef', type: 'mission_successor' },
+    { from: 'f-15ab', to: 'f-15cd', type: 'variant_of' },
+    { from: 'f-15cd', to: 'f-22a', type: 'operational_replacement' },
+    { from: 'f-106ab', to: 'f-15ab', type: 'operational_replacement' },
+    { from: 'f-94-series', to: 'f-102a', type: 'mission_successor' },
     { from: 'f-89-series', to: 'f-102a', type: 'mission_successor' },
     { from: 'f-86dl', to: 'f-102a', type: 'mission_successor' },
-    { from: 'f-102a', to: 'f-106ab', type: 'direct_development' }, // Delta Dart evolved from Delta Dagger
-
-    // ── Multirole ──────────────────────────────────────────────────
-    { from: 'f-86aef', to: 'f-100-series', type: 'mission_successor' }, // Super Sabre succeeds Sabre day fighter
-    { from: 'f-5ae', to: 'f-16ab', type: 'mission_successor' }, // lightweight fighter lineage
+    { from: 'f-102a', to: 'f-106ab', type: 'direct_development' },
+    { from: 'f-86aef', to: 'f-100-series', type: 'mission_successor' },
+    { from: 'f-5ae', to: 'f-16ab', type: 'mission_successor' },
     { from: 'f-16ab', to: 'f-16cd', type: 'variant_of' },
-    { from: 'f-15e', to: 'f-15ex', type: 'derived_from' }, // Eagle II from Strike Eagle / digital Eagle line
+    { from: 'f-15e', to: 'f-15ex', type: 'derived_from' },
     { from: 'f-15cd', to: 'f-15ex', type: 'technology_influence' },
-
-    // ── Strike ─────────────────────────────────────────────────────
-    { from: 'f-84bcdeg', to: 'f-84f', type: 'direct_development' }, // Thunderstreak redesign of Thunderjet
-    { from: 'f-86aef', to: 'f-86h', type: 'derived_from' }, // fighter-bomber Sabre
-    { from: 'f-100-series', to: 'f-105bdf', type: 'mission_successor' }, // tactical nuclear / deep strike
-    { from: 'f-105bdf', to: 'f-111adef', type: 'operational_replacement' }, // Aardvark replaces Thunderchief deep strike
-    { from: 'f-111adef', to: 'fb-111a', type: 'derived_from' }, // strategic FB-111 from F-111 family
-    { from: 'f-111adef', to: 'f-15e', type: 'operational_replacement' }, // Strike Eagle dual-role successor
-
-    // ── Electronic warfare ─────────────────────────────────────────
-    { from: 'ef-10b', to: 'f-105g', type: 'mission_successor' }, // SEAD / EW evolution
-    { from: 'f-105g', to: 'f-4g', type: 'mission_successor' }, // Wild Weasel III → V
+    { from: 'f-84bcdeg', to: 'f-84f', type: 'direct_development' },
+    { from: 'f-86aef', to: 'f-86h', type: 'derived_from' },
+    { from: 'f-100-series', to: 'f-105bdf', type: 'mission_successor' },
+    { from: 'f-105bdf', to: 'f-111adef', type: 'operational_replacement' },
+    { from: 'f-111adef', to: 'fb-111a', type: 'derived_from' },
+    { from: 'f-111adef', to: 'f-15e', type: 'operational_replacement' },
+    { from: 'ef-10b', to: 'f-105g', type: 'mission_successor' },
+    { from: 'f-105g', to: 'f-4g', type: 'mission_successor' },
     { from: 'f-105bdf', to: 'f-105g', type: 'converted_from' },
     { from: 'f-4-series', to: 'f-4g', type: 'converted_from' },
     { from: 'f-111adef', to: 'ef-111a', type: 'converted_from' },
-    { from: 'f-4g', to: 'ea-18g', type: 'mission_successor' }, // Growler assumes SEAD/EA after Weasel
-    { from: 'ef-111a', to: 'ea-18g', type: 'operational_replacement' }, // Raven → Growler
-    { from: 'fa-18ef', to: 'ea-18g', type: 'derived_from' }, // Growler from Super Hornet airframe
-
-    // ── Naval fighters ─────────────────────────────────────────────
-    { from: 'fh-1', to: 'f2h-series', type: 'direct_development' }, // McDonnell jet carrier line
+    { from: 'f-4g', to: 'ea-18g', type: 'mission_successor' },
+    { from: 'ef-111a', to: 'ea-18g', type: 'operational_replacement' },
+    { from: 'fa-18ef', to: 'ea-18g', type: 'derived_from' },
+    { from: 'fh-1', to: 'f2h-series', type: 'direct_development' },
     { from: 'f2h-series', to: 'f9f-panther', type: 'mission_successor' },
-    { from: 'f9f-panther', to: 'f9f-8', type: 'direct_development' }, // Cougar is swept-wing Panther
-    { from: 'f9f-8', to: 'f8-series', type: 'mission_successor' }, // Crusader supersedes Cougar day fighter
+    { from: 'f9f-panther', to: 'f9f-8', type: 'direct_development' },
+    { from: 'f9f-8', to: 'f8-series', type: 'mission_successor' },
     { from: 'f3b', to: 'mf-3b', type: 'variant_of' },
-    { from: 'f3b', to: 'f-4-series', type: 'mission_successor' }, // Demon → Phantom fleet defense
-    { from: 'f8-series', to: 'f-4-series', type: 'operational_replacement' }, // Phantom replaces Crusader
-    { from: 'f-4-series', to: 'f-14abd', type: 'operational_replacement' }, // Tomcat fleet air defense
-    { from: 'f-14abd', to: 'fa-18ef', type: 'operational_replacement' }, // Super Hornet replaces Tomcat
-
-    // ── Naval strike / multirole carrier ────────────────────────────
-    { from: 'f-4-series', to: 'fa-18ab', type: 'operational_replacement' }, // Hornet replaces Phantom strike/multirole
+    { from: 'f3b', to: 'f-4-series', type: 'mission_successor' },
+    { from: 'f8-series', to: 'f-4-series', type: 'operational_replacement' },
+    { from: 'f-4-series', to: 'f-14abd', type: 'operational_replacement' },
+    { from: 'f-14abd', to: 'fa-18ef', type: 'operational_replacement' },
+    { from: 'f-4-series', to: 'fa-18ab', type: 'operational_replacement' },
     { from: 'fa-18ab', to: 'fa-18cd', type: 'variant_of' },
-    { from: 'fa-18cd', to: 'fa-18ef', type: 'derived_from' }, // Super Hornet redesign
-    { from: 'fa-18ef', to: 'f-35c', type: 'mission_successor' }, // carrier stealth multirole path
-    { from: 'f-16cd', to: 'f-35a', type: 'mission_successor' }, // USAF multirole stealth path
-    { from: 'f-35a', to: 'f-35b', type: 'variant_of' }, // JSF family
+    { from: 'fa-18cd', to: 'fa-18ef', type: 'derived_from' },
+    { from: 'fa-18ef', to: 'f-35c', type: 'mission_successor' },
+    { from: 'f-16cd', to: 'f-35a', type: 'mission_successor' },
+    { from: 'f-35a', to: 'f-35b', type: 'variant_of' },
     { from: 'f-35a', to: 'f-35c', type: 'variant_of' },
     { from: 'f-35b', to: 'f-35c', type: 'variant_of' },
-  ] satisfies Relationship[]
-
-  const visibleContextual = contextual.filter((rel) => ids.has(rel.from) && ids.has(rel.to))
-
-  // Prefer explicit contextual edges; drop base edges that duplicate the same pair
-  const contextualKeys = new Set(visibleContextual.map((r) => `${r.from}->${r.to}`))
-  const baseUnique = base.filter((r) => !contextualKeys.has(`${r.from}->${r.to}`))
-
-  return [...baseUnique, ...visibleContextual]
-}
+    { from: 'f10b', to: 'ef-10b', type: 'converted_from' },
+    { from: 'f1c', to: 'af-1e', type: 'variant_of' },
+  ],
+  'soviet-russian': [
+    { from: 'yak-15', to: 'yak-17', type: 'direct_development' },
+    { from: 'yak-17', to: 'yak-23', type: 'direct_development' },
+    { from: 'yak-15', to: 'mig-9', type: 'competed_against' },
+    { from: 'mig-9', to: 'mig-15-bis', type: 'mission_successor' },
+    { from: 'la-15', to: 'mig-15-bis', type: 'competed_against' },
+    { from: 'mig-15-bis', to: 'mig-17-f', type: 'direct_development' },
+    { from: 'mig-17-f', to: 'mig-19-s', type: 'mission_successor' },
+    { from: 'mig-19-s', to: 'mig-21-f-f13', type: 'mission_successor' },
+    { from: 'mig-21-f-f13', to: 'mig-23s', type: 'mission_successor' },
+    { from: 'mig-23s', to: 'mig-23m', type: 'variant_of' },
+    { from: 'mig-23m', to: 'mig-23ml-family', type: 'variant_of' },
+    { from: 'mig-23ml-family', to: 'mig-29-912-913', type: 'operational_replacement' },
+    { from: 'mig-29-912-913', to: 'mig-29s-se', type: 'variant_of' },
+    { from: 'mig-29s-se', to: 'mig-29smt-ubt-upg', type: 'direct_development' },
+    { from: 'mig-29smt-ubt-upg', to: 'mig-29m-m2', type: 'mission_successor' },
+    { from: 'mig-29m-m2', to: 'mig-29k-kub', type: 'derived_from' },
+    { from: 'mig-29m-m2', to: 'mig-35s-ub', type: 'direct_development' },
+    { from: 'mig-29k-kub', to: 'mig-35s-ub', type: 'technology_influence' },
+    { from: 'su-7', to: 'su-7b-family', type: 'derived_from' },
+    { from: 'su-7', to: 'su-9', type: 'technology_influence' },
+    { from: 'su-9', to: 'su-11', type: 'direct_development' },
+    { from: 'su-11', to: 'su-15', type: 'operational_replacement' },
+    { from: 'su-15', to: 'su-15t-tm', type: 'variant_of' },
+    { from: 'mig-17-f', to: 'mig-17-interceptors', type: 'variant_of' },
+    { from: 'mig-17-interceptors', to: 'mig-19-interceptors', type: 'mission_successor' },
+    { from: 'mig-19-s', to: 'mig-19-interceptors', type: 'variant_of' },
+    { from: 'mig-19-interceptors', to: 'mig-21-pf-family', type: 'mission_successor' },
+    { from: 'mig-21-f-f13', to: 'mig-21-pf-family', type: 'variant_of' },
+    { from: 'mig-21-pf-family', to: 'mig-23p', type: 'operational_replacement' },
+    { from: 'yak-25-m-k', to: 'yak-28p', type: 'direct_development' },
+    { from: 'yak-28p', to: 'su-15', type: 'operational_replacement' },
+    { from: 'su-15t-tm', to: 'mig-25p', type: 'mission_successor' },
+    { from: 'mig-25p', to: 'mig-25pd-pds', type: 'variant_of' },
+    { from: 'mig-23ml-family', to: 'mig-23p', type: 'variant_of' },
+    { from: 'mig-23p', to: 'mig-31', type: 'operational_replacement' },
+    { from: 'mig-25pd-pds', to: 'mig-31', type: 'operational_replacement' },
+    { from: 'mig-25p', to: 'mig-31', type: 'derived_from' },
+    { from: 'su-15t-tm', to: 'mig-31', type: 'operational_replacement' },
+    { from: 'tu-128', to: 'mig-31', type: 'operational_replacement' },
+    { from: 'mig-31', to: 'mig-31b-bs', type: 'variant_of' },
+    { from: 'mig-31b-bs', to: 'mig-31bm-bsm', type: 'variant_of' },
+    { from: 'mig-31bm-bsm', to: 'mig-31k-i', type: 'converted_from' },
+    { from: 'mig-21-f-f13', to: 'mig-21-s-sm', type: 'variant_of' },
+    { from: 'mig-21-s-sm', to: 'mig-21-smt-bis', type: 'variant_of' },
+    { from: 'su-7b-family', to: 'su-17', type: 'direct_development' },
+    { from: 'su-17', to: 'su-17m-m2', type: 'variant_of' },
+    { from: 'su-17m-m2', to: 'su-17m3-m4', type: 'variant_of' },
+    { from: 'mig-23s', to: 'mig-23b-bn', type: 'derived_from' },
+    { from: 'mig-23b-bn', to: 'mig-27-md', type: 'direct_development' },
+    { from: 'mig-27-md', to: 'mig-27k', type: 'variant_of' },
+    { from: 'yak-28-bli', to: 'yak-28pp', type: 'converted_from' },
+    { from: 'su-27-spub', to: 'su-27sm-sm3-skm', type: 'variant_of' },
+    { from: 'su-27-spub', to: 'su-30-k', type: 'derived_from' },
+    { from: 'su-30-k', to: 'su-30mki-family', type: 'direct_development' },
+    { from: 'su-30-k', to: 'su-30mkk-mk2', type: 'direct_development' },
+    { from: 'su-30mkk-mk2', to: 'su-30m2', type: 'variant_of' },
+    { from: 'su-30mki-family', to: 'su-30sm-sme', type: 'derived_from' },
+    { from: 'su-30sm-sme', to: 'su-30sm2', type: 'variant_of' },
+    { from: 'su-35s-sk', to: 'su-30sm2', type: 'technology_influence' },
+    { from: 'su-27-spub', to: 'su-33', type: 'derived_from' },
+    { from: 'su-27-spub', to: 'su-34', type: 'derived_from' },
+    { from: 'su-27sm-sm3-skm', to: 'su-35s-sk', type: 'mission_successor' },
+    { from: 'su-27-spub', to: 'su-35s-sk', type: 'derived_from' },
+    { from: 'su-35s-sk', to: 'su-57-e', type: 'mission_successor' },
+    { from: 'yak-38m', to: 'su-33', type: 'mission_successor' },
+    { from: 'su-33', to: 'mig-29k-kub', type: 'mission_successor' },
+  ],
+  plaaf: [
+    { from: 'mig-9', to: 'mig-15-bis', type: 'mission_successor' },
+    { from: 'mig-15-bis', to: 'mig-17-f', type: 'direct_development' },
+    { from: 'mig-17-f', to: 'mig-19-s', type: 'mission_successor' },
+    { from: 'mig-17-f', to: 'mig-17-interceptors', type: 'variant_of' },
+    { from: 'mig-17-interceptors', to: 'mig-19-interceptors', type: 'mission_successor' },
+    { from: 'mig-19-s', to: 'mig-19-interceptors', type: 'variant_of' },
+    { from: 'mig-19-s', to: 'mig-21-f-f13', type: 'mission_successor' },
+    { from: 'mig-21-f-f13', to: 'j-7-i-ii', type: 'direct_development' },
+    { from: 'j-7-i-ii', to: 'j-7c-d', type: 'derived_from' },
+    { from: 'j-7-i-ii', to: 'j-7e-g', type: 'direct_development' },
+    { from: 'mig-19-s', to: 'q-5-family', type: 'derived_from' },
+    { from: 'q-5-family', to: 'jh-7a', type: 'mission_successor' },
+    { from: 'j-7-i-ii', to: 'j-8-i-family', type: 'derived_from' },
+    { from: 'mig-19-interceptors', to: 'j-8-i-family', type: 'mission_successor' },
+    { from: 'j-8-i-family', to: 'j-8ii-family', type: 'direct_development' },
+    { from: 'j-7e-g', to: 'j-10a-as', type: 'operational_replacement' },
+    { from: 'j-8ii-family', to: 'j-10a-as', type: 'mission_successor' },
+    { from: 'j-10a-as', to: 'j-10b', type: 'variant_of' },
+    { from: 'j-10b', to: 'j-10c', type: 'variant_of' },
+    { from: 'su-27-spub', to: 'j-11a', type: 'direct_development' },
+    { from: 'j-11a', to: 'j-11b-bs', type: 'direct_development' },
+    { from: 'su-27-spub', to: 'su-30mkk-mk2', type: 'derived_from' },
+    { from: 'j-11b-bs', to: 'j-16', type: 'derived_from' },
+    { from: 'su-30mkk-mk2', to: 'j-16', type: 'technology_influence' },
+    { from: 'j-16', to: 'j-16d', type: 'variant_of' },
+    { from: 'su-27-spub', to: 'su-35s-sk', type: 'mission_successor' },
+    { from: 'j-11b-bs', to: 'j-20-a', type: 'mission_successor' },
+    { from: 'j-10c', to: 'j-20-a', type: 'technology_influence' },
+    { from: 'su-35s-sk', to: 'j-20-a', type: 'technology_influence' },
+  ],
+  'french-air-force': [
+    { from: 'ouragan', to: 'mystere-ii', type: 'direct_development' },
+    { from: 'mystere-ii', to: 'mystere-iv', type: 'direct_development' },
+    { from: 'mystere-iv', to: 'super-mystere-b2', type: 'direct_development' },
+    { from: 'super-mystere-b2', to: 'mirage-iii-family', type: 'mission_successor' },
+    { from: 'mirage-iii-family', to: 'mirage-f1c', type: 'operational_replacement' },
+    { from: 'mirage-f1c', to: 'mirage-f1ct', type: 'converted_from' },
+    { from: 'mirage-iii-family', to: 'mirage-2000c', type: 'mission_successor' },
+    { from: 'mirage-f1c', to: 'mirage-2000c', type: 'operational_replacement' },
+    { from: 'mirage-2000c', to: 'mirage-2000-5f', type: 'variant_of' },
+    { from: 'mirage-2000c', to: 'mirage-2000n-d', type: 'derived_from' },
+    { from: 'jaguar-a', to: 'mirage-2000n-d', type: 'mission_successor' },
+    { from: 'mirage-f1ct', to: 'mirage-2000n-d', type: 'mission_successor' },
+    { from: 'mirage-2000-5f', to: 'rafale-c-b', type: 'operational_replacement' },
+    { from: 'mirage-2000n-d', to: 'rafale-c-b', type: 'operational_replacement' },
+    { from: 'mirage-2000c', to: 'rafale-c-b', type: 'technology_influence' },
+  ],
+  'indian-air-force': [
+    { from: 'vampire-f-fb', to: 'ouragan', type: 'mission_successor' },
+    { from: 'ouragan', to: 'mystere-iv', type: 'mission_successor' },
+    { from: 'vampire-f-fb', to: 'hunter-fighter', type: 'mission_successor' },
+    { from: 'hunter-fighter', to: 'gnat-ajeet', type: 'mission_successor' },
+    { from: 'gnat-ajeet', to: 'mig-21-pf-family', type: 'operational_replacement' },
+    { from: 'mystere-iv', to: 'mig-21-pf-family', type: 'operational_replacement' },
+    { from: 'mig-21-pf-family', to: 'mig-21-smt-bis', type: 'variant_of' },
+    { from: 'mig-21-smt-bis', to: 'mig-21bison', type: 'variant_of' },
+    { from: 'mig-21bison', to: 'tejas-mk1', type: 'operational_replacement' },
+    { from: 'mig-21-smt-bis', to: 'mig-29-912-913', type: 'mission_successor' },
+    { from: 'mig-29-912-913', to: 'mig-29smt-ubt-upg', type: 'variant_of' },
+    { from: 'mig-23m', to: 'mig-29-912-913', type: 'operational_replacement' },
+    { from: 'hf-24-marut', to: 'jaguar-is', type: 'mission_successor' },
+    { from: 'su-7b-family', to: 'mig-23b-bn', type: 'mission_successor' },
+    { from: 'mig-23b-bn', to: 'mig-27-md', type: 'mission_successor' },
+    { from: 'mig-27-md', to: 'jaguar-is', type: 'operational_replacement' },
+    { from: 'mirage-2000h', to: 'rafale-eh-dh', type: 'mission_successor' },
+    { from: 'mig-29-912-913', to: 'su-30mki-family', type: 'mission_successor' },
+    { from: 'su-30mki-family', to: 'rafale-eh-dh', type: 'technology_influence' },
+    { from: 'tejas-mk1', to: 'rafale-eh-dh', type: 'competed_against' },
+  ],
+  'royal-air-force': [
+    { from: 'meteor-f-family', to: 'meteor-nf', type: 'derived_from' },
+    { from: 'vampire-f-fb', to: 'vampire-nf10', type: 'derived_from' },
+    { from: 'vampire-f-fb', to: 'venom-fb', type: 'direct_development' },
+    { from: 'vampire-nf10', to: 'venom-nf', type: 'direct_development' },
+    { from: 'meteor-f-family', to: 'canadair-sabre-raf', type: 'mission_successor' },
+    { from: 'canadair-sabre-raf', to: 'hunter-fighter', type: 'operational_replacement' },
+    { from: 'swift-fighter', to: 'hunter-fighter', type: 'competed_against' },
+    { from: 'meteor-nf', to: 'javelin', type: 'operational_replacement' },
+    { from: 'venom-nf', to: 'javelin', type: 'operational_replacement' },
+    { from: 'hunter-fighter', to: 'lightning-f-family', type: 'mission_successor' },
+    { from: 'javelin', to: 'lightning-f-family', type: 'operational_replacement' },
+    { from: 'lightning-f-family', to: 'phantom-fg1', type: 'operational_replacement' },
+    { from: 'lightning-f-family', to: 'phantom-fgr2', type: 'operational_replacement' },
+    { from: 'phantom-fg1', to: 'phantom-fgr2', type: 'variant_of' },
+    { from: 'phantom-fgr2', to: 'phantom-f3', type: 'variant_of' },
+    { from: 'phantom-fg1', to: 'tornado-f', type: 'operational_replacement' },
+    { from: 'phantom-f3', to: 'tornado-f', type: 'operational_replacement' },
+    { from: 'tornado-f', to: 'typhoon-f2-fgr4', type: 'operational_replacement' },
+    { from: 'phantom-fgr2', to: 'typhoon-f2-fgr4', type: 'mission_successor' },
+    { from: 'hunter-fighter', to: 'jaguar-gr', type: 'mission_successor' },
+    { from: 'jaguar-gr', to: 'tornado-gr', type: 'mission_successor' },
+    { from: 'harrier-gr1-3', to: 'harrier-gr5-9', type: 'direct_development' },
+    { from: 'harrier-gr5-9', to: 'f-35b', type: 'operational_replacement' },
+    { from: 'tornado-gr', to: 'typhoon-f2-fgr4', type: 'operational_replacement' },
+  ],
+} satisfies RelationshipMap

@@ -1,51 +1,85 @@
-import catalogJson from './data/aircraft-catalog.json';
+import aircraftLibraryJson from './data/aircraft-library.json'
+import techTreesJson from './data/tech-trees.json'
+import type { TechTreeId } from './relationships'
 
-export type Category=
-  | 'Experimental'
-  | 'Air superiority'
-  | 'Interceptors'
-  | 'Multirole'
-  | 'Strike'
-  | 'Naval strike'
-  | 'Naval fighters'
-  | 'Naval'
-  | 'Recon / EW'
-  | 'Electronic warfare';
+/** A vertical lineage lane. Each sheet defines its own column names. */
+export type Category = string
 
-export type Aircraft={
-  id:string;
-  name:string;
-  fullName:string;
-  year:number;
-  category:Category;
-  maker:string;
-  role:string;
-  status:'Operational'|'Retired'|'Prototype'|'Development';
-  aliases?:string[];
-  summary:string;
-  crew:string;
-  speed:string;
-  range:string;
-  engine:string;
-  firstFlight:string;
-  service:string;
-  predecessor?:string;
-  internalSlots:string;
-  externalSlots:string;
-  loadout:string;
-  rcsEstimate:string;
-  built:number;
-  operatorCountries:string[];
-  images:{top:string;threeQuarter:string};
-};
+/** Canonical aircraft identity and facts, independent of any tech tree. */
+export type AircraftIdentity = {
+  id: string
+  name: string
+  fullName: string
+  maker: string
+  role: string
+  status: 'Operational' | 'Retired' | 'Prototype' | 'Development'
+  aliases?: string[]
+  summary: string
+  crew: string
+  speed: string
+  range: string
+  engine: string
+  firstFlight: string
+  service: string
+  internalSlots: string
+  externalSlots: string
+  loadout: string
+  rcsEstimate: string
+  built: number
+  operatorCountries: string[]
+  images: { top: string; threeQuarter: string }
+}
 
-type AircraftCatalog={
-  schemaVersion:1;
-  categories:Category[];
-  aircraft:Aircraft[];
-};
+/** One aircraft's position in one tech tree. */
+export type AircraftPlacement = {
+  aircraftId: string
+  column: Category
+  year: number
+}
 
-const catalog=catalogJson as AircraftCatalog;
+/** UI-ready aircraft: canonical identity joined with one tree placement. */
+export type Aircraft = AircraftIdentity & {
+  category: Category
+  year: number
+}
 
-export const categories:Category[]=catalog.categories;
-export const aircraft:Aircraft[]=catalog.aircraft;
+export type AircraftLibrary = {
+  schemaVersion: 2
+  aircraft: AircraftIdentity[]
+}
+
+export type TechTreeDefinition = {
+  id: TechTreeId
+  title: string
+  subtitle: string
+  eraLabel: string
+  columns: Category[]
+  placements: AircraftPlacement[]
+}
+
+type TechTreeCatalog = {
+  schemaVersion: 1
+  trees: TechTreeDefinition[]
+}
+
+const library = aircraftLibraryJson as AircraftLibrary
+const techTreeCatalog = techTreesJson as TechTreeCatalog
+const aircraftById = new Map(library.aircraft.map((item) => [item.id, item]))
+
+export const aircraftLibrary = library.aircraft
+export const techTreeDefinitions = techTreeCatalog.trees
+
+/** Join tree-specific placement to the shared identity without duplicating database records. */
+export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
+  return tree.placements.map((placement) => {
+    const identity = aircraftById.get(placement.aircraftId)
+    if (!identity) {
+      throw new Error(`${tree.id} references unknown aircraft: ${placement.aircraftId}`)
+    }
+    return {
+      ...identity,
+      category: placement.column,
+      year: placement.year,
+    }
+  })
+}

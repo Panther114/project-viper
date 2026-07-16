@@ -19,11 +19,40 @@ Thumbs.db
 !.vscode/extensions.json
 
 # tooling caches
+.playwright-cli/
 .playwright-mcp/
+.vite/
+.npm/
+coverage/
+playwright-report/
+test-results/
+output/
+reports/
+artifacts/
+screenshots/
 scripts/__pycache__/
 __pycache__/
 *.pyc
 .eslintcache
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Agent/editor-local context and hand-off material
+AGENTS.md
+agents.md
+CLAUDE.md
+GEMINI.md
+COPILOT.md
+.agents/
+.codex/
+.claude/
+.cursor/
+
+# Iteration scratch and generated documentation. Keep the canonical scope audit.
+docs/*
+!docs/TECH_TREE_SCOPE_AND_ISSUES.md
 
 # local QA screenshots / experimental outputs (not source)
 qa/

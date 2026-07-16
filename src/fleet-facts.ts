@@ -1,20 +1,18 @@
-import { aircraft } from './data'
-
-const aircraftById = new Map(aircraft.map((item) => [item.id, item]))
+import type { Aircraft } from './data'
 
 /** Always a plain integer string, no prose. */
-export function formatBuilt(id: string): string {
-  return String(aircraftById.get(id)?.built ?? 1)
+export function formatBuilt(item: Aircraft): string {
+  return String(item.built)
 }
 
 /** Country list only; semicolon-separated. */
-export function formatOperators(id: string): string {
-  return operatorCountries(id).join('; ')
+export function formatOperators(item: Aircraft): string {
+  return item.operatorCountries.join('; ')
 }
 
 /** Ordered operator country names for an airframe. */
-export function operatorCountries(id: string): string[] {
-  return aircraftById.get(id)?.operatorCountries ?? ['United States']
+export function operatorCountries(item: Aircraft): string[] {
+  return item.operatorCountries
 }
 
 /**
@@ -22,38 +20,69 @@ export function operatorCountries(id: string): string[] {
  * Yugoslavia → yu (historical); Taiwan → tw.
  */
 const COUNTRY_ISO: Record<string, string> = {
+  Afghanistan: 'af',
+  Albania: 'al',
+  Algeria: 'dz',
+  Angola: 'ao',
+  Armenia: 'am',
   Argentina: 'ar',
   Australia: 'au',
   Austria: 'at',
+  Azerbaijan: 'az',
   Bahrain: 'bh',
+  Bangladesh: 'bd',
   Belgium: 'be',
+  Belarus: 'by',
   Botswana: 'bw',
   Brazil: 'br',
+  Bulgaria: 'bg',
+  Cambodia: 'kh',
   Canada: 'ca',
   Chile: 'cl',
+  China: 'cn',
   Colombia: 'co',
+  Croatia: 'hr',
+  Cuba: 'cu',
+  Czechoslovakia: 'cs',
   Denmark: 'dk',
+  'Dominican Republic': 'do',
+  'East Germany': 'dd',
   Ecuador: 'ec',
   Egypt: 'eg',
+  'El Salvador': 'sv',
+  Eritrea: 'er',
   Ethiopia: 'et',
   Finland: 'fi',
   France: 'fr',
+  Gabon: 'ga',
+  Georgia: 'ge',
   Germany: 'de',
   Greece: 'gr',
   Honduras: 'hn',
+  Hungary: 'hu',
+  India: 'in',
   Indonesia: 'id',
   Iran: 'ir',
   Iraq: 'iq',
+  Ireland: 'ie',
   Israel: 'il',
   Italy: 'it',
   Japan: 'jp',
   Jordan: 'jo',
+  Kazakhstan: 'kz',
   Kenya: 'ke',
   Kuwait: 'kw',
+  Lebanon: 'lb',
+  Libya: 'ly',
   Malaysia: 'my',
   Mexico: 'mx',
   Morocco: 'ma',
+  Myanmar: 'mm',
+  Namibia: 'na',
   Netherlands: 'nl',
+  'New Zealand': 'nz',
+  Nigeria: 'ng',
+  'North Korea': 'kp',
   Norway: 'no',
   Oman: 'om',
   Pakistan: 'pk',
@@ -63,32 +92,47 @@ const COUNTRY_ISO: Record<string, string> = {
   Portugal: 'pt',
   Qatar: 'qa',
   Romania: 'ro',
+  Russia: 'ru',
   'Saudi Arabia': 'sa',
   Singapore: 'sg',
   Slovakia: 'sk',
+  Somalia: 'so',
+  Serbia: 'rs',
   'South Africa': 'za',
   'South Korea': 'kr',
   Spain: 'es',
+  'Soviet Union': 'su',
+  'Sri Lanka': 'lk',
   Sudan: 'sd',
+  Sweden: 'se',
   Switzerland: 'ch',
+  Syria: 'sy',
   Taiwan: 'tw',
+  Tanzania: 'tz',
   Thailand: 'th',
   Tunisia: 'tn',
   Turkey: 'tr',
+  Turkmenistan: 'tm',
+  Uganda: 'ug',
+  Ukraine: 'ua',
   'United Arab Emirates': 'ae',
   'United Kingdom': 'gb',
   'United States': 'us',
   Uruguay: 'uy',
+  Uzbekistan: 'uz',
   Venezuela: 've',
   Vietnam: 'vn',
   Yemen: 'ye',
   Yugoslavia: 'yu',
+  Zimbabwe: 'zw',
 }
 
 export type OperatorFlag = { name: string; iso: string }
 
-export function operatorFlags(id: string): OperatorFlag[] {
-  return operatorCountries(id).map((name) => ({
+const VECTOR_FLAG_ISOS = new Set(['cs', 'cn', 'dd', 'fr', 'gb', 'in', 'ru', 'su', 'us'])
+
+export function operatorFlags(item: Aircraft): OperatorFlag[] {
+  return operatorCountries(item).map((name) => ({
     name,
     iso: COUNTRY_ISO[name] ?? 'un',
   }))
@@ -96,5 +140,7 @@ export function operatorFlags(id: string): OperatorFlag[] {
 
 /** Compact local flag asset. Keeping this local avoids a third-party image request per operator. */
 export function flagImageUrl(iso: string): string {
-  return `/flags/${iso}.png`
+  // Historical flags and prominent tree/operator countries use local SVGs so
+  // flag backdrops stay crisp at high-DPI sizes.
+  return `/flags/${iso}.${VECTOR_FLAG_ISOS.has(iso) ? 'svg' : 'png'}`
 }

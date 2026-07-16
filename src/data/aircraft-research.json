@@ -1,0 +1,1906 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "src-dod-mds",
+      "title": "Mission Design Series designation system",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://www.esd.whs.mil/Directives/issuances/dodi/",
+      "kind": "designation-authority",
+      "retrieved": "2026-07-12"
+    },
+    {
+      "id": "src-usaf-museum",
+      "title": "Aircraft fact sheets",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/",
+      "kind": "service-history",
+      "retrieved": "2026-07-12"
+    },
+    {
+      "id": "src-nhhc",
+      "title": "Aircraft histories and designation records",
+      "publisher": "Naval History and Heritage Command",
+      "url": "https://www.history.navy.mil/",
+      "kind": "service-history",
+      "retrieved": "2026-07-12"
+    },
+    {
+      "id": "src-navair",
+      "title": "Aircraft and weapons program files",
+      "publisher": "Naval Air Systems Command",
+      "url": "https://www.navair.navy.mil/product/Aircraft-Weapons",
+      "kind": "program-office",
+      "retrieved": "2026-07-12"
+    },
+    {
+      "id": "src-usaf-facts",
+      "title": "United States Air Force fact sheets",
+      "publisher": "U.S. Air Force",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/",
+      "kind": "program-office",
+      "retrieved": "2026-07-12"
+    },
+    {
+      "id": "src-uac",
+      "title": "United Aircraft Corporation — company and design-bureau histories",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-mig",
+      "title": "MiG aircraft history and product archive",
+      "publisher": "Russian Aircraft Corporation MiG / United Aircraft Corporation",
+      "url": "https://www.migavia.ru/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-sukhoi",
+      "title": "Sukhoi company aircraft history",
+      "publisher": "Sukhoi Company / United Aircraft Corporation",
+      "url": "https://www.sukhoi.org/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-airvectors",
+      "title": "AirVectors Soviet and Russian combat-aircraft histories",
+      "publisher": "Greg Goebel, AirVectors",
+      "url": "https://www.airvectors.net/",
+      "kind": "technical historical reference",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-fas",
+      "title": "Russian and Soviet military aircraft reference",
+      "publisher": "Federation of American Scientists",
+      "url": "https://man.fas.org/dod-101/sys/ac/row/",
+      "kind": "technical reference",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-designation-systems",
+      "title": "Soviet and Russian military aircraft designation systems",
+      "publisher": "Designation-Systems.net",
+      "url": "https://www.designation-systems.net/non-us/soviet.html",
+      "kind": "designation reference",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-flightglobal",
+      "title": "Flight International and FlightGlobal historical archive",
+      "publisher": "FlightGlobal",
+      "url": "https://www.flightglobal.com/archive",
+      "kind": "period aviation archive",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-testpilot-mig25bm",
+      "title": "MiG-25BM (RBM, product 02M / 66) history",
+      "publisher": "Testpilot.ru",
+      "url": "https://testpilot.ru/en/rossiya-e/mikoyan/mig25bm/",
+      "kind": "specialist aircraft history",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-aviamuseum-su15tm",
+      "title": "Su-15TM museum technical history",
+      "publisher": "Oleg Antonov State Aviation Museum",
+      "url": "https://aviamuseum.com.ua/en/exposition/exposition/kb-suhogo/153-su-15tm",
+      "kind": "museum reference",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-wikipedia-crosscheck",
+      "title": "Soviet combat-aircraft type articles and cited bibliographies",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/List_of_military_aircraft_of_the_Soviet_Union_and_the_CIS",
+      "kind": "secondary cross-check and bibliography gateway",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-rcs-method",
+      "title": "Public radar-cross-section analysis literature",
+      "publisher": "NASA Technical Reports Server",
+      "url": "https://ntrs.nasa.gov/",
+      "kind": "estimation methodology",
+      "retrieved": "2026-07-13"
+    },
+    {
+      "id": "src-uac-su57",
+      "title": "Su-57 official product history and program status",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-57/",
+      "kind": "official manufacturer specification and program history",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-uac-su35",
+      "title": "Su-35 official product history and specifications",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-35/",
+      "kind": "official manufacturer specification and program history",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-uac-su34",
+      "title": "Su-34 official product history and specifications",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-34/",
+      "kind": "official manufacturer specification and program history",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-uac-su30sme",
+      "title": "Su-30SME official product specifications",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/su-30sme/",
+      "kind": "official manufacturer specification",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-uac-mig35",
+      "title": "MiG-35 official product history and specifications",
+      "publisher": "United Aircraft Corporation",
+      "url": "https://uacrussia.ru/en/aircraft/lineup/military/mig-35/",
+      "kind": "official manufacturer specification and program history",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-rostec-current",
+      "title": "Current UAC fighter production and delivery announcements",
+      "publisher": "Rostec State Corporation / United Aircraft Corporation",
+      "url": "https://rostec.ru/en/media/news/",
+      "kind": "official production and delivery announcements",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-casi-pla-primer-2024",
+      "title": "PLA Aerospace Power: A Primer on Trends in China’s Military Air, Space, and Missile Forces, 4th edition",
+      "publisher": "China Aerospace Studies Institute, U.S. Air University",
+      "url": "https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/Other-Topics/2024-07-16%20Primer%204th%20ed.pdf",
+      "kind": "government research and force-structure reference",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-dod-china-2025",
+      "title": "Military and Security Developments Involving the People’s Republic of China 2025",
+      "publisher": "U.S. Department of Defense",
+      "url": "https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/ANNUALREPORT-TO-CONGRESS-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THEPEOPLES-REPUBLIC-OF-CHINA-2025.PDF",
+      "kind": "official annual capability and service-status assessment",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-casi-stealth-2026",
+      "title": "Chinese Perceptions of Stealth",
+      "publisher": "China Aerospace Studies Institute, U.S. Air University",
+      "url": "https://www.airuniversity.af.edu/Portals/10/CASI/documents/Research/PLAAF/2026-06-08%20Chinese%20Perceptions%20of%20Stealth.pdf",
+      "kind": "government research and production-status assessment",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-raf-air-history",
+      "title": "Developments in Air Defence 1945–1970",
+      "publisher": "Royal Air Force Air Historical Branch",
+      "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/regional-studies-post-coldwar-narratives/developments-in-air-defence-1945-1970/",
+      "kind": "official service history",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-raf-current-aircraft",
+      "title": "Royal Air Force current aircraft and service histories",
+      "publisher": "Royal Air Force",
+      "url": "https://www.raf.mod.uk/aircraft/",
+      "kind": "official service specification and status",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-bae-heritage-fighters",
+      "title": "British combat-aircraft heritage archive",
+      "publisher": "BAE Systems Heritage",
+      "url": "https://heritage.baesystems.com/en/heritage",
+      "kind": "manufacturer history, variants, and specifications",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-raf-museum-collection",
+      "title": "Royal Air Force Museum research and aircraft collection",
+      "publisher": "Royal Air Force Museum",
+      "url": "https://www.rafmuseum.org.uk/research/collections/",
+      "kind": "museum history and aircraft records",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-legacy-aircraft-crosscheck",
+      "title": "Aircraft type histories and cited bibliographies",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Royal_Air_Force",
+      "kind": "secondary cross-check and bibliography gateway",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-plaaf-legacy-crosscheck",
+      "title": "Historic People's Liberation Army Air Force aircraft and cited bibliographies",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/List_of_historic_aircraft_of_the_People%27s_Liberation_Army_Air_Force",
+      "kind": "secondary cross-check and bibliography gateway",
+      "retrieved": "2026-07-14"
+    },
+    {
+      "id": "src-dassault-military",
+      "title": "Dassault Aviation military aircraft histories and datasheets",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/passion/aircraft/military-dassault-aircraft/",
+      "kind": "official manufacturer history and specifications",
+      "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-dassault-timeline",
+      "title": "The Magic Years — Dassault historical timeline",
+      "publisher": "Dassault Aviation",
+      "url": "https://timeline.dassault-aviation.com/en/magic-years/",
+      "kind": "official manufacturer production and service history",
+      "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-iaf-history",
+      "title": "Indian Air Force history and aircraft pages",
+      "publisher": "Indian Air Force / Government of India",
+      "url": "https://indianairforce.nic.in/",
+      "kind": "official service history",
+      "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-hal-aircraft",
+      "title": "Hindustan Aeronautics Limited product and heritage aircraft information",
+      "publisher": "Hindustan Aeronautics Limited",
+      "url": "https://hal-india.co.in/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-ada-tejas",
+      "title": "Light Combat Aircraft Tejas programme information",
+      "publisher": "Aeronautical Development Agency",
+      "url": "https://www.ada.gov.in/",
+      "kind": "official programme office",
+      "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-french-iaf-crosscheck",
+      "title": "French and Indian combat-aircraft type articles and cited bibliographies",
+      "publisher": "Wikipedia contributors",
+      "url": "https://en.wikipedia.org/wiki/List_of_active_aircraft_of_the_French_Air_and_Space_Force",
+      "kind": "secondary cross-check and bibliography gateway",
+      "retrieved": "2026-07-16"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim-f16c-config-01",
+      "field": "radar",
+      "value": "AN/APG-68 family",
+      "variantId": "f-16cd",
+      "configuration": "Block-dependent",
+      "sourceId": "src-usaf-facts",
+      "confidence": "incomplete",
+      "conflictNotes": "Specific radar subvariants require block and date-level source confirmation."
+    },
+    {
+      "id": "yak-15",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-15"
+    },
+    {
+      "id": "yak-17",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-17"
+    },
+    {
+      "id": "yak-23",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-23"
+    },
+    {
+      "id": "mig-9",
+      "field": "rcsEstimate",
+      "value": "3-7 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-9"
+    },
+    {
+      "id": "la-15",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "la-15"
+    },
+    {
+      "id": "mig-15-bis",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-15-bis"
+    },
+    {
+      "id": "mig-17-f",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-17-f"
+    },
+    {
+      "id": "mig-19-s",
+      "field": "rcsEstimate",
+      "value": "3-7 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-19-s"
+    },
+    {
+      "id": "su-7",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-7"
+    },
+    {
+      "id": "mig-21-f-f13",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-21-f-f13"
+    },
+    {
+      "id": "mig-23s",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-23s"
+    },
+    {
+      "id": "mig-23m",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-23m"
+    },
+    {
+      "id": "mig-23ml-family",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-23ml-family"
+    },
+    {
+      "id": "mig-29-912-913",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-29-912-913"
+    },
+    {
+      "id": "su-27-spub",
+      "field": "rcsEstimate",
+      "value": "8-15 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-27-spub"
+    },
+    {
+      "id": "mig-17-interceptors",
+      "field": "rcsEstimate",
+      "value": "3-7 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-17-interceptors"
+    },
+    {
+      "id": "yak-25-m-k",
+      "field": "rcsEstimate",
+      "value": "8-16 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-25-m-k"
+    },
+    {
+      "id": "mig-19-interceptors",
+      "field": "rcsEstimate",
+      "value": "4-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-19-interceptors"
+    },
+    {
+      "id": "su-9",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-9"
+    },
+    {
+      "id": "mig-21-pf-family",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-21-pf-family"
+    },
+    {
+      "id": "su-11",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-11"
+    },
+    {
+      "id": "yak-28p",
+      "field": "rcsEstimate",
+      "value": "8-16 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-28p"
+    },
+    {
+      "id": "tu-128",
+      "field": "rcsEstimate",
+      "value": "15-30 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "tu-128"
+    },
+    {
+      "id": "su-15",
+      "field": "rcsEstimate",
+      "value": "6-12 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-15"
+    },
+    {
+      "id": "su-15t-tm",
+      "field": "rcsEstimate",
+      "value": "6-12 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-15t-tm"
+    },
+    {
+      "id": "mig-25p",
+      "field": "rcsEstimate",
+      "value": "15-30 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-25p"
+    },
+    {
+      "id": "mig-25pd-pds",
+      "field": "rcsEstimate",
+      "value": "15-30 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-25pd-pds"
+    },
+    {
+      "id": "mig-23p",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-23p"
+    },
+    {
+      "id": "mig-31",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-31"
+    },
+    {
+      "id": "mig-31b-bs",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-31b-bs"
+    },
+    {
+      "id": "mig-21-s-sm",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-21-s-sm"
+    },
+    {
+      "id": "mig-21-smt-bis",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-21-smt-bis"
+    },
+    {
+      "id": "su-7b-family",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-7b-family"
+    },
+    {
+      "id": "yak-28-bli",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-28-bli"
+    },
+    {
+      "id": "su-17",
+      "field": "rcsEstimate",
+      "value": "6-12 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-17"
+    },
+    {
+      "id": "su-17m-m2",
+      "field": "rcsEstimate",
+      "value": "6-12 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-17m-m2"
+    },
+    {
+      "id": "mig-23b-bn",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-23b-bn"
+    },
+    {
+      "id": "su-17m3-m4",
+      "field": "rcsEstimate",
+      "value": "6-12 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-17m3-m4"
+    },
+    {
+      "id": "mig-27-md",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-27-md"
+    },
+    {
+      "id": "mig-27k",
+      "field": "rcsEstimate",
+      "value": "5-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-27k"
+    },
+    {
+      "id": "yak-28pp",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-28pp"
+    },
+    {
+      "id": "mig-25bm",
+      "field": "rcsEstimate",
+      "value": "15-30 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-25bm"
+    },
+    {
+      "id": "yak-38m",
+      "field": "rcsEstimate",
+      "value": "3-7 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "yak-38m"
+    },
+    {
+      "id": "mig-15-bis",
+      "field": "built",
+      "value": 13130,
+      "sourceId": "src-airvectors",
+      "confidence": "incomplete",
+      "conflictNotes": "About 13,130 single-seat MiG-15/MiG-15bis airframes including major licensed production; published totals vary depending on whether trainers and local derivatives are included.",
+      "variantId": "mig-15-bis"
+    },
+    {
+      "id": "mig-17-f",
+      "field": "built",
+      "value": 8000,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate day-fighter-family total. Published MiG-17 totals commonly combine day fighters, radar interceptors, trainers, and licensed Chinese/Polish production.",
+      "variantId": "mig-17-f"
+    },
+    {
+      "id": "mig-19-s",
+      "field": "built",
+      "value": 1700,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate MiG-19/MiG-19S day-fighter total after excluding the separately cataloged P/PM interceptor branch; licensed derivatives create additional counting ambiguity.",
+      "variantId": "mig-19-s"
+    },
+    {
+      "id": "mig-17-interceptors",
+      "field": "built",
+      "value": 900,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined P/PF/PFU total; public production tables often aggregate these with all MiG-17 variants.",
+      "variantId": "mig-17-interceptors"
+    },
+    {
+      "id": "mig-19-interceptors",
+      "field": "built",
+      "value": 714,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined P/PM/PML production based on variant-level partial totals.",
+      "variantId": "mig-19-interceptors"
+    },
+    {
+      "id": "yak-25-m-k",
+      "field": "built",
+      "value": 480,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate total for the interceptor marks represented here; broader Yak-25-family totals may include reconnaissance and test aircraft.",
+      "variantId": "yak-25-m-k"
+    },
+    {
+      "id": "mig-21-pf-family",
+      "field": "built",
+      "value": 1702,
+      "sourceId": "src-airvectors",
+      "confidence": "incomplete",
+      "conflictNotes": "Documented Gorky production subtotal for PF/PFL/PFS/PFM marks; export and minor subvariant accounting differs among sources.",
+      "variantId": "mig-21-pf-family"
+    },
+    {
+      "id": "mig-23ml-family",
+      "field": "built",
+      "value": 1100,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Rounded combined production for ML/MLA-family new builds; MLD aircraft were largely conversions, so adding conversion totals would double-count airframes.",
+      "variantId": "mig-23ml-family"
+    },
+    {
+      "id": "mig-29-912-913",
+      "field": "built",
+      "value": 1200,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined 9.12/9.13 single-seat production. Public MiG-29 totals often include UB trainers and later SMT/K/M/M2 branches.",
+      "variantId": "mig-29-912-913"
+    },
+    {
+      "id": "yak-28-bli",
+      "field": "built",
+      "value": 434,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined B/L/I production. L and I totals are documented more consistently than the early B total.",
+      "variantId": "yak-28-bli"
+    },
+    {
+      "id": "su-15",
+      "field": "built",
+      "value": 564,
+      "sourceId": "src-aviamuseum-su15tm",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated allocation of the 1,290-aircraft Su-15 family to initial and standard Su-15 marks after separating T/TM and trainers.",
+      "variantId": "su-15"
+    },
+    {
+      "id": "mig-25pd-pds",
+      "field": "built",
+      "value": 474,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Represents roughly 104 new-build PDs plus approximately 370 PDS conversions. This is a fielded-variant total, not additive unique production beyond the original P airframes.",
+      "variantId": "mig-25pd-pds"
+    },
+    {
+      "id": "mig-31b-bs",
+      "field": "built",
+      "value": 69,
+      "sourceId": "src-airvectors",
+      "confidence": "incomplete",
+      "conflictNotes": "Sixty-nine MiG-31B aircraft were new-built. MiG-31BS aircraft were conversions of earlier airframes and are represented by the class but are not added to the production total to avoid double counting.",
+      "variantId": "mig-31b-bs"
+    },
+    {
+      "id": "su-17m-m2",
+      "field": "built",
+      "value": 475,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Rounded combined Soviet Su-17M/M2 production; export Su-20/Su-22 accounting differs by source.",
+      "variantId": "su-17m-m2"
+    },
+    {
+      "id": "su-17m3-m4",
+      "field": "built",
+      "value": 719,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate Soviet Su-17M3/M4 production, excluding or separately designated export Su-22 airframes where sources distinguish them.",
+      "variantId": "su-17m3-m4"
+    },
+    {
+      "id": "mig-27-md",
+      "field": "built",
+      "value": 560,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate unique new-build MiG-27/M population; MiG-27D aircraft were conversions and cannot simply be added without double counting.",
+      "variantId": "mig-27-md"
+    },
+    {
+      "id": "yak-28pp",
+      "field": "built",
+      "value": 84,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Production number is not publicly established; 84 is a working estimate for converted/produced PP airframes and should not be treated as definitive.",
+      "variantId": "yak-28pp"
+    },
+    {
+      "id": "mig-25bm",
+      "field": "built",
+      "value": 40,
+      "sourceId": "src-testpilot-mig25bm",
+      "confidence": "estimated",
+      "conflictNotes": "Most references describe a run of roughly forty aircraft; exact totals vary slightly.",
+      "variantId": "mig-25bm"
+    },
+    {
+      "id": "yak-38m",
+      "field": "built",
+      "value": 195,
+      "sourceId": "src-airvectors",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined single-seat Yak-38 and Yak-38M production; published variant tables differ by a few airframes and total-family figures include trainers.",
+      "variantId": "yak-38m"
+    },
+    {
+      "id": "mig-29s-se",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-29s-se"
+    },
+    {
+      "id": "mig-29s-se",
+      "field": "built",
+      "value": 48,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate production total for the 9.13S/SE standards; public figures often combine them with ordinary 9.13 airframes or later SM upgrades.",
+      "variantId": "mig-29s-se"
+    },
+    {
+      "id": "mig-29smt-ubt-upg",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-29smt-ubt-upg"
+    },
+    {
+      "id": "mig-29smt-ubt-upg",
+      "field": "built",
+      "value": 138,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate fielded-airframe total combining new-build and converted SMT/UBT aircraft with India’s UPG conversions. It is not additive to original MiG-29 production because most are rebuilt airframes.",
+      "variantId": "mig-29smt-ubt-upg"
+    },
+    {
+      "id": "mig-29m-m2",
+      "field": "rcsEstimate",
+      "value": "2-6 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-29m-m2"
+    },
+    {
+      "id": "mig-29m-m2",
+      "field": "built",
+      "value": 60,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Approximately 46 Egyptian and 14 Algerian production aircraft; prototypes are excluded.",
+      "variantId": "mig-29m-m2"
+    },
+    {
+      "id": "mig-35s-ub",
+      "field": "rcsEstimate",
+      "value": "1-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-35s-ub"
+    },
+    {
+      "id": "mig-35s-ub",
+      "field": "built",
+      "value": 8,
+      "sourceId": "src-uac-mig35",
+      "confidence": "estimated",
+      "conflictNotes": "Represents the small prototype/initial serial fleet publicly documented through 2026. Exact separation between test and Ministry of Defence aircraft varies by source.",
+      "variantId": "mig-35s-ub"
+    },
+    {
+      "id": "su-27sm-sm3-skm",
+      "field": "rcsEstimate",
+      "value": "8-15 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-27sm-sm3-skm"
+    },
+    {
+      "id": "su-27sm-sm3-skm",
+      "field": "built",
+      "value": 72,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate total of SM conversions, SM3 new-build/deep-rebuild aircraft, and the small SKM export batch. Converted aircraft are not additional unique Su-27 airframes.",
+      "variantId": "su-27sm-sm3-skm"
+    },
+    {
+      "id": "su-30-k",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30-k"
+    },
+    {
+      "id": "su-30-k",
+      "field": "built",
+      "value": 24,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate unique airframes for the initial Russian Su-30 and export Su-30K batches; the 18 former Indian Su-30Ks later transferred to Angola are counted once.",
+      "variantId": "su-30-k"
+    },
+    {
+      "id": "su-30mki-family",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30mki-family"
+    },
+    {
+      "id": "su-30mki-family",
+      "field": "built",
+      "value": 348,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate completed production through mid-2026 for Indian MKI, Algerian MKA, and Malaysian MKM standards; ongoing Indian orders may increase this figure.",
+      "variantId": "su-30mki-family"
+    },
+    {
+      "id": "su-30mkk-mk2",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30mkk-mk2"
+    },
+    {
+      "id": "su-30mkk-mk2",
+      "field": "built",
+      "value": 178,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined new-build production across MKK and MK2 export customers; published customer subtotals and replacement airframes differ slightly.",
+      "variantId": "su-30mkk-mk2"
+    },
+    {
+      "id": "su-30m2",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30m2"
+    },
+    {
+      "id": "su-30m2",
+      "field": "built",
+      "value": 20,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Twenty production aircraft are consistently reported for Russian service.",
+      "variantId": "su-30m2"
+    },
+    {
+      "id": "su-30sm-sme",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30sm-sme"
+    },
+    {
+      "id": "su-30sm-sme",
+      "field": "built",
+      "value": 162,
+      "sourceId": "src-uac-su30sme",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate combined production for Russia and export operators through mid-2026; batch sizes are not always disclosed publicly.",
+      "variantId": "su-30sm-sme"
+    },
+    {
+      "id": "su-30sm2",
+      "field": "rcsEstimate",
+      "value": "8-18 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-30sm2"
+    },
+    {
+      "id": "su-30sm2",
+      "field": "built",
+      "value": 25,
+      "sourceId": "src-rostec-current",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated delivered production through mid-2026. Official UAC announcements generally disclose batches without aircraft quantities, and some aircraft may be upgraded SM airframes rather than new builds.",
+      "variantId": "su-30sm2"
+    },
+    {
+      "id": "su-35s-sk",
+      "field": "rcsEstimate",
+      "value": "4-10 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-35s-sk"
+    },
+    {
+      "id": "su-35s-sk",
+      "field": "built",
+      "value": 170,
+      "sourceId": "src-uac-su35",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated total production through mid-2026, combining Russian serial batches and export aircraft. Official batch announcements often omit quantities.",
+      "variantId": "su-35s-sk"
+    },
+    {
+      "id": "su-57-e",
+      "field": "rcsEstimate",
+      "value": "0.1-1 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-57-e"
+    },
+    {
+      "id": "su-57-e",
+      "field": "built",
+      "value": 55,
+      "sourceId": "src-uac-su57",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated total including flight-test prototypes and serial aircraft through mid-2026. Official delivery announcements normally omit batch sizes; the first export aircraft are included.",
+      "variantId": "su-57-e"
+    },
+    {
+      "id": "mig-31bm-bsm",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-31bm-bsm"
+    },
+    {
+      "id": "mig-31bm-bsm",
+      "field": "built",
+      "value": 130,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Approximate number of MiG-31 airframes modernized to BM/BSM standards; these are conversions and should not be added to original MiG-31 production.",
+      "variantId": "mig-31bm-bsm"
+    },
+    {
+      "id": "mig-31k-i",
+      "field": "rcsEstimate",
+      "value": "15-30 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-31k-i"
+    },
+    {
+      "id": "mig-31k-i",
+      "field": "built",
+      "value": 20,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated conversion total. Russia does not publish a definitive K/I fleet count, and individual aircraft may move between test, training, and operational units.",
+      "variantId": "mig-31k-i"
+    },
+    {
+      "id": "su-34",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-34"
+    },
+    {
+      "id": "su-34",
+      "field": "built",
+      "value": 190,
+      "sourceId": "src-uac-su34",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated cumulative prototypes, pre-series, and serial aircraft through mid-2026. UAC confirms continuing high-rate deliveries but normally withholds batch quantities.",
+      "variantId": "su-34"
+    },
+    {
+      "id": "su-33",
+      "field": "rcsEstimate",
+      "value": "10-20 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "su-33"
+    },
+    {
+      "id": "su-33",
+      "field": "built",
+      "value": 35,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "estimated",
+      "conflictNotes": "Includes prototypes and approximately two dozen production carrier aircraft; exact totals depend on whether static-test and unfinished airframes are counted.",
+      "variantId": "su-33"
+    },
+    {
+      "id": "mig-29k-kub",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-29k-kub"
+    },
+    {
+      "id": "mig-29k-kub",
+      "field": "built",
+      "value": 69,
+      "sourceId": "src-wikipedia-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Approximately 45 Indian and 24 Russian production aircraft; development prototypes are excluded.",
+      "variantId": "mig-29k-kub"
+    },
+    {
+      "id": "mig-35s-ub",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-uac-mig35",
+      "confidence": "high",
+      "conflictNotes": "UAC lists the MiG-35 in production and states that Ministry of Defence pilots operate the type.",
+      "variantId": "mig-35s-ub"
+    },
+    {
+      "id": "su-30sm2",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-rostec-current",
+      "confidence": "high",
+      "conflictNotes": "UAC delivery announcements confirm continuing operational deliveries of Su-30SM2 aircraft.",
+      "variantId": "su-30sm2"
+    },
+    {
+      "id": "su-35s-sk",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-rostec-current",
+      "confidence": "high",
+      "conflictNotes": "UAC and Rostec continued serial Su-35S deliveries in 2025 and 2026.",
+      "variantId": "su-35s-sk"
+    },
+    {
+      "id": "su-57-e",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-rostec-current",
+      "confidence": "high",
+      "conflictNotes": "UAC and Rostec confirm serial Russian deliveries and that export deliveries had begun by late 2025.",
+      "variantId": "su-57-e"
+    },
+    {
+      "id": "su-34",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-rostec-current",
+      "confidence": "high",
+      "conflictNotes": "UAC and Rostec confirm continuing serial Su-34 deliveries through 2026.",
+      "variantId": "su-34"
+    },
+    {
+      "id": "q-5-family-built",
+      "field": "built",
+      "value": 1300,
+      "sourceId": "src-plaaf-legacy-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "q-5-family"
+    },
+    {
+      "id": "j-7-i-ii-built",
+      "field": "built",
+      "value": 500,
+      "sourceId": "src-plaaf-legacy-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-7-i-ii"
+    },
+    {
+      "id": "j-7c-d-built",
+      "field": "built",
+      "value": 50,
+      "sourceId": "src-plaaf-legacy-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-7c-d"
+    },
+    {
+      "id": "j-7e-g-built",
+      "field": "built",
+      "value": 310,
+      "sourceId": "src-plaaf-legacy-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-7e-g"
+    },
+    {
+      "id": "j-8-i-family-built",
+      "field": "built",
+      "value": 100,
+      "sourceId": "src-plaaf-legacy-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-8-i-family"
+    },
+    {
+      "id": "j-8ii-family-built",
+      "field": "built",
+      "value": 400,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "estimated",
+      "conflictNotes": "Public production totals are not officially released; this is a conservative open-source estimate based on observed serials, unit fielding, and government assessments.",
+      "variantId": "j-8ii-family"
+    },
+    {
+      "id": "jh-7a-built",
+      "field": "built",
+      "value": 240,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "jh-7a"
+    },
+    {
+      "id": "j-10a-as-built",
+      "field": "built",
+      "value": 240,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-10a-as"
+    },
+    {
+      "id": "j-10b-built",
+      "field": "built",
+      "value": 55,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-10b"
+    },
+    {
+      "id": "j-10c-built",
+      "field": "built",
+      "value": 300,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "estimated",
+      "conflictNotes": "Public production totals are not officially released; this is a conservative open-source estimate based on observed serials, unit fielding, and government assessments.",
+      "variantId": "j-10c"
+    },
+    {
+      "id": "j-11a-built",
+      "field": "built",
+      "value": 105,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-11a"
+    },
+    {
+      "id": "j-11b-bs-built",
+      "field": "built",
+      "value": 300,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "j-11b-bs"
+    },
+    {
+      "id": "j-16-built",
+      "field": "built",
+      "value": 350,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "estimated",
+      "conflictNotes": "Public production totals are not officially released; this is a conservative open-source estimate based on observed serials, unit fielding, and government assessments.",
+      "variantId": "j-16"
+    },
+    {
+      "id": "j-16d-built",
+      "field": "built",
+      "value": 24,
+      "sourceId": "src-casi-pla-primer-2024",
+      "confidence": "estimated",
+      "conflictNotes": "Public production totals are not officially released; this is a conservative open-source estimate based on observed serials, unit fielding, and government assessments.",
+      "variantId": "j-16d"
+    },
+    {
+      "id": "j-20-a-built",
+      "field": "built",
+      "value": 300,
+      "sourceId": "src-casi-stealth-2026",
+      "confidence": "estimated",
+      "conflictNotes": "Public production totals are not officially released; this is a conservative open-source estimate based on observed serials, unit fielding, and government assessments.",
+      "variantId": "j-20-a"
+    },
+    {
+      "id": "meteor-f-family-built",
+      "field": "built",
+      "value": 2834,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "meteor-f-family"
+    },
+    {
+      "id": "meteor-nf-built",
+      "field": "built",
+      "value": 689,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "meteor-nf"
+    },
+    {
+      "id": "vampire-f-fb-built",
+      "field": "built",
+      "value": 3268,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "vampire-f-fb"
+    },
+    {
+      "id": "vampire-nf10-built",
+      "field": "built",
+      "value": 95,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "vampire-nf10"
+    },
+    {
+      "id": "venom-fb-built",
+      "field": "built",
+      "value": 431,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "venom-fb"
+    },
+    {
+      "id": "venom-nf-built",
+      "field": "built",
+      "value": 129,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "venom-nf"
+    },
+    {
+      "id": "canadair-sabre-raf-built",
+      "field": "built",
+      "value": 430,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "canadair-sabre-raf"
+    },
+    {
+      "id": "swift-fighter-built",
+      "field": "built",
+      "value": 53,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "swift-fighter"
+    },
+    {
+      "id": "hunter-fighter-built",
+      "field": "built",
+      "value": 1431,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "hunter-fighter"
+    },
+    {
+      "id": "javelin-built",
+      "field": "built",
+      "value": 435,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "javelin"
+    },
+    {
+      "id": "lightning-f-family-built",
+      "field": "built",
+      "value": 277,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "lightning-f-family"
+    },
+    {
+      "id": "phantom-fg1-built",
+      "field": "built",
+      "value": 52,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "phantom-fg1"
+    },
+    {
+      "id": "phantom-fgr2-built",
+      "field": "built",
+      "value": 118,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "phantom-fgr2"
+    },
+    {
+      "id": "phantom-f3-built",
+      "field": "built",
+      "value": 15,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "phantom-f3"
+    },
+    {
+      "id": "harrier-gr1-3-built",
+      "field": "built",
+      "value": 118,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "harrier-gr1-3"
+    },
+    {
+      "id": "jaguar-gr-built",
+      "field": "built",
+      "value": 203,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "jaguar-gr"
+    },
+    {
+      "id": "tornado-gr-built",
+      "field": "built",
+      "value": 228,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "tornado-gr"
+    },
+    {
+      "id": "tornado-f-built",
+      "field": "built",
+      "value": 171,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "tornado-f"
+    },
+    {
+      "id": "harrier-gr5-9-built",
+      "field": "built",
+      "value": 109,
+      "sourceId": "src-bae-heritage-fighters",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "harrier-gr5-9"
+    },
+    {
+      "id": "typhoon-f2-fgr4-built",
+      "field": "built",
+      "value": 160,
+      "sourceId": "src-raf-current-aircraft",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "typhoon-f2-fgr4"
+    },
+    {
+      "id": "j-20-a-status",
+      "field": "status",
+      "value": "Operational",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "The Department of Defense and CASI identify the J-20 as operationally fielded; developmental J-20S aircraft are deliberately excluded from this record.",
+      "variantId": "j-20-a"
+    },
+    {
+      "id": "ouragan-built",
+      "field": "built",
+      "value": 440,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "ouragan"
+    },
+    {
+      "id": "ouragan",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "ouragan"
+    },
+    {
+      "id": "mystere-ii-built",
+      "field": "built",
+      "value": 171,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mystere-ii"
+    },
+    {
+      "id": "mystere-ii",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mystere-ii"
+    },
+    {
+      "id": "mystere-iv-built",
+      "field": "built",
+      "value": 411,
+      "sourceId": "src-dassault-timeline",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mystere-iv"
+    },
+    {
+      "id": "mystere-iv",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mystere-iv"
+    },
+    {
+      "id": "super-mystere-b2-built",
+      "field": "built",
+      "value": 180,
+      "sourceId": "src-dassault-timeline",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "super-mystere-b2"
+    },
+    {
+      "id": "super-mystere-b2",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "super-mystere-b2"
+    },
+    {
+      "id": "mirage-iii-family-built",
+      "field": "built",
+      "value": 1422,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-iii-family"
+    },
+    {
+      "id": "mirage-iii-family",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-iii-family"
+    },
+    {
+      "id": "mirage-f1c-built",
+      "field": "built",
+      "value": 725,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-f1c"
+    },
+    {
+      "id": "mirage-f1c",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-f1c"
+    },
+    {
+      "id": "mirage-f1ct-built",
+      "field": "built",
+      "value": 55,
+      "sourceId": "src-french-iaf-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-f1ct"
+    },
+    {
+      "id": "mirage-f1ct",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-f1ct"
+    },
+    {
+      "id": "mirage-2000c-built",
+      "field": "built",
+      "value": 124,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-2000c"
+    },
+    {
+      "id": "mirage-2000c",
+      "field": "rcsEstimate",
+      "value": "1-3 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-2000c"
+    },
+    {
+      "id": "mirage-2000-5f-built",
+      "field": "built",
+      "value": 37,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-2000-5f"
+    },
+    {
+      "id": "mirage-2000-5f",
+      "field": "rcsEstimate",
+      "value": "1-3 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-2000-5f"
+    },
+    {
+      "id": "mirage-2000n-d-built",
+      "field": "built",
+      "value": 161,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-2000n-d"
+    },
+    {
+      "id": "mirage-2000n-d",
+      "field": "rcsEstimate",
+      "value": "1-3 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-2000n-d"
+    },
+    {
+      "id": "jaguar-a-built",
+      "field": "built",
+      "value": 200,
+      "sourceId": "src-french-iaf-crosscheck",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "jaguar-a"
+    },
+    {
+      "id": "jaguar-a",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "jaguar-a"
+    },
+    {
+      "id": "rafale-c-b-built",
+      "field": "built",
+      "value": 153,
+      "sourceId": "src-dassault-military",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "rafale-c-b"
+    },
+    {
+      "id": "rafale-c-b",
+      "field": "rcsEstimate",
+      "value": "0.5-2 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "rafale-c-b"
+    },
+    {
+      "id": "gnat-ajeet-built",
+      "field": "built",
+      "value": 265,
+      "sourceId": "src-iaf-history",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "gnat-ajeet"
+    },
+    {
+      "id": "gnat-ajeet",
+      "field": "rcsEstimate",
+      "value": "1-3 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "gnat-ajeet"
+    },
+    {
+      "id": "hf-24-marut-built",
+      "field": "built",
+      "value": 147,
+      "sourceId": "src-hal-aircraft",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "hf-24-marut"
+    },
+    {
+      "id": "hf-24-marut",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "hf-24-marut"
+    },
+    {
+      "id": "jaguar-is-built",
+      "field": "built",
+      "value": 160,
+      "sourceId": "src-hal-aircraft",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "jaguar-is"
+    },
+    {
+      "id": "jaguar-is",
+      "field": "rcsEstimate",
+      "value": "4-9 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "jaguar-is"
+    },
+    {
+      "id": "mirage-2000h-built",
+      "field": "built",
+      "value": 51,
+      "sourceId": "src-iaf-history",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mirage-2000h"
+    },
+    {
+      "id": "mirage-2000h",
+      "field": "rcsEstimate",
+      "value": "1-3 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mirage-2000h"
+    },
+    {
+      "id": "tejas-mk1-built",
+      "field": "built",
+      "value": 40,
+      "sourceId": "src-ada-tejas",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "tejas-mk1"
+    },
+    {
+      "id": "tejas-mk1",
+      "field": "rcsEstimate",
+      "value": "0.5-2 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "tejas-mk1"
+    },
+    {
+      "id": "rafale-eh-dh-built",
+      "field": "built",
+      "value": 36,
+      "sourceId": "src-iaf-history",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "rafale-eh-dh"
+    },
+    {
+      "id": "rafale-eh-dh",
+      "field": "rcsEstimate",
+      "value": "0.5-2 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "rafale-eh-dh"
+    },
+    {
+      "id": "mig-21bison-built",
+      "field": "built",
+      "value": 125,
+      "sourceId": "src-iaf-history",
+      "confidence": "medium",
+      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
+      "variantId": "mig-21bison"
+    },
+    {
+      "id": "mig-21bison",
+      "field": "rcsEstimate",
+      "value": "2-5 m²",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
+      "variantId": "mig-21bison"
+    }
+  ]
+}
