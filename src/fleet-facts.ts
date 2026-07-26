@@ -43,6 +43,7 @@ const COUNTRY_ISO: Record<string, string> = {
   Colombia: 'co',
   Croatia: 'hr',
   Cuba: 'cu',
+  'Czech Republic': 'cz',
   Czechoslovakia: 'cs',
   Denmark: 'dk',
   'Dominican Republic': 'do',
@@ -124,6 +125,8 @@ const COUNTRY_ISO: Record<string, string> = {
   Vietnam: 'vn',
   Yemen: 'ye',
   Yugoslavia: 'yu',
+  Zaire: 'cd',
+  Zambia: 'zm',
   Zimbabwe: 'zw',
 }
 

@@ -1,6 +1,8 @@
 # Project Viper
 
-Interactive multi-sheet fighter lineage tech tree — research UI for United States, Soviet-Russian, People's Liberation Army Air Force, Royal Air Force, French Air Force, and Indian Air Force airframe relationships, specs, and operators.
+Interactive fighter-lineage research UI covering 15 major national service trees,
+from the United States and Soviet Union/Russia through China, Europe, Asia, Israel,
+Pakistan, Taiwan, South Korea, and Canada.
 
 ## Quick start
 
@@ -47,7 +49,7 @@ npm run validate
 | `src/sheets.ts` | Resolves tree references into UI-ready sheets |
 | `src/data.ts` | Shared schemas + library/tree join adapter |
 | `src/fleet-facts.ts` | Catalog lookup helpers + flag ISO map |
-| `public/aircraft/` | Planform + three-quarter PNGs |
+| `public/aircraft/` | Local planform + three-quarter WebP assets |
 | `scripts/` | Validate, search index, bg-removal, start server |
 | `design-research/` | Design notes (historical) |
 | `design-system/` | Design tokens / MASTER |
@@ -63,7 +65,10 @@ The shared library uses one production field (`built`) and one structured operat
 
 Record page **Operators** cell renders locally served country flag assets from curated names in `fleet-facts.ts`. Names must stay in `COUNTRY_ISO` for a flag to resolve; unknown codes fall back to a short ISO label.
 
-Aircraft and brand imagery is served as local WebP with the original PNGs retained as source assets. Production warms the local image cache in a bounded queue after the first render so navigation between records does not trigger repeated image downloads.
+Aircraft and brand imagery is served as local WebP. Original source assets are
+retained when available, and generated family illustrations are stored locally.
+Production warms the local image cache in a bounded queue after the first render so
+navigation between records does not trigger repeated image downloads.
 
 ## Image background removal
 
@@ -77,5 +82,8 @@ Hybrid pipeline: edge-connected white + rembg exterior band only (avoids punchin
 Known soft spot: soft floor shadows under gear (e.g. FH-1 three-quarter) — still imperfect.
 
 ## Future iteration (short)
+
+Eligibility, sourcing, major-nation coverage, and the full definition of done are
+specified in [`docs/COVERAGE_STANDARD.md`](docs/COVERAGE_STANDARD.md).
 
 See [docs/ITERATION.md](docs/ITERATION.md).

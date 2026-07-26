@@ -23,10 +23,10 @@ const MIN_NODE_GAP = 38
 const Y_SCALE_EARLY = 20
 const Y_SCALE_LATE = 14
 const TREE_TOP = 76
-const yFor = (year: number) =>
-  year < 1980
-    ? TREE_TOP + (year - 1940) * Y_SCALE_EARLY
-    : TREE_TOP + (1980 - 1940) * Y_SCALE_EARLY + (year - 1980) * Y_SCALE_LATE
+const yFor = (entryYear: number) =>
+  entryYear < 1980
+    ? TREE_TOP + (entryYear - 1940) * Y_SCALE_EARLY
+    : TREE_TOP + (1980 - 1940) * Y_SCALE_EARLY + (entryYear - 1980) * Y_SCALE_LATE
 
 /** Left gutter for decade labels; remaining width split evenly across columns. */
 const GUTTER = 42
@@ -38,6 +38,15 @@ const SHEET_TAB_META: Record<SheetId, { shortLabel: string; flagIso: string }> =
   'royal-air-force': { shortLabel: 'RAF', flagIso: 'gb' },
   'french-air-force': { shortLabel: 'AAE', flagIso: 'fr' },
   'indian-air-force': { shortLabel: 'IAF', flagIso: 'in' },
+  'german-air-force': { shortLabel: 'Luftwaffe', flagIso: 'de' },
+  'italian-air-force': { shortLabel: 'AMI', flagIso: 'it' },
+  'swedish-air-force': { shortLabel: 'Flygvapnet', flagIso: 'se' },
+  'japanese-air-self-defense-force': { shortLabel: 'JASDF', flagIso: 'jp' },
+  'israeli-air-force': { shortLabel: 'IAF', flagIso: 'il' },
+  'pakistan-air-force': { shortLabel: 'PAF', flagIso: 'pk' },
+  'republic-of-china-air-force': { shortLabel: 'ROCAF', flagIso: 'tw' },
+  'republic-of-korea-air-force': { shortLabel: 'ROKAF', flagIso: 'kr' },
+  'royal-canadian-air-force': { shortLabel: 'RCAF', flagIso: 'ca' },
 }
 
 type TreeLayout = {
@@ -57,10 +66,10 @@ function createTreeLayout(columns: Category[], items: Aircraft[]): TreeLayout {
     let last = 50
     items
       .filter((item) => item.category === category)
-      .sort((a, b) => a.year - b.year || a.name.localeCompare(b.name))
+      .sort((a, b) => a.entryYear - b.entryYear || a.name.localeCompare(b.name))
       .forEach((item) => {
-        const y = Math.max(yFor(item.year), last + MIN_NODE_GAP)
-        nodeY.set(item.id, y)
+        const y = Math.max(yFor(item.entryYear), last + MIN_NODE_GAP)
+        nodeY.set(item.placementKey, y)
         last = y
         treeContentBottom = Math.max(treeContentBottom, y + 48)
       })
@@ -151,7 +160,15 @@ function statusClass(status: Aircraft['status']) {
 
 function matchesQuery(item: Aircraft, q: string) {
   if (!q) return true
-  const hay = [item.name, item.fullName, item.maker, item.role, item.category, ...(item.aliases ?? [])]
+  const hay = [
+    item.name,
+    item.fullName,
+    item.maker,
+    item.role,
+    item.category,
+    ...(item.aliases ?? []),
+    ...(item.operatorVariant ? [item.operatorVariant] : []),
+  ]
     .join(' ')
     .toLowerCase()
   return hay.includes(q)
@@ -268,7 +285,7 @@ function Node({
         .join(' ')}
       style={{
         left: `${(layout.xFor(item.category) / 1000) * 100}%`,
-        top: layout.nodeY.get(item.id),
+        top: layout.nodeY.get(item.placementKey),
         width: `${layout.nodeWidthPct}%`,
       }}
       onClick={(e) => {
@@ -276,11 +293,11 @@ function Node({
         e.currentTarget.focus({ preventScroll: true })
         onSelect()
       }}
-      title={`${item.fullName} · ${item.year} · ${item.status}`}
+      title={`${item.fullName} · ${item.entryYear} · ${item.status}`}
       aria-pressed={selected}
     >
       <span className="node-name">{item.name}</span>
-      <small className="node-year">{item.year}</small>
+      <small className="node-year">{item.entryYear}</small>
     </button>
   )
 }
@@ -304,7 +321,7 @@ function Tree({
   onSelect: (a: Aircraft) => void
   onDeselect: () => void
 }) {
-  const visible = useMemo(() => new Set(items.map((a) => a.id)), [items])
+  const visible = useMemo(() => new Set(items.map((a) => a.placementKey)), [items])
 
   return (
     <div
@@ -351,12 +368,12 @@ function Tree({
           {relationships.map((rel, index) => {
             const p = sheet.aircraft.find((x) => x.id === rel.from)!
             const a = sheet.aircraft.find((x) => x.id === rel.to)!
-            const active = selected && (a.id === selected.id || p.id === selected.id)
-            const bothVisible = visible.has(a.id) && visible.has(p.id)
+            const active = selected && (a.placementKey === selected.placementKey || p.placementKey === selected.placementKey)
+            const bothVisible = visible.has(a.placementKey) && visible.has(p.placementKey)
             const px = layout.colCenter(p.category)
-            const py = (layout.nodeY.get(p.id) ?? 0) + 34
+            const py = (layout.nodeY.get(p.placementKey) ?? 0) + 34
             const ax = layout.colCenter(a.category)
-            const ay = layout.nodeY.get(a.id) ?? 0
+            const ay = layout.nodeY.get(a.placementKey) ?? 0
             const mid = py + Math.max(8, (ay - py) / 2)
             const d =
               Math.abs(px - ax) < 0.5
@@ -379,16 +396,16 @@ function Tree({
           })}
         </svg>
         {sheet.aircraft.map((a) => {
-          const isVisible = visible.has(a.id)
-          const isRelated = relatedIds ? relatedIds.has(a.id) : false
+          const isVisible = visible.has(a.placementKey)
+          const isRelated = relatedIds ? relatedIds.has(a.placementKey) : false
           const dimmed = !isVisible || (relatedIds !== null && !isRelated)
           return (
             <Node
-              key={a.id}
+              key={a.placementKey}
               item={a}
               layout={layout}
-              selected={selected?.id === a.id}
-              related={isRelated && selected?.id !== a.id}
+              selected={selected?.placementKey === a.placementKey}
+              related={isRelated && selected?.placementKey !== a.placementKey}
               dimmed={dimmed}
               onSelect={() => onSelect(a)}
             />
@@ -425,6 +442,12 @@ function DetailDrawer({
       <h2 className="drawer-title">{item.name}</h2>
       <p className="drawer-sub">{properName || item.fullName}</p>
       <dl className="drawer-facts">
+        {item.operatorVariant && (
+          <div>
+            <dt>Service variant</dt>
+            <dd>{item.operatorVariant}</dd>
+          </div>
+        )}
         <div>
           <dt>First flight</dt>
           <dd>{conciseMetric('First flight', item.firstFlight)}</dd>
@@ -559,7 +582,7 @@ function SearchOverlay({
             results.slice(0, 24).map((a) => (
               <button
                 type="button"
-                key={a.id}
+                key={a.placementKey}
                 role="option"
                 className="search-result"
                 onClick={() => onSelect(a)}
@@ -569,7 +592,7 @@ function SearchOverlay({
                   <small>{a.fullName}</small>
                 </span>
                 <span className="search-result-meta">
-                  <em>{a.year}</em>
+                  <em>{a.entryYear}</em>
                   <span className={statusClass(a.status)}>{a.status}</span>
                 </span>
               </button>
@@ -663,11 +686,16 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
           <div className="record-kicker">
             <span className={statusClass(item.status)}>{item.status}</span>
             <span className="record-index">
-              {item.year} · {item.category}
+              {item.entryYear} · {item.category}
             </span>
           </div>
           <h1>{item.fullName}</h1>
           <p className="record-lead">{item.summary}</p>
+          {item.operatorVariant && (
+            <p className="record-aliases">
+              <span>Service variant</span> {item.operatorVariant}
+            </p>
+          )}
           {item.aliases && item.aliases.length > 0 && (
             <p className="record-aliases">
               <span>Also known as</span> {item.aliases.join(' · ')}
@@ -730,12 +758,19 @@ export default function App() {
 
   const relatedIds = useMemo(() => {
     if (!selected) return null
-    const set = new Set<string>([selected.id])
+    // Collect RELATED aircraft IDs (not the selected one) from relationships
+    const relatedIdSet = new Set<string>()
     for (const rel of activeSheet.relationships) {
-      if (rel.from === selected.id) set.add(rel.to)
-      if (rel.to === selected.id) set.add(rel.from)
+      if (rel.from === selected.id) relatedIdSet.add(rel.to)
+      if (rel.to === selected.id) relatedIdSet.add(rel.from)
     }
-    return set
+    // Map aircraft IDs to placementKeys; start with only the selected placement
+    // so duplicate placements with the same ID don't cross-highlight
+    const relatedPlacementKeys = new Set<string>([selected.placementKey])
+    for (const a of activeSheet.aircraft) {
+      if (relatedIdSet.has(a.id)) relatedPlacementKeys.add(a.placementKey)
+    }
+    return relatedPlacementKeys
   }, [activeSheet, selected])
 
   const searchResults = useMemo(() => {
@@ -784,7 +819,7 @@ export default function App() {
         return
       }
       if (['ArrowRight', 'ArrowLeft'].includes(e.key) && selected && !searchOpen) {
-        const i = filtered.findIndex((a) => a.id === selected.id)
+        const i = filtered.findIndex((a) => a.placementKey === selected.placementKey)
         if (i < 0) return
         const next = filtered[(i + (e.key === 'ArrowRight' ? 1 : -1) + filtered.length) % filtered.length]
         setSelected(next)
@@ -846,7 +881,7 @@ export default function App() {
   }, [])
 
   const mobileList = useMemo(
-    () => [...filtered].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name)),
+    () => [...filtered].sort((a, b) => a.entryYear - b.entryYear || a.name.localeCompare(b.name)),
     [filtered],
   )
 
@@ -912,7 +947,7 @@ export default function App() {
         <aside className={`drawer-rail${selected ? ' is-active' : ''}`} aria-live="polite">
           {selected ? (
             <DetailDrawer
-              key={selected.id}
+              key={selected.placementKey}
               item={selected}
               onClose={() => setSelected(null)}
               onOpen={() => openRecord(selected)}
@@ -965,8 +1000,8 @@ export default function App() {
           </div>
         )}
         {mobileList.map((a) => (
-          <button type="button" key={a.id} onClick={() => openRecord(a)}>
-            <em>{a.year}</em>
+          <button type="button" key={a.placementKey} onClick={() => openRecord(a)}>
+            <em>{a.entryYear}</em>
             <span>
               <b>{a.name}</b>
               <small>

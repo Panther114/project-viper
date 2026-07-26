@@ -1,4 +1,4 @@
-import { readFile } from 'node:fs/promises'
+import { access, readFile } from 'node:fs/promises'
 
 const library = JSON.parse(
   await readFile(new URL('../src/data/aircraft-library.json', import.meta.url), 'utf8'),
@@ -42,7 +42,7 @@ const forbiddenIdentityFields = [
   'configs',
 ]
 
-if (library.schemaVersion !== 2) {
+if (![2, 3].includes(library.schemaVersion)) {
   throw new Error(`Unsupported aircraft library schema: ${library.schemaVersion}`)
 }
 if (!Array.isArray(library.aircraft) || !library.aircraft.length) {
@@ -106,17 +106,45 @@ for (const [index, record] of library.aircraft.entries()) {
   }
 }
 
-const sourceIds = new Set(research.sources.map((source) => source.id))
+const sourceIds = new Set()
+for (const [index, source] of research.sources.entries()) {
+  if (
+    typeof source.id !== 'string' ||
+    !source.id ||
+    typeof source.title !== 'string' ||
+    !source.title ||
+    typeof source.url !== 'string' ||
+    !/^https:\/\//.test(source.url)
+  ) {
+    throw new Error(`Research source ${index} is incomplete or does not use HTTPS`)
+  }
+  if (sourceIds.has(source.id)) throw new Error(`Duplicate research source id: ${source.id}`)
+  sourceIds.add(source.id)
+}
+const claimKeys = new Set()
+const validConfidence = new Set(['high', 'medium', 'low', 'estimated', 'incomplete', 'disputed'])
 for (const claim of research.claims) {
+  if (typeof claim.id !== 'string' || !claim.id) {
+    throw new Error(`Invalid research claim id: ${claim.id}`)
+  }
   if (!ids.has(claim.variantId)) {
     throw new Error(`${claim.id} references unknown aircraft: ${claim.variantId}`)
   }
   if (!sourceIds.has(claim.sourceId)) {
     throw new Error(`${claim.id} references unknown source: ${claim.sourceId}`)
   }
+  if (typeof claim.field !== 'string' || !claim.field || !('value' in claim)) {
+    throw new Error(`${claim.id} is missing its field or value`)
+  }
+  const claimKey = `${claim.variantId}|${claim.field}|${claim.sourceId}|${JSON.stringify(claim.value)}`
+  if (claimKeys.has(claimKey)) throw new Error(`Duplicate research claim: ${claimKey}`)
+  claimKeys.add(claimKey)
+  if (!validConfidence.has(claim.confidence)) {
+    throw new Error(`${claim.id}.confidence must be one of: ${[...validConfidence].join(', ')}`)
+  }
 }
 
-if (treeCatalog.schemaVersion !== 1) {
+if (![1, 2].includes(treeCatalog.schemaVersion)) {
   throw new Error(`Unsupported tech-tree schema: ${treeCatalog.schemaVersion}`)
 }
 if (!Array.isArray(treeCatalog.trees) || !treeCatalog.trees.length) {
@@ -134,22 +162,93 @@ for (const tree of treeCatalog.trees) {
   if (!Array.isArray(tree.placements) || !tree.placements.length) {
     throw new Error(`${tree.id} placements are missing`)
   }
-  const placedIds = new Set()
+  if (!/^\d{4}—PRESENT$/.test(tree.eraLabel)) {
+    throw new Error(`${tree.id}.eraLabel must use YYYY—PRESENT`)
+  }
+  const placedKeys = new Set()
+  const validStatuses = new Set(['Operational', 'Retired', 'Prototype', 'Development'])
+  const placementKeys = new Set([
+    'aircraftId',
+    'column',
+    'entryYear',
+    'displayName',
+    'operatorStatus',
+    'operatorVariant',
+    'sourceIds',
+  ])
   for (const placement of tree.placements) {
+    const unknown = Object.keys(placement).filter((key) => !placementKeys.has(key))
+    if (unknown.length) {
+      throw new Error(`${tree.id}/${placement.aircraftId} has unknown placement fields: ${unknown.join(', ')}`)
+    }
     if (!ids.has(placement.aircraftId)) {
       throw new Error(`${tree.id} references unknown aircraft: ${placement.aircraftId}`)
     }
-    if (placedIds.has(placement.aircraftId)) {
-      throw new Error(`${tree.id} places aircraft more than once: ${placement.aircraftId}`)
+    const identity = library.aircraft.find((record) => record.id === placement.aircraftId)
+    const resolvedStatus = placement.operatorStatus ?? identity.status
+    if (resolvedStatus === 'Prototype' || resolvedStatus === 'Development') {
+      throw new Error(`${tree.id}/${placement.aircraftId} is not an operational production aircraft`)
     }
-    placedIds.add(placement.aircraftId)
+    const placeKey = `${placement.aircraftId}|${placement.column}|${placement.entryYear}|${placement.displayName ?? ''}`
+    if (placedKeys.has(placeKey)) {
+      throw new Error(`${tree.id} places aircraft more than once in same column/year: ${placement.aircraftId}`)
+    }
+    placedKeys.add(placeKey)
     if (!tree.columns.includes(placement.column)) {
       throw new Error(`${tree.id}/${placement.aircraftId} has unknown column: ${placement.column}`)
     }
-    if (!Number.isInteger(placement.year) || placement.year < 1900) {
-      throw new Error(`${tree.id}/${placement.aircraftId}.year must be a valid integer year`)
+    if (!Number.isInteger(placement.entryYear) || placement.entryYear < 1900) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.entryYear must be a valid integer year`)
+    }
+    const firstFlightYear = Number(identity.firstFlight.slice(0, 4))
+    if (placement.entryYear < firstFlightYear) {
+      throw new Error(
+        `${tree.id}/${placement.aircraftId}.entryYear (${placement.entryYear}) predates first flight (${firstFlightYear})`,
+      )
+    }
+    if (placement.displayName !== undefined && (typeof placement.displayName !== 'string' || !placement.displayName.trim())) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.displayName must be a non-empty string`)
+    }
+    if (placement.operatorStatus !== undefined && !validStatuses.has(placement.operatorStatus)) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.operatorStatus must be one of: ${[...validStatuses].join(', ')}`)
+    }
+    if (placement.operatorVariant !== undefined && (typeof placement.operatorVariant !== 'string' || !placement.operatorVariant.trim())) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.operatorVariant must be a non-empty string`)
+    }
+    if (placement.sourceIds !== undefined) {
+      if (!Array.isArray(placement.sourceIds) || !placement.sourceIds.length) {
+        throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds must be a non-empty array`)
+      }
+      for (const sourceId of placement.sourceIds) {
+        if (typeof sourceId !== 'string' || !sourceIds.has(sourceId)) {
+          throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds references unknown source: ${sourceId}`)
+        }
+      }
+      if (new Set(placement.sourceIds).size !== placement.sourceIds.length) {
+        throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds contains duplicates`)
+      }
     }
     placementCount += 1
+  }
+  const firstEntryYear = Math.min(...tree.placements.map((placement) => placement.entryYear))
+  if (Number(tree.eraLabel.slice(0, 4)) !== firstEntryYear) {
+    throw new Error(
+      `${tree.id}.eraLabel starts in ${tree.eraLabel.slice(0, 4)}, but its first placement is ${firstEntryYear}`,
+    )
+  }
+}
+
+for (const record of library.aircraft) {
+  for (const [view, imagePath] of Object.entries(record.images)) {
+    // Incomplete image pairs are tracked by audit-coverage.mjs. When a path is
+    // present, validation still guarantees that it resolves to a real asset.
+    if (!imagePath) continue
+    const relativePath = imagePath.replace(/^\//, '')
+    try {
+      await access(new URL(`../public/${relativePath}`, import.meta.url))
+    } catch {
+      throw new Error(`${record.id}.images.${view} does not exist: ${imagePath}`)
+    }
   }
 }
 

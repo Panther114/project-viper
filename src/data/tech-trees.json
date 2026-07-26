@@ -1,11 +1,11 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "trees": [
     {
       "id": "united-states",
       "title": "United States Fighter Lineage",
       "subtitle": "Chronology of U.S. combat aircraft by mission type",
-      "eraLabel": "1942—PRESENT",
+      "eraLabel": "1945—PRESENT",
       "columns": [
         "Air superiority",
         "Interceptors",
@@ -19,257 +19,292 @@
         {
           "aircraftId": "f-80abc",
           "column": "Air superiority",
-          "year": 1945
+          "entryYear": 1945,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "fh-1",
           "column": "Naval fighters",
-          "year": 1945
+          "entryYear": 1947,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-84bcdeg",
           "column": "Strike",
-          "year": 1946
+          "entryYear": 1947,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-86aef",
           "column": "Air superiority",
-          "year": 1947
+          "entryYear": 1949,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f2h-series",
           "column": "Naval fighters",
-          "year": 1947
+          "entryYear": 1949,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f9f-panther",
           "column": "Naval fighters",
-          "year": 1947
+          "entryYear": 1949,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-89-series",
           "column": "Interceptors",
-          "year": 1948
+          "entryYear": 1950,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-86dl",
           "column": "Interceptors",
-          "year": 1949
+          "entryYear": 1951,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-94-series",
           "column": "Interceptors",
-          "year": 1949
+          "entryYear": 1950,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-84f",
           "column": "Strike",
-          "year": 1950
+          "entryYear": 1954,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "ef-10b",
           "column": "Electronic warfare",
-          "year": 1951
+          "entryYear": 1962,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f10b",
           "column": "Naval fighters",
-          "year": 1951
+          "entryYear": 1951,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f6a",
           "column": "Naval fighters",
-          "year": 1951
+          "entryYear": 1956,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f7u-3",
           "column": "Naval fighters",
-          "year": 1951
+          "entryYear": 1954,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f9f-8",
           "column": "Naval fighters",
-          "year": 1951
+          "entryYear": 1955,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-100-series",
           "column": "Multirole",
-          "year": 1953
+          "entryYear": 1954,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-102a",
           "column": "Interceptors",
-          "year": 1953
+          "entryYear": 1956,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f1c",
           "column": "Naval fighters",
-          "year": 1953
+          "entryYear": 1955,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-86h",
           "column": "Strike",
-          "year": 1953
+          "entryYear": 1954,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-101-series",
           "column": "Multirole",
-          "year": 1954
+          "entryYear": 1957,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-104ac",
           "column": "Multirole",
-          "year": 1954
+          "entryYear": 1958,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-11a",
           "column": "Naval fighters",
-          "year": 1954
+          "entryYear": 1957,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-105bdf",
           "column": "Strike",
-          "year": 1955
+          "entryYear": 1958,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f3b",
           "column": "Naval fighters",
-          "year": 1955
+          "entryYear": 1956,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f8-series",
           "column": "Naval fighters",
-          "year": 1955
+          "entryYear": 1957,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "mf-3b",
           "column": "Naval fighters",
-          "year": 1955
+          "entryYear": 1956,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "af-1e",
           "column": "Naval strike",
-          "year": 1956
+          "entryYear": 1957,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-106ab",
           "column": "Interceptors",
-          "year": 1956
+          "entryYear": 1959,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-4-series",
           "column": "Naval strike",
-          "year": 1958
+          "entryYear": 1961,
+          "displayName": "F-4B/J/N",
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-5ae",
           "column": "Multirole",
-          "year": 1959
+          "entryYear": 1964,
+          "sourceIds": ["src-usaf-museum"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Multirole",
+          "entryYear": 1963,
+          "displayName": "F-4C/D/E",
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-105g",
           "column": "Electronic warfare",
-          "year": 1963
-        },
-        {
-          "aircraftId": "f-111adef",
-          "column": "Strike",
-          "year": 1964
-        },
-        {
-          "aircraftId": "fb-111a",
-          "column": "Strike",
-          "year": 1968
+          "entryYear": 1970,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-14abd",
           "column": "Naval fighters",
-          "year": 1970
+          "entryYear": 1974,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-15ab",
           "column": "Air superiority",
-          "year": 1972
+          "entryYear": 1976,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "f-4g",
           "column": "Electronic warfare",
-          "year": 1975
+          "entryYear": 1978,
+          "sourceIds": ["src-usaf-museum"]
         },
         {
           "aircraftId": "f-16ab",
           "column": "Multirole",
-          "year": 1976
-        },
-        {
-          "aircraftId": "ef-111a",
-          "column": "Electronic warfare",
-          "year": 1977
+          "entryYear": 1978,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "fa-18ab",
           "column": "Naval strike",
-          "year": 1978
+          "entryYear": 1983,
+          "sourceIds": ["src-nhhc"]
         },
         {
           "aircraftId": "f-15cd",
           "column": "Air superiority",
-          "year": 1979
-        },
-        {
-          "aircraftId": "f-117a",
-          "column": "Strike",
-          "year": 1981
+          "entryYear": 1979,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "f-16cd",
           "column": "Multirole",
-          "year": 1984
+          "entryYear": 1984,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "f-15e",
           "column": "Strike",
-          "year": 1986
+          "entryYear": 1988,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "fa-18cd",
           "column": "Naval strike",
-          "year": 1987
+          "entryYear": 1987,
+          "sourceIds": ["src-navair"]
         },
         {
           "aircraftId": "fa-18ef",
           "column": "Naval strike",
-          "year": 1995
+          "entryYear": 2001,
+          "sourceIds": ["src-usn-super-hornet-ioc"]
         },
         {
           "aircraftId": "f-22a",
           "column": "Air superiority",
-          "year": 1997
+          "entryYear": 2005,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "ea-18g",
           "column": "Electronic warfare",
-          "year": 2006
+          "entryYear": 2009,
+          "sourceIds": ["src-navair"]
         },
         {
           "aircraftId": "f-35a",
           "column": "Multirole",
-          "year": 2006
+          "entryYear": 2016,
+          "sourceIds": ["src-usaf-facts"]
         },
         {
           "aircraftId": "f-35b",
           "column": "Naval strike",
-          "year": 2008
+          "entryYear": 2015,
+          "sourceIds": ["src-navair"]
         },
         {
           "aircraftId": "f-35c",
           "column": "Naval strike",
-          "year": 2010
+          "entryYear": 2019,
+          "sourceIds": ["src-navair"]
         },
         {
           "aircraftId": "f-15ex",
           "column": "Multirole",
-          "year": 2021
+          "entryYear": 2024,
+          "sourceIds": ["src-usaf-f15ex-operational"]
         }
       ]
     },
@@ -291,307 +326,367 @@
         {
           "aircraftId": "mig-9",
           "column": "Air superiority",
-          "year": 1946
+          "entryYear": 1946,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "yak-15",
           "column": "Air superiority",
-          "year": 1946
+          "entryYear": 1947,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "mig-15-bis",
           "column": "Air superiority",
-          "year": 1947
+          "entryYear": 1949,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "yak-17",
           "column": "Air superiority",
-          "year": 1947
+          "entryYear": 1948,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "yak-23",
           "column": "Air superiority",
-          "year": 1947
+          "entryYear": 1949,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "la-15",
           "column": "Air superiority",
-          "year": 1948
+          "entryYear": 1949,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "mig-17-f",
           "column": "Air superiority",
-          "year": 1950
+          "entryYear": 1952,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-19-s",
           "column": "Air superiority",
-          "year": 1953
+          "entryYear": 1955,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-7",
           "column": "Air superiority",
-          "year": 1955
+          "entryYear": 1959,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "mig-21-f-f13",
           "column": "Air superiority",
-          "year": 1956
+          "entryYear": 1959,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-23s",
           "column": "Air superiority",
-          "year": 1967
+          "entryYear": 1969,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-23m",
           "column": "Air superiority",
-          "year": 1972
+          "entryYear": 1972,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-23ml-family",
           "column": "Air superiority",
-          "year": 1975
+          "entryYear": 1976,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-29-912-913",
           "column": "Air superiority",
-          "year": 1977
+          "entryYear": 1983,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-27-spub",
           "column": "Air superiority",
-          "year": 1977
+          "entryYear": 1985,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "mig-29s-se",
           "column": "Air superiority",
-          "year": 1991
+          "entryYear": 1991,
+          "displayName": "MiG-29S",
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-35s-sk",
           "column": "Air superiority",
-          "year": 2008
+          "entryYear": 2014,
+          "displayName": "Su-35S",
+          "sourceIds": ["src-uac-su35"]
         },
         {
           "aircraftId": "su-57-e",
           "column": "Air superiority",
-          "year": 2010
+          "entryYear": 2020,
+          "displayName": "Su-57",
+          "sourceIds": ["src-uac-su57", "src-tass-su57"]
         },
         {
           "aircraftId": "mig-17-interceptors",
           "column": "Interceptors",
-          "year": 1951
+          "entryYear": 1953,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "yak-25-m-k",
           "column": "Interceptors",
-          "year": 1952
+          "entryYear": 1955,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "mig-19-interceptors",
           "column": "Interceptors",
-          "year": 1954
+          "entryYear": 1955,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-9",
           "column": "Interceptors",
-          "year": 1956
+          "entryYear": 1959,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "su-11",
           "column": "Interceptors",
-          "year": 1958
+          "entryYear": 1964,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "yak-28p",
           "column": "Interceptors",
-          "year": 1960
+          "entryYear": 1964,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "mig-21-pf-family",
           "column": "Interceptors",
-          "year": 1961
+          "entryYear": 1962,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "tu-128",
           "column": "Interceptors",
-          "year": 1961
+          "entryYear": 1965,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "su-15",
           "column": "Interceptors",
-          "year": 1962
+          "entryYear": 1967,
+          "sourceIds": ["src-sukhoi", "src-aviamuseum-su15tm"]
         },
         {
           "aircraftId": "mig-25p",
           "column": "Interceptors",
-          "year": 1964
+          "entryYear": 1970,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-15t-tm",
           "column": "Interceptors",
-          "year": 1969
+          "entryYear": 1971,
+          "sourceIds": ["src-sukhoi", "src-aviamuseum-su15tm"]
         },
         {
           "aircraftId": "mig-31",
           "column": "Interceptors",
-          "year": 1975
+          "entryYear": 1981,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-23p",
           "column": "Interceptors",
-          "year": 1978
+          "entryYear": 1978,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-25pd-pds",
           "column": "Interceptors",
-          "year": 1978
+          "entryYear": 1979,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-31b-bs",
           "column": "Interceptors",
-          "year": 1990
+          "entryYear": 1990,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-31bm-bsm",
           "column": "Interceptors",
-          "year": 2005
+          "entryYear": 2008,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-21-s-sm",
           "column": "Multirole",
-          "year": 1964
+          "entryYear": 1965,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-21-smt-bis",
           "column": "Multirole",
-          "year": 1971
+          "entryYear": 1972,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-30-k",
           "column": "Multirole",
-          "year": 1989
-        },
-        {
-          "aircraftId": "su-30mki-family",
-          "column": "Multirole",
-          "year": 1997
+          "entryYear": 1992,
+          "displayName": "Su-30",
+          "operatorStatus": "Retired",
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "mig-29smt-ubt-upg",
           "column": "Multirole",
-          "year": 1998
-        },
-        {
-          "aircraftId": "su-30mkk-mk2",
-          "column": "Multirole",
-          "year": 1999
+          "entryYear": 2009,
+          "displayName": "MiG-29SMT/UBT",
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-27sm-sm3-skm",
           "column": "Multirole",
-          "year": 2002
+          "entryYear": 2003,
+          "displayName": "Su-27SM/SM3",
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "su-30m2",
           "column": "Multirole",
-          "year": 2010
-        },
-        {
-          "aircraftId": "mig-29m-m2",
-          "column": "Multirole",
-          "year": 2012
+          "entryYear": 2011,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "su-30sm-sme",
           "column": "Multirole",
-          "year": 2012
+          "entryYear": 2012,
+          "displayName": "Su-30SM",
+          "sourceIds": ["src-uac-su30sme"]
         },
         {
           "aircraftId": "mig-35s-ub",
           "column": "Multirole",
-          "year": 2016
+          "entryYear": 2019,
+          "sourceIds": ["src-uac-mig35", "src-rostec-current"]
         },
         {
           "aircraftId": "su-30sm2",
           "column": "Multirole",
-          "year": 2021
+          "entryYear": 2022,
+          "sourceIds": ["src-rostec-current"]
         },
         {
           "aircraftId": "yak-28-bli",
           "column": "Strike",
-          "year": 1958
+          "entryYear": 1960,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "su-7b-family",
           "column": "Strike",
-          "year": 1959
+          "entryYear": 1960,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "su-17",
           "column": "Strike",
-          "year": 1966
+          "entryYear": 1970,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "mig-23b-bn",
           "column": "Strike",
-          "year": 1970
+          "entryYear": 1971,
+          "displayName": "MiG-23B",
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-17m-m2",
           "column": "Strike",
-          "year": 1971
+          "entryYear": 1973,
+          "sourceIds": ["src-sukhoi"]
+        },
+        {
+          "aircraftId": "mig-25rb",
+          "column": "Strike",
+          "entryYear": 1972,
+          "sourceIds": ["src-testpilot-mig25rb"]
         },
         {
           "aircraftId": "mig-27-md",
           "column": "Strike",
-          "year": 1972
+          "entryYear": 1975,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "mig-27k",
           "column": "Strike",
-          "year": 1974
+          "entryYear": 1977,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "su-17m3-m4",
           "column": "Strike",
-          "year": 1976
+          "entryYear": 1981,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "su-34",
           "column": "Strike",
-          "year": 1990
+          "entryYear": 2014,
+          "sourceIds": ["src-uac-su34"]
         },
         {
           "aircraftId": "mig-31k-i",
           "column": "Strike",
-          "year": 2017
+          "entryYear": 2018,
+          "sourceIds": ["src-mig"]
         },
         {
           "aircraftId": "yak-28pp",
           "column": "Electronic warfare",
-          "year": 1970
+          "entryYear": 1970,
+          "sourceIds": ["src-uac"]
         },
         {
           "aircraftId": "mig-25bm",
           "column": "Electronic warfare",
-          "year": 1977
-        },
-        {
-          "aircraftId": "su-33",
-          "column": "Naval fighters",
-          "year": 1987
+          "entryYear": 1988,
+          "sourceIds": ["src-testpilot-mig25bm"]
         },
         {
           "aircraftId": "yak-38m",
           "column": "Naval strike",
-          "year": 1971
+          "entryYear": 1976,
+          "displayName": "Yak-38/Yak-38M",
+          "sourceIds": ["src-uac"]
+        },
+        {
+          "aircraftId": "su-33",
+          "column": "Naval fighters",
+          "entryYear": 1998,
+          "sourceIds": ["src-sukhoi"]
         },
         {
           "aircraftId": "mig-29k-kub",
           "column": "Naval strike",
-          "year": 2007
+          "entryYear": 2016,
+          "displayName": "MiG-29KR/KUBR",
+          "sourceIds": ["src-mig"]
         }
       ]
     },
@@ -599,7 +694,7 @@
       "id": "plaaf",
       "title": "People's Liberation Army Air Force",
       "subtitle": "Production fighter-airframe lineage of the Chinese air force",
-      "eraLabel": "1946—PRESENT",
+      "eraLabel": "1950—PRESENT",
       "columns": [
         "Air superiority",
         "Interceptors",
@@ -609,129 +704,134 @@
       ],
       "placements": [
         {
-          "aircraftId": "mig-9",
-          "column": "Air superiority",
-          "year": 1946
-        },
-        {
           "aircraftId": "mig-15-bis",
           "column": "Air superiority",
-          "year": 1947
+          "entryYear": 1950,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
-          "aircraftId": "mig-17-f",
+          "aircraftId": "j-5",
           "column": "Air superiority",
-          "year": 1950
+          "entryYear": 1957,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
-          "aircraftId": "mig-19-s",
+          "aircraftId": "j-6",
           "column": "Air superiority",
-          "year": 1953
+          "entryYear": 1962,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "mig-21-f-f13",
           "column": "Air superiority",
-          "year": 1956
+          "entryYear": 1962,
+          "displayName": "MiG-21F-13",
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-7-i-ii",
           "column": "Air superiority",
-          "year": 1966
+          "entryYear": 1967,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-7e-g",
           "column": "Air superiority",
-          "year": 1990
+          "entryYear": 1993,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "su-27-spub",
           "column": "Air superiority",
-          "year": 1977
+          "entryYear": 1992,
+          "displayName": "Su-27SK/UBK",
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-11a",
           "column": "Air superiority",
-          "year": 1998
+          "entryYear": 1999,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-11b-bs",
           "column": "Air superiority",
-          "year": 2002
-        },
-        {
-          "aircraftId": "su-35s-sk",
-          "column": "Air superiority",
-          "year": 2008
+          "entryYear": 2007,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-20-a",
           "column": "Air superiority",
-          "year": 2011
+          "entryYear": 2017,
+          "sourceIds": ["src-chinamil-j20-service", "src-dod-china-2025"]
+        },
+        {
+          "aircraftId": "su-35s-sk",
+          "column": "Air superiority",
+          "entryYear": 2016,
+          "displayName": "Su-35SK",
+          "sourceIds": ["src-dod-china-2025"]
         },
         {
           "aircraftId": "j-8-i-family",
           "column": "Interceptors",
-          "year": 1969
+          "entryYear": 1980,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-8ii-family",
           "column": "Interceptors",
-          "year": 1984
+          "entryYear": 1988,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-7c-d",
           "column": "Interceptors",
-          "year": 1984
+          "entryYear": 1992,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-10a-as",
           "column": "Multirole",
-          "year": 1998
+          "entryYear": 2004,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "su-30mkk-mk2",
           "column": "Multirole",
-          "year": 1999
+          "entryYear": 2000,
+          "displayName": "Su-30MKK",
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-10b",
           "column": "Multirole",
-          "year": 2008
+          "entryYear": 2014,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-16",
           "column": "Multirole",
-          "year": 2011
+          "entryYear": 2015,
+          "sourceIds": ["src-casi-pla-primer-2024", "src-dod-china-2025"]
         },
         {
           "aircraftId": "j-10c",
           "column": "Multirole",
-          "year": 2013
+          "entryYear": 2018,
+          "sourceIds": ["src-chinamil-j10c-service"]
         },
         {
           "aircraftId": "q-5-family",
           "column": "Strike",
-          "year": 1965
-        },
-        {
-          "aircraftId": "jh-7a",
-          "column": "Strike",
-          "year": 2002
+          "entryYear": 1970,
+          "sourceIds": ["src-casi-pla-primer-2024"]
         },
         {
           "aircraftId": "j-16d",
           "column": "Electronic warfare",
-          "year": 2015
-        },
-        {
-          "aircraftId": "mig-17-interceptors",
-          "column": "Interceptors",
-          "year": 1951
-        },
-        {
-          "aircraftId": "mig-19-interceptors",
-          "column": "Interceptors",
-          "year": 1954
+          "entryYear": 2021,
+          "sourceIds": ["src-chinamil-j16d-service", "src-dod-china-2025"]
         }
       ]
     },
@@ -739,7 +839,7 @@
       "id": "royal-air-force",
       "title": "Royal Air Force",
       "subtitle": "Production fighter-airframe lineage of the United Kingdom air force",
-      "eraLabel": "1943—PRESENT",
+      "eraLabel": "1944—PRESENT",
       "columns": [
         "Air superiority",
         "Interceptors",
@@ -750,107 +850,104 @@
         {
           "aircraftId": "meteor-f-family",
           "column": "Air superiority",
-          "year": 1943
+          "entryYear": 1944,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "vampire-f-fb",
           "column": "Air superiority",
-          "year": 1943
+          "entryYear": 1946,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "canadair-sabre-raf",
           "column": "Air superiority",
-          "year": 1950
+          "entryYear": 1953,
+          "sourceIds": ["src-raf-air-history"]
         },
         {
           "aircraftId": "hunter-fighter",
           "column": "Air superiority",
-          "year": 1951
+          "entryYear": 1954,
+          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
         },
         {
           "aircraftId": "swift-fighter",
           "column": "Air superiority",
-          "year": 1951
+          "entryYear": 1954,
+          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
         },
         {
           "aircraftId": "typhoon-f2-fgr4",
           "column": "Air superiority",
-          "year": 1994
+          "entryYear": 2003,
+          "sourceIds": ["src-raf-current-aircraft"]
         },
         {
           "aircraftId": "vampire-nf10",
           "column": "Interceptors",
-          "year": 1949
+          "entryYear": 1951,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "meteor-nf",
           "column": "Interceptors",
-          "year": 1950
+          "entryYear": 1951,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "venom-nf",
           "column": "Interceptors",
-          "year": 1950
+          "entryYear": 1953,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "javelin",
           "column": "Interceptors",
-          "year": 1951
+          "entryYear": 1956,
+          "sourceIds": ["src-raf-museum-collection"]
         },
         {
           "aircraftId": "lightning-f-family",
           "column": "Interceptors",
-          "year": 1954
+          "entryYear": 1960,
+          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
         },
         {
           "aircraftId": "phantom-fg1",
           "column": "Interceptors",
-          "year": 1966
-        },
-        {
-          "aircraftId": "phantom-f3",
-          "column": "Interceptors",
-          "year": 1984
+          "entryYear": 1969,
+          "sourceIds": ["src-raf-air-history"]
         },
         {
           "aircraftId": "tornado-f",
           "column": "Interceptors",
-          "year": 1979
+          "entryYear": 1984,
+          "sourceIds": ["src-raf-air-history"]
+        },
+        {
+          "aircraftId": "phantom-f3",
+          "column": "Interceptors",
+          "entryYear": 1984,
+          "sourceIds": ["src-raf-air-history"]
         },
         {
           "aircraftId": "phantom-fgr2",
           "column": "Multirole",
-          "year": 1967
+          "entryYear": 1969,
+          "sourceIds": ["src-raf-air-history"]
         },
         {
           "aircraftId": "f-35b",
           "column": "Multirole",
-          "year": 2008
+          "entryYear": 2018,
+          "sourceIds": ["src-raf-current-aircraft"]
         },
         {
           "aircraftId": "venom-fb",
           "column": "Strike",
-          "year": 1949
-        },
-        {
-          "aircraftId": "harrier-gr1-3",
-          "column": "Strike",
-          "year": 1967
-        },
-        {
-          "aircraftId": "jaguar-gr",
-          "column": "Strike",
-          "year": 1968
-        },
-        {
-          "aircraftId": "tornado-gr",
-          "column": "Strike",
-          "year": 1974
-        },
-        {
-          "aircraftId": "harrier-gr5-9",
-          "column": "Strike",
-          "year": 1985
+          "entryYear": 1952,
+          "sourceIds": ["src-raf-museum-collection"]
         }
       ]
     },
@@ -858,7 +955,7 @@
       "id": "french-air-force",
       "title": "French Air Force",
       "subtitle": "Production fighter-airframe lineage of the Armée de l'Air",
-      "eraLabel": "1949—PRESENT",
+      "eraLabel": "1951—PRESENT",
       "columns": [
         "Air superiority",
         "Interceptors",
@@ -867,64 +964,123 @@
       ],
       "placements": [
         {
-          "aircraftId": "ouragan",
-          "column": "Air superiority",
-          "year": 1949
-        },
-        {
           "aircraftId": "mystere-ii",
           "column": "Air superiority",
-          "year": 1951
+          "entryYear": 1955,
+          "sourceIds": ["src-dassault-military"]
+        },
+        {
+          "aircraftId": "mistral-se535",
+          "column": "Air superiority",
+          "entryYear": 1952,
+          "sourceIds": ["src-musee-air"]
+        },
+        {
+          "aircraftId": "ouragan",
+          "column": "Air superiority",
+          "entryYear": 1952,
+          "sourceIds": ["src-dassault-military"]
         },
         {
           "aircraftId": "mystere-iv",
           "column": "Air superiority",
-          "year": 1952
+          "entryYear": 1955,
+          "sourceIds": ["src-dassault-military"]
         },
         {
           "aircraftId": "super-mystere-b2",
           "column": "Air superiority",
-          "year": 1955
+          "entryYear": 1958,
+          "sourceIds": ["src-dassault-military"]
         },
         {
           "aircraftId": "mirage-2000c",
           "column": "Air superiority",
-          "year": 1978
+          "entryYear": 1984,
+          "sourceIds": ["src-dassault-military"]
         },
         {
-          "aircraftId": "mirage-iii-family",
+          "aircraftId": "vautour-iin",
           "column": "Interceptors",
-          "year": 1956
+          "entryYear": 1958,
+          "displayName": "Vautour IIN",
+          "sourceIds": ["src-musee-air"]
+        },
+        {
+          "aircraftId": "f-86dl",
+          "column": "Interceptors",
+          "entryYear": 1956,
+          "displayName": "F-86K",
+          "sourceIds": ["src-musee-air"]
+        },
+        {
+          "aircraftId": "mirage-iiic",
+          "column": "Interceptors",
+          "entryYear": 1961,
+          "sourceIds": ["src-dassault-mirage3"]
         },
         {
           "aircraftId": "mirage-f1c",
           "column": "Interceptors",
-          "year": 1966
+          "entryYear": 1973,
+          "sourceIds": ["src-dassault-military"]
+        },
+        {
+          "aircraftId": "mirage-iiie",
+          "column": "Multirole",
+          "entryYear": 1964,
+          "sourceIds": ["src-dassault-mirage3"]
+        },
+        {
+          "aircraftId": "mirage-5f",
+          "column": "Multirole",
+          "entryYear": 1972,
+          "sourceIds": ["src-c-aea-mirage5f", "src-dassault-military"]
         },
         {
           "aircraftId": "mirage-2000-5f",
           "column": "Multirole",
-          "year": 1990
+          "entryYear": 1999,
+          "sourceIds": ["src-aae-mirage2000-5f"]
         },
         {
           "aircraftId": "rafale-c-b",
           "column": "Multirole",
-          "year": 1991
+          "entryYear": 2006,
+          "sourceIds": ["src-dassault-rafale-service"]
         },
         {
-          "aircraftId": "jaguar-a",
+          "aircraftId": "f-84bcdeg",
           "column": "Strike",
-          "year": 1968
+          "entryYear": 1951,
+          "displayName": "F-84G",
+          "sourceIds": ["src-escadrilles-f84"]
         },
         {
-          "aircraftId": "mirage-f1ct",
+          "aircraftId": "f-84f",
           "column": "Strike",
-          "year": 1991
+          "entryYear": 1956,
+          "displayName": "F-84F",
+          "sourceIds": ["src-thunderstreaks"]
+        },
+        {
+          "aircraftId": "f-100-series",
+          "column": "Strike",
+          "entryYear": 1958,
+          "displayName": "F-100D/F",
+          "sourceIds": ["src-musee-air"]
         },
         {
           "aircraftId": "mirage-2000n-d",
           "column": "Strike",
-          "year": 1984
+          "entryYear": 1988,
+          "sourceIds": ["src-dga-mirage2000n"]
+        },
+        {
+          "aircraftId": "mirage-f1ct",
+          "column": "Strike",
+          "entryYear": 1992,
+          "sourceIds": ["src-dassault-military"]
         }
       ]
     },
@@ -943,102 +1099,831 @@
         {
           "aircraftId": "vampire-f-fb",
           "column": "Air superiority",
-          "year": 1943
-        },
-        {
-          "aircraftId": "ouragan",
-          "column": "Air superiority",
-          "year": 1949
+          "entryYear": 1948,
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "hunter-fighter",
           "column": "Air superiority",
-          "year": 1951
+          "entryYear": 1957,
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mystere-iv",
           "column": "Air superiority",
-          "year": 1952
+          "entryYear": 1957,
+          "sourceIds": ["src-dassault-military", "src-iaf-history"]
+        },
+        {
+          "aircraftId": "ouragan",
+          "column": "Air superiority",
+          "entryYear": 1953,
+          "displayName": "Toofani",
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "gnat-ajeet",
           "column": "Air superiority",
-          "year": 1955
+          "entryYear": 1958,
+          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
         },
         {
           "aircraftId": "mig-21-pf-family",
           "column": "Air superiority",
-          "year": 1961
+          "entryYear": 1963,
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mig-21-smt-bis",
           "column": "Air superiority",
-          "year": 1971
+          "entryYear": 1977,
+          "displayName": "MiG-21bis",
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mig-29-912-913",
           "column": "Air superiority",
-          "year": 1977
+          "entryYear": 1987,
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mig-21bison",
           "column": "Air superiority",
-          "year": 1998
+          "entryYear": 2001,
+          "sourceIds": ["src-iaf-history", "src-pib-india"]
         },
         {
           "aircraftId": "mig-23m",
           "column": "Interceptors",
-          "year": 1972
+          "entryYear": 1982,
+          "displayName": "MiG-23MF",
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mig-29smt-ubt-upg",
           "column": "Interceptors",
-          "year": 1998
+          "entryYear": 2014,
+          "displayName": "MiG-29UPG",
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mirage-2000h",
           "column": "Multirole",
-          "year": 1982
+          "entryYear": 1985,
+          "sourceIds": ["src-dassault-military", "src-iaf-history"]
         },
         {
           "aircraftId": "su-30mki-family",
           "column": "Multirole",
-          "year": 1997
+          "entryYear": 2002,
+          "displayName": "Su-30MKI",
+          "sourceIds": ["src-hal-aircraft", "src-pib-india"]
         },
         {
           "aircraftId": "tejas-mk1",
           "column": "Multirole",
-          "year": 2001
+          "entryYear": 2016,
+          "displayName": "Tejas Mk 1",
+          "operatorVariant": "Mk 1 (No. 45 Squadron inducted 1 July 2016)",
+          "sourceIds": ["src-ada-tejas", "src-pib-india"]
         },
         {
           "aircraftId": "rafale-eh-dh",
           "column": "Multirole",
-          "year": 2018
+          "entryYear": 2020,
+          "sourceIds": ["src-pib-india", "src-dassault-military"]
         },
         {
           "aircraftId": "hf-24-marut",
           "column": "Strike",
-          "year": 1961
+          "entryYear": 1967,
+          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
         },
         {
           "aircraftId": "su-7b-family",
           "column": "Strike",
-          "year": 1959
+          "entryYear": 1968,
+          "sourceIds": ["src-iaf-history"]
+        },
+        {
+          "aircraftId": "mig-25rb",
+          "column": "Strike",
+          "entryYear": 1981,
+          "displayName": "MiG-25R Garuda",
+          "operatorVariant": "MiG-25R reconnaissance variant; No. 102 Squadron; retired 1 May 2006",
+          "sourceIds": ["src-pib-india", "src-testpilot-mig25rb"]
         },
         {
           "aircraftId": "mig-23b-bn",
           "column": "Strike",
-          "year": 1970
+          "entryYear": 1981,
+          "displayName": "MiG-23BN",
+          "sourceIds": ["src-iaf-history"]
         },
         {
           "aircraftId": "mig-27-md",
           "column": "Strike",
-          "year": 1972
+          "entryYear": 1986,
+          "displayName": "MiG-27ML Bahadur",
+          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
+        }
+      ]
+    },
+    {
+      "id": "german-air-force",
+      "title": "German Air Forces",
+      "subtitle": "Operational fighter-airframe lineage of West Germany and the reunified Luftwaffe",
+      "eraLabel": "1956—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole",
+        "Strike",
+        "Reconnaissance"
+      ],
+      "placements": [
+        {
+          "aircraftId": "f-84f",
+          "column": "Strike",
+          "entryYear": 1956,
+          "displayName": "F-84F Thunderstreak",
+          "sourceIds": ["src-bundeswehr-fighter-history"]
         },
         {
-          "aircraftId": "jaguar-is",
+          "aircraftId": "canadair-sabre-mk56",
+          "column": "Air superiority",
+          "entryYear": 1959,
+          "displayName": "Canadair Sabre Mk.5/6",
+          "sourceIds": ["src-bundeswehr-fighter-history"]
+        },
+        {
+          "aircraftId": "f-86k",
+          "column": "Interceptors",
+          "entryYear": 1961,
+          "sourceIds": ["src-bundeswehr-jg74"]
+        },
+        {
+          "aircraftId": "fiat-g91r",
           "column": "Strike",
-          "year": 1976
+          "entryYear": 1961,
+          "displayName": "Fiat G.91R/3/R/4",
+          "sourceIds": ["src-bundeswehr-fighter-history"]
+        },
+        {
+          "aircraftId": "f-104ac",
+          "column": "Multirole",
+          "entryYear": 1962,
+          "displayName": "F-104G Starfighter",
+          "operatorVariant": "German F-104G multirole fighter and fighter-bomber",
+          "sourceIds": ["src-bundeswehr-f104"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Reconnaissance",
+          "entryYear": 1971,
+          "displayName": "RF-4E Phantom II",
+          "operatorVariant": "Unarmed tactical-reconnaissance derivative of the fighter airframe",
+          "sourceIds": ["src-bundeswehr-fighter-history"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Interceptors",
+          "entryYear": 1974,
+          "displayName": "F-4F Phantom II",
+          "sourceIds": ["src-bundeswehr-jg74", "src-bundeswehr-fighter-history"]
+        },
+        {
+          "aircraftId": "mig-29-912-913",
+          "column": "Air superiority",
+          "entryYear": 1990,
+          "displayName": "MiG-29G/GT",
+          "operatorVariant": "Former NVA MiG-29A/UB aircraft integrated into the reunified Luftwaffe",
+          "operatorStatus": "Retired",
+          "sourceIds": ["src-bundeswehr-mig29"]
+        },
+        {
+          "aircraftId": "eurofighter-luftwaffe",
+          "column": "Air superiority",
+          "entryYear": 2004,
+          "sourceIds": ["src-bundeswehr-eurofighter", "src-bundeswehr-jg74"]
+        }
+      ]
+    },
+    {
+      "id": "italian-air-force",
+      "title": "Italian Air Force",
+      "subtitle": "Operational fighter-airframe lineage of the Aeronautica Militare",
+      "eraLabel": "1950—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole",
+        "Strike"
+      ],
+      "placements": [
+        {
+          "aircraftId": "vampire-f-fb",
+          "column": "Air superiority",
+          "entryYear": 1950,
+          "displayName": "DH.100 Vampire FB.52",
+          "operatorVariant": "Italian-built and British-supplied single-seat fighter-bomber",
+          "sourceIds": ["src-ami-vampire"]
+        },
+        {
+          "aircraftId": "f-84bcdeg",
+          "column": "Strike",
+          "entryYear": 1952,
+          "displayName": "F-84G Thunderjet",
+          "sourceIds": ["src-ami-f84g"]
+        },
+        {
+          "aircraftId": "f-84f",
+          "column": "Strike",
+          "entryYear": 1956,
+          "displayName": "F-84F Thunderstreak",
+          "sourceIds": ["src-ami-f84f"]
+        },
+        {
+          "aircraftId": "f-86aef",
+          "column": "Air superiority",
+          "entryYear": 1956,
+          "displayName": "Canadair F-86E Sabre Mk.4",
+          "operatorVariant": "Canadian-built Sabre Mk.4 in Italian fighter service",
+          "sourceIds": ["src-ami-f86e"]
+        },
+        {
+          "aircraftId": "f-86k",
+          "column": "Interceptors",
+          "entryYear": 1957,
+          "sourceIds": ["src-ami-f86k"]
+        },
+        {
+          "aircraftId": "fiat-g91r",
+          "column": "Strike",
+          "entryYear": 1958,
+          "displayName": "Fiat G.91R",
+          "sourceIds": ["src-ami-g91"]
+        },
+        {
+          "aircraftId": "f-104g-italy",
+          "column": "Multirole",
+          "entryYear": 1963,
+          "sourceIds": ["src-ami-f104"]
+        },
+        {
+          "aircraftId": "f-104s-asa",
+          "column": "Interceptors",
+          "entryYear": 1973,
+          "sourceIds": ["src-ami-f104s", "src-ami-f104"]
+        },
+        {
+          "aircraftId": "tornado-f",
+          "column": "Interceptors",
+          "entryYear": 1995,
+          "displayName": "Tornado ADV",
+          "operatorVariant": "RAF Tornado F.3 aircraft leased for Italian air defence",
+          "sourceIds": ["src-ami-modern-transition"]
+        },
+        {
+          "aircraftId": "f-16ab",
+          "column": "Interceptors",
+          "entryYear": 2003,
+          "displayName": "F-16A ADF",
+          "operatorVariant": "Peace Caesar leased air-defence fighters; combat-ready from 2004",
+          "sourceIds": ["src-ami-f16", "src-ami-modern-transition"]
+        },
+        {
+          "aircraftId": "eurofighter-ami",
+          "column": "Air superiority",
+          "entryYear": 2004,
+          "sourceIds": ["src-ami-eurofighter", "src-ami-modern-transition"]
+        },
+        {
+          "aircraftId": "f-35a",
+          "column": "Multirole",
+          "entryYear": 2018,
+          "displayName": "F-35A Lightning II",
+          "operatorVariant": "32nd Wing aircraft integrated into national air defence; IOC in 2018",
+          "sourceIds": ["src-ami-f35"]
+        }
+      ]
+    },
+    {
+      "id": "swedish-air-force",
+      "title": "Swedish Air Force",
+      "subtitle": "Operational fighter and interceptor lineage of Flygvapnet",
+      "eraLabel": "1951—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "saab-j29",
+          "column": "Air superiority",
+          "entryYear": 1951,
+          "displayName": "J 29A/B/F Tunnan",
+          "sourceIds": ["src-saab-tunnan"]
+        },
+        {
+          "aircraftId": "saab-j32b",
+          "column": "Interceptors",
+          "entryYear": 1958,
+          "sourceIds": ["src-saab-lansen"]
+        },
+        {
+          "aircraftId": "saab-j35",
+          "column": "Interceptors",
+          "entryYear": 1960,
+          "displayName": "J 35A/B/D/F/J Draken",
+          "sourceIds": ["src-saab-draken"]
+        },
+        {
+          "aircraftId": "saab-ja37",
+          "column": "Interceptors",
+          "entryYear": 1980,
+          "displayName": "JA 37/JA 37D Viggen",
+          "sourceIds": ["src-saab-viggen"]
+        },
+        {
+          "aircraftId": "saab-jas39-ad",
+          "column": "Multirole",
+          "entryYear": 1997,
+          "displayName": "JAS 39A/B Gripen",
+          "sourceIds": ["src-saab-gripen-service"]
+        },
+        {
+          "aircraftId": "saab-jas39-ad",
+          "column": "Multirole",
+          "entryYear": 2004,
+          "displayName": "JAS 39C/D Gripen",
+          "operatorVariant": "NATO-compatible Swedish C/D generation",
+          "sourceIds": ["src-swedish-armed-forces-gripen-cd"]
+        }
+      ]
+    },
+    {
+      "id": "japanese-air-self-defense-force",
+      "title": "Japan Air Self-Defense Force",
+      "subtitle": "Operational fighter and interceptor lineage of the JASDF",
+      "eraLabel": "1956—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "f-86aef",
+          "column": "Air superiority",
+          "entryYear": 1956,
+          "displayName": "F-86F Sabre",
+          "operatorVariant": "US-supplied and Mitsubishi-built JASDF day fighters",
+          "sourceIds": ["src-jasdf-history-1950s"]
+        },
+        {
+          "aircraftId": "f-86dl",
+          "column": "Interceptors",
+          "entryYear": 1958,
+          "displayName": "F-86D Sabre Dog",
+          "operatorVariant": "JASDF's first radar-equipped all-weather jet interceptor",
+          "sourceIds": ["src-jasdf-hamamatsu-history", "src-jasdf-miho-displays"]
+        },
+        {
+          "aircraftId": "f-104j",
+          "column": "Interceptors",
+          "entryYear": 1962,
+          "sourceIds": ["src-jasdf-miho-displays"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Interceptors",
+          "entryYear": 1971,
+          "displayName": "F-4EJ Phantom II",
+          "operatorVariant": "Japanese air-defence Phantom; later upgraded to F-4EJ Kai",
+          "sourceIds": ["src-jasdf-miho-displays", "src-jasdf-hamamatsu-history"]
+        },
+        {
+          "aircraftId": "f-15j",
+          "column": "Air superiority",
+          "entryYear": 1981,
+          "sourceIds": ["src-jasdf-history-1980s"]
+        },
+        {
+          "aircraftId": "mitsubishi-f2",
+          "column": "Multirole",
+          "entryYear": 2000,
+          "sourceIds": ["src-jasdf-f2"]
+        },
+        {
+          "aircraftId": "f-35a",
+          "column": "Multirole",
+          "entryYear": 2018,
+          "displayName": "F-35A Lightning II",
+          "operatorVariant": "JASDF Misawa-based fifth-generation fighter force",
+          "sourceIds": ["src-jasdf-f35-service"]
+        }
+      ]
+    },
+    {
+      "id": "israeli-air-force",
+      "title": "Israeli Air Force",
+      "subtitle": "Operational fighter-airframe lineage of the Heyl Ha'Avir",
+      "eraLabel": "1953—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole",
+        "Strike"
+      ],
+      "placements": [
+        {
+          "aircraftId": "meteor-f-family",
+          "column": "Interceptors",
+          "entryYear": 1953,
+          "displayName": "Meteor F.8/NF.13",
+          "operatorVariant": "Israel's first jet-fighter family, operated by 117 Squadron",
+          "sourceIds": ["src-israel-mod-early-jets"]
+        },
+        {
+          "aircraftId": "ouragan",
+          "column": "Strike",
+          "entryYear": 1955,
+          "displayName": "MD.450 Ouragan",
+          "sourceIds": ["src-israel-mod-early-jets", "src-dassault-israel-fighters"]
+        },
+        {
+          "aircraftId": "mystere-iv",
+          "column": "Air superiority",
+          "entryYear": 1956,
+          "displayName": "Mystère IVA",
+          "sourceIds": ["src-israel-mod-french-fighters", "src-dassault-israel-fighters"]
+        },
+        {
+          "aircraftId": "super-mystere-b2",
+          "column": "Air superiority",
+          "entryYear": 1958,
+          "sourceIds": ["src-israel-mod-french-fighters", "src-dassault-israel-fighters"]
+        },
+        {
+          "aircraftId": "mirage-iiic",
+          "column": "Interceptors",
+          "entryYear": 1962,
+          "displayName": "Mirage IIICJ Shahak",
+          "sourceIds": ["src-israel-mod-early-jets", "src-dassault-israel-fighters"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Multirole",
+          "entryYear": 1969,
+          "displayName": "F-4E Kurnass",
+          "sourceIds": ["src-idf-f4-service"]
+        },
+        {
+          "aircraftId": "iai-nesher",
+          "column": "Air superiority",
+          "entryYear": 1971,
+          "sourceIds": ["src-iai-history"]
+        },
+        {
+          "aircraftId": "iai-kfir",
+          "column": "Multirole",
+          "entryYear": 1975,
+          "displayName": "Kfir C.1/C.2/C.7",
+          "sourceIds": ["src-iai-history"]
+        },
+        {
+          "aircraftId": "f-15ab",
+          "column": "Air superiority",
+          "entryYear": 1976,
+          "displayName": "F-15A/B Baz",
+          "operatorVariant": "Israeli Baz air-superiority fleet",
+          "sourceIds": ["src-idf-f15-f16i-operations"]
+        },
+        {
+          "aircraftId": "f-16ab",
+          "column": "Multirole",
+          "entryYear": 1980,
+          "displayName": "F-16A/B Netz",
+          "sourceIds": ["src-idf-f16-service"]
+        },
+        {
+          "aircraftId": "f-15i",
+          "column": "Strike",
+          "entryYear": 1998,
+          "sourceIds": ["src-idf-f15-f16i-operations"]
+        },
+        {
+          "aircraftId": "f-16i",
+          "column": "Multirole",
+          "entryYear": 2004,
+          "sourceIds": ["src-idf-f15-f16i-operations"]
+        },
+        {
+          "aircraftId": "f-35i",
+          "column": "Multirole",
+          "entryYear": 2017,
+          "sourceIds": ["src-idf-f35i-operational"]
+        }
+      ]
+    },
+    {
+      "id": "pakistan-air-force",
+      "title": "Pakistan Air Force",
+      "subtitle": "Operational fighter-airframe lineage of the PAF",
+      "eraLabel": "1956—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "f-86aef",
+          "column": "Air superiority",
+          "entryYear": 1956,
+          "displayName": "F-86F Sabre",
+          "sourceIds": ["src-pakistan-app-legacy-fighters"]
+        },
+        {
+          "aircraftId": "f-104ac",
+          "column": "Interceptors",
+          "entryYear": 1961,
+          "displayName": "F-104A Starfighter",
+          "operatorVariant": "PAF supersonic interceptor fleet",
+          "sourceIds": ["src-pakistan-app-legacy-fighters"]
+        },
+        {
+          "aircraftId": "j-6",
+          "column": "Air superiority",
+          "entryYear": 1966,
+          "displayName": "F-6",
+          "operatorVariant": "Chinese-built MiG-19 fighter in PAF service",
+          "sourceIds": ["src-pakistan-radio-current-fighters"]
+        },
+        {
+          "aircraftId": "mirage-iiie",
+          "column": "Multirole",
+          "entryYear": 1967,
+          "displayName": "Mirage IIIEP",
+          "sourceIds": ["src-pakistan-radio-mirage"]
+        },
+        {
+          "aircraftId": "mirage-5f",
+          "column": "Multirole",
+          "entryYear": 1973,
+          "displayName": "Mirage 5PA",
+          "sourceIds": ["src-pakistan-radio-mirage"]
+        },
+        {
+          "aircraftId": "f-16ab",
+          "column": "Multirole",
+          "entryYear": 1983,
+          "displayName": "F-16A/B Block 15",
+          "sourceIds": ["src-pakistan-radio-current-fighters"]
+        },
+        {
+          "aircraftId": "j-7e-g",
+          "column": "Interceptors",
+          "entryYear": 2002,
+          "displayName": "F-7PG",
+          "sourceIds": ["src-pakistan-pid-jf17"]
+        },
+        {
+          "aircraftId": "jf-17",
+          "column": "Multirole",
+          "entryYear": 2010,
+          "displayName": "JF-17 Block I/II/III",
+          "sourceIds": ["src-pakistan-pid-jf17", "src-pakistan-radio-current-fighters"]
+        },
+        {
+          "aircraftId": "j-10c",
+          "column": "Air superiority",
+          "entryYear": 2022,
+          "displayName": "J-10CE Dragon",
+          "sourceIds": ["src-pakistan-radio-j10c", "src-pakistan-radio-current-fighters"]
+        }
+      ]
+    },
+    {
+      "id": "republic-of-china-air-force",
+      "title": "Republic of China Air Force",
+      "subtitle": "Operational fighter-airframe lineage of Taiwan's air force",
+      "eraLabel": "1953—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "f-84bcdeg",
+          "column": "Multirole",
+          "entryYear": 1953,
+          "displayName": "F-84G Thunderjet",
+          "sourceIds": ["src-rocaf-aircraft-history", "src-rocaf-first-wing-history"]
+        },
+        {
+          "aircraftId": "f-86aef",
+          "column": "Air superiority",
+          "entryYear": 1958,
+          "displayName": "F-86F Sabre",
+          "sourceIds": ["src-rocaf-first-wing-history"]
+        },
+        {
+          "aircraftId": "f-100-series",
+          "column": "Air superiority",
+          "entryYear": 1958,
+          "displayName": "F-100A Super Sabre",
+          "operatorVariant": "ROCAF F-100A/F fleet; combat-ready operations began with receipt and conversion training",
+          "sourceIds": ["src-rocaf-aircraft-history"]
+        },
+        {
+          "aircraftId": "f-104ac",
+          "column": "Interceptors",
+          "entryYear": 1960,
+          "displayName": "F-104A/B Starfighter",
+          "operatorVariant": "Initial ROCAF supersonic interceptor fleet",
+          "sourceIds": ["src-rocaf-f104-history"]
+        },
+        {
+          "aircraftId": "f-5ae",
+          "column": "Multirole",
+          "entryYear": 1968,
+          "displayName": "F-5A/B Freedom Fighter",
+          "sourceIds": ["src-rocaf-first-wing-history"]
+        },
+        {
+          "aircraftId": "f-5ef",
+          "column": "Multirole",
+          "entryYear": 1974,
+          "displayName": "F-5E/F Tiger II",
+          "operatorVariant": "ROCAF and AIDC-assembled Tiger II fleet",
+          "sourceIds": ["src-rocaf-first-wing-history"]
+        },
+        {
+          "aircraftId": "f-ck-1",
+          "column": "Multirole",
+          "entryYear": 1994,
+          "displayName": "F-CK-1 Ching-Kuo",
+          "sourceIds": ["src-rocaf-third-wing-history"]
+        },
+        {
+          "aircraftId": "f-16ab",
+          "column": "Multirole",
+          "entryYear": 1997,
+          "displayName": "F-16A/B Block 20",
+          "operatorVariant": "Upgraded in service to F-16V standard from 2012 to 2023",
+          "sourceIds": ["src-rocaf-f16-block20"]
+        },
+        {
+          "aircraftId": "mirage-2000-5ei",
+          "column": "Interceptors",
+          "entryYear": 1997,
+          "displayName": "Mirage 2000-5EI/DI",
+          "sourceIds": ["src-rocaf-mirage-2000-5"]
+        }
+      ]
+    },
+    {
+      "id": "republic-of-korea-air-force",
+      "title": "Republic of Korea Air Force",
+      "subtitle": "Operational fighter-airframe lineage of the ROKAF",
+      "eraLabel": "1955—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "f-86aef",
+          "column": "Air superiority",
+          "entryYear": 1955,
+          "displayName": "F-86F Sabre",
+          "sourceIds": ["src-rok-national-archives-air-force"]
+        },
+        {
+          "aircraftId": "f-86dl",
+          "column": "Interceptors",
+          "entryYear": 1960,
+          "displayName": "F-86D Sabre Dog",
+          "sourceIds": ["src-rok-national-archives-air-force"]
+        },
+        {
+          "aircraftId": "f-5ae",
+          "column": "Multirole",
+          "entryYear": 1965,
+          "displayName": "F-5A/B Freedom Fighter",
+          "sourceIds": ["src-rok-defense-daily-fighters"]
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Multirole",
+          "entryYear": 1969,
+          "displayName": "F-4D/E Phantom II",
+          "sourceIds": ["src-rok-government-f4d"]
+        },
+        {
+          "aircraftId": "f-5ef",
+          "column": "Multirole",
+          "entryYear": 1974,
+          "displayName": "F-5E/F Tiger II",
+          "operatorVariant": "Includes Korean-produced KF-5E/F Jegong-ho aircraft",
+          "sourceIds": ["src-rok-defense-daily-fighters"]
+        },
+        {
+          "aircraftId": "f-16cd",
+          "column": "Multirole",
+          "entryYear": 1986,
+          "displayName": "F-16C/D Block 32",
+          "operatorVariant": "Peace Bridge direct-purchase fleet",
+          "sourceIds": ["src-kai-kf16-history"]
+        },
+        {
+          "aircraftId": "kf-16",
+          "column": "Multirole",
+          "entryYear": 1994,
+          "displayName": "KF-16C/D Block 52",
+          "sourceIds": ["src-rok-kf16-deployment", "src-kai-kf16-history"]
+        },
+        {
+          "aircraftId": "f-15k",
+          "column": "Air superiority",
+          "entryYear": 2005,
+          "displayName": "F-15K Slam Eagle",
+          "sourceIds": ["src-rok-f15k-delivery"]
+        },
+        {
+          "aircraftId": "f-35a",
+          "column": "Multirole",
+          "entryYear": 2019,
+          "displayName": "F-35A Lightning II",
+          "sourceIds": ["src-dapa-f35a-delivery"]
+        }
+      ]
+    },
+    {
+      "id": "royal-canadian-air-force",
+      "title": "Royal Canadian Air Force",
+      "subtitle": "Operational fighter-airframe lineage of Canada's air force",
+      "eraLabel": "1948—PRESENT",
+      "columns": [
+        "Air superiority",
+        "Interceptors",
+        "Multirole"
+      ],
+      "placements": [
+        {
+          "aircraftId": "vampire-f-fb",
+          "column": "Air superiority",
+          "entryYear": 1948,
+          "displayName": "Vampire F.3",
+          "sourceIds": ["src-rcaf-reserve-vampire"]
+        },
+        {
+          "aircraftId": "canadair-sabre-rcaf",
+          "column": "Air superiority",
+          "entryYear": 1951,
+          "displayName": "Canadair Sabre Mk.2-6",
+          "sourceIds": ["src-rcaf-korea-cold-war-fighters"]
+        },
+        {
+          "aircraftId": "cf-100",
+          "column": "Interceptors",
+          "entryYear": 1953,
+          "displayName": "CF-100 Canuck",
+          "sourceIds": ["src-rcaf-cf100", "src-rcaf-korea-cold-war-fighters"]
+        },
+        {
+          "aircraftId": "cf-101",
+          "column": "Interceptors",
+          "entryYear": 1961,
+          "displayName": "CF-101 Voodoo",
+          "sourceIds": ["src-rcaf-425-history"]
+        },
+        {
+          "aircraftId": "cf-104",
+          "column": "Multirole",
+          "entryYear": 1962,
+          "displayName": "CF-104 Starfighter",
+          "sourceIds": ["src-rcaf-cf104", "src-rcaf-cf104-delivery"]
+        },
+        {
+          "aircraftId": "cf-5",
+          "column": "Multirole",
+          "entryYear": 1968,
+          "displayName": "CF-5A/D Freedom Fighter",
+          "sourceIds": ["src-rcaf-434-history"]
+        },
+        {
+          "aircraftId": "fa-18ab",
+          "column": "Multirole",
+          "entryYear": 1984,
+          "displayName": "CF-188A/B Hornet",
+          "operatorVariant": "Commonly designated CF-18 in Canadian service",
+          "sourceIds": ["src-rcaf-409-cf18"]
         }
       ]
     }
