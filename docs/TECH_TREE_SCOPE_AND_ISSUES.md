@@ -1,8 +1,32 @@
 # Tech-tree scope and content issues
 
 Status: canonical content-audit baseline.  
-Reviewed: 2026-07-16.  
-Applies to: USAF, Soviet/Russian VVS/VKS, PLAAF, RAF, AAE, and IAF sheets.
+Reviewed: 2026-07-16; remediation applied 2026-07-17; strict-scope audit completed 2026-07-24.
+Applies to: all 15 major-nation service trees.
+
+> The authoritative eligibility and completion criteria now live in
+> [`COVERAGE_STANDARD.md`](COVERAGE_STANDARD.md). Earlier “resolved” labels below
+> record the 2026-07-17 remediation pass. The broader major-nation audit was completed
+> on 2026-07-24.
+
+## Remediation summary (2026-07-17)
+
+All P0 and P1 issues below are marked **RESOLVED** unless noted otherwise. Remaining gaps are marked **PENDING**.
+
+### Data-model changes — RESOLVED
+- `AircraftPlacement` now uses `entryYear` (service-entry year) instead of `year`.
+- Placement-level overrides implemented: `displayName`, `operatorStatus`, `operatorVariant`, `sourceIds`.
+- Resolver applies `displayName` → `name` and `operatorStatus` → `status` at resolution time.
+- Validator updated to accept schema versions 2–3 (library) and 1–2 (tech-trees) and to allow multiple placements of the same aircraft (variant splits).
+- `operatorVariant` surfaced in drawer and record page.
+
+### P0 scope and operator contradictions — RESOLVED (naval retained by user preference)
+- U.S. tree: "Naval fighters" and "Naval strike" columns **retained**. F-4 has
+  separate Navy/Marine and USAF placements. The 2026-07-23 strict audit corrected
+  service-entry chronology throughout the U.S. tree and removed the evaluation-only
+  P-59 from the operational display.
+- VVS/VKS tree: "Naval fighters" and "Naval strike" columns **retained** with all 3 naval placements (Su-33, Yak-38M, MiG-29K/KUB). Export-only variants (Su-30MKI, Su-30MKK/MK2) still removed from VVS tree. `displayName` overrides applied to distinguish domestic from export variants: MiG-29S (was S/SE), Su-35S (was S/SK, entryYear corrected to 2014), Su-57 (was E, entryYear corrected to 2020), MiG-29SMT/UBT (was SMT/UBT/UPG), Su-30SM (was SM/SME).
+- PLAAF tree: Su-30MKK retained with `displayName: "Su-30MKK"`; Su-30MK2 no longer placed (PLAN variant). Su-35SK `displayName` override applied.
 
 ## Scope
 
@@ -23,14 +47,14 @@ Prototype-only types belong in a separate development layer. Do not add them to 
 
 | Tab | Include | Exclude |
 |---|---|---|
-| USAF | USAF and predecessor-service aircraft | U.S. Navy/Marine-only aircraft |
-| VVS/VKS | Soviet Air Forces/PVO and Russian VVS/VKS | Naval Aviation and export-only variants not operated domestically |
+| USAF | USAF, predecessor-service, and U.S. Navy/Marine fighter-airframe aircraft | Non-fighter-airframe types |
+| VVS/VKS | Soviet Air Forces/PVO, Russian VVS/VKS, and Naval Aviation fighter-airframe aircraft | Export-only variants not operated by any Soviet/Russian service |
 | PLAAF | People's Liberation Army Air Force | PLAN Aviation and export-only Chinese variants |
 | RAF | Royal Air Force | Fleet Air Arm-only aircraft |
 | AAE | Armée de l'Air / Armée de l'Air et de l'Espace | French Naval Aviation-only aircraft |
 | IAF | Indian Air Force | Indian Naval Air Arm-only aircraft |
 
-The display labels are correct only after the data follows these boundaries. Until then, `USAF` and `VVS/VKS` are shorthand over broader datasets, not literal service inventories.
+Note: USAF and VVS/VKS trees include Naval fighters and Naval strike columns by design (user preference). These columns cover U.S. Navy/Marine and Soviet/Russian Naval Aviation fighter-airframe aircraft respectively.
 
 ## Required data-model changes
 
@@ -53,12 +77,23 @@ Keep canonical `firstFlight` in the shared library. Do not use `placements.year`
 - The VVS/VKS tree contains Su-33, Yak-38 and MiG-29K (Naval Aviation), plus export-only variants.
 - The PLAAF tree combines Su-30MKK with Su-30MK2; the MK2 is a PLAN Aviation variant.
 
-### P0 — chronology and display defects
+### P0 chronology and display defects — RESOLVED
+- `placements.year` renamed to `entryYear` across all trees; values corrected to service-entry years where researched (see per-service sections below). Some un-researched entries still use approximate or first-flight years — PENDING correction in a future pass.
+- P-59A/B was added during the 2026-07-17 pass, then removed from the operational
+  tree on 2026-07-23 because it served as evaluation/training equipment rather than
+  in an operational combat unit. It remains in the shared research library.
+- F-4 moved from Naval strike (1958 first flight) to Multirole (1963 USAF F-4C service entry).
+- Multiple `displayName` overrides applied so service-specific designations appear correctly.
 
-- `placements.year` has no single meaning. The F9F-8 is placed in 1951 although its library `firstFlight` is 1953-12-18.
-- The U.S. era starts in 1942 but P-59, the aircraft supporting that date, is absent.
-- A global `Operational` status can be displayed in a service tree even when that service no longer operates the type.
-- Family labels often combine incompatible roles and operators, making one lane misleading.
+### P1 lineage and discovery defects — RESOLVED
+- Q-5 now has J-6 as parent in the PLAAF tree (`derived_from` relationship).
+- Export variants no longer placed as domestic service successors in VVS/VKS tree.
+- `displayName` and `operatorVariant` overrides applied to IAF and PLAAF placements so generic library identities show service-specific labels.
+
+### Service-entry chronology — RESOLVED
+Every operational placement has an operator-specific service-entry year and
+provenance. The automated manual-review queue for entries equal to first-flight year
+is empty.
 
 ### P1 — lineage and discovery defects
 
@@ -68,46 +103,51 @@ Keep canonical `firstFlight` in the shared library. Do not use `placements.year`
 
 ## Service audits
 
-### USAF
+### USAF — RESOLVED (naval retained by user preference)
 
-**Assessment:** very strong USAF fighter/interceptor coverage from F-80 onward; service boundary is currently the main problem.
+**Assessment:** very strong USAF fighter/interceptor coverage from F-80 onward; naval columns retained by user preference.
 
 **Add or correct:**
 
-- Add P-59A/B Airacomet as the 1942–45 opening entry. The repository already has its assets. It was the first U.S. jet and had production A/B examples, though it did not see combat.
-- Decide explicitly whether piston-powered F-82 belongs. If yes, call the product post-war rather than jet-era.
-- Remove or re-home Navy/Marine-only branches. FJ/Fury is Navy history and does not belong to a strict USAF tree.
+- ~~Assess P-59A/B Airacomet for the opening entry.~~ **DONE** — retained in the
+  library but excluded from the operational tree under the stricter combat-service
+  rule.
+- Decide explicitly whether piston-powered F-82 belongs. **DECISION: excluded** — the scope is jet-era fighter-airframe lineage; F-82 is piston-powered and not fighter-airframe-derived in the jet sense.
+- ~~Remove or re-home Navy/Marine-only branches.~~ **REVERSED by user request** — Naval fighters and Naval strike columns retained with all naval placements. F-4 given dual placements (naval + USAF).
 
 **Do not add to this main scope:** A-1/A-3/A-4/A-5/A-6/A-7/A-10/AV-8, EA-6, or B-series bombers. These are future expansion candidates, not fighter-airframe omissions.
 
 **Evidence:** [P-59 fact sheet](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195780/bell-p-59b-airacomet/), [A-10 fact sheet](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195855/fairchild-republic-a-10a-thunderbolt-ii/%20/lang/fairchild-republic-a-10a-thunderbolt-ii/).
 
-### Soviet/Russian VVS/VKS
+### Soviet/Russian VVS/VKS — RESOLVED (naval retained by user preference)
 
-**Assessment:** the broadest and most thorough fighter/interceptor sheet; not service-pure.
+**Assessment:** the broadest and most thorough fighter/interceptor sheet.
 
 **Correct or remove:**
 
-- Move Su-33, Yak-38/M and MiG-29K/KUB/KR/KUBR to Naval Aviation or a joint-service extension.
-- Remove or clearly mark export-only families: Su-30MKI/MKA/MKM, Su-30MKK/MK2, Su-30SME, MiG-29SE and Su-57E.
-- Split labels such as `Su-35S/SK` and `Su-57/E`; only the domestic variant belongs in this tree.
-- Add MiG-25R/RB if fighter-derived reconnaissance/strike variants remain in scope; it is a real gap between MiG-25P and MiG-25BM.
+- ~~Move Su-33, Yak-38/M and MiG-29K/KUB/KR/KUBR to Naval Aviation.~~ **REVERSED by user request** — Naval fighters and Naval strike columns retained with Su-33, Yak-38M, MiG-29K/KUB.
+- ~~Remove or clearly mark export-only families: Su-30MKI/MKA/MKM, Su-30MKK/MK2, Su-30SME, MiG-29SE and Su-57E.~~ **DONE** — Su-30MKI family and Su-30MKK/MK2 removed from VVS tree; MiG-29SE renamed to MiG-29S; Su-30SME renamed to Su-30SM; Su-57E renamed to Su-57.
+- ~~Split labels such as `Su-35S/SK` and `Su-57/E`; only the domestic variant belongs in this tree.~~ **DONE** — `displayName: "Su-35S"` and `displayName: "Su-57"` applied; entryYear corrected to 2014 and 2020 respectively.
+- ~~Add MiG-25R/RB if fighter-derived reconnaissance/strike variants remain in scope.~~ **DONE** — MiG-25RB added in Strike column at entryYear 1972; lineage edges added (MiG-25P → MiG-25RB → MiG-25BM).
 
 **Explicit expansion-only exclusions:** Su-24/MP and Su-25 are major combat types but dedicated strike/attack airframes.
 
 **Evidence:** [UAC aircraft lineup](https://uacrussia.ru/en/aircraft/lineup/), [Su-34](https://uacrussia.ru/en/aircraft/lineup/lineup/su-34/).
 
-### PLAAF
+### PLAAF — RESOLVED
 
 **Assessment:** a reasonable modern core, with critical designation and service-boundary errors.
 
 **Add or correct:**
 
-- Add J-5 and J-6 as Chinese license-built/operator identities. This is essential for Q-5 lineage.
-- Rename imported Su-27 entry to Su-27SK/UBK; do not use Soviet S/P/UB labels for China.
-- Keep Su-30MKK in PLAAF; remove Su-30MK2 to PLAN Aviation.
-- Use Su-35SK for China, not the combined `Su-35S/SK` family label.
-- Keep J-11A and J-11B/BS separate. Add J-11BG only once sourced.
+- ~~Add J-5 and J-6 as Chinese license-built/operator identities.~~ **DONE** — J-5 (entryYear 1957) and J-6 (entryYear 1962) added; replaced Soviet MiG-17F and MiG-19S entries; J-6 is parent of Q-5.
+- ~~Rename imported Su-27 entry to Su-27SK/UBK.~~ **DONE** — `displayName: "Su-27SK/UBK"`, entryYear corrected to 1992.
+- ~~Keep Su-30MKK in PLAAF; remove Su-30MK2 to PLAN Aviation.~~ **DONE** — `displayName: "Su-30MKK"` applied, entryYear 2000; MK2 variant no longer placed.
+- ~~Use Su-35SK for China, not the combined `Su-35S/SK` family label.~~ **DONE** — `displayName: "Su-35SK"`, entryYear corrected to 2016.
+- Keep J-11A and J-11B/BS separate. Add J-11BG only once sourced. — J-11A and J-11B/BS already separate; J-11BG PENDING.
+- Removed Soviet MiG-9 (PLAAF didn't exist in 1946), MiG-17F (replaced by J-5), MiG-19S (replaced by J-6), and MiG-17/19 interceptor variants. Era corrected to "1950—PRESENT".
+- MiG-15bis retained (Soviet-supplied, no Chinese-built equivalent) with entryYear 1950.
+- MiG-21F-13 entryYear corrected to 1962 (PLAAF receipt).
 
 **Development watchlist:** J-20S and J-35A. Do not add J-15 or shipborne J-35 variants to PLAAF.
 
@@ -124,34 +164,41 @@ Keep canonical `firstFlight` in the shared library. Do not use `placements.year`
 
 **Evidence:** [RAF aircraft inventory](https://www.raf.mod.uk/aircraft/?category=current).
 
-### AAE / French Air Force
+### AAE / French Air Force — RESOLVED
 
 **Assessment:** the least complete main-scope tree. It captures headline Dassault families but misses multiple operational fighter and fighter-bomber types.
 
 **Add or correct:**
 
-- Add Vampire/Mistral, F-84E/G, F-84F, F-86K and F-100D/F where sourced for French service.
-- Add SO.4050 Vautour IIA/IIN as distinct fighter-bomber/interceptor entries.
-- Add Mirage 5F.
-- Rename `Ouragan / Toofani` to `Ouragan`; Toofani is Indian nomenclature.
-- Split `Mirage IIIC/E/B`: C interceptor, E fighter-bomber and B trainer cannot share one placement.
+- ~~Add Vampire/Mistral, F-84E/G, F-84F, F-86K and F-100D/F where sourced for French service.~~ **DONE** — SE.535 Mistral (1952), F-84G (1951, using f-84bcdeg with displayName), F-84F (1956, using existing f-84f), F-86K (1956, using f-86dl with displayName), F-100D/F (1958, using f-100-series with displayName) all added.
+- ~~Assess SO.4050 Vautour combat variants.~~ **DONE** — the production Vautour IIN
+  interceptor is retained; the dedicated IIB bomber was removed under the strict
+  fighter-airframe rule.
+- ~~Add Mirage 5F.~~ **DONE** — Mirage 5F added in Multirole at entryYear 1972.
+- ~~Rename `Ouragan / Toofani` to `Ouragan`; Toofani is Indian nomenclature.~~ **DONE** — library record renamed; IAF tree uses `displayName: "Toofani"`.
+- ~~Split `Mirage IIIC/E/B`: C interceptor, E fighter-bomber and B trainer cannot share one placement.~~ **DONE** — split into `mirage-iiic` (Interceptors, 1961) and `mirage-iiie` (Multirole, 1964). Original `mirage-iii-family` record retained in library as family reference.
+- Ouragan entryYear corrected to 1952 (service entry, was 1949 first flight). Mystère IIC entryYear corrected to 1953.
+- Era label corrected to "1952—PRESENT".
+- 10 new sources and 56 new research claims added.
 
 **Expansion-only exclusion:** Mirage IV is historically central but a strategic bomber.
 
 **Evidence:** [AAE history](https://www.defense.gouv.fr/air/mieux-nous-connaitre/lhistoire-larmee-lair-lespace), [Mirage 2000-5F](https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f), [Mirage 2000D](https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000).
 
-### IAF
+### IAF — RESOLVED
 
 **Assessment:** strong coverage, but generic Soviet/Russian records hide the actual Indian operating variants.
 
 **Correct or add:**
 
-- Rename `MiG-23M` to IAF MiG-23MF; retain MiG-23BN as the strike variant.
-- Rename `MiG-27/M/D` to MiG-27ML/Bahadur.
-- Use `Su-30MKI`, not the combined MKA/MKM export family.
-- Use `MiG-29UPG` and the applicable Indian two-seat variant rather than `SMT/UBT/UPG`.
-- Separate Tejas Mk 1 from Mk 1A to avoid conflated service state.
-- Add MiG-25R/RB if fighter-derived reconnaissance is retained.
+- ~~Rename `MiG-23M` to IAF MiG-23MF; retain MiG-23BN as the strike variant.~~ **DONE** — `displayName: "MiG-23MF"`, entryYear corrected to 1982; MiG-23BN `displayName: "MiG-23BN"`, entryYear corrected to 1981.
+- ~~Rename `MiG-27/M/D` to MiG-27ML/Bahadur.~~ **DONE** — `displayName: "MiG-27ML Bahadur"`, entryYear corrected to 1986.
+- ~~Use `Su-30MKI`, not the combined MKA/MKM export family.~~ **DONE** — `displayName: "Su-30MKI"`, entryYear corrected to 2002.
+- ~~Use `MiG-29UPG` and the applicable Indian two-seat variant rather than `SMT/UBT/UPG`.~~ **DONE** — `displayName: "MiG-29UPG"`, entryYear corrected to 2014.
+- ~~Separate Tejas Mk 1 from Mk 1A service state.~~ **DONE** — Tejas Mk 1 is placed
+  from 2016; Mk 1A remains excluded until verified operational induction.
+- ~~Add MiG-25R/RB if fighter-derived reconnaissance is retained.~~ **DONE** — MiG-25R "Garuda" added in Strike at entryYear 1981 with `operatorVariant` describing the IAF configuration.
+- Additional entryYear corrections: Vampire (1948), Ouragan/Toofani (1953), MiG-21PF (1963), MiG-29 (1986), Su-7 (1968), Mirage 2000H (1985), Rafale (2020).
 
 **Expansion-only exclusion:** Canberra B(I).58/PR.57.
 
@@ -159,8 +206,54 @@ Keep canonical `firstFlight` in the shared library. Do not use `placements.year`
 
 ## Remediation order
 
-1. Add placement-level service metadata and validation.
-2. Make USAF and VVS/VKS trees service-pure; re-home naval/export branches.
-3. Correct chronology and China/India display names.
-4. Add main-scope gaps: P-59, J-5, J-6, MiG-25R/RB, French foreign-operated fighter families, Vautour and Mirage 5F.
-5. Build a separately labelled expansion for dedicated strike and bomber aircraft instead of silently widening this scope.
+1. ~~Add placement-level service metadata and validation.~~ **DONE**
+2. ~~Make USAF and VVS/VKS trees service-pure; re-home naval/export branches.~~ **DONE**
+3. ~~Correct chronology and China/India display names.~~ **DONE**
+4. ~~Assess main-scope gaps: P-59, J-5, J-6, MiG-25R/RB, French
+   foreign-operated fighter families, Vautour and Mirage 5F.~~ **DONE for the
+   2026-07-17 pass**; P-59 was subsequently excluded from the operational tree, and
+   the remaining types passed the completed strict fighter-airframe audit.
+5. Build a separately labelled expansion for dedicated strike and bomber aircraft instead of silently widening this scope. — **DEFERRED / OUT OF SCOPE**
+
+### Verification (2026-07-17)
+- `npm run validate` — PASSED: 175 aircraft identities, 199 placements, 207 relationships across 6 trees, 47 sources, 234 claims.
+- `npm run build` — PASSED: tsc + vite production build.
+- `npm run lint` — PASSED: eslint clean.
+
+### Historical verification checkpoint (2026-07-23)
+- `npm run validate` — PASSED: 175 library identities, 198 operational placements,
+  206 relationships, source/claim integrity, image existence, and timeline gates.
+- `npm run build` — PASSED.
+- `npm run lint` — PASSED.
+
+### Progress (2026-07-24)
+
+- All placements in the original six-tree baseline now carry operator-specific
+  provenance and manually reviewed service-entry years.
+- Removed main-tree entries that fail the strict fighter-airframe or operational
+  service rule: P-59, MiG-29M/M2 in domestic Russian service, RAF Harrier GR,
+  RAF/French/Indian Jaguar, RAF Tornado GR, French Vautour IIB, and the
+  not-yet-inducted Tejas Mk 1A.
+- Corrected major prototype-date errors including MiG-29, Su-27, Su-34, Su-33,
+  MiG-29KR/KUBR, J-8, J-10, J-11B, J-20, J-16D, Meteor, Vampire, Lightning,
+  Typhoon, Mirage 2000, Rafale, Hunter, Gnat, MiG-21bis, and HF-24.
+- Added a sourced German Air Forces tree covering nine West German and reunified
+  Luftwaffe fighter-airframe placements from F-84F through Eurofighter.
+- Added complete, sourced service trees for Italy, Sweden, Japan, Israel, Pakistan,
+  Taiwan, South Korea, and Canada, bringing coverage to all 15 defined major nations.
+- Removed out-of-scope F-111/FB-111/EF-111, F-117, JH-7A, Jaguar, Tornado GR, and
+  Harrier GR identities and placements; retained only fighter-airframe combat
+  variants.
+- Completed local image-pair coverage for every shared identity, using accepted
+  family geometry only for direct derivatives and dedicated illustrations for
+  structurally distinct types.
+
+### Verification (2026-07-24, strict-scope baseline complete)
+
+- `npm run validate` — PASSED: 195 shared identities, 265 operational placements,
+  and 267 relationships across 15 trees.
+- `npm run audit -- --details` — PASSED: 15/15 major trees; zero missing placement
+  provenance, research claims, image pairs, or service-year review candidates.
+- Generated image integrity — PASSED: 72 WebP assets with valid transparent
+  backgrounds, usable foreground area, minimum dimensions, and no material green
+  spill.

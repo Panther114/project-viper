@@ -8,6 +8,8 @@
     "build": "tsc -b && vite build",
     "start": "node scripts/start.mjs",
     "lint": "eslint .",
+    "audit": "node scripts/audit-coverage.mjs",
+    "audit:details": "node scripts/audit-coverage.mjs --details",
     "validate": "node scripts/validate-data.mjs && node scripts/validate-relationships.mjs && node scripts/build-search-index.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4200 --strictPort"
   },

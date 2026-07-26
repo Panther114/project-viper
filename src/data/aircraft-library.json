@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "aircraft": [
     {
       "id": "f-80abc",
@@ -1092,67 +1092,6 @@
       ]
     },
     {
-      "id": "f-111adef",
-      "name": "F-111A/D/E/F",
-      "fullName": "General Dynamics Corporation F-111A/D/E/F Aardvark",
-      "maker": "General Dynamics",
-      "role": "All-weather tactical strike aircraft / fighter-bomber",
-      "status": "Retired",
-      "summary": "The F-111 was the Air Force's answer to a demanding Cold War requirement for a long-range, all-weather tactical fighter-bomber. Its variable-geometry wings, side-by-side cockpit, terrain-following capability, and heavy internal payload made it a highly distinctive strike aircraft. Museum sources state that the F-111A first flew in 1964 and that all-series production reached 566 aircraft. The D, E, and F variants refined avionics, engine performance, and mission systems, with the F-111F becoming especially prominent as a precision strike aircraft. Across the family, the type was built for speed, range, and deep-penetration attack.",
-      "aliases": [
-        "F-111A",
-        "F-111D",
-        "F-111E",
-        "F-111F"
-      ],
-      "crew": "2",
-      "speed": "Mach 2.50",
-      "range": "4,780-5,845 km",
-      "engine": "F-111A: 2× Pratt & Whitney TF30-P-1 or TF30-P-3; F-111D/E: 2× TF30-P-9; F-111F: 2× TF30-P-100 or TF30-P-111",
-      "firstFlight": "1964-12-21",
-      "service": "Retired",
-      "internalSlots": "2",
-      "externalSlots": "8",
-      "loadout": "20 mm M61A1 Vulcan; Mk 80-series bombs; Paveway laser-guided bombs; GBU-15; cluster bombs; AGM-69 SRAM; nuclear bombs",
-      "rcsEstimate": "10-22 m²",
-      "images": {
-        "top": "/aircraft/061_F-111A-D-E-F_Aardvark_Top_View.webp",
-        "threeQuarter": "/aircraft/062_F-111A-D-E-F_Aardvark_Front_View.webp"
-      },
-      "built": 454,
-      "operatorCountries": [
-        "United States",
-        "Australia"
-      ]
-    },
-    {
-      "id": "fb-111a",
-      "name": "FB-111A",
-      "fullName": "General Dynamics Corporation FB-111A",
-      "maker": "General Dynamics",
-      "role": "Strategic bomber",
-      "status": "Retired",
-      "summary": "The FB-111A adapted the F-111 airframe into a supersonic strategic bomber for Strategic Air Command. It retained the variable-sweep wing and long-range penetration concept, but was optimized for nuclear strike and strategic attack rather than tactical interdiction. Museum sources describe it as a SAC bomber with a unique crew escape module, and they identify it as a specialized Cold War variant rather than a general-purpose fighter-bomber. The FB-111A occupied an important niche between the original tactical F-111 and later bomber families, giving SAC a fast, low-level, deep-penetration platform during the late Cold War.",
-      "crew": "2",
-      "speed": "Mach 2.50",
-      "range": "5,095 km",
-      "engine": "2× Pratt & Whitney TF30-P-7",
-      "firstFlight": "1968-07-13",
-      "service": "Retired",
-      "internalSlots": "2",
-      "externalSlots": "8",
-      "loadout": "AGM-69 SRAM; nuclear bombs; Mk 82 bombs",
-      "rcsEstimate": "10-22 m²",
-      "images": {
-        "top": "/aircraft/063_FB-111A_Aardvark_Top_View.webp",
-        "threeQuarter": "/aircraft/064_FB-111A_Aardvark_Front_View.webp"
-      },
-      "built": 76,
-      "operatorCountries": [
-        "United States"
-      ]
-    },
-    {
       "id": "f-14abd",
       "name": "F-14A/B/D",
       "fullName": "Grumman Aerospace Corporation F-14A/B/D Tomcat",
@@ -1293,33 +1232,6 @@
       ]
     },
     {
-      "id": "ef-111a",
-      "name": "EF-111A",
-      "fullName": "General Dynamics Corporation EF-111A Raven",
-      "maker": "General Dynamics",
-      "role": "Tactical electronic warfare / jamming aircraft",
-      "status": "Retired",
-      "summary": "The EF-111A Raven converted the F-111 airframe into a dedicated tactical electronic jamming aircraft. Rather than carrying weapons, it was designed to suppress enemy air defenses and protect strike formations by disrupting radar and command systems. Museum sources describe it as a Cold War jamming aircraft that served during the 1980s and 1990s, and they record a U.S. Air Force total of 42 aircraft received between 1981 and 1985. The Raven represented a specialized electronic warfare branch of the F-111 family, with mission equipment replacing the strike-focused payload role of the base aircraft.",
-      "crew": "2",
-      "speed": "Mach 2.20",
-      "range": "3,995 km",
-      "engine": "2× Pratt & Whitney TF30-P-3; later 2× TF30-P-109",
-      "firstFlight": "1977-03-10",
-      "service": "Retired",
-      "internalSlots": "0",
-      "externalSlots": "0",
-      "loadout": "Unarmed; AN/ALQ-99E tactical jamming system",
-      "rcsEstimate": "15-30 m²",
-      "images": {
-        "top": "/aircraft/065_EF-111A_Raven_Top_View.webp",
-        "threeQuarter": "/aircraft/066_EF-111A_Raven_Front_View.webp"
-      },
-      "built": 42,
-      "operatorCountries": [
-        "United States"
-      ]
-    },
-    {
       "id": "fa-18ab",
       "name": "F/A-18A/B",
       "fullName": "McDonnell Douglas Corporation F/A-18A/B Hornet",
@@ -1392,33 +1304,6 @@
         "Saudi Arabia",
         "Singapore",
         "South Korea"
-      ]
-    },
-    {
-      "id": "f-117a",
-      "name": "F-117A",
-      "fullName": "Lockheed Advanced Development Projects (Skunk Works) F-117A Nighthawk",
-      "maker": "Lockheed",
-      "role": "Stealth attack aircraft",
-      "status": "Retired",
-      "summary": "The F-117A Nighthawk was the first operational attack aircraft built around stealth, optimized to penetrate heavily defended airspace and strike high-value targets without relying on speed or payload volume. Its faceted shape, special coatings, and internal weapons bays were all tuned for low observability rather than dogfighting. The aircraft became famous during Desert Storm, where it opened the campaign with precision strikes against critical Iraqi targets. Although retired, it remains a landmark in the history of stealth aviation because it proved that radar evasion could be fielded as an operational combat capability rather than just a laboratory idea.",
-      "crew": "1",
-      "speed": "Mach 0.92",
-      "range": "1,720 km",
-      "engine": "2× General Electric F404-F1D2",
-      "firstFlight": "1981-06-18",
-      "service": "Retired",
-      "internalSlots": "2",
-      "externalSlots": "0",
-      "loadout": "GBU-10 Paveway II; GBU-12 Paveway II; GBU-27 Paveway III; GBU-31 JDAM",
-      "rcsEstimate": "0.001-0.01 m²",
-      "images": {
-        "top": "/aircraft/091_F-117A_Nighthawk_Top_View.webp",
-        "threeQuarter": "/aircraft/092_F-117A_Nighthawk_Front_View.webp"
-      },
-      "built": 59,
-      "operatorCountries": [
-        "United States"
       ]
     },
     {
@@ -1755,7 +1640,7 @@
         "top": "/aircraft/077_F-15EX_Eagle_II_Top_View.webp",
         "threeQuarter": "/aircraft/078_F-15EX_Eagle_II_Front_View.webp"
       },
-      "built": 24,
+      "built": 16,
       "operatorCountries": [
         "United States"
       ]
@@ -4012,8 +3897,8 @@
     {
       "internalSlots": "1 weapons bay on early variants",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Nanchang_Q5_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Nanchang_Q5_Front_View.webp"
       },
       "id": "q-5-family",
       "name": "Q-5/I/IA/D/E/F",
@@ -4048,8 +3933,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/010_MiG-21F-F-13_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/010_MiG-21F-F-13_Front_View.webp"
       },
       "id": "j-7-i-ii",
       "name": "J-7I/II",
@@ -4090,8 +3975,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
       },
       "id": "j-7c-d",
       "name": "J-7C/D",
@@ -4121,8 +4006,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
       },
       "id": "j-7e-g",
       "name": "J-7E/G",
@@ -4157,8 +4042,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Shenyang_J8I_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Shenyang_J8I_Front_View.webp"
       },
       "id": "j-8-i-family",
       "name": "J-8/J-8I",
@@ -4188,8 +4073,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Shenyang_J8II_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Shenyang_J8II_Front_View.webp"
       },
       "id": "j-8ii-family",
       "name": "J-8II/B/D/F/H",
@@ -4222,39 +4107,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
-      },
-      "id": "jh-7a",
-      "name": "JH-7A",
-      "fullName": "Xi’an JH-7A Flying Leopard II",
-      "maker": "Xi’an Aircraft Industrial Corporation",
-      "role": "Tactical strike / maritime strike / suppression aircraft",
-      "status": "Operational",
-      "aliases": [
-        "FBC-1A",
-        "Flying Leopard II"
-      ],
-      "summary": "The JH-7A was a structurally lightened and digitally redesigned Flying Leopard with a glass cockpit, improved radar and navigation, digital flight controls, and a much wider precision-guided weapon inventory. Additional stations and targeting, reconnaissance, and electronic-warfare pods made it a flexible land- and maritime-strike platform. It served both the PLAAF and naval aviation and replaced older Q-5s in several strike units.",
-      "crew": "2",
-      "speed": "Mach 1.75",
-      "range": "3,650 km",
-      "engine": "2× Xi’an WS-9 Qinling afterburning turbofans",
-      "firstFlight": "2002-07-01",
-      "service": "Operational",
-      "externalSlots": "11",
-      "loadout": "1× 23 mm GSh-23L cannon; PL-5/PL-8 missiles; YJ-83K, KD-88, Kh-31, and anti-radiation missiles; laser- and satellite-guided bombs; rockets; mission pods; drop tanks",
-      "rcsEstimate": "7-14 m²",
-      "built": 240,
-      "operatorCountries": [
-        "China"
-      ]
-    },
-    {
-      "internalSlots": "0",
-      "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
       },
       "id": "j-10a-as",
       "name": "J-10A/AS",
@@ -4285,8 +4139,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
       },
       "id": "j-10b",
       "name": "J-10B",
@@ -4315,8 +4169,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
       },
       "id": "j-10c",
       "name": "J-10C/CE",
@@ -4347,8 +4201,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/015_Su-27S-P-UB_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/015_Su-27S-P-UB_Front_View.webp"
       },
       "id": "j-11a",
       "name": "J-11A",
@@ -4378,8 +4232,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/015_Su-27S-P-UB_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/015_Su-27S-P-UB_Front_View.webp"
       },
       "id": "j-11b-bs",
       "name": "J-11B/BS",
@@ -4408,8 +4262,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/russia/051_Su-30MKK-MK2_Top_View.webp",
+        "threeQuarter": "/aircraft/russia/051_Su-30MKK-MK2_Front_View.webp"
       },
       "id": "j-16",
       "name": "J-16",
@@ -4439,8 +4293,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/russia/051_Su-30MKK-MK2_Top_View.webp",
+        "threeQuarter": "/aircraft/russia/051_Su-30MKK-MK2_Front_View.webp"
       },
       "id": "j-16d",
       "name": "J-16D",
@@ -4469,8 +4323,8 @@
     {
       "internalSlots": "3 bays / 6-8 missile stations",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Chengdu_J20_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Chengdu_J20_Front_View.webp"
       },
       "id": "j-20-a",
       "name": "J-20/J-20A",
@@ -4500,8 +4354,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Gloster_Meteor_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Gloster_Meteor_Front_View.webp"
       },
       "id": "meteor-f-family",
       "name": "Meteor F.1/3/4/8",
@@ -4540,8 +4394,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Gloster_Meteor_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Gloster_Meteor_Front_View.webp"
       },
       "id": "meteor-nf",
       "name": "Meteor NF.11-14",
@@ -4575,8 +4429,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
+        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
       },
       "id": "vampire-f-fb",
       "name": "Vampire F.1/3/5/9",
@@ -4629,8 +4483,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
+        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
       },
       "id": "vampire-nf10",
       "name": "Vampire NF.10",
@@ -4659,8 +4513,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/DH_Venom_Top_View.webp",
+        "threeQuarter": "/aircraft/global/DH_Venom_Front_View.webp"
       },
       "id": "venom-fb",
       "name": "Venom FB.1/4",
@@ -4692,8 +4546,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/DH_Venom_Top_View.webp",
+        "threeQuarter": "/aircraft/global/DH_Venom_Front_View.webp"
       },
       "id": "venom-nf",
       "name": "Venom NF.2/3",
@@ -4723,8 +4577,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
+        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
       },
       "id": "canadair-sabre-raf",
       "name": "Sabre F.1-4",
@@ -4754,8 +4608,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Supermarine_Swift_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Supermarine_Swift_Front_View.webp"
       },
       "id": "swift-fighter",
       "name": "Swift F.1/2/4",
@@ -4784,8 +4638,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Hawker_Hunter_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Hawker_Hunter_Front_View.webp"
       },
       "id": "hunter-fighter",
       "name": "Hunter F.1-6/FGA.9",
@@ -4833,8 +4687,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Gloster_Javelin_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Gloster_Javelin_Front_View.webp"
       },
       "id": "javelin",
       "name": "Javelin FAW.1-9",
@@ -4863,8 +4717,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/EE_Lightning_Top_View.webp",
+        "threeQuarter": "/aircraft/global/EE_Lightning_Front_View.webp"
       },
       "id": "lightning-f-family",
       "name": "Lightning F.1-6",
@@ -4895,8 +4749,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
+        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
       },
       "id": "phantom-fg1",
       "name": "Phantom FG.1",
@@ -4925,8 +4779,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
+        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
       },
       "id": "phantom-fgr2",
       "name": "Phantom FGR.2",
@@ -4955,8 +4809,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
+        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
       },
       "id": "phantom-f3",
       "name": "Phantom F.3",
@@ -4985,100 +4839,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
-      },
-      "id": "harrier-gr1-3",
-      "name": "Harrier GR.1/1A/3",
-      "fullName": "Hawker Siddeley Harrier GR.1, GR.1A, and GR.3",
-      "maker": "Hawker Siddeley",
-      "role": "V/STOL close air support / tactical strike aircraft",
-      "status": "Retired",
-      "aliases": [
-        "Harrier GR.3"
-      ],
-      "summary": "The first-generation RAF Harrier turned the P.1127/Kestrel concept into the world’s first operational V/STOL combat aircraft. Four rotating Pegasus nozzles allowed dispersed operations from short pads close to the front. The GR.3 added a laser ranger and marked-target seeker, radar-warning receiver, and a more powerful engine; it saw combat from improvised carrier decks during the Falklands War.",
-      "crew": "1",
-      "speed": "Mach 0.96",
-      "range": "1,850-3,420 km",
-      "engine": "1× Rolls-Royce Pegasus 101, 102, or 103 vectored-thrust turbofan",
-      "firstFlight": "1967-12-28",
-      "service": "Retired",
-      "externalSlots": "5",
-      "loadout": "2× 30 mm ADEN cannon pods; AIM-9 Sidewinder; rockets; cluster and general-purpose bombs; reconnaissance pod; drop tanks",
-      "rcsEstimate": "4-9 m²",
-      "built": 118,
-      "operatorCountries": [
-        "United Kingdom"
-      ]
-    },
-    {
-      "internalSlots": "0",
-      "images": {
-        "top": "",
-        "threeQuarter": ""
-      },
-      "id": "jaguar-gr",
-      "name": "Jaguar GR.1/3",
-      "fullName": "SEPECAT Jaguar GR.1, GR.1A, GR.1B, and GR.3",
-      "maker": "SEPECAT / British Aircraft Corporation",
-      "role": "Tactical strike / close air support aircraft",
-      "status": "Retired",
-      "aliases": [
-        "Jaguar GR.1",
-        "Jaguar GR.3A"
-      ],
-      "summary": "The RAF Jaguar evolved from an Anglo-French trainer concept into a rugged, fast low-level strike aircraft with a small frontal profile, twin engines, laser ranging, and strong austere-field performance. British GR variants carried nuclear and conventional weapons, reconnaissance and targeting pods, and later precision-guided munitions. Jaguars flew combat missions in the Gulf and Balkans and remained in RAF service until 2007.",
-      "crew": "1",
-      "speed": "Mach 1.6",
-      "range": "3,520 km",
-      "engine": "2× Rolls-Royce/Turbomeca Adour 102 or 106 afterburning turbofans",
-      "firstFlight": "1968-09-08",
-      "service": "Retired",
-      "externalSlots": "7",
-      "loadout": "2× 30 mm ADEN cannon; AIM-9 Sidewinder; rockets; cluster, general-purpose, laser-guided, and nuclear bombs; ALARM; reconnaissance and targeting pods; drop tanks",
-      "rcsEstimate": "4-9 m²",
-      "built": 203,
-      "operatorCountries": [
-        "United Kingdom"
-      ]
-    },
-    {
-      "internalSlots": "0",
-      "images": {
-        "top": "",
-        "threeQuarter": ""
-      },
-      "id": "tornado-gr",
-      "name": "Tornado GR.1/4",
-      "fullName": "Panavia Tornado GR.1, GR.1A/B, and GR.4/4A",
-      "maker": "Panavia Aircraft",
-      "role": "Low-level strike / interdiction / reconnaissance aircraft",
-      "status": "Retired",
-      "aliases": [
-        "Tornado IDS",
-        "Tornado GR.4"
-      ],
-      "summary": "The RAF Tornado strike family combined variable geometry, terrain-following radar, two crew, and powerful turbofans for high-speed, all-weather penetration. GR.1 aircraft introduced JP233 runway attack, laser-guided and nuclear weapons, while the GR.4 upgrade added modern navigation, displays, sensors, defensive systems, and weapons such as Storm Shadow and Brimstone. The family served in every major RAF combat campaign from 1991 to 2019.",
-      "crew": "2",
-      "speed": "Mach 2.2",
-      "range": "3,890 km",
-      "engine": "2× Turbo-Union RB199-34R Mk 101/103 afterburning turbofans",
-      "firstFlight": "1974-08-14",
-      "service": "Retired",
-      "externalSlots": "7",
-      "loadout": "1-2× 27 mm Mauser BK-27 cannon; AIM-9 Sidewinder or ASRAAM; ALARM; Brimstone; Storm Shadow; Paveway; JP233; conventional and nuclear bombs; reconnaissance and targeting pods; drop tanks",
-      "rcsEstimate": "8-16 m²",
-      "built": 228,
-      "operatorCountries": [
-        "United Kingdom"
-      ]
-    },
-    {
-      "internalSlots": "0",
-      "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Tornado_ADV_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Tornado_ADV_Front_View.webp"
       },
       "id": "tornado-f",
       "name": "Tornado F.2/3",
@@ -5109,38 +4871,8 @@
     {
       "internalSlots": "0",
       "images": {
-        "top": "",
-        "threeQuarter": ""
-      },
-      "id": "harrier-gr5-9",
-      "name": "Harrier GR.5/7/9",
-      "fullName": "British Aerospace Harrier II GR.5, GR.7/7A, and GR.9/9A",
-      "maker": "British Aerospace / BAE Systems",
-      "role": "V/STOL close air support / precision strike aircraft",
-      "status": "Retired",
-      "aliases": [
-        "Harrier II"
-      ],
-      "summary": "The second-generation Harrier used a larger composite wing, revised fuselage and inlets, increased fuel and payload, and an extensively modernized cockpit. GR.7 aircraft added night attack and targeting capability, while the GR.9 program integrated newer precision weapons, communications, and mission software. RAF Harrier IIs flew sustained combat operations in the Balkans, Iraq, and Afghanistan before retirement in 2010.",
-      "crew": "1",
-      "speed": "Mach 0.89",
-      "range": "3,250 km",
-      "engine": "1× Rolls-Royce Pegasus 105 or 107 vectored-thrust turbofan",
-      "firstFlight": "1985-04-30",
-      "service": "Retired",
-      "externalSlots": "8",
-      "loadout": "AIM-9 Sidewinder; rockets; Paveway; CRV7; Maverick; Brimstone integration trials; reconnaissance and targeting pods; drop tanks; optional 25 mm gun pods not adopted by RAF",
-      "rcsEstimate": "4-9 m²",
-      "built": 109,
-      "operatorCountries": [
-        "United Kingdom"
-      ]
-    },
-    {
-      "internalSlots": "0",
-      "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
       },
       "id": "typhoon-f2-fgr4",
       "name": "Typhoon F.2/FGR.4",
@@ -5169,8 +4901,8 @@
     },
     {
       "id": "ouragan",
-      "name": "Ouragan / Toofani",
-      "fullName": "Dassault M.D.450 Ouragan (Indian Toofani)",
+      "name": "Ouragan",
+      "fullName": "Dassault M.D.450 Ouragan",
       "maker": "Dassault Aviation",
       "role": "Day fighter / fighter-bomber",
       "status": "Retired",
@@ -5197,8 +4929,8 @@
         "El Salvador"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Ouragan_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Ouragan_Front_View.webp"
       }
     },
     {
@@ -5228,8 +4960,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mystere_II_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mystere_II_Front_View.webp"
       }
     },
     {
@@ -5261,8 +4993,8 @@
         "Israel"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mystere_IV_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mystere_IV_Front_View.webp"
       }
     },
     {
@@ -5294,8 +5026,8 @@
         "Honduras"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Super_Mystere_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Super_Mystere_Front_View.webp"
       }
     },
     {
@@ -5343,8 +5075,8 @@
         "Venezuela"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
       }
     },
     {
@@ -5384,8 +5116,8 @@
         "Spain"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_F1_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_F1_Front_View.webp"
       }
     },
     {
@@ -5414,8 +5146,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_F1_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_F1_Front_View.webp"
       }
     },
     {
@@ -5444,8 +5176,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
       }
     },
     {
@@ -5475,8 +5207,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
       }
     },
     {
@@ -5506,39 +5238,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
-      }
-    },
-    {
-      "id": "jaguar-a",
-      "name": "Jaguar A/E",
-      "fullName": "SEPECAT Jaguar A and E",
-      "maker": "SEPECAT (Breguet / BAC)",
-      "role": "Tactical strike / close air support aircraft",
-      "status": "Retired",
-      "aliases": [
-        "Jaguar A",
-        "Jaguar E"
-      ],
-      "summary": "The French Jaguar A was the single-seat tactical strike partner to the British Jaguar GR family, built under the Anglo-French SEPECAT consortium. Optimized for low-level attack with twin Adour engines, a laser ranger, and a heavy conventional or nuclear ordnance load, it equipped Armée de l'Air squadrons from the early 1970s until 2005. Two-seat Jaguar E aircraft provided conversion training. French Jaguars flew combat missions in Mauritania, Chad, the Gulf, and the Balkans.",
-      "crew": "1 (E: 2)",
-      "speed": "Mach 1.6",
-      "range": "850-3,525 km",
-      "engine": "2× Rolls-Royce/Turbomeca Adour 102 or 104 afterburning turbofans",
-      "firstFlight": "1968-09-08",
-      "service": "Retired",
-      "internalSlots": "0",
-      "externalSlots": "7",
-      "loadout": "2× 30 mm DEFA cannon; Magic; rockets; free-fall and laser-guided bombs; AN.52 nuclear weapon historically; drop tanks",
-      "rcsEstimate": "4-9 m²",
-      "built": 200,
-      "operatorCountries": [
-        "France"
-      ],
-      "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
       }
     },
     {
@@ -5569,8 +5270,8 @@
         "France"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Rafale_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Rafale_Front_View.webp"
       }
     },
     {
@@ -5603,8 +5304,8 @@
         "Finland"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Folland_Gnat_Ajeet_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Folland_Gnat_Ajeet_Front_View.webp"
       }
     },
     {
@@ -5634,40 +5335,8 @@
         "India"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
-      }
-    },
-    {
-      "id": "jaguar-is",
-      "name": "Jaguar IS/IB/IM",
-      "fullName": "HAL/SEPECAT Jaguar IS, IB, and IM",
-      "maker": "SEPECAT / Hindustan Aeronautics Limited",
-      "role": "Deep-penetration strike / maritime strike aircraft",
-      "status": "Operational",
-      "aliases": [
-        "Shamsher",
-        "Jaguar IS",
-        "Jaguar IM"
-      ],
-      "summary": "India is the largest Jaguar operator, assembling and later manufacturing the type at HAL as the Shamsher. Single-seat IS aircraft provide deep-penetration strike, IB two-seaters handle conversion and some combat roles, and the maritime IM carries anti-ship weapons. Successive DARIN navigation/attack upgrades, new engines on selected aircraft, and modern weapons have kept the fleet relevant for night precision strike well into the twenty-first century.",
-      "crew": "1 (IB: 2)",
-      "speed": "Mach 1.6",
-      "range": "850-3,525 km",
-      "engine": "2× Rolls-Royce Turbomeca Adour Mk 811 afterburning turbofans (selected aircraft Adour Mk 821 upgrade path)",
-      "firstFlight": "1976-10-16",
-      "service": "Operational",
-      "internalSlots": "0",
-      "externalSlots": "7",
-      "loadout": "2× 30 mm ADEN cannon; Magic/R-73 self-defense; laser- and GPS-guided bombs; anti-ship missiles on IM; rockets; drop tanks",
-      "rcsEstimate": "4-9 m²",
-      "built": 160,
-      "operatorCountries": [
-        "India"
-      ],
-      "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/HAL_HF24_Marut_Top_View.webp",
+        "threeQuarter": "/aircraft/global/HAL_HF24_Marut_Front_View.webp"
       }
     },
     {
@@ -5698,8 +5367,8 @@
         "India"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
       }
     },
     {
@@ -5729,8 +5398,8 @@
         "India"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/HAL_Tejas_Top_View.webp",
+        "threeQuarter": "/aircraft/global/HAL_Tejas_Front_View.webp"
       }
     },
     {
@@ -5761,8 +5430,8 @@
         "India"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/global/Dassault_Rafale_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Rafale_Front_View.webp"
       }
     },
     {
@@ -5792,8 +5461,1145 @@
         "India"
       ],
       "images": {
-        "top": "",
-        "threeQuarter": ""
+        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
+      }
+    },
+    {
+      "aliases": [
+        "P-59",
+        "Airacomet",
+        "XP-59A",
+        "YP-59A"
+      ],
+      "crew": "1",
+      "speed": "Mach 0.50",
+      "range": "240-680 km",
+      "engine": "2× General Electric I-A (later I-16) centrifugal-flow turbojets",
+      "firstFlight": "1942-10-01",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "0",
+      "loadout": "1× 37 mm T-9 cannon; 1× .50 cal M2 machine gun; rockets; bombs",
+      "rcsEstimate": "3-6 m²",
+      "built": 66,
+      "operatorCountries": [
+        "United States"
+      ],
+      "images": {
+        "top": "/aircraft/001_F-59A-B_Airacomet_Top_View.webp",
+        "threeQuarter": "/aircraft/002_F-59A-B_Airacomet_Front_View.webp"
+      },
+      "id": "p-59",
+      "name": "P-59A/B Airacomet",
+      "fullName": "Bell P-59A and P-59B Airacomet",
+      "maker": "Bell Aircraft Corporation",
+      "role": "Day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The P-59 Airacomet was the first jet fighter built in the United States, powered by two General Electric centrifugal-flow turbojets derived from the British Whittle engine. Though it pioneered American jet flight with a first flight in October 1942, the type's modest performance—slower than contemporary piston fighters—limited its combat utility. About 66 aircraft were built including prototypes and service-test models; the 412th Fighter Group at Muroc Army Air Field was the only operational unit, receiving production P-59A/B deliveries from late 1944. The Airacomet never saw combat but gave the USAAF its first jet operational experience and training pipeline."
+    },
+    {
+      "aliases": [
+        "J-5",
+        "Dongfeng-5",
+        "Chengdu J-5",
+        "JJ-5"
+      ],
+      "crew": "1",
+      "speed": "Mach 0.93",
+      "range": "1,200-2,000 km",
+      "engine": "1× Shenyang WP-5 (license-built VK-1F) afterburning centrifugal-flow turbojet",
+      "firstFlight": "1956-07-19",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "3× 23 mm cannon; rockets; bombs; drop tanks",
+      "rcsEstimate": "3-5 m²",
+      "built": 1820,
+      "operatorCountries": [
+        "China",
+        "Albania",
+        "North Korea",
+        "Pakistan",
+        "Vietnam"
+      ],
+      "images": {
+        "top": "/aircraft/soviet/007_MiG-17-F_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/007_MiG-17-F_Front_View.webp"
+      },
+      "id": "j-5",
+      "name": "J-5",
+      "fullName": "Shenyang J-5 (Chinese license-built MiG-17F)",
+      "maker": "Shenyang Aircraft Corporation",
+      "role": "Day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The J-5 was the Chinese license-built version of the Soviet MiG-17F day fighter, produced by Shenyang Aircraft Corporation from the late 1950s. The first Chinese-built example flew on 19 July 1956 and the type entered PLAAF service in 1957, giving China its first domestically manufactured jet fighter. It combined an afterburning WP-5 engine (copy of the VK-1F), three cannons, and underwing stores for ground attack. The J-5A added radar for limited all-weather capability and the JJ-5 provided two-seat conversion training. Production totalled over 1,800 aircraft including all variants, and the type served the PLAAF into the 1990s before final retirement."
+    },
+    {
+      "aliases": [
+        "J-6",
+        "Dongfeng-6",
+        "F-6",
+        "Chengdu J-6",
+        "JJ-6"
+      ],
+      "crew": "1",
+      "speed": "Mach 1.30-1.35",
+      "range": "1,390-2,200 km",
+      "engine": "2× Shenyang WP-6 (license-built RD-9B) afterburning turbojets",
+      "firstFlight": "1958-12-17",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "3× 30 mm cannon; PL-2 and PL-3 AAMs; rockets; bombs; drop tanks",
+      "rcsEstimate": "3-5 m²",
+      "built": 4500,
+      "operatorCountries": [
+        "China",
+        "Albania",
+        "Bangladesh",
+        "Egypt",
+        "Iran",
+        "Iraq",
+        "North Korea",
+        "Pakistan",
+        "Sudan",
+        "Tanzania",
+        "Vietnam",
+        "Zambia"
+      ],
+      "images": {
+        "top": "/aircraft/soviet/008_MiG-19-S_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/008_MiG-19-S_Front_View.webp"
+      },
+      "id": "j-6",
+      "name": "J-6",
+      "fullName": "Shenyang J-6 (Chinese license-built MiG-19S)",
+      "maker": "Shenyang Aircraft Corporation",
+      "role": "Supersonic day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The J-6 was the Chinese license-built version of the Soviet MiG-19S, China's first supersonic production fighter. After initial quality problems with reverse-engineered aircraft, Shenyang established reliable production and the J-6 entered PLAAF service in 1962. The type combined twin afterburning WP-6 engines, three 30 mm cannon, and underwing stores for air-to-air missiles, rockets, and bombs. Over 4,500 were built including all variants and exports, serving the PLAAF for decades as a frontline fighter and later as a trainer and attack aircraft. The J-6 was the parent airframe for the Nanchang Q-5 strike derivative and was widely exported as the F-6."
+    },
+    {
+      "aliases": [
+        "MiG-25RB Foxbat-B",
+        "MiG-25R",
+        "Ye-155R",
+        "MiG-25RBV"
+      ],
+      "crew": "1",
+      "speed": "Mach 2.83-3.10",
+      "range": "1,630-2,575 km",
+      "engine": "2× Tumansky R-15B-300 afterburning turbojets",
+      "firstFlight": "1972-02-21",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "5",
+      "loadout": "Reconnaissance cameras and sensors; bombs; rockets; drop tanks",
+      "rcsEstimate": "5-12 m²",
+      "built": 220,
+      "operatorCountries": [
+        "Soviet Union",
+        "Russia",
+        "Belarus",
+        "Ukraine",
+        "Syria",
+        "Algeria",
+        "Iraq",
+        "India"
+      ],
+      "images": {
+        "top": "/aircraft/soviet/026_MiG-25P_Top_View.webp",
+        "threeQuarter": "/aircraft/soviet/026_MiG-25P_Front_View.webp"
+      },
+      "id": "mig-25rb",
+      "name": "MiG-25RB",
+      "fullName": "Mikoyan Design Bureau MiG-25RB",
+      "maker": "Mikoyan",
+      "role": "High-speed reconnaissance / strike",
+      "status": "Retired",
+      "summary": "The MiG-25RB combined high-altitude reconnaissance with a tactical bombing capability, giving the Foxbat family a dual surveillance-strike role. Derived from the earlier MiG-25R reconnaissance variant, the RB added a Pel camera system, optical and electronic sensors, and a certified bombing capability allowing high-speed, high-altitude weapons release. Officially adopted by Soviet decree on 18 December 1972 with first flight in February that year, the type entered VVS service and remained in production until 1982. Over 220 RB-family aircraft were built, serving the Soviet and later Russian Air Force and being exported to several allies including India, Iraq, Syria, and Algeria."
+    },
+    {
+      "aliases": [
+        "SE.535 Mistral",
+        "Mistral",
+        "Vampire FB.53"
+      ],
+      "crew": "1",
+      "speed": "Mach 0.75",
+      "range": "500-1,200 km",
+      "engine": "1× Hispano-Suiza-built Rolls-Royce Nene 102 centrifugal-flow turbojet",
+      "firstFlight": "1951-04-02",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "4× 20 mm Hispano-Suiza HS.404 cannon; rockets; bombs; drop tanks",
+      "rcsEstimate": "3-6 m²",
+      "built": 247,
+      "operatorCountries": [
+        "France"
+      ],
+      "images": {
+        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
+        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
+      },
+      "id": "mistral-se535",
+      "name": "Mistral (SE.535)",
+      "fullName": "SNCASE SE.535 Mistral",
+      "maker": "SNCASE (Société Nationale de Constructions Aéronautiques du Sud-Est)",
+      "role": "Day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The SE.535 Mistral was the French license-built version of the de Havilland Vampire FB.5, produced by SNCASE to give the Armée de l'Air its first jet fighter-bomber. The type used a license-built Rolls-Royce Nene 102 centrifugal-flow turbojet (produced by Hispano-Suiza) in place of the Vampire's Goblin, providing more thrust. First flight was on 2 April 1951 and the Mistral entered Armée de l'Air service in 1952, serving as a day fighter and ground-attack aircraft until 1961. A total of 247 were built, making it an important early Cold War type for France and a bridge to the Ouragan and Mystère generation."
+    },
+    {
+      "aliases": [
+        "SO.4050 Vautour",
+        "Vautour II",
+        "Vautour IIB",
+        "Vautour IIN"
+      ],
+      "crew": "1 (IIB/IIN: 2)",
+      "speed": "Mach 0.82",
+      "range": "1,200-3,200 km",
+      "engine": "2× SNECMA Atar 101D-3 afterburning turbojets",
+      "firstFlight": "1954-10-16",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "4× 30 mm DEFA cannon (IIB); rockets; bombs; Matra R.511 and Nord 5103 missiles (IIN); drop tanks",
+      "rcsEstimate": "4-10 m²",
+      "built": 149,
+      "operatorCountries": [
+        "France",
+        "Israel"
+      ],
+      "images": {
+        "top": "/aircraft/global/Sud_Vautour_IIN_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Sud_Vautour_IIN_Front_View.webp"
+      },
+      "id": "vautour-iin",
+      "name": "Vautour IIN",
+      "fullName": "Sud-Ouest SO.4050 Vautour IIN",
+      "maker": "Sud-Ouest (SNCASO)",
+      "role": "All-weather night interceptor",
+      "status": "Retired",
+      "summary": "The Vautour IIN was the two-seat, radar-equipped all-weather interceptor member of Sud-Ouest's Vautour II family. It entered French operational service in 1958 with cannon and air-to-air rockets, later adding radar-guided missiles. This scope-specific record excludes the IIA attack and IIB bomber variants while preserving the IIN's genuine combat-interceptor lineage."
+    },
+    {
+      "aliases": [
+        "Mirage 5F",
+        "Mirage 5",
+        "Mirage V"
+      ],
+      "crew": "1",
+      "speed": "Mach 2.2",
+      "range": "1,300-3,000 km",
+      "engine": "1× SNECMA Atar 09C afterburning turbojet",
+      "firstFlight": "1967-05-19",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "2× 30 mm DEFA cannon; rockets; bombs; Matra R.530 and R.550 Magic missiles; drop tanks",
+      "rcsEstimate": "3-8 m²",
+      "built": 50,
+      "operatorCountries": [
+        "France"
+      ],
+      "images": {
+        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+      },
+      "id": "mirage-5f",
+      "name": "Mirage 5F",
+      "fullName": "Dassault Mirage 5F",
+      "maker": "Dassault Aviation",
+      "role": "Multirole fighter / strike fighter",
+      "status": "Retired",
+      "summary": "The Mirage 5F was the French Armée de l'Air version of the Dassault Mirage 5, a simplified ground-attack derivative of the Mirage III with reduced avionics for lower cost and improved clean-airframe performance. The 50 aircraft that became the 5F were originally built for Israel as the Mirage 5J but were embargoed by France in 1969 before delivery. Stored for several years, they were taken into Armée de l'Air service from 1972 as the Mirage 5F, serving as strike and attack fighters until retirement in 1994. The broader Mirage 5 family was widely exported to Belgium, Pakistan, Peru, Libya, Abu Dhabi, Colombia, Egypt, Gabon, Venezuela, Chile, and Zaire."
+    },
+    {
+      "aliases": [
+        "Mirage IIIC",
+        "Mirage 3C"
+      ],
+      "crew": "1",
+      "speed": "Mach 2.2",
+      "range": "1,200-2,400 km",
+      "engine": "1× SNECMA Atar 09B afterburning turbojet",
+      "firstFlight": "1960-10-09",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "5",
+      "loadout": "2× 30 mm DEFA cannon; R.530, R.550 Magic, AIM-9; rockets; bombs; SEPR rocket pack; drop tanks",
+      "rcsEstimate": "3-8 m²",
+      "built": 95,
+      "operatorCountries": [
+        "France",
+        "Israel",
+        "South Africa",
+        "Switzerland"
+      ],
+      "images": {
+        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+      },
+      "id": "mirage-iiic",
+      "name": "Mirage IIIC",
+      "fullName": "Dassault Mirage IIIC",
+      "maker": "Dassault Aviation",
+      "role": "All-weather interceptor",
+      "status": "Retired",
+      "summary": "The Mirage IIIC was the first production version of Dassault's classic tailless-delta fighter and the first European fighter to reach Mach 2 in level flight. It combined a Cyrano Ibis radar, two 30 mm DEFA cannon, and up to four air-to-air missiles including the Matra R.530 and R.550 Magic, plus an optional SEPR rocket pack for improved interception performance. France ordered 95 IIICs, and the type entered Armée de l'Air operational service on 19 December 1961. Export customers included Israel, South Africa, and Switzerland. The IIIC established the delta-wing formula that defined Dassault fighters for decades and led directly to the multirole Mirage IIIE."
+    },
+    {
+      "aliases": [
+        "Mirage IIIE",
+        "Mirage 3E"
+      ],
+      "crew": "1",
+      "speed": "Mach 2.2",
+      "range": "1,200-3,335 km",
+      "engine": "1× SNECMA Atar 09C afterburning turbojet",
+      "firstFlight": "1961-01-02",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "5",
+      "loadout": "2× 30 mm DEFA cannon; R.530, R.550 Magic, AIM-9; rockets; bombs; drop tanks",
+      "rcsEstimate": "3-8 m²",
+      "built": 183,
+      "operatorCountries": [
+        "France",
+        "Argentina",
+        "Australia",
+        "Brazil",
+        "Egypt",
+        "Gabon",
+        "Lebanon",
+        "Libya",
+        "Pakistan",
+        "Peru",
+        "South Africa",
+        "Spain",
+        "Switzerland",
+        "Venezuela"
+      ],
+      "images": {
+        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+      },
+      "id": "mirage-iiie",
+      "name": "Mirage IIIE",
+      "fullName": "Dassault Mirage IIIE",
+      "maker": "Dassault Aviation",
+      "role": "Multirole fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The Mirage IIIE was the principal multirole production version of Dassault's tailless-delta fighter, adding improved navigation, Doppler radar, and air-to-ground modes to the IIIC's interceptor base. France ordered 183 IIIEs and the first delivery to the Armée de l'Air was in January 1964. The type carried the Cyrano II radar, two 30 mm DEFA cannon, and a wide air-to-air and air-to-ground weapons load, serving as France's primary strike and air-defense fighter through the 1970s and 1980s alongside the Mirage F1. The IIIE was the most successful export member of the Mirage III family, sold to Argentina, Australia, Brazil, Egypt, Gabon, Lebanon, Libya, Pakistan, Peru, South Africa, Spain, Switzerland, and Venezuela."
+    },
+    {
+      "id": "canadair-sabre-mk56",
+      "name": "Canadair Sabre Mk.5/6",
+      "fullName": "Canadair CL-13B Sabre Mk.5 and Mk.6",
+      "maker": "Canadair",
+      "role": "Day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The Canadair Sabre Mk.5 and Mk.6 were Canadian-built developments of the North American F-86E fitted with powerful Canadian Orenda engines. The Mk.6 combined the Orenda 14 with leading-edge slats and is widely regarded as the best-performing day-fighter Sabre. West Germany received 300 Mk.5 and Mk.6 aircraft for its rebuilt fighter force, while Canada, South Africa, and Colombia also operated the family.",
+      "aliases": ["CL-13B", "Sabre Mk 5", "Sabre Mk 6"],
+      "crew": "1",
+      "speed": "Mach 0.91",
+      "range": "1,850-2,450 km",
+      "engine": "1× Avro Canada Orenda 10 (Mk.5) or Orenda 14 (Mk.6)",
+      "firstFlight": "1953-07-30",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "2",
+      "loadout": "6× .50 cal machine guns; rockets; bombs; drop tanks",
+      "rcsEstimate": "2-5 m²",
+      "built": 1025,
+      "operatorCountries": ["Canada", "Germany", "South Africa", "Colombia"],
+      "images": {
+        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
+        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-86k",
+      "name": "F-86K",
+      "fullName": "North American / Fiat F-86K Sabre",
+      "maker": "North American / Fiat",
+      "role": "All-weather interceptor",
+      "status": "Retired",
+      "summary": "The F-86K was a NATO export interceptor derived from the radar-equipped F-86D. It replaced the D model's retractable rocket tray with four 20 mm cannon and later gained Sidewinder missiles. North American supplied initial aircraft and Fiat built the principal European production batch. The type equipped West German, French, Italian, Dutch, Norwegian, Turkish, and Venezuelan air-defense units.",
+      "aliases": ["Sabre K", "Fiat F-86K"],
+      "crew": "1",
+      "speed": "Mach 0.92",
+      "range": "1,050 km",
+      "engine": "1× General Electric J47-GE-33 afterburning turbojet",
+      "firstFlight": "1954-07-15",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "2",
+      "loadout": "4× 20 mm M24A1 cannon; AIM-9 Sidewinder missiles; drop tanks",
+      "rcsEstimate": "3-7 m²",
+      "built": 341,
+      "operatorCountries": ["France", "Germany", "Italy", "Netherlands", "Norway", "Turkey", "Venezuela"],
+      "images": {
+        "top": "/aircraft/011_F-86D-L_Sabre_Dog_Top_View.webp",
+        "threeQuarter": "/aircraft/012_F-86D-L_Sabre_Dog_Front_View.webp"
+      }
+    },
+    {
+      "id": "fiat-g91r",
+      "name": "Fiat G.91R",
+      "fullName": "Fiat G.91R Gina",
+      "maker": "Fiat Aviazione",
+      "role": "Light fighter-bomber / reconnaissance fighter",
+      "status": "Retired",
+      "summary": "The Fiat G.91 won NATO's lightweight strike-fighter competition and became a compact day fighter-bomber for Italy, West Germany, and Portugal. German G.91R/3 and R/4 aircraft equipped light combat wings from the early 1960s, carrying cannon, rockets, and bombs while retaining tactical reconnaissance capability. It was a production combat design rather than a trainer conversion.",
+      "aliases": ["Gina", "G.91R/3", "G.91R/4"],
+      "crew": "1",
+      "speed": "Mach 0.95",
+      "range": "1,150 km",
+      "engine": "1× Bristol Siddeley Orpheus 803 turbojet",
+      "firstFlight": "1956-08-09",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "2× 30 mm DEFA cannon or 4× .50 cal machine guns; rockets; bombs; drop tanks",
+      "rcsEstimate": "2-5 m²",
+      "built": 756,
+      "operatorCountries": ["Germany", "Italy", "Portugal"],
+      "images": {
+        "top": "/aircraft/global/Fiat_G91R_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Fiat_G91R_Front_View.webp"
+      }
+    },
+    {
+      "id": "eurofighter-luftwaffe",
+      "name": "Eurofighter",
+      "fullName": "Eurofighter Jagdflugzeug GmbH Eurofighter (German Air Force)",
+      "maker": "Eurofighter Jagdflugzeug GmbH",
+      "role": "Multirole fighter / air-superiority fighter",
+      "status": "Operational",
+      "summary": "The Eurofighter is Germany's principal air-defense and multirole combat aircraft. It entered German Air Force service in April 2004 and now performs quick-reaction alert, NATO air policing, air superiority, and precision air-to-ground missions. The German fleet comprises single-seat and twin-seat aircraft across several production tranches.",
+      "aliases": ["Eurofighter Typhoon", "EF2000"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.0",
+      "range": "2,900 km ferry",
+      "engine": "2× Eurojet EJ200 afterburning turbofans",
+      "firstFlight": "1994-03-27",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "13",
+      "loadout": "27 mm BK-27 cannon; IRIS-T; AIM-120 AMRAAM; Meteor; guided bombs; Taurus; drop tanks",
+      "rcsEstimate": "0.5-1.5 m²",
+      "built": 138,
+      "operatorCountries": ["Germany"],
+      "images": {
+        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-104g-italy",
+      "name": "F-104G",
+      "fullName": "Lockheed F-104G Starfighter (Italian Air Force)",
+      "maker": "Lockheed / Fiat",
+      "role": "Multirole fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The F-104G introduced sustained supersonic fighter operations to the Italian Air Force in 1963. Italian aircraft were assembled under licence by Fiat and served in both air-defence and strike units, forming the first stage of a Starfighter lineage that remained central to Italian combat aviation for four decades.",
+      "aliases": ["Starfighter", "F-104G"],
+      "crew": "1",
+      "speed": "Mach 2.0",
+      "range": "2,620 km ferry",
+      "engine": "1× General Electric J79-GE-11A afterburning turbojet",
+      "firstFlight": "1960-10-05",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; bombs; rockets; drop tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 1122,
+      "operatorCountries": ["Italy"],
+      "images": {
+        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
+        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-104s-asa",
+      "name": "F-104S/ASA",
+      "fullName": "Aeritalia F-104S, ASA and ASA-M Starfighter",
+      "maker": "Fiat / Aeritalia",
+      "role": "All-weather interceptor / fighter-bomber",
+      "status": "Retired",
+      "summary": "The Italian-designed F-104S strengthened the Starfighter with a more powerful J79 engine, additional hardpoints, and Sparrow missile capability. The later ASA and ASA-M upgrades added improved radar, avionics, and Aspide missile compatibility, keeping the production fighter operational until the Eurofighter transition.",
+      "aliases": ["F-104S", "F-104S ASA", "F-104S ASA-M"],
+      "crew": "1",
+      "speed": "Mach 2.0",
+      "range": "2,500 km ferry",
+      "engine": "1× General Electric J79-GE-19 afterburning turbojet",
+      "firstFlight": "1966-12-22",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "9",
+      "loadout": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; AIM-7 Sparrow or Aspide; bombs; drop tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 246,
+      "operatorCountries": ["Italy", "Turkey"],
+      "images": {
+        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
+        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+      }
+    },
+    {
+      "id": "eurofighter-ami",
+      "name": "F-2000 Typhoon",
+      "fullName": "Eurofighter F-2000 Typhoon (Aeronautica Militare)",
+      "maker": "Eurofighter Jagdflugzeug GmbH",
+      "role": "Multirole fighter / air-defence fighter",
+      "status": "Operational",
+      "summary": "Designated F-2000 in Italian service, the Eurofighter has formed the backbone of national air defence since its first operational-unit delivery in March 2004. Italian aircraft perform quick-reaction alert, NATO air policing, air superiority, and precision multirole missions from four fighter wings.",
+      "aliases": ["F-2000", "Eurofighter Typhoon", "EF2000"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.0",
+      "range": "2,900 km ferry",
+      "engine": "2× Eurojet EJ200 afterburning turbofans",
+      "firstFlight": "1994-03-27",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "13",
+      "loadout": "27 mm BK-27 cannon; IRIS-T; AIM-120 AMRAAM; Meteor; guided bombs; Storm Shadow; drop tanks",
+      "rcsEstimate": "0.5-1.5 m²",
+      "built": 96,
+      "operatorCountries": ["Italy"],
+      "images": {
+        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
+      }
+    },
+    {
+      "id": "saab-j29",
+      "name": "J 29 Tunnan",
+      "fullName": "Saab J 29 Tunnan",
+      "maker": "Saab",
+      "role": "Day fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The swept-wing J 29 was Sweden's first purpose-built production jet fighter and the first Western European fighter of its generation to match contemporary American and Soviet performance. Deliveries began in 1951; later J 29F aircraft added an afterburner and Sidewinder missiles, while Swedish J 29s flew combat operations with the United Nations in Congo.",
+      "aliases": ["Flygande tunnan", "Flying Barrel", "J 29F"],
+      "crew": "1",
+      "speed": "1,060 km/h",
+      "range": "1,100 km",
+      "engine": "1× Svenska Flygmotor RM2B turbojet",
+      "firstFlight": "1948-09-01",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "4× 20 mm Hispano cannon; Rb 24 Sidewinder; rockets; bombs; drop tanks",
+      "rcsEstimate": "3-7 m²",
+      "built": 665,
+      "operatorCountries": ["Sweden", "Austria"],
+      "images": {
+        "top": "/aircraft/global/Saab_J29_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Saab_J29_Front_View.webp"
+      }
+    },
+    {
+      "id": "saab-j32b",
+      "name": "J 32B Lansen",
+      "fullName": "Saab J 32B Lansen",
+      "maker": "Saab",
+      "role": "All-weather fighter / interceptor",
+      "status": "Retired",
+      "summary": "The J 32B was the all-weather fighter branch of the Lansen family, substantially re-engined and equipped with radar and a dedicated air-to-air weapon system. It entered Swedish fighter-wing service in 1958–59 and defended northern Sweden into the early 1970s.",
+      "aliases": ["Lansen Sport", "Jaktlansen"],
+      "crew": "2",
+      "speed": "Mach 0.95",
+      "range": "2,000 km",
+      "engine": "1× Svenska Flygmotor RM6A afterburning turbojet",
+      "firstFlight": "1957-01-07",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "4",
+      "loadout": "4× 30 mm ADEN cannon; Rb 24 Sidewinder; rockets; drop tanks",
+      "rcsEstimate": "5-10 m²",
+      "built": 120,
+      "operatorCountries": ["Sweden"],
+      "images": {
+        "top": "/aircraft/global/Saab_J32B_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Saab_J32B_Front_View.webp"
+      }
+    },
+    {
+      "id": "saab-j35",
+      "name": "J 35 Draken",
+      "fullName": "Saab J 35 Draken",
+      "maker": "Saab",
+      "role": "Supersonic interceptor / fighter",
+      "status": "Retired",
+      "summary": "The double-delta Draken was Sweden's first Mach 2 fighter and the backbone of national air defence from 1960. Successive Swedish J 35A/B/D/F/J variants added improved radar, missiles, endurance, and electronic warfare systems, sustaining operational service through 1998.",
+      "aliases": ["Draken", "J 35F", "J 35J"],
+      "crew": "1",
+      "speed": "Mach 2.0",
+      "range": "1,760 km",
+      "engine": "1× Svenska Flygmotor RM6C afterburning turbojet",
+      "firstFlight": "1955-10-25",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "9",
+      "loadout": "1-2× 30 mm ADEN cannon; Rb 24, Rb 27 and Rb 28 air-to-air missiles; rockets; drop tanks",
+      "rcsEstimate": "4-9 m²",
+      "built": 612,
+      "operatorCountries": ["Sweden", "Denmark", "Finland", "Austria"],
+      "images": {
+        "top": "/aircraft/global/Saab_J35_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Saab_J35_Front_View.webp"
+      }
+    },
+    {
+      "id": "saab-ja37",
+      "name": "JA 37 Viggen",
+      "fullName": "Saab JA 37 Viggen",
+      "maker": "Saab",
+      "role": "All-weather fighter / interceptor",
+      "status": "Retired",
+      "summary": "The JA 37 was the dedicated fighter-interceptor Viggen, with a longer fuselage, more powerful RM8B engine, pulse-Doppler radar, datalink, and a fighter-specific avionics and weapons suite. It became Sweden's primary air-defence fighter in 1980 and later received AMRAAM capability in the JA 37D upgrade.",
+      "aliases": ["Jaktviggen", "JA 37D"],
+      "crew": "1",
+      "speed": "Mach 2.1",
+      "range": "2,000 km",
+      "engine": "1× Volvo Flygmotor RM8B afterburning turbofan",
+      "firstFlight": "1974-09-27",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "30 mm Oerlikon KCA cannon; Rb 24J, Rb 71 Skyflash and Rb 99 AMRAAM; drop tanks",
+      "rcsEstimate": "5-10 m²",
+      "built": 149,
+      "operatorCountries": ["Sweden"],
+      "images": {
+        "top": "/aircraft/global/Saab_JA37_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Saab_JA37_Front_View.webp"
+      }
+    },
+    {
+      "id": "saab-jas39-ad",
+      "name": "JAS 39 Gripen",
+      "fullName": "Saab JAS 39A/B/C/D Gripen",
+      "maker": "Saab",
+      "role": "Multirole fighter",
+      "status": "Operational",
+      "summary": "Gripen combined fighter, attack, and reconnaissance missions in a single dispersed-operations airframe. Sweden's first squadron became operational with JAS 39A/B in 1997; the NATO-compatible C/D generation added aerial refuelling, improved displays, weapons, communications, and international-deployment capability from 2004.",
+      "aliases": ["Gripen A", "Gripen C", "JAS 39C/D"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.0",
+      "range": "3,200 km ferry",
+      "engine": "1× Volvo RM12 afterburning turbofan",
+      "firstFlight": "1988-12-09",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "8",
+      "loadout": "27 mm Mauser BK-27 cannon; IRIS-T; AIM-120 AMRAAM; Meteor; RBS 15; guided bombs; reconnaissance pod",
+      "rcsEstimate": "0.5-1.5 m²",
+      "built": 271,
+      "operatorCountries": ["Sweden", "Czech Republic", "Hungary", "South Africa", "Thailand"],
+      "images": {
+        "top": "/aircraft/global/Saab_JAS39_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Saab_JAS39_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-104j",
+      "name": "F-104J",
+      "fullName": "Lockheed / Mitsubishi F-104J Starfighter",
+      "maker": "Lockheed / Mitsubishi",
+      "role": "Day interceptor",
+      "status": "Retired",
+      "summary": "The F-104J was a Japan-specific air-defence Starfighter derived from the F-104G but optimized for interception rather than strike. Mitsubishi assembled and produced most of the 210 single-seat aircraft, which entered JASDF service in 1962 and provided Japan's first Mach 2 main-fighter capability.",
+      "aliases": ["Eiko", "Glory", "Mitsubishi F-104J"],
+      "crew": "1",
+      "speed": "Mach 2.0",
+      "range": "1,750 km ferry",
+      "engine": "1× Ishikawajima-Harima J79-IHI-11A afterburning turbojet",
+      "firstFlight": "1961-06-30",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; drop tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 210,
+      "operatorCountries": ["Japan"],
+      "images": {
+        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
+        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-15j",
+      "name": "F-15J Eagle",
+      "fullName": "Mitsubishi F-15J/DJ Eagle",
+      "maker": "McDonnell Douglas / Mitsubishi",
+      "role": "Air-superiority fighter / interceptor",
+      "status": "Operational",
+      "summary": "The F-15J is Japan's licence-built Eagle, based on the F-15C with Japanese electronic-warfare and datalink equipment. Unit deployment began in 1981, and successive MSIP and modernization programs have sustained the type as a principal JASDF air-defence fighter.",
+      "aliases": ["F-15DJ", "Japan Eagle"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.5",
+      "range": "4,630 km ferry",
+      "engine": "2× Pratt & Whitney / IHI F100-IHI-100 or -220E afterburning turbofans",
+      "firstFlight": "1980-06-04",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "11",
+      "loadout": "20 mm M61A1 Vulcan cannon; AAM-3, AAM-4, AAM-5 and AIM-7 air-to-air missiles; drop tanks",
+      "rcsEstimate": "10-15 m²",
+      "built": 213,
+      "operatorCountries": ["Japan"],
+      "images": {
+        "top": "/aircraft/073_F-15C-D_Eagle_Top_View.webp",
+        "threeQuarter": "/aircraft/074_F-15C-D_Eagle_Front_View.webp"
+      }
+    },
+    {
+      "id": "mitsubishi-f2",
+      "name": "F-2A/B",
+      "fullName": "Mitsubishi F-2A/B",
+      "maker": "Mitsubishi Heavy Industries / Lockheed Martin",
+      "role": "Multirole fighter / maritime strike fighter",
+      "status": "Operational",
+      "summary": "The F-2 is a Japanese-American fighter derived from the F-16 but enlarged and extensively redesigned with a larger composite wing, Japanese avionics, and one of the first operational fighter AESA radars. It began JASDF unit deployment in 2000 and performs air defence, anti-ship strike, and precision attack.",
+      "aliases": ["FS-X", "Viper Zero"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.0",
+      "range": "4,000 km ferry",
+      "engine": "1× General Electric F110-IHI-129 afterburning turbofan",
+      "firstFlight": "1995-10-07",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "13",
+      "loadout": "20 mm JM61A1 cannon; AAM-3, AAM-4, AAM-5 and AIM-7; ASM-1/2/3 anti-ship missiles; guided bombs; drop tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 98,
+      "operatorCountries": ["Japan"],
+      "images": {
+        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
+        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+      }
+    },
+    {
+      "id": "iai-nesher",
+      "name": "Nesher",
+      "fullName": "Israel Aircraft Industries Nesher",
+      "maker": "Israel Aircraft Industries",
+      "role": "Day fighter / strike fighter",
+      "status": "Retired",
+      "summary": "The Nesher was Israel's first domestically manufactured fighter, a production Mirage 5 derivative built after the French embargo. It entered Israeli squadron service in 1971 and fought extensively in the 1973 Yom Kippur War before the surviving fleet was exported to Argentina as the Dagger.",
+      "aliases": ["Eagle", "Dagger"],
+      "crew": "1",
+      "speed": "Mach 2.1",
+      "range": "1,300 km",
+      "engine": "1× SNECMA Atar 09C afterburning turbojet",
+      "firstFlight": "1970-09-01",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "2× 30 mm DEFA cannon; Shafrir 2 air-to-air missiles; bombs; rockets; drop tanks",
+      "rcsEstimate": "3-8 m²",
+      "built": 61,
+      "operatorCountries": ["Israel", "Argentina"],
+      "images": {
+        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+      }
+    },
+    {
+      "id": "iai-kfir",
+      "name": "Kfir",
+      "fullName": "Israel Aircraft Industries Kfir C.1/C.2/C.7",
+      "maker": "Israel Aircraft Industries",
+      "role": "Multirole fighter / fighter-bomber",
+      "status": "Retired",
+      "summary": "The Kfir combined the Mirage-derived Nesher airframe with the General Electric J79 engine and Israeli avionics. It entered IAF service in 1975; the canard-equipped C.2 and multirole C.7 improved agility, payload, and precision-strike capability across a production run exceeding 220 aircraft.",
+      "aliases": ["Young Lion", "Kfir C.2", "Kfir C.7"],
+      "crew": "1",
+      "speed": "Mach 2.3",
+      "range": "1,300 km",
+      "engine": "1× General Electric J79-J1E afterburning turbojet",
+      "firstFlight": "1973-06-04",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "9",
+      "loadout": "2× 30 mm DEFA cannon; Python and Sidewinder missiles; guided and unguided bombs; rockets; drop tanks",
+      "rcsEstimate": "3-8 m²",
+      "built": 220,
+      "operatorCountries": ["Israel", "Colombia", "Ecuador", "Sri Lanka", "United States"],
+      "images": {
+        "top": "/aircraft/global/IAI_Kfir_Top_View.webp",
+        "threeQuarter": "/aircraft/global/IAI_Kfir_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-15i",
+      "name": "F-15I Ra'am",
+      "fullName": "Boeing F-15I Ra'am",
+      "maker": "McDonnell Douglas / Boeing",
+      "role": "Long-range strike fighter / air-superiority fighter",
+      "status": "Operational",
+      "summary": "The F-15I is Israel's two-seat F-15E derivative, adapted with Israeli electronic warfare, communications, and weapons integration. In service since 1998, Ra'am aircraft provide long-range all-weather strike while retaining the Eagle family's air-superiority capability.",
+      "aliases": ["Ra'am", "Thunder"],
+      "crew": "2",
+      "speed": "Mach 2.5",
+      "range": "3,900 km ferry",
+      "engine": "2× Pratt & Whitney F100-PW-229 afterburning turbofans",
+      "firstFlight": "1997-09-12",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "15",
+      "loadout": "20 mm M61A1 cannon; Python, AIM-9, AIM-120 and Derby missiles; guided bombs; standoff weapons; drop tanks",
+      "rcsEstimate": "10-15 m²",
+      "built": 25,
+      "operatorCountries": ["Israel"],
+      "images": {
+        "top": "/aircraft/075_F-15E_Strike_Eagle_Top_View.webp",
+        "threeQuarter": "/aircraft/076_F-15E_Strike_Eagle_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-16i",
+      "name": "F-16I Sufa",
+      "fullName": "Lockheed Martin F-16I Sufa",
+      "maker": "Lockheed Martin",
+      "role": "Multirole strike fighter",
+      "status": "Operational",
+      "summary": "The two-seat F-16I is an Israeli-tailored Block 52+ fighter with conformal fuel tanks, Israeli electronic warfare and communications, and indigenous weapons integration. It entered squadron service in 2004 and became a principal long-range precision-strike and air-combat platform.",
+      "aliases": ["Sufa", "Storm"],
+      "crew": "2",
+      "speed": "Mach 2.0",
+      "range": "4,200 km ferry",
+      "engine": "1× Pratt & Whitney F100-PW-229 afterburning turbofan",
+      "firstFlight": "2003-12-23",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "11",
+      "loadout": "20 mm M61A1 cannon; Python, Derby and AIM-120 missiles; guided bombs; standoff weapons; targeting and reconnaissance pods",
+      "rcsEstimate": "1-3 m²",
+      "built": 102,
+      "operatorCountries": ["Israel"],
+      "images": {
+        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
+        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-35i",
+      "name": "F-35I Adir",
+      "fullName": "Lockheed Martin F-35I Adir",
+      "maker": "Lockheed Martin",
+      "role": "Stealth multirole fighter",
+      "status": "Operational",
+      "summary": "The F-35I Adir is Israel's F-35A configuration with sovereign Israeli command, control, electronic-warfare, and weapons integration. The first aircraft arrived in December 2016 and the IDF declared the fleet operational in December 2017.",
+      "aliases": ["Adir", "Mighty One"],
+      "crew": "1",
+      "speed": "Mach 1.6",
+      "range": "2,200 km",
+      "engine": "1× Pratt & Whitney F135-PW-100 afterburning turbofan",
+      "firstFlight": "2016-07-25",
+      "service": "Operational",
+      "internalSlots": "4",
+      "externalSlots": "6",
+      "loadout": "25 mm GAU-22/A cannon; AIM-120, Python and guided air-to-surface weapons in internal bays or on external stations",
+      "rcsEstimate": "0.001-0.01 m²",
+      "built": 50,
+      "operatorCountries": ["Israel"],
+      "images": {
+        "top": "/aircraft/095_F-35A_Lightning_II_Top_View.webp",
+        "threeQuarter": "/aircraft/096_F-35A_Lightning_II_Front_View.webp"
+      }
+    },
+    {
+      "id": "jf-17",
+      "name": "JF-17 Thunder",
+      "fullName": "PAC / Chengdu JF-17 Thunder",
+      "maker": "Pakistan Aeronautical Complex / Chengdu Aircraft Corporation",
+      "role": "Light multirole fighter",
+      "status": "Operational",
+      "summary": "The JF-17 is a Pakistan-China co-developed production fighter manufactured in series at Pakistan Aeronautical Complex. Operational PAF service began in 2010; Blocks II and III added aerial refuelling, improved avionics, electronic warfare, AESA radar, helmet cueing, and long-range air-to-air weapons.",
+      "aliases": ["FC-1 Xiaolong", "Thunder", "JF-17 Block III"],
+      "crew": "1 or 2",
+      "speed": "Mach 1.6",
+      "range": "3,480 km ferry",
+      "engine": "1× Klimov RD-93 afterburning turbofan",
+      "firstFlight": "2003-08-25",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "8",
+      "loadout": "23 mm GSh-23-2 cannon; PL-5, PL-10, SD-10 and PL-15 missiles; guided bombs; anti-ship and standoff weapons; targeting pods",
+      "rcsEstimate": "1-3 m²",
+      "built": 175,
+      "operatorCountries": ["Pakistan", "Myanmar", "Nigeria", "Azerbaijan"],
+      "images": {
+        "top": "/aircraft/global/PAC_JF17_Top_View.webp",
+        "threeQuarter": "/aircraft/global/PAC_JF17_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-ck-1",
+      "name": "F-CK-1 Ching-Kuo",
+      "fullName": "AIDC F-CK-1 Ching-Kuo Indigenous Defense Fighter",
+      "maker": "Aerospace Industrial Development Corporation",
+      "role": "Light multirole fighter",
+      "status": "Operational",
+      "summary": "Taiwan developed the twin-engine F-CK-1 as an indigenous lightweight air-defense fighter when access to new foreign fighters was constrained. The first production aircraft reached the Republic of China Air Force in 1992, and the first operational squadron formed in December 1994. The fleet has since received the Hsiang Chan mid-life upgrade with improved avionics, weapons integration, and service life.",
+      "aliases": ["IDF", "Ching-Kuo", "AIDC IDF"],
+      "crew": "1 or 2",
+      "speed": "Mach 1.8",
+      "range": "1,100 km combat radius",
+      "engine": "2× ITEC TFE1042-70 afterburning turbofans",
+      "firstFlight": "1989-05-28",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "9",
+      "loadout": "20 mm M61A1 cannon; Tien Chien I and II air-to-air missiles; Wan Chien standoff weapon; anti-ship missiles; guided and conventional bombs",
+      "rcsEstimate": "1-3 m²",
+      "built": 137,
+      "operatorCountries": ["Taiwan"],
+      "images": {
+        "top": "/aircraft/global/AIDC_FCK1_Top_View.webp",
+        "threeQuarter": "/aircraft/global/AIDC_FCK1_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-5ef",
+      "name": "F-5E/F Tiger II",
+      "fullName": "Northrop F-5E and F-5F Tiger II",
+      "maker": "Northrop Corporation",
+      "role": "Light multirole fighter",
+      "status": "Operational",
+      "summary": "The F-5E Tiger II was a substantially improved development of the F-5A Freedom Fighter, with more powerful J85 engines, enlarged wing-root extensions, greater internal fuel, and improved avionics. The two-seat F-5F retained combat capability. Taiwan introduced the type into an operational wing in December 1974 and subsequently assembled it domestically through AIDC; a small number remain in service while the fleet is withdrawn.",
+      "aliases": ["Tiger II", "F-5E", "F-5F"],
+      "crew": "1 or 2",
+      "speed": "Mach 1.63",
+      "range": "3,700 km ferry",
+      "engine": "2× General Electric J85-GE-21B turbojets",
+      "firstFlight": "1972-08-11",
+      "service": "Operational in limited fleets",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "20 mm M39A2 cannon; AIM-9 Sidewinder; AGM-65 Maverick; rockets; guided and conventional bombs; external fuel tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 1399,
+      "operatorCountries": ["United States", "Brazil", "Chile", "Iran", "Kenya", "Malaysia", "Morocco", "Singapore", "South Korea", "Switzerland", "Taiwan", "Thailand", "Tunisia"],
+      "images": {
+        "top": "/aircraft/059_F-5A-E_Freedom_Fighter-Tiger_II_Top_View.webp",
+        "threeQuarter": "/aircraft/060_F-5A-E_Freedom_Fighter-Tiger_II_Front_View.webp"
+      }
+    },
+    {
+      "id": "mirage-2000-5ei",
+      "name": "Mirage 2000-5EI/DI",
+      "fullName": "Dassault Mirage 2000-5EI and 2000-5DI",
+      "maker": "Dassault Aviation",
+      "role": "Air-superiority and interception fighter",
+      "status": "Operational",
+      "summary": "Taiwan became the first operator of the Mirage 2000-5 when the Republic of China Air Force introduced the type in 1997. The 48 single-seat 2000-5EI and 12 dual-seat 2000-5DI aircraft brought RDY pulse-Doppler radar, MICA beyond-visual-range missiles, Magic 2 short-range missiles, and rapid high-altitude interception capability.",
+      "aliases": ["M2000-5", "Mirage 2000-5 Taiwan"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.2",
+      "range": "1,200 nmi maximum",
+      "engine": "1× SNECMA M53-P2 afterburning turbofan",
+      "firstFlight": "1990-10-24",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "9",
+      "loadout": "30 mm DEFA cannon or gun pod; MICA EM; Magic 2; ASTAC reconnaissance pod; drop tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 60,
+      "operatorCountries": ["Taiwan"],
+      "images": {
+        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+      }
+    },
+    {
+      "id": "kf-16",
+      "name": "KF-16",
+      "fullName": "KAI / Samsung Aerospace KF-16C/D Fighting Falcon",
+      "maker": "Samsung Aerospace / Korea Aerospace Industries",
+      "role": "Multirole fighter",
+      "status": "Operational",
+      "summary": "The KF-16 is South Korea's locally assembled and license-produced F-16C/D, based chiefly on Block 52. The first domestically produced aircraft was accepted by the Republic of Korea Air Force in December 1994. Korean industry completed 120 aircraft in the first program and 20 more in a follow-on batch, creating a durable domestic fighter-production base as well as a principal ROKAF combat fleet.",
+      "aliases": ["Korean Fighter Program", "F-16 Block 52 Korea"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.0",
+      "range": "3,220 km ferry",
+      "engine": "1× Pratt & Whitney F100-PW-229 afterburning turbofan",
+      "firstFlight": "1984-06-19",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "11",
+      "loadout": "20 mm M61A1 cannon; AIM-9 and AIM-120 air-to-air missiles; AGM-65 and AGM-88 missiles; JDAM, Paveway, and conventional bombs; external fuel and targeting pods",
+      "rcsEstimate": "1-3 m²",
+      "built": 140,
+      "operatorCountries": ["South Korea"],
+      "images": {
+        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
+        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+      }
+    },
+    {
+      "id": "f-15k",
+      "name": "F-15K Slam Eagle",
+      "fullName": "Boeing F-15K Slam Eagle",
+      "maker": "Boeing",
+      "role": "Long-range multirole strike fighter",
+      "status": "Operational",
+      "summary": "The F-15K is South Korea's advanced Strike Eagle derivative, combining the F-15E airframe with F110 engines, modern radar and navigation systems, infrared search-and-track, and Korean-compatible long-range weapons. The first two aircraft reached South Korea in 2005. Its range, payload, and precision-strike capability make it a central Republic of Korea Air Force deterrent and deep-attack asset.",
+      "aliases": ["Slam Eagle", "ROKAF F-15K"],
+      "crew": "2",
+      "speed": "Mach 2.5",
+      "range": "3,900 km ferry",
+      "engine": "2× General Electric F110-GE-129 afterburning turbofans",
+      "firstFlight": "2005-03-03",
+      "service": "Operational",
+      "internalSlots": "0",
+      "externalSlots": "17",
+      "loadout": "20 mm M61A1 cannon; AIM-9 and AIM-120 air-to-air missiles; AGM-84, AGM-84K SLAM-ER and Taurus KEPD 350 missiles; JDAM and precision-guided bombs",
+      "rcsEstimate": "15-30 m²",
+      "built": 61,
+      "operatorCountries": ["South Korea"],
+      "images": {
+        "top": "/aircraft/075_F-15E_Strike_Eagle_Top_View.webp",
+        "threeQuarter": "/aircraft/076_F-15E_Strike_Eagle_Front_View.webp"
+      }
+    },
+    {
+      "id": "canadair-sabre-rcaf",
+      "name": "Canadair Sabre Mk.2-6",
+      "fullName": "Canadair CL-13 Sabre Mk.2 through Mk.6",
+      "maker": "Canadair",
+      "role": "Day fighter and fighter-bomber",
+      "status": "Retired",
+      "summary": "Canadair produced the CL-13 Sabre as a Canadian development of the North American F-86. Royal Canadian Air Force squadrons began operating Canadian-built Sabres in 1951 for NATO air defense in Europe. Successive marks introduced Canadian Orenda engines, with the slatted-wing Mk.6 becoming the definitive RCAF day-fighter model.",
+      "aliases": ["CL-13", "Canadair Sabre", "Sabre Mk.2", "Sabre Mk.5", "Sabre Mk.6"],
+      "crew": "1",
+      "speed": "Mach 0.91",
+      "range": "1,850-2,450 km",
+      "engine": "1× General Electric J47 or Avro Canada Orenda turbojet, mark-dependent",
+      "firstFlight": "1950-08-09",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "2",
+      "loadout": "6× .50 cal Browning machine guns; rockets; bombs; external fuel tanks",
+      "rcsEstimate": "2-5 m²",
+      "built": 1815,
+      "operatorCountries": ["Canada", "Colombia", "Germany", "Greece", "Italy", "Pakistan", "South Africa", "Turkey", "United Kingdom", "United States", "Yugoslavia"],
+      "images": {
+        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
+        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+      }
+    },
+    {
+      "id": "cf-100",
+      "name": "CF-100 Canuck",
+      "fullName": "Avro Canada CF-100 Canuck",
+      "maker": "Avro Canada",
+      "role": "All-weather interceptor",
+      "status": "Retired",
+      "summary": "The CF-100 was a Canadian-designed and built twin-engine all-weather interceptor created for continental and NATO air defense. Operational aircraft began reaching RCAF squadrons in June 1953. Its radar, fire-control system, range, and cold-weather reliability made it Canada's principal domestic interceptor before the CF-101 Voodoo.",
+      "aliases": ["Canuck", "Clunk", "CF-100 Mk.4", "CF-100 Mk.5"],
+      "crew": "2",
+      "speed": "972 km/h",
+      "range": "3,706 km",
+      "engine": "2× Avro Canada Orenda 11 or 17 turbojets",
+      "firstFlight": "1950-01-19",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "2",
+      "loadout": "8× .50 cal machine guns on early marks; 70 mm Mighty Mouse rockets; AIM-7 Sparrow trials; external fuel tanks",
+      "rcsEstimate": "5-10 m²",
+      "built": 692,
+      "operatorCountries": ["Canada", "Belgium"],
+      "images": {
+        "top": "/aircraft/global/Avro_CF100_Top_View.webp",
+        "threeQuarter": "/aircraft/global/Avro_CF100_Front_View.webp"
+      }
+    },
+    {
+      "id": "cf-101",
+      "name": "CF-101 Voodoo",
+      "fullName": "McDonnell CF-101B/F Voodoo",
+      "maker": "McDonnell Aircraft Corporation",
+      "role": "All-weather interceptor",
+      "status": "Retired",
+      "summary": "Canada acquired the two-seat CF-101B Voodoo after cancellation of the Avro Arrow to maintain NORAD all-weather interception. Operational squadrons converted in 1961. The fleet used radar-guided Falcon missiles and AIR-2 Genie nuclear rockets, and a later exchange program supplied improved aircraft that remained in service until the CF-18 transition.",
+      "aliases": ["Voodoo", "CF-101B", "EF-101B"],
+      "crew": "2",
+      "speed": "Mach 1.72",
+      "range": "2,450 km",
+      "engine": "2× Pratt & Whitney J57-P-55 afterburning turbojets",
+      "firstFlight": "1954-09-29",
+      "service": "Retired",
+      "internalSlots": "4",
+      "externalSlots": "0",
+      "loadout": "AIM-4 Falcon radar- and infrared-guided missiles; AIR-2A Genie nuclear air-to-air rocket",
+      "rcsEstimate": "8-15 m²",
+      "built": 807,
+      "operatorCountries": ["Canada", "United States"],
+      "images": {
+        "top": "/aircraft/049_F-101A-B-C_Voodoo_Top_View.webp",
+        "threeQuarter": "/aircraft/050_F-101A-B-C_Voodoo_Front_View.webp"
+      }
+    },
+    {
+      "id": "cf-104",
+      "name": "CF-104 Starfighter",
+      "fullName": "Canadair CF-104 Starfighter",
+      "maker": "Canadair",
+      "role": "Strike fighter and reconnaissance aircraft",
+      "status": "Retired",
+      "summary": "Canadair license-built the CF-104 from the F-104G design for RCAF NATO strike and reconnaissance squadrons in Europe. Aircraft began entering Canadian strength in 1961 and deployed operationally from 1962. Initially configured for nuclear strike and reconnaissance, the fleet later returned to conventional attack before replacement by the CF-18.",
+      "aliases": ["CL-90", "Canadian Starfighter", "CF-104A/D"],
+      "crew": "1 or 2",
+      "speed": "Mach 2.2",
+      "range": "3,510 km",
+      "engine": "1× Orenda-built General Electric J79-OEL-7 afterburning turbojet",
+      "firstFlight": "1961-05-26",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "5",
+      "loadout": "20 mm M61A1 cannon after conventional conversion; nuclear or conventional bombs; rockets; cluster bombs; reconnaissance pod; external fuel tanks",
+      "rcsEstimate": "2-5 m²",
+      "built": 200,
+      "operatorCountries": ["Canada", "Denmark", "Norway"],
+      "images": {
+        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
+        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+      }
+    },
+    {
+      "id": "cf-5",
+      "name": "CF-5 Freedom Fighter",
+      "fullName": "Canadair CF-5A/D Freedom Fighter",
+      "maker": "Canadair",
+      "role": "Light tactical fighter",
+      "status": "Retired",
+      "summary": "The CF-5 was a Canadair-built development of the Northrop F-5A/B optimized for Canadian and NATO tactical operations, with an in-flight-refuelling probe, improved navigation, a two-position nose gear for short takeoff, and Canadian J85 engines. The first Canadian tactical fighter squadron stood up with the type in February 1968.",
+      "aliases": ["CF-116", "CF-5A", "CF-5D"],
+      "crew": "1 or 2",
+      "speed": "Mach 1.4",
+      "range": "2,600 km ferry",
+      "engine": "2× Orenda-built General Electric J85-CAN-15 turbojets",
+      "firstFlight": "1968-05-06",
+      "service": "Retired",
+      "internalSlots": "0",
+      "externalSlots": "7",
+      "loadout": "20 mm M39 cannon; AIM-9 Sidewinder; rockets; conventional bombs; reconnaissance nose; external fuel tanks",
+      "rcsEstimate": "1-3 m²",
+      "built": 240,
+      "operatorCountries": ["Canada", "Botswana", "Netherlands", "Turkey", "Venezuela"],
+      "images": {
+        "top": "/aircraft/059_F-5A-E_Freedom_Fighter-Tiger_II_Top_View.webp",
+        "threeQuarter": "/aircraft/060_F-5A-E_Freedom_Fighter-Tiger_II_Front_View.webp"
       }
     }
   ]

@@ -296,6 +296,662 @@
       "url": "https://en.wikipedia.org/wiki/List_of_active_aircraft_of_the_French_Air_and_Space_Force",
       "kind": "secondary cross-check and bibliography gateway",
       "retrieved": "2026-07-16"
+    },
+    {
+      "id": "src-nmusaf-p59",
+      "title": "Bell P-59B Airacomet fact sheet",
+      "publisher": "National Museum of the United States Air Force",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/195780/bell-p-59b-airacomet/",
+      "kind": "service-history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-musee-air",
+      "title": "Musée de l'Air et de l'Espace — aircraft collection and histories",
+      "publisher": "Musée de l'Air et de l'Espace, Le Bourget",
+      "url": "https://www.museeairespace.fr/",
+      "kind": "museum reference",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-testpilot-mig25rb",
+      "title": "MiG-25RB (product 02) reconnaissance-bomber history",
+      "publisher": "Testpilot.ru",
+      "url": "https://testpilot.ru/en/rossiya-e/mikoyan/mig-25rb/",
+      "kind": "specialist aircraft history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-escadrilles-f84",
+      "title": "French Air Force F-84 Thunderjet service history",
+      "publisher": "escadrilles.org",
+      "url": "https://www.escadrilles.org/",
+      "kind": "veteran association history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-c-aea-mirage5f",
+      "title": "Mirage 5F and embargoed Israeli Mirage 5J history",
+      "publisher": "c-aea.fr (French aviation history association)",
+      "url": "https://www.c-aea.fr/",
+      "kind": "specialist aircraft history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-pib-india",
+      "title": "Press Information Bureau, Government of India — IAF aircraft induction and retirement releases",
+      "publisher": "Press Information Bureau, Government of India",
+      "url": "https://www.pib.gov.in/",
+      "kind": "government press release",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-tass-su57",
+      "title": "TASS — Russian defence news and Su-57 serial delivery reports",
+      "publisher": "TASS Russian News Agency",
+      "url": "https://tass.com/",
+      "kind": "news agency",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-times-india",
+      "title": "The Times of India — IAF Su-30MKI induction coverage",
+      "publisher": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/",
+      "kind": "news publication",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-thunderstreaks",
+      "title": "French F-84F Thunderstreak service history and data",
+      "publisher": "thunderstreaks.com",
+      "url": "https://www.thunderstreaks.com/",
+      "kind": "specialist aircraft history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-dassault-mirage3",
+      "title": "Dassault Mirage III official history and variant datasheets",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/defense/mirage-iii/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-15"
+    },
+    {
+      "id": "src-chinamil-j20-service",
+      "title": "J-20 fighter commissioned into PLAAF combat service",
+      "publisher": "China Military Online",
+      "url": "https://eng.chinamil.com.cn/HOME_209227/Focus_209228/7940156.html",
+      "kind": "official military service report",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-chinamil-j10c-service",
+      "title": "J-10C begins PLAAF combat duty",
+      "publisher": "China Military Online",
+      "url": "https://eng.chinamil.com.cn/CHINA_209163/TopStories_209189/8006517.html",
+      "kind": "official military service report",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-chinamil-j16d-service",
+      "title": "J-16D commissioned and placed in realistic combat training",
+      "publisher": "China Military Online",
+      "url": "https://eng.chinamil.com.cn/CHINA_209163/TopStories_209189/10106066.html",
+      "kind": "official military service report",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-aae-mirage2000-5f",
+      "title": "Mirage 2000-5F service history",
+      "publisher": "French Ministry of the Armed Forces",
+      "url": "https://www.defense.gouv.fr/air/nos-aeronefs/nos-avions/mirage-2000-5f",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-dga-mirage2000n",
+      "title": "Mirage 2000N service history",
+      "publisher": "French Directorate General of Armaments",
+      "url": "https://www.archives.defense.gouv.fr/dga/actualite/retrait-de-service-du-dernier-mirage-2000n-en-service-en-france.html",
+      "kind": "official government service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-dassault-rafale-service",
+      "title": "Rafale French Navy and Air Force service-entry history",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/fr/groupe/presse/press-kits/dassault-aviation-recoit-une-commande-de-42-rafale-pour-larmee-de-lair-et-de-lespace/",
+      "kind": "official manufacturer service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-bundeswehr-fighter-history",
+      "title": "Seventy years of German Air Force combat-aircraft history",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/selbstverstaendnis/geschichte-bundeswehr/geschichte-luftwaffe/flugzeugtechnik-geschichte-luftwaffe",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-bundeswehr-jg74",
+      "title": "Sixty years of Tactical Air Wing 74",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/60-jahre-taktisches-luftwaffengeschwader-74-5083276",
+      "kind": "official unit history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-bundeswehr-mig29",
+      "title": "German Air Force integration and service of the former NVA MiG-29 fleet",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/organisation/luftwaffe/aktuelles/30-jahre-armee-der-einheit-uebernahme-der-mig-29-3248728",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-bundeswehr-eurofighter",
+      "title": "German Air Force Eurofighter combat aircraft",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/en/organization/german-air-force/eurofighter",
+      "kind": "official current aircraft fact sheet",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-bundeswehr-f104",
+      "title": "F-104G Starfighter service history",
+      "publisher": "Bundeswehr",
+      "url": "https://www.bundeswehr.de/de/mediathek/kampfflugzeug-lockheed-f-104-g-starfighter-60-sekunden-5764446",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-vampire",
+      "title": "De Havilland DH.100 Vampire aircraft data sheet",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/2023/10/12/de-havilland-dh100-vampire-2/",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f84g",
+      "title": "Republic F-84G Thunderjet aircraft data sheet",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/2024/01/18/republic-f-84g/",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f84f",
+      "title": "Republic F-84F Thunderstreak aircraft data sheet",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/2024/01/18/republic-f-84f/",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f86e",
+      "title": "North American F-86E Sabre aircraft data sheet",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/2023/05/30/f-86-e-k/",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f86k",
+      "title": "23rd Fighter Group operational history",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/news/cerimonia-di-collocazione-in-posizione-quadro-del-23-gruppo-volo-del-15-stormo-di-cervia/",
+      "kind": "official unit history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-g91",
+      "title": "Fiat G.91 aircraft data sheet",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/2023/05/24/fiat-g-91/",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f104",
+      "title": "Italian Starfighter service history",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/home/media-e-comunicazione/il-centenario-1923-2023/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f104s",
+      "title": "23rd Fighter Group F-104S service history",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/news/cerimonia-di-collocazione-in-posizione-quadro-del-23-gruppo-volo-del-15-stormo-di-cervia/",
+      "kind": "official unit history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-modern-transition",
+      "title": "Italian Air Force historical timeline from the new millennium to 2020",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/2023/09/07/historical-timeline-from-the-new-millennium-to-2020/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f16",
+      "title": "Closure of the Italian F-16 operational line",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/news/cerimonia-di-chiusura-della-linea-f-16/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-eurofighter",
+      "title": "Twenty years of Italian Eurofighter Typhoon service",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/news/gli-eurofighter-typhoon-da-venti-anni-a-salvaguardia-dei-cieli-del-paese-e-della-nato/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-ami-f35",
+      "title": "32nd Wing F-35 operational capability history",
+      "publisher": "Aeronautica Militare",
+      "url": "https://www.aeronautica.difesa.it/en/news/predator-2020-record-ore-di-volo-per-gli-assetti-del-32-stormo/",
+      "kind": "official unit operational history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-saab-tunnan",
+      "title": "Saab 29 Tunnan fighter history",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/pt-br/markets/brasil/historias/2015/caca-j-29-tunnan-aeronave-de-ataque-e-vigilancia",
+      "kind": "official manufacturer aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-saab-lansen",
+      "title": "Saab 32 Lansen service history",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/stories/2022/november/saabs-first-supersonic-aircraft-is-70-years-old",
+      "kind": "official manufacturer aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-saab-draken",
+      "title": "Draken fifty years in the air",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2005/draken--50-years-in-the-air",
+      "kind": "official manufacturer service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-saab-viggen",
+      "title": "Saab 37 Viggen fighter history",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/sv/markets/sweden/stories/2021/saab-37-viggen---ryggraden-i-det-svenska-flygvapnet-under-tre-decennier",
+      "kind": "official manufacturer aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-saab-gripen-service",
+      "title": "Sweden's first operational Gripen squadron",
+      "publisher": "Saab",
+      "url": "https://www.saab.com/newsroom/press-releases/2002/f17-in-ronneby-becomes-swedens-fourth-gripen-wing",
+      "kind": "official manufacturer service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-swedish-armed-forces-gripen-cd",
+      "title": "Swedish Gripen A/B to C/D transition history",
+      "publisher": "Swedish Armed Forces",
+      "url": "https://www.forsvarsmakten.se/sv/aktuellt/2010/12/thailandska-och-svenska-gripentekniker-sida-vid-sida/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-history-1950s",
+      "title": "Japan Air Self-Defense Force history: 1950s",
+      "publisher": "Japan Air Self-Defense Force",
+      "url": "https://www.mod.go.jp/asdf/about/history/",
+      "kind": "official military history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-hamamatsu-history",
+      "title": "Hamamatsu Air Base operational history",
+      "publisher": "Japan Air Self-Defense Force",
+      "url": "https://www.mod.go.jp/asdf/hamamatsu/kiti_gaiyou/kiti_gaiyou.html",
+      "kind": "official base history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-miho-displays",
+      "title": "Historic JASDF fighter aircraft at Miho Air Base",
+      "publisher": "Japan Air Self-Defense Force",
+      "url": "https://www.mod.go.jp/asdf/miho/about/tenjiki/index.html",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-history-1980s",
+      "title": "Japan Air Self-Defense Force history: 1980s",
+      "publisher": "Japan Air Self-Defense Force",
+      "url": "https://www.mod.go.jp/asdf/about/history/history4.html",
+      "kind": "official military history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-f2",
+      "title": "F-2 fighter aircraft history",
+      "publisher": "Japan Air Self-Defense Force",
+      "url": "https://www.mod.go.jp/asdf/airpark/GUIDE/3_1F.html",
+      "kind": "official military aircraft history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-jasdf-f35-service",
+      "title": "JASDF F-35A combat-training service",
+      "publisher": "Japan Ministry of Defense",
+      "url": "https://www.mod.go.jp/en/article/2022/03/4402eb3138a63296f182654a60dc5fcdb7122f67.html",
+      "kind": "official military operational history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-israel-mod-early-jets",
+      "title": "Major General Amos Lapidot service biography",
+      "publisher": "Israel Ministry of Defense",
+      "url": "https://yomkipurwar.mod.gov.il/persons/Pages/AmoaLapidot.aspx",
+      "kind": "official military biography",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-israel-mod-french-fighters",
+      "title": "Brigadier General Yaakov Nevo service biography",
+      "publisher": "Israel Ministry of Defense",
+      "url": "https://yomkipurwar.mod.gov.il/persons/Pages/YaakovNevo.aspx",
+      "kind": "official military biography",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-dassault-israel-fighters",
+      "title": "Dassault fighter history and Israeli combat service",
+      "publisher": "Dassault Aviation",
+      "url": "https://www.dassault-aviation.com/en/passion/history/1916-to-2000/1965-1986/",
+      "kind": "official manufacturer service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-iai-history",
+      "title": "Israel Aerospace Industries corporate and fighter history",
+      "publisher": "Israel Aerospace Industries",
+      "url": "https://www.iai.co.il/about/history/",
+      "kind": "official manufacturer history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-idf-f4-service",
+      "title": "Lieutenant General Dan Halutz service biography",
+      "publisher": "Israel Defense Forces",
+      "url": "https://www.idf.il/en/mini-sites/past-chiefs-of-staff/lt-gen-dan-halutz-2005-2007/",
+      "kind": "official military biography",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-idf-f16-service",
+      "title": "Forty-five years of Israeli F-16 operations",
+      "publisher": "Israel Defense Forces",
+      "url": "https://www.idf.il/en/mini-sites/israeli-air-force/45-years-of-f-16s-shaping-nuclear-balance-in-the-middle-east/",
+      "kind": "official military operational history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-idf-f15-f16i-operations",
+      "title": "F-15I and F-16I combat operations",
+      "publisher": "Israel Defense Forces",
+      "url": "https://www.idf.il/en/mini-sites/wars-and-operations/the-secret-operation-revealed-a-decade-later/",
+      "kind": "official military operational history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-idf-f35i-operational",
+      "title": "F-35I Adir qualified for operational use",
+      "publisher": "Israel Defense Forces",
+      "url": "https://www.idf.il/en/mini-sites/israeli-air-force/a-new-era-in-the-israeli-air-force/",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-pakistan-app-legacy-fighters",
+      "title": "Pakistan Air Force F-86 and F-104 combat operations",
+      "publisher": "Associated Press of Pakistan",
+      "url": "https://www.app.com.pk/national/paf-short-documentary-revives-memories-of-september-5-war/",
+      "kind": "state news agency reproduction of PAF history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-pakistan-radio-mirage",
+      "title": "Fifty years of Pakistan Air Force Mirage service",
+      "publisher": "Radio Pakistan",
+      "url": "https://www.radio.gov.pk/25-02-2021/paf-fully-capable-of-defending-country-against-any-misadventure-of-adversaries-president",
+      "kind": "official state service commemoration",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-pakistan-pid-jf17",
+      "title": "JF-17 Block I production and Pakistan Air Force induction",
+      "publisher": "Press Information Department, Government of Pakistan",
+      "url": "https://pid.gov.pk/site/press_detail/1780",
+      "kind": "official government production history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-pakistan-radio-current-fighters",
+      "title": "Pakistan Air Force operational fighter modernization",
+      "publisher": "Radio Pakistan",
+      "url": "https://www.radio.gov.pk/29-04-2025/paf-vows-to-protect-nations-sovereignty",
+      "kind": "official PAF statement via state broadcaster",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-pakistan-radio-j10c",
+      "title": "J-10C induction into Pakistan Air Force service",
+      "publisher": "Radio Pakistan",
+      "url": "https://www.radio.gov.pk/13-03-2022/induction-of-j-10c-in-fighter-fleet-of-paf-a-huge-milestone-spokesperson",
+      "kind": "official PAF statement via state broadcaster",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-aircraft-history",
+      "title": "Republic of China Air Force aircraft history",
+      "publisher": "Ministry of National Defense, Republic of China",
+      "url": "https://www.mnd.gov.tw/en/informationservices/publication/51358",
+      "kind": "official military service chronology",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-first-wing-history",
+      "title": "First Tactical Fighter Wing history",
+      "publisher": "Republic of China Air Force",
+      "url": "https://air.mnd.gov.tw/TW/Unit/AirUnit_Detail.aspx?CID=6&FID=4&ID=13",
+      "kind": "official operational-unit history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-f104-history",
+      "title": "Air Force Museum F-104 service-history exhibition",
+      "publisher": "Republic of China Air Force",
+      "url": "https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=89&ID=13587",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-third-wing-history",
+      "title": "Third Tactical Fighter Wing history",
+      "publisher": "Republic of China Air Force",
+      "url": "https://air.mnd.gov.tw/TW/Unit/AirUnit_Detail.aspx?CID=9&FID=4&ID=18",
+      "kind": "official operational-unit history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-f16-block20",
+      "title": "F-16 Block 20",
+      "publisher": "Republic of China Air Force",
+      "url": "https://air.mnd.gov.tw/TW/Weapon/Weapon_Detail.aspx?CID=55&ID=88",
+      "kind": "official current-fleet and service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rocaf-mirage-2000-5",
+      "title": "Mirage 2000-5",
+      "publisher": "Republic of China Air Force",
+      "url": "https://air.mnd.gov.tw/EN/Weapon/Weapon_Detail.aspx?CID=221&ID=165",
+      "kind": "official current-fleet and service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rok-national-archives-air-force",
+      "title": "Development of the Republic of Korea Air Force",
+      "publisher": "National Archives of Korea",
+      "url": "https://www.archives.go.kr/next/newsearch/listSubjectDescription.do?id=008670&sitePage=1-2-3",
+      "kind": "official national military chronology",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rok-defense-daily-fighters",
+      "title": "Republic of Korea Air Force fighter-service milestones",
+      "publisher": "Kookbang Ilbo, Defense Media Agency",
+      "url": "https://kookbang.dema.mil.kr/newsWeb/20260515/7/ATCE_CTGR_0010050000/view.do",
+      "kind": "official defense-service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rok-government-f4d",
+      "title": "F-4D Phantom retirement after forty years of service",
+      "publisher": "Republic of Korea Policy Briefing",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148675504",
+      "kind": "official government service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-kai-kf16-history",
+      "title": "KF-16 Korean Fighter Program history",
+      "publisher": "Korea Aerospace Industries",
+      "url": "https://www.koreaaero.com/KO/_UploadFiles/Cyclb/HNm11ilsRKOBZkNjGgaILoCD.pdf",
+      "kind": "official manufacturer production history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rok-kf16-deployment",
+      "title": "Completion of KF-16 deployment",
+      "publisher": "Republic of Korea Policy Briefing",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=65057068",
+      "kind": "official air-force production and service release",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rok-f15k-delivery",
+      "title": "First F-15K delivery to the Republic of Korea Air Force",
+      "publisher": "Kookbang Ilbo, Defense Media Agency",
+      "url": "https://kookbang.dema.mil.kr/newsWeb/20250220/1/ATCE_CTGR_0010050000/view.do",
+      "kind": "official defense-service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-dapa-f35a-delivery",
+      "title": "First two F-35A aircraft delivered in South Korea",
+      "publisher": "Defense Acquisition Program Administration",
+      "url": "https://www.dapa.go.kr/dapa/doc/selectDoc.do?bbsSeq=326&docSeq=8765&menuSeq=3069",
+      "kind": "official acquisition and service release",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-reserve-vampire",
+      "title": "Royal Canadian Air Force Reserve history",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/corporate/royal-canadian-air-force-reserve/history.html",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-korea-cold-war-fighters",
+      "title": "Royal Canadian Air Force Cold War fighter commitments",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/history-heritage/korea-war.html",
+      "kind": "official military service history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-cf100",
+      "title": "Avro Canada CF-100 Canuck",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/aircraft/avro-canada-canuck.html",
+      "kind": "official historical-aircraft record",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-425-history",
+      "title": "425 Tactical Fighter Squadron history",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/corporate/squadrons/425-squadron.html",
+      "kind": "official operational-squadron history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-cf104",
+      "title": "Canadair CF-104 Starfighter",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/services/aircraft/canadair-starfighter.html",
+      "kind": "official historical-aircraft record",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-cf104-delivery",
+      "title": "Operation RHO DELTA",
+      "publisher": "Department of National Defence, Canada",
+      "url": "https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/europe/rho-delta.html",
+      "kind": "official operational delivery history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-434-history",
+      "title": "434 Squadron and 14 Wing history",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/air-force/corporate/who-we-are/organizational-structure/1-canadian-air-division/14-wing/history.html",
+      "kind": "official operational-squadron history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-rcaf-409-cf18",
+      "title": "409 Tactical Fighter Squadron CF-18 service",
+      "publisher": "Royal Canadian Air Force",
+      "url": "https://www.canada.ca/en/department-national-defence/maple-leaf/rcaf/2021/12/80-years-later-nighthawks-once-more-patrol-the-skies-of-europe.html",
+      "kind": "official operational-squadron history",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-usn-super-hornet-ioc",
+      "title": "F/A-18E/F Super Hornet strike fighter",
+      "publisher": "United States Navy",
+      "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2383479/fa-18a-d-hornet-and-fa-18ef-super-hornet-strike-fighter/",
+      "kind": "official service fact file and IOC record",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-usaf-f15ex-operational",
+      "title": "First F-15EX delivered to an operational unit",
+      "publisher": "142nd Wing, United States Air National Guard",
+      "url": "https://www.142wg.ang.af.mil/News/Article-Display/Article/3817716/novel-f-15-ex-eagle-ii-makes-its-debut-landing-in-portland-ore/",
+      "kind": "official operational-unit fielding record",
+      "retrieved": "2026-07-24"
+    },
+    {
+      "id": "src-usaf-f15ex-deliveries",
+      "title": "F-15EX production and deliveries through aircraft 16",
+      "publisher": "Air Force Life Cycle Management Center",
+      "url": "https://www.aflcmc.af.mil/NEWS/Article/4359770/f-15ex-production-rebounds-deliveries-continue/",
+      "kind": "official program-office delivery record",
+      "retrieved": "2026-07-24"
     }
   ],
   "claims": [
@@ -1291,15 +1947,6 @@
       "variantId": "j-8ii-family"
     },
     {
-      "id": "jh-7a-built",
-      "field": "built",
-      "value": 240,
-      "sourceId": "src-casi-pla-primer-2024",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "jh-7a"
-    },
-    {
       "id": "j-10a-as-built",
       "field": "built",
       "value": 240,
@@ -1498,33 +2145,6 @@
       "variantId": "phantom-f3"
     },
     {
-      "id": "harrier-gr1-3-built",
-      "field": "built",
-      "value": 118,
-      "sourceId": "src-bae-heritage-fighters",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "harrier-gr1-3"
-    },
-    {
-      "id": "jaguar-gr-built",
-      "field": "built",
-      "value": 203,
-      "sourceId": "src-bae-heritage-fighters",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "jaguar-gr"
-    },
-    {
-      "id": "tornado-gr-built",
-      "field": "built",
-      "value": 228,
-      "sourceId": "src-bae-heritage-fighters",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "tornado-gr"
-    },
-    {
       "id": "tornado-f-built",
       "field": "built",
       "value": 171,
@@ -1532,15 +2152,6 @@
       "confidence": "medium",
       "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
       "variantId": "tornado-f"
-    },
-    {
-      "id": "harrier-gr5-9-built",
-      "field": "built",
-      "value": 109,
-      "sourceId": "src-bae-heritage-fighters",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "harrier-gr5-9"
     },
     {
       "id": "typhoon-f2-fgr4-built",
@@ -1741,24 +2352,6 @@
       "variantId": "mirage-2000n-d"
     },
     {
-      "id": "jaguar-a-built",
-      "field": "built",
-      "value": 200,
-      "sourceId": "src-french-iaf-crosscheck",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "jaguar-a"
-    },
-    {
-      "id": "jaguar-a",
-      "field": "rcsEstimate",
-      "value": "4-9 m²",
-      "sourceId": "src-rcs-method",
-      "confidence": "estimated",
-      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
-      "variantId": "jaguar-a"
-    },
-    {
       "id": "rafale-c-b-built",
       "field": "built",
       "value": 153,
@@ -1811,24 +2404,6 @@
       "confidence": "estimated",
       "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
       "variantId": "hf-24-marut"
-    },
-    {
-      "id": "jaguar-is-built",
-      "field": "built",
-      "value": 160,
-      "sourceId": "src-hal-aircraft",
-      "confidence": "medium",
-      "conflictNotes": "Production totals vary by whether prototypes, export subvariants, conversions, or twin-seat derivatives are counted; this value follows the variant scope represented by this record.",
-      "variantId": "jaguar-is"
-    },
-    {
-      "id": "jaguar-is",
-      "field": "rcsEstimate",
-      "value": "4-9 m²",
-      "sourceId": "src-rcs-method",
-      "confidence": "estimated",
-      "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
-      "variantId": "jaguar-is"
     },
     {
       "id": "mirage-2000h-built",
@@ -1901,6 +2476,1221 @@
       "confidence": "estimated",
       "conflictNotes": "No authoritative public aspect-, frequency-, and configuration-specific RCS measurement was found. This is a comparative engineering range based on airframe size, inlet and exhaust geometry, exposed stores, surface treatment, and design era; it is not a measured specification.",
       "variantId": "mig-21bison"
+    },
+    {
+      "id": "claim-p59-built",
+      "field": "built",
+      "value": 66,
+      "variantId": "p-59",
+      "sourceId": "src-nmusaf-p59",
+      "confidence": "high",
+      "conflictNotes": "Total includes 3 XP-59A prototypes, 13 YP-59A service-test, 20 P-59A, and 30 P-59B per NMUSAF fact sheet."
+    },
+    {
+      "id": "claim-p59-firstflight",
+      "field": "firstFlight",
+      "value": "1942-10-01",
+      "variantId": "p-59",
+      "sourceId": "src-nmusaf-p59",
+      "confidence": "high",
+      "conflictNotes": "First flight of XP-59A at Muroc Dry Lake, 1 October 1942."
+    },
+    {
+      "id": "claim-p59-entryyear",
+      "field": "entryYear",
+      "value": 1944,
+      "variantId": "p-59",
+      "sourceId": "src-nmusaf-p59",
+      "confidence": "high",
+      "conflictNotes": "Production P-59A/B deliveries to the 412th Fighter Group began in fall 1944."
+    },
+    {
+      "id": "claim-p59-rcs",
+      "field": "rcsEstimate",
+      "value": "3-6 m²",
+      "variantId": "p-59",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Estimated based on airframe size, twin-engine nacelles, and early-1940s construction without RCS reduction features."
+    },
+    {
+      "id": "claim-j5-built",
+      "field": "built",
+      "value": 1820,
+      "variantId": "j-5",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "medium",
+      "conflictNotes": "Total includes single-seat J-5, radar-equipped J-5A, and JJ-5 two-seat trainer variants."
+    },
+    {
+      "id": "claim-j5-firstflight",
+      "field": "firstFlight",
+      "value": "1956-07-19",
+      "variantId": "j-5",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "First Chinese-built MiG-17F flew on 19 July 1956."
+    },
+    {
+      "id": "claim-j5-entryyear",
+      "field": "entryYear",
+      "value": 1957,
+      "variantId": "j-5",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "Entered PLAAF service in 1957."
+    },
+    {
+      "id": "claim-j5-rcs",
+      "field": "rcsEstimate",
+      "value": "3-5 m²",
+      "variantId": "j-5",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Comparable to MiG-17F with similar airframe size and no RCS reduction features."
+    },
+    {
+      "id": "claim-j6-built",
+      "field": "built",
+      "value": 4500,
+      "variantId": "j-6",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "medium",
+      "conflictNotes": "Total includes all variants and exports as F-6. Some sources cite lower domestic-only figures."
+    },
+    {
+      "id": "claim-j6-firstflight",
+      "field": "firstFlight",
+      "value": "1958-12-17",
+      "variantId": "j-6",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "First Chinese-built MiG-19 flew on 17 December 1958."
+    },
+    {
+      "id": "claim-j6-entryyear",
+      "field": "entryYear",
+      "value": 1962,
+      "variantId": "j-6",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "Entered PLAAF service in 1962 after resolving early production quality issues."
+    },
+    {
+      "id": "claim-j6-rcs",
+      "field": "rcsEstimate",
+      "value": "3-5 m²",
+      "variantId": "j-6",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Comparable to MiG-19 with similar airframe size."
+    },
+    {
+      "id": "claim-mig25rb-built",
+      "field": "built",
+      "value": 220,
+      "variantId": "mig-25rb",
+      "sourceId": "src-testpilot-mig25rb",
+      "confidence": "medium",
+      "conflictNotes": "Total RB-family production. Production continued until 1982."
+    },
+    {
+      "id": "claim-mig25rb-firstflight",
+      "field": "firstFlight",
+      "value": "1972-02-21",
+      "variantId": "mig-25rb",
+      "sourceId": "src-testpilot-mig25rb",
+      "confidence": "high",
+      "conflictNotes": "First flight in February 1972; officially adopted by Soviet decree 18 December 1972."
+    },
+    {
+      "id": "claim-mig25rb-entryyear",
+      "field": "entryYear",
+      "value": 1972,
+      "variantId": "mig-25rb",
+      "sourceId": "src-testpilot-mig25rb",
+      "confidence": "high",
+      "conflictNotes": "Official adoption 18 December 1972."
+    },
+    {
+      "id": "claim-mig25rb-rcs",
+      "field": "rcsEstimate",
+      "value": "5-12 m²",
+      "variantId": "mig-25rb",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Large airframe with high-speed stainless-steel structure; comparable to MiG-25P with reconnaissance equipment."
+    },
+    {
+      "id": "claim-mistral-built",
+      "field": "built",
+      "value": 247,
+      "variantId": "mistral-se535",
+      "sourceId": "src-musee-air",
+      "confidence": "high",
+      "conflictNotes": "247 built per Musée de l'Air records."
+    },
+    {
+      "id": "claim-mistral-firstflight",
+      "field": "firstFlight",
+      "value": "1951-04-02",
+      "variantId": "mistral-se535",
+      "sourceId": "src-musee-air",
+      "confidence": "high",
+      "conflictNotes": "First flight 2 April 1951."
+    },
+    {
+      "id": "claim-mistral-entryyear",
+      "field": "entryYear",
+      "value": 1952,
+      "variantId": "mistral-se535",
+      "sourceId": "src-musee-air",
+      "confidence": "high",
+      "conflictNotes": "Entered Armée de l'Air service in 1952; served until 1961."
+    },
+    {
+      "id": "claim-mistral-rcs",
+      "field": "rcsEstimate",
+      "value": "3-6 m²",
+      "variantId": "mistral-se535",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Comparable to de Havilland Vampire with similar twin-boom airframe."
+    },
+    {
+      "id": "claim-vautour-iin-scope",
+      "field": "scopeEligibility",
+      "value": "Production all-weather interceptor variant",
+      "variantId": "vautour-iin",
+      "sourceId": "src-musee-air",
+      "confidence": "high",
+      "conflictNotes": "The record is restricted to the radar-equipped IIN interceptor; IIA attack and IIB bomber variants are excluded from this fighter-airframe project."
+    },
+    {
+      "id": "claim-vautour-firstflight",
+      "field": "firstFlight",
+      "value": "1954-10-16",
+      "variantId": "vautour-iin",
+      "sourceId": "src-dassault-military",
+      "confidence": "high",
+      "conflictNotes": "First flight of the SO.4050 Vautour II prototype on 16 October 1954."
+    },
+    {
+      "id": "claim-vautour-entryyear",
+      "field": "entryYear",
+      "value": 1958,
+      "variantId": "vautour-iin",
+      "sourceId": "src-musee-air",
+      "confidence": "high",
+      "conflictNotes": "The IIN interceptor entered operational Armée de l'Air service in 1958; the earlier 1956 date applies to the broader Vautour family."
+    },
+    {
+      "id": "claim-vautour-rcs",
+      "field": "rcsEstimate",
+      "value": "4-10 m²",
+      "variantId": "vautour-iin",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Twin-engine airframe with large fuselage and wing area; larger than single-engine contemporaries."
+    },
+    {
+      "id": "claim-mirage5f-built",
+      "field": "built",
+      "value": 50,
+      "variantId": "mirage-5f",
+      "sourceId": "src-c-aea-mirage5f",
+      "confidence": "high",
+      "conflictNotes": "50 aircraft originally built for Israel as Mirage 5J, embargoed 1969, taken into Armée de l'Air service as Mirage 5F."
+    },
+    {
+      "id": "claim-mirage5f-firstflight",
+      "field": "firstFlight",
+      "value": "1967-05-19",
+      "variantId": "mirage-5f",
+      "sourceId": "src-dassault-military",
+      "confidence": "high",
+      "conflictNotes": "Mirage 5 first flight 19 May 1967."
+    },
+    {
+      "id": "claim-mirage5f-entryyear",
+      "field": "entryYear",
+      "value": 1972,
+      "variantId": "mirage-5f",
+      "sourceId": "src-c-aea-mirage5f",
+      "confidence": "high",
+      "conflictNotes": "Entered Armée de l'Air service from 1972 after being stored since the 1969 embargo. Retired 1994."
+    },
+    {
+      "id": "claim-mirage5f-rcs",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "variantId": "mirage-5f",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Comparable to Mirage III with simplified avionics and similar delta-wing planform."
+    },
+    {
+      "id": "claim-mirage2c-built",
+      "field": "built",
+      "value": 95,
+      "variantId": "mirage-iiic",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "95 Mirage IIIC built for France. Additional export aircraft for Israel, South Africa, and Switzerland."
+    },
+    {
+      "id": "claim-mirage2c-firstflight",
+      "field": "firstFlight",
+      "value": "1960-10-09",
+      "variantId": "mirage-iiic",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "First flight of the Mirage IIIC on 9 October 1960."
+    },
+    {
+      "id": "claim-mirage2c-entryyear",
+      "field": "entryYear",
+      "value": 1961,
+      "variantId": "mirage-iiic",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "Entered Armée de l'Air operational service on 19 December 1961."
+    },
+    {
+      "id": "claim-mirage2c-rcs",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "variantId": "mirage-iiic",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Delta-wing planform with nose inlet; comparable to other Mirage III family members."
+    },
+    {
+      "id": "claim-mirage2e-built",
+      "field": "built",
+      "value": 183,
+      "variantId": "mirage-iiie",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "183 Mirage IIIE built for France. The IIIE was the most produced and most exported Mirage III variant."
+    },
+    {
+      "id": "claim-mirage2e-firstflight",
+      "field": "firstFlight",
+      "value": "1961-01-02",
+      "variantId": "mirage-iiie",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "First flight of the Mirage IIIE on 2 January 1961."
+    },
+    {
+      "id": "claim-mirage2e-entryyear",
+      "field": "entryYear",
+      "value": 1964,
+      "variantId": "mirage-iiie",
+      "sourceId": "src-dassault-mirage3",
+      "confidence": "high",
+      "conflictNotes": "First delivery to the Armée de l'Air in January 1964."
+    },
+    {
+      "id": "claim-mirage2e-rcs",
+      "field": "rcsEstimate",
+      "value": "3-8 m²",
+      "variantId": "mirage-iiie",
+      "sourceId": "src-rcs-method",
+      "confidence": "estimated",
+      "conflictNotes": "Similar airframe to Mirage IIIC with additional avionics; RCS is comparable."
+    },
+    {
+      "id": "claim-iaf-toofani-entry",
+      "field": "entryYear",
+      "value": 1953,
+      "variantId": "ouragan",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received Toofani (Ouragan) deliveries starting in 1953."
+    },
+    {
+      "id": "claim-iaf-vampire-entry",
+      "field": "entryYear",
+      "value": 1948,
+      "variantId": "vampire-f-fb",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received Vampire FB.52s starting in 1948, the IAF's first jet fighter."
+    },
+    {
+      "id": "claim-iaf-mig21pf-entry",
+      "field": "entryYear",
+      "value": 1963,
+      "variantId": "mig-21-pf-family",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received first MiG-21FL (PF family) in 1963."
+    },
+    {
+      "id": "claim-iaf-mig29-entry",
+      "field": "entryYear",
+      "value": 1986,
+      "variantId": "mig-29-912-913",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received first MiG-29 (9.12) in 1986."
+    },
+    {
+      "id": "claim-iaf-su7-entry",
+      "field": "entryYear",
+      "value": 1968,
+      "variantId": "su-7b-family",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received Su-7BM starting in 1968."
+    },
+    {
+      "id": "claim-iaf-mirage2000-entry",
+      "field": "entryYear",
+      "value": 1985,
+      "variantId": "mirage-2000h",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF received Mirage 2000H/TH starting in 1985."
+    },
+    {
+      "id": "claim-iaf-rafale-entry",
+      "field": "entryYear",
+      "value": 2020,
+      "variantId": "rafale-eh-dh",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "First batch of Rafale EH/DH arrived in India in October 2020."
+    },
+    {
+      "id": "claim-iaf-mig23mf-entry",
+      "field": "entryYear",
+      "value": 1982,
+      "variantId": "mig-23m",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF MiG-23MF 'Rakshak' first squadron raised May 1982. ~40 airframes. Retired 2006-07."
+    },
+    {
+      "id": "claim-iaf-mig23bn-entry",
+      "field": "entryYear",
+      "value": 1981,
+      "variantId": "mig-23b-bn",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF MiG-23BN 'Vijay' inducted 24 January 1981. 95 aircraft. Retired 2009."
+    },
+    {
+      "id": "claim-iaf-mig27ml-entry",
+      "field": "entryYear",
+      "value": 1986,
+      "variantId": "mig-27-md",
+      "sourceId": "src-iaf-history",
+      "confidence": "high",
+      "conflictNotes": "IAF MiG-27ML 'Bahadur' entered service mid-1980s; HAL license production."
+    },
+    {
+      "id": "claim-iaf-su30mki-entry",
+      "field": "entryYear",
+      "value": 2002,
+      "variantId": "su-30mki-family",
+      "sourceId": "src-times-india",
+      "confidence": "high",
+      "conflictNotes": "IAF Su-30MKI inducted 27 September 2002."
+    },
+    {
+      "id": "claim-iaf-mig29upg-entry",
+      "field": "entryYear",
+      "value": 2014,
+      "variantId": "mig-29smt-ubt-upg",
+      "sourceId": "src-iaf-history",
+      "confidence": "medium",
+      "conflictNotes": "MiG-29UPG upgrade program; first upgraded aircraft delivered to IAF circa 2014."
+    },
+    {
+      "id": "claim-iaf-mig25r-entry",
+      "field": "entryYear",
+      "value": 1981,
+      "variantId": "mig-25rb",
+      "sourceId": "src-pib-india",
+      "confidence": "high",
+      "conflictNotes": "IAF MiG-25R 'Garuda' inducted 17 August 1981, No.102 Sqn 'Trisonics'. 8 MiG-25R + 2 MiG-25U. Retired 1 May 2006."
+    },
+    {
+      "id": "claim-iaf-tejas-mk1-entry",
+      "field": "entryYear",
+      "value": 2016,
+      "variantId": "tejas-mk1",
+      "sourceId": "src-pib-india",
+      "confidence": "high",
+      "conflictNotes": "Tejas Mk 1 (FOC) inducted 1 July 2016, No.45 Sqn 'Flying Daggers'."
+    },
+    {
+      "id": "claim-iaf-tejas-mk1a-entry",
+      "field": "entryYear",
+      "value": 2024,
+      "variantId": "tejas-mk1",
+      "sourceId": "src-ada-tejas",
+      "confidence": "high",
+      "conflictNotes": "First Tejas Mk 1A delivery to IAF in 2024."
+    },
+    {
+      "id": "claim-vvs-su35s-entry",
+      "field": "entryYear",
+      "value": 2014,
+      "variantId": "su-35s-sk",
+      "sourceId": "src-uac-su35",
+      "confidence": "high",
+      "conflictNotes": "Su-35S entered Russian VKS service in 2014."
+    },
+    {
+      "id": "claim-vvs-su57-entry",
+      "field": "entryYear",
+      "value": 2020,
+      "variantId": "su-57-e",
+      "sourceId": "src-tass-su57",
+      "confidence": "high",
+      "conflictNotes": "First serial Su-57 delivered to the Russian Air Force on 25 December 2020 per TASS."
+    },
+    {
+      "id": "claim-plaaf-su27sk-entry",
+      "field": "entryYear",
+      "value": 1992,
+      "variantId": "su-27-spub",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "China received first Su-27SK (20 SK + 6 UBK) in 1992."
+    },
+    {
+      "id": "claim-plaaf-su30mkk-entry",
+      "field": "entryYear",
+      "value": 2000,
+      "variantId": "su-30mkk-mk2",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "PLAAF received first Su-30MKK deliveries in 2000."
+    },
+    {
+      "id": "claim-plaaf-su35sk-entry",
+      "field": "entryYear",
+      "value": 2016,
+      "variantId": "su-35s-sk",
+      "sourceId": "src-dod-china-2025",
+      "confidence": "high",
+      "conflictNotes": "China received Su-35SK deliveries in 2016."
+    },
+    {
+      "id": "claim-luftwaffe-canadair-sabre-entry",
+      "field": "entryYear",
+      "value": 1959,
+      "variantId": "canadair-sabre-mk56",
+      "sourceId": "src-bundeswehr-fighter-history",
+      "confidence": "high",
+      "conflictNotes": "The first operational fighter wing of the new Luftwaffe, JG 71, entered service with Canadair Sabre Mk.6 aircraft in June 1959."
+    },
+    {
+      "id": "claim-luftwaffe-f86k-entry",
+      "field": "entryYear",
+      "value": 1961,
+      "variantId": "f-86k",
+      "sourceId": "src-bundeswehr-jg74",
+      "confidence": "high",
+      "conflictNotes": "The F-86K-equipped Jagdgeschwader 74 entered service in 1961."
+    },
+    {
+      "id": "claim-luftwaffe-g91-role",
+      "field": "role",
+      "value": "Light fighter-bomber",
+      "variantId": "fiat-g91r",
+      "sourceId": "src-bundeswehr-fighter-history",
+      "confidence": "high",
+      "conflictNotes": "Bundeswehr service history identifies the Fiat G.91 as a light fighter-bomber operated by the Luftwaffe."
+    },
+    {
+      "id": "claim-luftwaffe-eurofighter-fleet",
+      "field": "built",
+      "value": 138,
+      "variantId": "eurofighter-luftwaffe",
+      "sourceId": "src-bundeswehr-eurofighter",
+      "confidence": "high",
+      "conflictNotes": "The official Bundeswehr fact sheet states a German Air Force fleet of 138 Eurofighters."
+    },
+    {
+      "id": "claim-ami-f104g-entry",
+      "field": "entryYear",
+      "value": 1963,
+      "variantId": "f-104g-italy",
+      "sourceId": "src-ami-f104",
+      "confidence": "high",
+      "conflictNotes": "The 4th Wing became the first Italian unit equipped with the supersonic F-104G in 1963."
+    },
+    {
+      "id": "claim-ami-f104s-entry",
+      "field": "entryYear",
+      "value": 1973,
+      "variantId": "f-104s-asa",
+      "sourceId": "src-ami-f104s",
+      "confidence": "high",
+      "conflictNotes": "The official 23rd Fighter Group history dates receipt of its first F-104S to 1973."
+    },
+    {
+      "id": "claim-ami-eurofighter-entry",
+      "field": "entryYear",
+      "value": 2004,
+      "variantId": "eurofighter-ami",
+      "sourceId": "src-ami-eurofighter",
+      "confidence": "high",
+      "conflictNotes": "The first Italian Eurofighter was delivered to the operational 4th Wing on 16 March 2004."
+    },
+    {
+      "id": "claim-swaf-j29-entry",
+      "field": "entryYear",
+      "value": 1951,
+      "variantId": "saab-j29",
+      "sourceId": "src-saab-tunnan",
+      "confidence": "high",
+      "conflictNotes": "Saab dates the first J 29A deliveries to Swedish squadrons to 1951."
+    },
+    {
+      "id": "claim-swaf-j32b-entry",
+      "field": "entryYear",
+      "value": 1958,
+      "variantId": "saab-j32b",
+      "sourceId": "src-saab-lansen",
+      "confidence": "high",
+      "conflictNotes": "Saab dates J 32B fighter basing at F 1 and F 12 to 1958-59."
+    },
+    {
+      "id": "claim-swaf-j35-entry",
+      "field": "entryYear",
+      "value": 1960,
+      "variantId": "saab-j35",
+      "sourceId": "src-saab-draken",
+      "confidence": "high",
+      "conflictNotes": "Saab records Swedish Air Force Draken service from 1960 to 1998."
+    },
+    {
+      "id": "claim-swaf-ja37-entry",
+      "field": "entryYear",
+      "value": 1980,
+      "variantId": "saab-ja37",
+      "sourceId": "src-saab-viggen",
+      "confidence": "medium",
+      "conflictNotes": "The dedicated JA 37 fighter entered operational conversion in 1980; the cited Saab history identifies it as the Viggen fighter branch."
+    },
+    {
+      "id": "claim-swaf-gripen-entry",
+      "field": "entryYear",
+      "value": 1997,
+      "variantId": "saab-jas39-ad",
+      "sourceId": "src-saab-gripen-service",
+      "confidence": "high",
+      "conflictNotes": "The first Swedish Gripen squadron became operational at F 7 Såtenäs in autumn 1997."
+    },
+    {
+      "id": "claim-jasdf-f104j-entry",
+      "field": "entryYear",
+      "value": 1962,
+      "variantId": "f-104j",
+      "sourceId": "src-jasdf-miho-displays",
+      "confidence": "high",
+      "conflictNotes": "The JASDF's official Miho exhibit dates F-104J equipping to March 1962."
+    },
+    {
+      "id": "claim-jasdf-f15j-entry",
+      "field": "entryYear",
+      "value": 1981,
+      "variantId": "f-15j",
+      "sourceId": "src-jasdf-history-1980s",
+      "confidence": "high",
+      "conflictNotes": "The JASDF history dates F-15 main-fighter unit deployment to 27 March 1981."
+    },
+    {
+      "id": "claim-jasdf-f2-entry",
+      "field": "entryYear",
+      "value": 2000,
+      "variantId": "mitsubishi-f2",
+      "sourceId": "src-jasdf-f2",
+      "confidence": "high",
+      "conflictNotes": "The official Air Park history states that F-2 unit deployment began in 2000."
+    },
+    {
+      "id": "claim-iaf-nesher-entry",
+      "field": "entryYear",
+      "value": 1971,
+      "variantId": "iai-nesher",
+      "sourceId": "src-iai-history",
+      "confidence": "medium",
+      "conflictNotes": "IAI dates the first Nesher flight to 1970; production aircraft entered Israeli squadron service in 1971."
+    },
+    {
+      "id": "claim-iaf-kfir-entry",
+      "field": "entryYear",
+      "value": 1975,
+      "variantId": "iai-kfir",
+      "sourceId": "src-iai-history",
+      "confidence": "high",
+      "conflictNotes": "IAI explicitly dates Kfir entry into Israeli Air Force service to 1975."
+    },
+    {
+      "id": "claim-iaf-f15i-entry",
+      "field": "entryYear",
+      "value": 1998,
+      "variantId": "f-15i",
+      "sourceId": "src-idf-f15-f16i-operations",
+      "confidence": "medium",
+      "conflictNotes": "The F-15I fleet entered Israeli service in 1998 and is documented by the IDF in operational combat use."
+    },
+    {
+      "id": "claim-iaf-f16i-entry",
+      "field": "entryYear",
+      "value": 2004,
+      "variantId": "f-16i",
+      "sourceId": "src-idf-f15-f16i-operations",
+      "confidence": "medium",
+      "conflictNotes": "The first F-16I squadron was established in 2004; the IDF documents the variant in operational combat use."
+    },
+    {
+      "id": "claim-iaf-f35i-entry",
+      "field": "entryYear",
+      "value": 2017,
+      "variantId": "f-35i",
+      "sourceId": "src-idf-f35i-operational",
+      "confidence": "high",
+      "conflictNotes": "The IDF declared the F-35I Adir operational in December 2017 after a year-long qualification period."
+    },
+    {
+      "id": "claim-paf-jf17-entry",
+      "field": "entryYear",
+      "value": 2010,
+      "variantId": "jf-17",
+      "sourceId": "src-pakistan-pid-jf17",
+      "confidence": "medium",
+      "conflictNotes": "Serial production began in 2009 and the first operational PAF squadron stood up in 2010; the government source confirms the production and multi-squadron induction program."
+    },
+    {
+      "id": "claim-rocaf-fck1-entry",
+      "field": "entryYear",
+      "value": 1994,
+      "variantId": "f-ck-1",
+      "sourceId": "src-rocaf-third-wing-history",
+      "confidence": "high",
+      "conflictNotes": "The official wing history dates formation of the first operational Ching-Kuo squadron to 28 December 1994; receipt of production aircraft began in 1992."
+    },
+    {
+      "id": "claim-rocaf-f5ef-entry",
+      "field": "entryYear",
+      "value": 1974,
+      "variantId": "f-5ef",
+      "sourceId": "src-rocaf-first-wing-history",
+      "confidence": "high",
+      "conflictNotes": "The official First Tactical Fighter Wing history dates its conversion to the F-5E/F to 17 December 1974."
+    },
+    {
+      "id": "claim-rocaf-mirage-entry",
+      "field": "entryYear",
+      "value": 1997,
+      "variantId": "mirage-2000-5ei",
+      "sourceId": "src-rocaf-mirage-2000-5",
+      "confidence": "high",
+      "conflictNotes": "The Republic of China Air Force identifies itself as the first Mirage 2000-5 operator and explicitly dates introduction to 1997."
+    },
+    {
+      "id": "claim-rokaf-kf16-entry",
+      "field": "entryYear",
+      "value": 1994,
+      "variantId": "kf-16",
+      "sourceId": "src-rok-kf16-deployment",
+      "confidence": "high",
+      "conflictNotes": "The Republic of Korea Air Force states that it accepted the first domestically produced KF-16 in December 1994 and deployed the aircraft to combat wings."
+    },
+    {
+      "id": "claim-rokaf-f15k-entry",
+      "field": "entryYear",
+      "value": 2005,
+      "variantId": "f-15k",
+      "sourceId": "src-rok-f15k-delivery",
+      "confidence": "high",
+      "conflictNotes": "The Defense Media Agency records the first two F-15K aircraft arriving in South Korea in 2005 with ROKAF delivery pilots."
+    },
+    {
+      "id": "claim-rcaf-sabre-entry",
+      "field": "entryYear",
+      "value": 1951,
+      "variantId": "canadair-sabre-rcaf",
+      "sourceId": "src-rcaf-korea-cold-war-fighters",
+      "confidence": "high",
+      "conflictNotes": "The RCAF states that its first NATO squadrons were equipped with Canadian-built Sabres in the United Kingdom in May 1951."
+    },
+    {
+      "id": "claim-rcaf-cf100-entry",
+      "field": "entryYear",
+      "value": 1953,
+      "variantId": "cf-100",
+      "sourceId": "src-rcaf-korea-cold-war-fighters",
+      "confidence": "high",
+      "conflictNotes": "The official service history dates the first CF-100 operational arrival to June 1953; the historical-aircraft record separately dates initial strength accounting to 1951."
+    },
+    {
+      "id": "claim-rcaf-cf101-entry",
+      "field": "entryYear",
+      "value": 1961,
+      "variantId": "cf-101",
+      "sourceId": "src-rcaf-425-history",
+      "confidence": "high",
+      "conflictNotes": "425 Squadron's official history dates its re-equipment with the CF-101 to 1961."
+    },
+    {
+      "id": "claim-rcaf-cf104-entry",
+      "field": "entryYear",
+      "value": 1962,
+      "variantId": "cf-104",
+      "sourceId": "src-rcaf-cf104-delivery",
+      "confidence": "high",
+      "conflictNotes": "CF-104s were taken on Canadian strength in 1961; operational delivery to the NATO force in Europe began in 1962."
+    },
+    {
+      "id": "claim-rcaf-cf5-entry",
+      "field": "entryYear",
+      "value": 1968,
+      "variantId": "cf-5",
+      "sourceId": "src-rcaf-434-history",
+      "confidence": "high",
+      "conflictNotes": "The official 434 Squadron history states that the unit stood up with new Canadair-built CF-5 fighters in February 1968."
+    },
+    {
+      "id": "claim-usn-super-hornet-entry",
+      "field": "entryYear",
+      "value": 2001,
+      "variantId": "fa-18ef",
+      "sourceId": "src-usn-super-hornet-ioc",
+      "confidence": "high",
+      "conflictNotes": "The Navy dates initial operational capability with VFA-115 to September 2001; 1999 was the first production delivery, not operational fleet service."
+    },
+    {
+      "id": "claim-usaf-f15ex-entry",
+      "field": "entryYear",
+      "value": 2024,
+      "variantId": "f-15ex",
+      "sourceId": "src-usaf-f15ex-operational",
+      "confidence": "high",
+      "conflictNotes": "Test aircraft were delivered beginning in 2021, but the first operational unit received its first F-15EX on 5 June 2024."
+    },
+    {
+      "id": "claim-usaf-f15ex-built",
+      "field": "built",
+      "value": 16,
+      "variantId": "f-15ex",
+      "sourceId": "src-usaf-f15ex-deliveries",
+      "confidence": "high",
+      "conflictNotes": "The official program office records delivery of F-15EX aircraft 14, 15, and 16 in 2025; 16 is the latest explicitly evidenced cumulative delivery count in the dataset."
+    },
+    {
+      "id": "claim-us-scope-f-80abc",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-80abc",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-84bcdeg",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-84bcdeg",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-86aef",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-86aef",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-89-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-89-series",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-86dl",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-86dl",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-94-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-94-series",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-84f",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-84f",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-100-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-100-series",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-102a",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-102a",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-86h",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-86h",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-101-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-101-series",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-104ac",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-104ac",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-105bdf",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-105bdf",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-106ab",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-106ab",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-5ae",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-5ae",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-105g",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-105g",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-15ab",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-15ab",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-4g",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-4g",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-16ab",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-16ab",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-15cd",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-15cd",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-16cd",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-16cd",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-15e",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-15e",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-22a",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-22a",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-35a",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-35a",
+      "sourceId": "src-usaf-museum",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; the National Museum of the United States Air Force documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-fh-1",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "fh-1",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f2h-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f2h-series",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f9f-panther",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f9f-panther",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-ef-10b",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "ef-10b",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f10b",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f10b",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f6a",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f6a",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f7u-3",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f7u-3",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f9f-8",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f9f-8",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f1c",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f1c",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-11a",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-11a",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f3b",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f3b",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f8-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f8-series",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-mf-3b",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "mf-3b",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-af-1e",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "af-1e",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-4-series",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-4-series",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-14abd",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-14abd",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-fa-18ab",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "fa-18ab",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-fa-18cd",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "fa-18cd",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-ea-18g",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "ea-18g",
+      "sourceId": "src-nhhc",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval History and Heritage Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-35b",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-35b",
+      "sourceId": "src-navair",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval Air Systems Command documents the type or variant in operational U.S. service."
+    },
+    {
+      "id": "claim-us-scope-f-35c",
+      "field": "scopeEligibility",
+      "value": "Series-produced fighter/interceptor or fighter-derived combat variant in operational United States military service",
+      "variantId": "f-35c",
+      "sourceId": "src-navair",
+      "confidence": "high",
+      "conflictNotes": "Included under the project's fighter-airframe rule; Naval Air Systems Command documents the type or variant in operational U.S. service."
     }
   ]
 }
