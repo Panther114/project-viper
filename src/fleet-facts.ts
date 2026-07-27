@@ -1,8 +1,90 @@
 import type { Aircraft } from './data'
 
-/** Always a plain integer string, no prose. */
 export function formatBuilt(item: Aircraft): string {
-  return String(item.built)
+  const quantities = item.facts.quantities.filter(
+    (quantity) => quantity.verification !== 'pending-verification',
+  )
+  if (!quantities.length) return 'Pending verification'
+  return quantities
+    .map((quantity) => `${quantity.count} ${quantity.type} (${quantity.scope})`)
+    .join('; ')
+}
+
+const formatRange = (min: number, max: number) => (min === max ? String(min) : `${min}–${max}`)
+
+export function formatCrew(item: Aircraft): string {
+  const { min, max, verification } = item.facts.crew
+  return verification === 'pending-verification' ? 'Pending verification' : formatRange(min, max)
+}
+
+export function formatEngines(item: Aircraft): string {
+  const engines = item.facts.engines.filter(
+    (engine) => engine.verification !== 'pending-verification',
+  )
+  return engines.length
+    ? engines.map((engine) => `${engine.count}× ${engine.model}`).join('; ')
+    : 'Pending verification'
+}
+
+export function formatSpeeds(item: Aircraft): string {
+  const speeds = item.facts.speeds.filter(
+    (speed) => speed.verification !== 'pending-verification',
+  )
+  return speeds.length
+    ? speeds
+        .map(
+          (speed) =>
+            `${formatRange(speed.values.min, speed.values.max)} ${speed.unit} (${speed.kind}; ${speed.conditions})`,
+        )
+        .join('; ')
+    : 'Pending verification'
+}
+
+export function formatRanges(item: Aircraft): string {
+  const ranges = item.facts.ranges.filter(
+    (range) => range.verification !== 'pending-verification',
+  )
+  return ranges.length
+    ? ranges
+        .map(
+          (range) =>
+            `${formatRange(range.values.min, range.values.max)} ${range.unit} (${range.kind}; ${range.conditions})`,
+        )
+        .join('; ')
+    : 'Pending verification'
+}
+
+export function formatStations(item: Aircraft, location: 'internal' | 'external'): string {
+  const stations = item.facts.stations.filter(
+    (station) =>
+      station.location === location &&
+      station.verification !== 'pending-verification',
+  )
+  return stations.length
+    ? stations
+        .map(
+          (station) =>
+            `${formatRange(station.counts.min, station.counts.max)} ${station.kind}${station.notes ? ` (${station.notes})` : ''}`,
+        )
+        .join('; ')
+    : 'Pending verification'
+}
+
+export function formatWeapons(item: Aircraft): string {
+  const weapons = item.facts.weapons.filter(
+    (weapon) => weapon.verification !== 'pending-verification',
+  )
+  return weapons.length
+    ? weapons
+        .map((weapon) => `${weapon.designation} [${weapon.integration}]`)
+        .join('; ')
+    : 'Pending verification'
+}
+
+export function formatRcs(item: Aircraft): string {
+  const rcs = item.facts.rcs
+  if (rcs.verification === 'pending-verification') return 'Pending engineering estimate'
+  return `${formatRange(rcs.valuesM2.min, rcs.valuesM2.max)} m² (${rcs.method}; ${rcs.band}; ${rcs.aspect})`
 }
 
 /** Country list only; semicolon-separated. */

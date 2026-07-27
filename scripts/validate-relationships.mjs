@@ -1,12 +1,11 @@
 import { readFile } from 'node:fs/promises'
-import ts from 'typescript'
-
-const source = await readFile(new URL('../src/relationships.ts', import.meta.url), 'utf8')
-const compiled = ts.transpileModule(source, {
-  compilerOptions: { module: ts.ModuleKind.ES2022, target: ts.ScriptTarget.ES2022 },
-}).outputText
-const moduleUrl = `data:text/javascript;base64,${Buffer.from(compiled).toString('base64')}`
-const { relationshipsByTree } = await import(moduleUrl)
+const relationshipCatalog = JSON.parse(
+  await readFile(new URL('../src/data/relationships.json', import.meta.url), 'utf8'),
+)
+if (relationshipCatalog.schemaVersion !== 1) {
+  throw new Error(`Unsupported relationship schema: ${relationshipCatalog.schemaVersion}`)
+}
+const relationshipsByTree = relationshipCatalog.trees
 
 const library = JSON.parse(
   await readFile(new URL('../src/data/aircraft-library.json', import.meta.url), 'utf8'),
@@ -14,6 +13,10 @@ const library = JSON.parse(
 const treeCatalog = JSON.parse(
   await readFile(new URL('../src/data/tech-trees.json', import.meta.url), 'utf8'),
 )
+const research = JSON.parse(
+  await readFile(new URL('../src/data/aircraft-research.json', import.meta.url), 'utf8'),
+)
+const sourceIds = new Set(research.sources.map((source) => source.id))
 const libraryIds = new Set(library.aircraft.map((record) => record.id))
 const allowed = new Set([
   'direct_development',
@@ -28,12 +31,34 @@ const allowed = new Set([
 ])
 
 let relationshipCount = 0
+const relationshipIds = new Set()
 for (const tree of treeCatalog.trees) {
   const relationships = relationshipsByTree[tree.id]
   if (!Array.isArray(relationships)) throw new Error(`${tree.id} relationship list is missing`)
   const placedIds = new Set(tree.placements.map((placement) => placement.aircraftId))
   const relationshipKeys = new Set()
   for (const relationship of relationships) {
+    if (typeof relationship.id !== 'string' || !relationship.id) {
+      throw new Error(`${tree.id} has a relationship without a stable id`)
+    }
+    if (relationshipIds.has(relationship.id)) {
+      throw new Error(`Duplicate relationship id: ${relationship.id}`)
+    }
+    relationshipIds.add(relationship.id)
+    if (!['direct', 'inferred', 'pending'].includes(relationship.basis)) {
+      throw new Error(`${relationship.id} has invalid evidence basis: ${relationship.basis}`)
+    }
+    if (typeof relationship.rationale !== 'string' || !relationship.rationale) {
+      throw new Error(`${relationship.id} is missing a rationale`)
+    }
+    if (!Array.isArray(relationship.sourceIds)) {
+      throw new Error(`${relationship.id}.sourceIds must be an array`)
+    }
+    for (const sourceId of relationship.sourceIds) {
+      if (!sourceIds.has(sourceId)) {
+        throw new Error(`${relationship.id} references unknown source: ${sourceId}`)
+      }
+    }
     if (!allowed.has(relationship.type)) {
       throw new Error(`${tree.id} has invalid relationship type: ${relationship.type}`)
     }

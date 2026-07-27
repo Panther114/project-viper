@@ -45,6 +45,7 @@ agents.md
 CLAUDE.md
 GEMINI.md
 COPILOT.md
+/status.md
 .agents/
 .codex/
 .claude/

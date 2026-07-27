@@ -11,7 +11,18 @@ import {
   X,
 } from 'lucide-react'
 import { type Aircraft, type Category } from './data'
-import { flagImageUrl, formatBuilt, operatorFlags } from './fleet-facts'
+import {
+  flagImageUrl,
+  formatBuilt,
+  formatCrew,
+  formatEngines,
+  formatRanges,
+  formatRcs,
+  formatSpeeds,
+  formatStations,
+  formatWeapons,
+  operatorFlags,
+} from './fleet-facts'
 import type { Relationship } from './relationships'
 import { defaultSheet, sheets, type LineageSheet, type SheetId } from './sheets'
 
@@ -604,7 +615,7 @@ function SearchOverlay({
   )
 }
 
-function BlueprintView({ src, label, itemName }: { src: string; label: string; itemName: string }) {
+function BlueprintView({ src, label, itemName }: { src: string | null; label: string; itemName: string }) {
   const [failedImage, setFailedImage] = useState<string | null>(null)
 
   return (
@@ -647,16 +658,16 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
     ['Status', item.status],
     ['Role', item.role],
     ['First flight', item.firstFlight],
-    ['Maximum speed', item.speed],
-    ['Range', item.range],
-    ['Crew', item.crew],
-    ['Internal slots', item.internalSlots],
-    ['External slots', item.externalSlots],
-    ['RCS estimate', item.rcsEstimate],
-    ['Engine', item.engine],
+    ['Maximum speed', formatSpeeds(item)],
+    ['Range', formatRanges(item)],
+    ['Crew', formatCrew(item)],
+    ['Internal stations', formatStations(item, 'internal')],
+    ['External stations', formatStations(item, 'external')],
+    ['Estimated RCS range', formatRcs(item)],
+    ['Engine', formatEngines(item)],
     ['Operators', ''],
-    ['Airframes built', formatBuilt(item)],
-    ['Loadout', item.loadout],
+    ['Recorded airframes', formatBuilt(item)],
+    ['Loadout', formatWeapons(item)],
     ['Aliases', item.aliases?.join(' · ') || 'None'],
   ]
 
@@ -664,7 +675,7 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
     'Manufacturer',
     'Designation',
     'Status',
-    'Airframes built',
+    'Recorded airframes',
     'Loadout',
     'Aliases',
   ])
@@ -717,6 +728,12 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
           </div>
         ))}
       </section>
+      <p className="record-data-note">
+        RCS values are comparative engineering estimates, not measured specifications; aspect,
+        frequency band, aircraft configuration, and external stores can materially change the
+        result. Recorded-airframe totals may describe new production, operator acquisitions, or
+        conversions when the public record does not separate them.
+      </p>
 
     </main>
   )

@@ -20,293 +20,639 @@
           "aircraftId": "f-80abc",
           "column": "Air superiority",
           "entryYear": 1945,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-80abc",
+          "configurationIds": [
+            "cfg-f-80abc-default"
+          ]
         },
         {
           "aircraftId": "fh-1",
           "column": "Naval fighters",
           "entryYear": 1947,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-fh-1",
+          "configurationIds": [
+            "cfg-fh-1-default"
+          ]
         },
         {
           "aircraftId": "f-84bcdeg",
           "column": "Strike",
           "entryYear": 1947,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-84bcdeg",
+          "configurationIds": [
+            "cfg-f-84bcdeg-default"
+          ]
         },
         {
           "aircraftId": "f-86aef",
           "column": "Air superiority",
           "entryYear": 1949,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ]
         },
         {
           "aircraftId": "f2h-series",
           "column": "Naval fighters",
           "entryYear": 1949,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f2h-series",
+          "configurationIds": [
+            "cfg-f2h-series-default"
+          ]
         },
         {
           "aircraftId": "f9f-panther",
           "column": "Naval fighters",
           "entryYear": 1949,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f9f-panther",
+          "configurationIds": [
+            "cfg-f9f-panther-default"
+          ]
         },
         {
           "aircraftId": "f-89-series",
           "column": "Interceptors",
           "entryYear": 1950,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-89-series",
+          "configurationIds": [
+            "cfg-f-89-series-default"
+          ]
         },
         {
           "aircraftId": "f-86dl",
           "column": "Interceptors",
           "entryYear": 1951,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-86dl",
+          "configurationIds": [
+            "cfg-f-86dl-default"
+          ]
         },
         {
           "aircraftId": "f-94-series",
           "column": "Interceptors",
           "entryYear": 1950,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-94-series",
+          "configurationIds": [
+            "cfg-f-94-series-default"
+          ]
         },
         {
           "aircraftId": "f-84f",
           "column": "Strike",
           "entryYear": 1954,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-84f",
+          "configurationIds": [
+            "cfg-f-84f-default"
+          ]
         },
         {
           "aircraftId": "ef-10b",
           "column": "Electronic warfare",
           "entryYear": 1962,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-ef-10b",
+          "configurationIds": [
+            "cfg-ef-10b-default"
+          ]
         },
         {
           "aircraftId": "f10b",
           "column": "Naval fighters",
           "entryYear": 1951,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "F3D-2 Skyknight",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f10b",
+          "configurationIds": [
+            "cfg-f10b-default"
+          ]
         },
         {
           "aircraftId": "f6a",
           "column": "Naval fighters",
           "entryYear": 1956,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "F4D-1 Skyray",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f6a",
+          "configurationIds": [
+            "cfg-f6a-default"
+          ]
         },
         {
           "aircraftId": "f7u-3",
           "column": "Naval fighters",
           "entryYear": 1954,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f7u-3",
+          "configurationIds": [
+            "cfg-f7u-3-default"
+          ]
         },
         {
           "aircraftId": "f9f-8",
           "column": "Naval fighters",
           "entryYear": 1955,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f9f-8",
+          "configurationIds": [
+            "cfg-f9f-8-default"
+          ]
         },
         {
           "aircraftId": "f-100-series",
           "column": "Multirole",
           "entryYear": 1954,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-100-series",
+          "configurationIds": [
+            "cfg-f-100-series-default"
+          ]
         },
         {
           "aircraftId": "f-102a",
           "column": "Interceptors",
           "entryYear": 1956,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-102a",
+          "configurationIds": [
+            "cfg-f-102a-default"
+          ]
         },
         {
           "aircraftId": "f1c",
           "column": "Naval fighters",
           "entryYear": 1955,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "FJ-3 Fury",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f1c",
+          "configurationIds": [
+            "cfg-f1c-default"
+          ]
         },
         {
           "aircraftId": "f-86h",
           "column": "Strike",
           "entryYear": 1954,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-86h",
+          "configurationIds": [
+            "cfg-f-86h-default"
+          ]
         },
         {
           "aircraftId": "f-101-series",
           "column": "Multirole",
           "entryYear": 1957,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-101-series",
+          "configurationIds": [
+            "cfg-f-101-series-default"
+          ]
         },
         {
           "aircraftId": "f-104ac",
           "column": "Multirole",
           "entryYear": 1958,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-104ac",
+          "configurationIds": [
+            "cfg-f-104ac-default"
+          ]
         },
         {
           "aircraftId": "f-11a",
           "column": "Naval fighters",
           "entryYear": 1957,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f-11a",
+          "configurationIds": [
+            "cfg-f-11a-default"
+          ]
         },
         {
           "aircraftId": "f-105bdf",
           "column": "Strike",
           "entryYear": 1958,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-105bdf",
+          "configurationIds": [
+            "cfg-f-105bdf-default"
+          ]
         },
         {
           "aircraftId": "f3b",
           "column": "Naval fighters",
           "entryYear": 1956,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "F3H-2 Demon",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f3b",
+          "configurationIds": [
+            "cfg-f3b-default"
+          ]
         },
         {
           "aircraftId": "f8-series",
           "column": "Naval fighters",
           "entryYear": 1957,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f8-series",
+          "configurationIds": [
+            "cfg-f8-series-default"
+          ]
         },
         {
           "aircraftId": "mf-3b",
           "column": "Naval fighters",
           "entryYear": 1956,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "F3H-2M Demon",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-mf-3b",
+          "configurationIds": [
+            "cfg-mf-3b-default"
+          ]
         },
         {
           "aircraftId": "af-1e",
           "column": "Naval strike",
           "entryYear": 1957,
-          "sourceIds": ["src-nhhc"]
+          "displayName": "FJ-4B Fury",
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-af-1e",
+          "configurationIds": [
+            "cfg-af-1e-default"
+          ]
         },
         {
           "aircraftId": "f-106ab",
           "column": "Interceptors",
           "entryYear": 1959,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-106ab",
+          "configurationIds": [
+            "cfg-f-106ab-default"
+          ]
         },
         {
           "aircraftId": "f-4-series",
           "column": "Naval strike",
           "entryYear": 1961,
           "displayName": "F-4B/J/N",
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-f-4-series",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ]
         },
         {
           "aircraftId": "f-5ae",
           "column": "Multirole",
           "entryYear": 1964,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-5ae",
+          "configurationIds": [
+            "cfg-f-5ae-default"
+          ]
         },
         {
           "aircraftId": "f-4-series",
           "column": "Multirole",
           "entryYear": 1963,
           "displayName": "F-4C/D/E",
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-4-series-2",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ]
         },
         {
           "aircraftId": "f-105g",
           "column": "Electronic warfare",
           "entryYear": 1970,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-105g",
+          "configurationIds": [
+            "cfg-f-105g-default"
+          ]
         },
         {
           "aircraftId": "f-14abd",
           "column": "Naval fighters",
-          "entryYear": 1974,
-          "sourceIds": ["src-nhhc"]
+          "entryYear": 1972,
+          "sourceIds": [
+            "src-nnam-f14a"
+          ],
+          "id": "pl-united-states-f-14abd",
+          "configurationIds": [
+            "cfg-f-14abd-default"
+          ],
+          "displayName": "F-14A Tomcat",
+          "operatorVariant": "F-14A baseline; F-14B and F-14D material splits remain open",
+          "operatorRole": "Fleet air-defense / air-superiority fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2006"
         },
         {
           "aircraftId": "f-15ab",
           "column": "Air superiority",
           "entryYear": 1976,
-          "sourceIds": ["src-usaf-facts"]
+          "sourceIds": [
+            "src-usaf-final-f15a-retirement"
+          ],
+          "id": "pl-united-states-f-15ab",
+          "configurationIds": [
+            "cfg-f-15ab-default"
+          ],
+          "displayName": "F-15A/B Eagle",
+          "operatorVariant": "USAF F-15A/B; final Air Force F-15A retired in 2009",
+          "operatorRole": "Air-superiority fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2009"
         },
         {
           "aircraftId": "f-4g",
           "column": "Electronic warfare",
           "entryYear": 1978,
-          "sourceIds": ["src-usaf-museum"]
+          "sourceIds": [
+            "src-usaf-museum"
+          ],
+          "id": "pl-united-states-f-4g",
+          "configurationIds": [
+            "cfg-f-4g-default"
+          ]
         },
         {
           "aircraftId": "f-16ab",
           "column": "Multirole",
-          "entryYear": 1978,
-          "sourceIds": ["src-usaf-facts"]
+          "entryYear": 1979,
+          "sourceIds": [
+            "src-hill-f16-first-operational-delivery"
+          ],
+          "id": "pl-united-states-f-16ab",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "displayName": "F-16A/B Fighting Falcon",
+          "operatorVariant": "First operational USAF F-16A delivered 6 January 1979; later adversary-service configurations require separate operator records"
         },
         {
           "aircraftId": "fa-18ab",
           "column": "Naval strike",
           "entryYear": 1983,
-          "sourceIds": ["src-nhhc"]
+          "sourceIds": [
+            "src-nhhc"
+          ],
+          "id": "pl-united-states-fa-18ab",
+          "configurationIds": [
+            "cfg-fa-18ab-default"
+          ]
         },
         {
           "aircraftId": "f-15cd",
           "column": "Air superiority",
           "entryYear": 1979,
-          "sourceIds": ["src-usaf-facts"]
+          "sourceIds": [
+            "src-usaf-facts"
+          ],
+          "id": "pl-united-states-f-15cd",
+          "configurationIds": [
+            "cfg-f-15cd-default"
+          ]
         },
         {
           "aircraftId": "f-16cd",
           "column": "Multirole",
           "entryYear": 1984,
-          "sourceIds": ["src-usaf-facts"]
+          "sourceIds": [
+            "src-usaf-facts"
+          ],
+          "id": "pl-united-states-f-16cd",
+          "configurationIds": [
+            "cfg-f-16cd-default"
+          ]
         },
         {
           "aircraftId": "f-15e",
           "column": "Strike",
           "entryYear": 1988,
-          "sourceIds": ["src-usaf-facts"]
+          "sourceIds": [
+            "src-usaf-facts"
+          ],
+          "id": "pl-united-states-f-15e",
+          "configurationIds": [
+            "cfg-f-15e-default"
+          ]
         },
         {
           "aircraftId": "fa-18cd",
           "column": "Naval strike",
           "entryYear": 1987,
-          "sourceIds": ["src-navair"]
+          "sourceIds": [
+            "src-navair"
+          ],
+          "id": "pl-united-states-fa-18cd",
+          "configurationIds": [
+            "cfg-fa-18cd-default"
+          ]
         },
         {
           "aircraftId": "fa-18ef",
           "column": "Naval strike",
           "entryYear": 2001,
-          "sourceIds": ["src-usn-super-hornet-ioc"]
+          "sourceIds": [
+            "src-usn-super-hornet-ioc"
+          ],
+          "id": "pl-united-states-fa-18ef",
+          "configurationIds": [
+            "cfg-fa-18ef-default"
+          ]
         },
         {
           "aircraftId": "f-22a",
           "column": "Air superiority",
-          "entryYear": 2005,
-          "sourceIds": ["src-usaf-facts"]
+          "entryYear": 2003,
+          "sourceIds": [
+            "src-usaf-f22-tyndall-2003"
+          ],
+          "id": "pl-united-states-f-22a",
+          "configurationIds": [
+            "cfg-f-22a-default"
+          ],
+          "displayName": "F-22A Raptor",
+          "operatorVariant": "USAF F-22A",
+          "operatorRole": "Air-dominance fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "ea-18g",
           "column": "Electronic warfare",
           "entryYear": 2009,
-          "sourceIds": ["src-navair"]
+          "sourceIds": [
+            "src-navair"
+          ],
+          "id": "pl-united-states-ea-18g",
+          "configurationIds": [
+            "cfg-ea-18g-default"
+          ]
         },
         {
           "aircraftId": "f-35a",
           "column": "Multirole",
           "entryYear": 2016,
-          "sourceIds": ["src-usaf-facts"]
+          "sourceIds": [
+            "src-usaf-facts"
+          ],
+          "id": "pl-united-states-f-35a",
+          "configurationIds": [
+            "cfg-f-35a-default"
+          ]
         },
         {
           "aircraftId": "f-35b",
           "column": "Naval strike",
           "entryYear": 2015,
-          "sourceIds": ["src-navair"]
+          "sourceIds": [
+            "src-navair"
+          ],
+          "id": "pl-united-states-f-35b",
+          "configurationIds": [
+            "cfg-f-35b-default"
+          ]
         },
         {
           "aircraftId": "f-35c",
           "column": "Naval strike",
           "entryYear": 2019,
-          "sourceIds": ["src-navair"]
+          "sourceIds": [
+            "src-navair"
+          ],
+          "id": "pl-united-states-f-35c",
+          "configurationIds": [
+            "cfg-f-35c-default"
+          ]
         },
         {
           "aircraftId": "f-15ex",
           "column": "Multirole",
           "entryYear": 2024,
-          "sourceIds": ["src-usaf-f15ex-operational"]
+          "sourceIds": [
+            "src-usaf-f15ex-operational"
+          ],
+          "id": "pl-united-states-f-15ex",
+          "configurationIds": [
+            "cfg-f-15ex-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "United States Air Force",
+          "United States Navy",
+          "United States Marine Corps"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-nnam-f14a",
+          "src-usaf-f22-tyndall-2003",
+          "src-usaf-f22-factsheet",
+          "src-hill-f16-first-operational-delivery",
+          "src-usaf-final-f15a-retirement",
+          "src-navair-f14-program-closure",
+          "src-aflcmc-f15ex-deliveries-2025",
+          "src-gao-f15ex-2025"
+        ]
+      }
     },
     {
       "id": "soviet-russian",
@@ -327,220 +673,445 @@
           "aircraftId": "mig-9",
           "column": "Air superiority",
           "entryYear": 1946,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-9",
+          "configurationIds": [
+            "cfg-mig-9-default"
+          ]
         },
         {
           "aircraftId": "yak-15",
           "column": "Air superiority",
           "entryYear": 1947,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-15",
+          "configurationIds": [
+            "cfg-yak-15-default"
+          ]
         },
         {
           "aircraftId": "mig-15-bis",
           "column": "Air superiority",
           "entryYear": 1949,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-15-bis",
+          "configurationIds": [
+            "cfg-mig-15-bis-default"
+          ]
         },
         {
           "aircraftId": "yak-17",
           "column": "Air superiority",
           "entryYear": 1948,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-17",
+          "configurationIds": [
+            "cfg-yak-17-default"
+          ]
         },
         {
           "aircraftId": "yak-23",
           "column": "Air superiority",
           "entryYear": 1949,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-23",
+          "configurationIds": [
+            "cfg-yak-23-default"
+          ]
         },
         {
           "aircraftId": "la-15",
           "column": "Air superiority",
           "entryYear": 1949,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-la-15",
+          "configurationIds": [
+            "cfg-la-15-default"
+          ]
         },
         {
           "aircraftId": "mig-17-f",
           "column": "Air superiority",
           "entryYear": 1952,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-17-f",
+          "configurationIds": [
+            "cfg-mig-17-f-default"
+          ]
         },
         {
           "aircraftId": "mig-19-s",
           "column": "Air superiority",
           "entryYear": 1955,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-19-s",
+          "configurationIds": [
+            "cfg-mig-19-s-default"
+          ]
         },
         {
           "aircraftId": "su-7",
           "column": "Air superiority",
           "entryYear": 1959,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-7",
+          "configurationIds": [
+            "cfg-su-7-default"
+          ]
         },
         {
           "aircraftId": "mig-21-f-f13",
           "column": "Air superiority",
           "entryYear": 1959,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-21-f-f13",
+          "configurationIds": [
+            "cfg-mig-21-f-f13-default"
+          ]
         },
         {
           "aircraftId": "mig-23s",
           "column": "Air superiority",
           "entryYear": 1969,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-23s",
+          "configurationIds": [
+            "cfg-mig-23s-default"
+          ]
         },
         {
           "aircraftId": "mig-23m",
           "column": "Air superiority",
           "entryYear": 1972,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-23m",
+          "configurationIds": [
+            "cfg-mig-23m-default"
+          ]
         },
         {
           "aircraftId": "mig-23ml-family",
           "column": "Air superiority",
           "entryYear": 1976,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-23ml-family",
+          "configurationIds": [
+            "cfg-mig-23ml-family-default"
+          ]
         },
         {
           "aircraftId": "mig-29-912-913",
           "column": "Air superiority",
           "entryYear": 1983,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-29-912-913",
+          "configurationIds": [
+            "cfg-mig-29-912-913-default"
+          ]
         },
         {
           "aircraftId": "su-27-spub",
           "column": "Air superiority",
           "entryYear": 1985,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-27-spub",
+          "configurationIds": [
+            "cfg-su-27-spub-default"
+          ]
         },
         {
           "aircraftId": "mig-29s-se",
           "column": "Air superiority",
           "entryYear": 1991,
           "displayName": "MiG-29S",
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-mig-29s-se",
+          "configurationIds": [
+            "cfg-mig-29s-se-default"
+          ],
+          "operatorVariant": "Soviet/Russian 9.13S; export MiG-29SE excluded"
         },
         {
           "aircraftId": "su-35s-sk",
           "column": "Air superiority",
           "entryYear": 2014,
           "displayName": "Su-35S",
-          "sourceIds": ["src-uac-su35"]
+          "sourceIds": [
+            "src-uac-su35",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-su-35s-sk",
+          "configurationIds": [
+            "cfg-su-35s-sk-default"
+          ],
+          "operatorVariant": "Russian Su-35S; export Su-35SK excluded"
         },
         {
           "aircraftId": "su-57-e",
           "column": "Air superiority",
           "entryYear": 2020,
           "displayName": "Su-57",
-          "sourceIds": ["src-uac-su57", "src-tass-su57"]
+          "sourceIds": [
+            "src-uac-su57",
+            "src-tass-su57",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-su-57-e",
+          "configurationIds": [
+            "cfg-su-57-e-default"
+          ],
+          "operatorVariant": "Russian Su-57; export Su-57E excluded"
         },
         {
           "aircraftId": "mig-17-interceptors",
           "column": "Interceptors",
           "entryYear": 1953,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-17-interceptors",
+          "configurationIds": [
+            "cfg-mig-17-interceptors-default"
+          ]
         },
         {
           "aircraftId": "yak-25-m-k",
           "column": "Interceptors",
           "entryYear": 1955,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-25-m-k",
+          "configurationIds": [
+            "cfg-yak-25-m-k-default"
+          ]
         },
         {
           "aircraftId": "mig-19-interceptors",
           "column": "Interceptors",
           "entryYear": 1955,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-19-interceptors",
+          "configurationIds": [
+            "cfg-mig-19-interceptors-default"
+          ]
         },
         {
           "aircraftId": "su-9",
           "column": "Interceptors",
           "entryYear": 1959,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-9",
+          "configurationIds": [
+            "cfg-su-9-default"
+          ]
         },
         {
           "aircraftId": "su-11",
           "column": "Interceptors",
           "entryYear": 1964,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-11",
+          "configurationIds": [
+            "cfg-su-11-default"
+          ]
         },
         {
           "aircraftId": "yak-28p",
           "column": "Interceptors",
           "entryYear": 1964,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-28p",
+          "configurationIds": [
+            "cfg-yak-28p-default"
+          ]
         },
         {
           "aircraftId": "mig-21-pf-family",
           "column": "Interceptors",
           "entryYear": 1962,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-21-pf-family",
+          "configurationIds": [
+            "cfg-mig-21-pf-family-default"
+          ]
         },
         {
           "aircraftId": "tu-128",
           "column": "Interceptors",
           "entryYear": 1965,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-tu-128",
+          "configurationIds": [
+            "cfg-tu-128-default"
+          ]
         },
         {
           "aircraftId": "su-15",
           "column": "Interceptors",
           "entryYear": 1967,
-          "sourceIds": ["src-sukhoi", "src-aviamuseum-su15tm"]
+          "sourceIds": [
+            "src-sukhoi",
+            "src-aviamuseum-su15tm"
+          ],
+          "id": "pl-soviet-russian-su-15",
+          "configurationIds": [
+            "cfg-su-15-default"
+          ]
         },
         {
           "aircraftId": "mig-25p",
           "column": "Interceptors",
           "entryYear": 1970,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-25p",
+          "configurationIds": [
+            "cfg-mig-25p-default"
+          ]
         },
         {
           "aircraftId": "su-15t-tm",
           "column": "Interceptors",
           "entryYear": 1971,
-          "sourceIds": ["src-sukhoi", "src-aviamuseum-su15tm"]
+          "sourceIds": [
+            "src-sukhoi",
+            "src-aviamuseum-su15tm"
+          ],
+          "id": "pl-soviet-russian-su-15t-tm",
+          "configurationIds": [
+            "cfg-su-15t-tm-default"
+          ]
         },
         {
           "aircraftId": "mig-31",
           "column": "Interceptors",
           "entryYear": 1981,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-31",
+          "configurationIds": [
+            "cfg-mig-31-default"
+          ]
         },
         {
           "aircraftId": "mig-23p",
           "column": "Interceptors",
           "entryYear": 1978,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-23p",
+          "configurationIds": [
+            "cfg-mig-23p-default"
+          ]
         },
         {
           "aircraftId": "mig-25pd-pds",
           "column": "Interceptors",
           "entryYear": 1979,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-25pd-pds",
+          "configurationIds": [
+            "cfg-mig-25pd-pds-default"
+          ]
         },
         {
           "aircraftId": "mig-31b-bs",
           "column": "Interceptors",
           "entryYear": 1990,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-31b-bs",
+          "configurationIds": [
+            "cfg-mig-31b-bs-default"
+          ]
         },
         {
           "aircraftId": "mig-31bm-bsm",
           "column": "Interceptors",
           "entryYear": 2008,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-31bm-bsm",
+          "configurationIds": [
+            "cfg-mig-31bm-bsm-default"
+          ]
         },
         {
           "aircraftId": "mig-21-s-sm",
           "column": "Multirole",
           "entryYear": 1965,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-21-s-sm",
+          "configurationIds": [
+            "cfg-mig-21-s-sm-default"
+          ]
         },
         {
           "aircraftId": "mig-21-smt-bis",
           "column": "Multirole",
           "entryYear": 1972,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-21-smt-bis",
+          "configurationIds": [
+            "cfg-mig-21-smt-bis-default"
+          ]
         },
         {
           "aircraftId": "su-30-k",
@@ -548,147 +1119,337 @@
           "entryYear": 1992,
           "displayName": "Su-30",
           "operatorStatus": "Retired",
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-su-30-k",
+          "configurationIds": [
+            "cfg-su-30-k-default"
+          ],
+          "operatorVariant": "Baseline Russian Su-27PU-derived Su-30; export Su-30K excluded"
         },
         {
           "aircraftId": "mig-29smt-ubt-upg",
           "column": "Multirole",
           "entryYear": 2009,
           "displayName": "MiG-29SMT/UBT",
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-mig-29smt-ubt-upg",
+          "configurationIds": [
+            "cfg-mig-29smt-ubt-upg-default"
+          ],
+          "operatorVariant": "Russian SMT/UBT fleet; Indian MiG-29UPG excluded"
         },
         {
           "aircraftId": "su-27sm-sm3-skm",
           "column": "Multirole",
           "entryYear": 2003,
           "displayName": "Su-27SM/SM3",
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-su-27sm-sm3-skm",
+          "configurationIds": [
+            "cfg-su-27sm-sm3-skm-default"
+          ],
+          "operatorVariant": "Russian SM modernization and new-build SM3; export SKM excluded"
         },
         {
           "aircraftId": "su-30m2",
           "column": "Multirole",
-          "entryYear": 2011,
-          "sourceIds": ["src-sukhoi"]
+          "entryYear": 2010,
+          "sourceIds": [
+            "src-cast-su30m2-contract-history"
+          ],
+          "id": "pl-soviet-russian-su-30m2",
+          "configurationIds": [
+            "cfg-su-30m2-default"
+          ],
+          "displayName": "Su-30M2",
+          "operatorVariant": "First four aircraft delivered under the 2009 contract in 2010; later 16-aircraft contract deliveries began in 2013"
         },
         {
           "aircraftId": "su-30sm-sme",
           "column": "Multirole",
           "entryYear": 2012,
           "displayName": "Su-30SM",
-          "sourceIds": ["src-uac-su30sme"]
+          "sourceIds": [
+            "src-uac-su30sme",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-su-30sm-sme",
+          "configurationIds": [
+            "cfg-su-30sm-sme-default"
+          ],
+          "operatorVariant": "Russian Su-30SM; export Su-30SME excluded"
         },
         {
           "aircraftId": "mig-35s-ub",
           "column": "Multirole",
           "entryYear": 2019,
-          "sourceIds": ["src-uac-mig35", "src-rostec-current"]
+          "sourceIds": [
+            "src-uac-mig35",
+            "src-rostec-current"
+          ],
+          "id": "pl-soviet-russian-mig-35s-ub",
+          "configurationIds": [
+            "cfg-mig-35s-ub-default"
+          ]
         },
         {
           "aircraftId": "su-30sm2",
           "column": "Multirole",
           "entryYear": 2022,
-          "sourceIds": ["src-rostec-current"]
+          "sourceIds": [
+            "src-rostec-current"
+          ],
+          "id": "pl-soviet-russian-su-30sm2",
+          "configurationIds": [
+            "cfg-su-30sm2-default"
+          ]
         },
         {
           "aircraftId": "yak-28-bli",
           "column": "Strike",
           "entryYear": 1960,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-28-bli",
+          "configurationIds": [
+            "cfg-yak-28-bli-default"
+          ]
         },
         {
           "aircraftId": "su-7b-family",
           "column": "Strike",
           "entryYear": 1960,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-7b-family",
+          "configurationIds": [
+            "cfg-su-7b-family-default"
+          ]
         },
         {
           "aircraftId": "su-17",
           "column": "Strike",
           "entryYear": 1970,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-17",
+          "configurationIds": [
+            "cfg-su-17-default"
+          ]
         },
         {
           "aircraftId": "mig-23b-bn",
           "column": "Strike",
           "entryYear": 1971,
           "displayName": "MiG-23B",
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-mig-23b-bn",
+          "configurationIds": [
+            "cfg-mig-23b-bn-default"
+          ],
+          "operatorVariant": "Soviet MiG-23B; export-oriented MiG-23BN excluded"
         },
         {
           "aircraftId": "su-17m-m2",
           "column": "Strike",
           "entryYear": 1973,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-17m-m2",
+          "configurationIds": [
+            "cfg-su-17m-m2-default"
+          ]
         },
         {
           "aircraftId": "mig-25rb",
           "column": "Strike",
           "entryYear": 1972,
-          "sourceIds": ["src-testpilot-mig25rb"]
+          "sourceIds": [
+            "src-testpilot-mig25rb"
+          ],
+          "id": "pl-soviet-russian-mig-25rb",
+          "configurationIds": [
+            "cfg-mig-25rb-default"
+          ]
         },
         {
           "aircraftId": "mig-27-md",
           "column": "Strike",
           "entryYear": 1975,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-27-md",
+          "configurationIds": [
+            "cfg-mig-27-md-default"
+          ]
         },
         {
           "aircraftId": "mig-27k",
           "column": "Strike",
           "entryYear": 1977,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig"
+          ],
+          "id": "pl-soviet-russian-mig-27k",
+          "configurationIds": [
+            "cfg-mig-27k-default"
+          ]
         },
         {
           "aircraftId": "su-17m3-m4",
           "column": "Strike",
           "entryYear": 1981,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-17m3-m4",
+          "configurationIds": [
+            "cfg-su-17m3-m4-default"
+          ]
         },
         {
           "aircraftId": "su-34",
           "column": "Strike",
           "entryYear": 2014,
-          "sourceIds": ["src-uac-su34"]
+          "sourceIds": [
+            "src-uac-su34"
+          ],
+          "id": "pl-soviet-russian-su-34",
+          "configurationIds": [
+            "cfg-su-34-default"
+          ]
         },
         {
           "aircraftId": "mig-31k-i",
           "column": "Strike",
           "entryYear": 2018,
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-mig-31k-i",
+          "configurationIds": [
+            "cfg-mig-31k-i-default"
+          ],
+          "displayName": "MiG-31K",
+          "operatorVariant": "Operational Kinzhal carrier; proposed or insufficiently evidenced MiG-31I excluded pending exact acceptance evidence"
         },
         {
           "aircraftId": "yak-28pp",
           "column": "Electronic warfare",
           "entryYear": 1970,
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-28pp",
+          "configurationIds": [
+            "cfg-yak-28pp-default"
+          ]
         },
         {
           "aircraftId": "mig-25bm",
           "column": "Electronic warfare",
           "entryYear": 1988,
-          "sourceIds": ["src-testpilot-mig25bm"]
+          "sourceIds": [
+            "src-testpilot-mig25bm"
+          ],
+          "id": "pl-soviet-russian-mig-25bm",
+          "configurationIds": [
+            "cfg-mig-25bm-default"
+          ]
         },
         {
           "aircraftId": "yak-38m",
           "column": "Naval strike",
           "entryYear": 1976,
           "displayName": "Yak-38/Yak-38M",
-          "sourceIds": ["src-uac"]
+          "sourceIds": [
+            "src-uac"
+          ],
+          "id": "pl-soviet-russian-yak-38m",
+          "configurationIds": [
+            "cfg-yak-38m-default"
+          ]
         },
         {
           "aircraftId": "su-33",
           "column": "Naval fighters",
           "entryYear": 1998,
-          "sourceIds": ["src-sukhoi"]
+          "sourceIds": [
+            "src-sukhoi"
+          ],
+          "id": "pl-soviet-russian-su-33",
+          "configurationIds": [
+            "cfg-su-33-default"
+          ]
         },
         {
           "aircraftId": "mig-29k-kub",
           "column": "Naval strike",
           "entryYear": 2016,
           "displayName": "MiG-29KR/KUBR",
-          "sourceIds": ["src-mig"]
+          "sourceIds": [
+            "src-mig",
+            "src-mig-history-exact"
+          ],
+          "id": "pl-soviet-russian-mig-29k-kub",
+          "configurationIds": [
+            "cfg-mig-29k-kub-default"
+          ],
+          "operatorVariant": "Russian Naval Aviation KR/KUBR designations; export K/KUB excluded"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Soviet Air Forces",
+          "Russian Air Force",
+          "Russian Aerospace Forces",
+          "Soviet Naval Aviation",
+          "Russian Naval Aviation"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-mig-history-exact",
+          "src-uac-su35-spec",
+          "src-uac-current-sukhoi-roster",
+          "src-uac-mig35-lineage",
+          "src-cast-su30m2-contract-history"
+        ]
+      }
     },
     {
       "id": "plaaf",
@@ -707,133 +1468,329 @@
           "aircraftId": "mig-15-bis",
           "column": "Air superiority",
           "entryYear": 1950,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-mig-15-bis",
+          "configurationIds": [
+            "cfg-mig-15-bis-default"
+          ]
         },
         {
           "aircraftId": "j-5",
           "column": "Air superiority",
           "entryYear": 1957,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-pla-aviation-equipment-70-years"
+          ],
+          "id": "pl-plaaf-j-5",
+          "configurationIds": [
+            "cfg-j-5-default"
+          ],
+          "displayName": "J-5",
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "1956 evidence establishes maiden flight and production approval, not exact operator-unit entry; 1957 is retained pending an archival first-unit locator"
         },
         {
           "aircraftId": "j-6",
           "column": "Air superiority",
-          "entryYear": 1962,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "entryYear": 1964,
+          "sourceIds": [
+            "src-pla-aviation-equipment-70-years"
+          ],
+          "id": "pl-plaaf-j-6",
+          "configurationIds": [
+            "cfg-j-6-default"
+          ],
+          "displayName": "J-6",
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2010-06-12",
+          "operatorVariant": "Successful production-standard aircraft delivered June 1964"
         },
         {
           "aircraftId": "mig-21-f-f13",
           "column": "Air superiority",
           "entryYear": 1962,
           "displayName": "MiG-21F-13",
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-mig-21-f-f13",
+          "configurationIds": [
+            "cfg-mig-21-f-f13-default"
+          ]
         },
         {
           "aircraftId": "j-7-i-ii",
           "column": "Air superiority",
           "entryYear": 1967,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-7-i-ii",
+          "configurationIds": [
+            "cfg-j-7-i-ii-default"
+          ]
         },
         {
           "aircraftId": "j-7e-g",
           "column": "Air superiority",
           "entryYear": 1993,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-7e-g",
+          "configurationIds": [
+            "cfg-j-7e-g-default"
+          ]
         },
         {
           "aircraftId": "su-27-spub",
           "column": "Air superiority",
           "entryYear": 1992,
           "displayName": "Su-27SK/UBK",
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-su-27-spub",
+          "configurationIds": [
+            "cfg-su-27-spub-default"
+          ]
         },
         {
           "aircraftId": "j-11a",
           "column": "Air superiority",
           "entryYear": 1999,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-11a",
+          "configurationIds": [
+            "cfg-j-11a-default"
+          ]
         },
         {
           "aircraftId": "j-11b-bs",
           "column": "Air superiority",
           "entryYear": 2007,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-11b-bs",
+          "configurationIds": [
+            "cfg-j-11b-bs-default"
+          ]
         },
         {
           "aircraftId": "j-20-a",
           "column": "Air superiority",
           "entryYear": 2017,
-          "sourceIds": ["src-chinamil-j20-service", "src-dod-china-2025"]
+          "sourceIds": [
+            "src-pla-j20-combat-unit"
+          ],
+          "id": "pl-plaaf-j-20-a",
+          "configurationIds": [
+            "cfg-j-20-a-default"
+          ],
+          "displayName": "J-20",
+          "operatorRole": "Stealth air-superiority fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "Initial J-20 entered service in 2017 and combat-unit service 9 February 2018; J-20A and J-20S require separate identities"
         },
         {
           "aircraftId": "su-35s-sk",
           "column": "Air superiority",
-          "entryYear": 2016,
+          "entryYear": 2018,
           "displayName": "Su-35SK",
-          "sourceIds": ["src-dod-china-2025"]
+          "sourceIds": [
+            "src-pla-su35-commissioned-2018"
+          ],
+          "id": "pl-plaaf-su-35s-sk",
+          "configurationIds": [
+            "cfg-su-35s-sk-default"
+          ],
+          "operatorRole": "Air-superiority fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "First delivery occurred in December 2016; the Ministry of National Defense confirmed commissioning in April 2018"
         },
         {
           "aircraftId": "j-8-i-family",
           "column": "Interceptors",
           "entryYear": 1980,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-8-i-family",
+          "configurationIds": [
+            "cfg-j-8-i-family-default"
+          ]
         },
         {
           "aircraftId": "j-8ii-family",
           "column": "Interceptors",
           "entryYear": 1988,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-8ii-family",
+          "configurationIds": [
+            "cfg-j-8ii-family-default"
+          ]
         },
         {
           "aircraftId": "j-7c-d",
           "column": "Interceptors",
           "entryYear": 1992,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-7c-d",
+          "configurationIds": [
+            "cfg-j-7c-d-default"
+          ]
         },
         {
           "aircraftId": "j-10a-as",
           "column": "Multirole",
-          "entryYear": 2004,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "entryYear": 2006,
+          "sourceIds": [
+            "src-pla-j10-history"
+          ],
+          "id": "pl-plaaf-j-10a-as",
+          "configurationIds": [
+            "cfg-j-10a-as-default"
+          ],
+          "displayName": "J-10A/AS",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "Early unit delivery/trials began around 2004; formation-scale service was publicly announced 29 December 2006"
         },
         {
           "aircraftId": "su-30mkk-mk2",
           "column": "Multirole",
           "entryYear": 2000,
           "displayName": "Su-30MKK",
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-su-30mkk-mk2",
+          "configurationIds": [
+            "cfg-su-30mkk-mk2-default"
+          ]
         },
         {
           "aircraftId": "j-10b",
           "column": "Multirole",
           "entryYear": 2014,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024"
+          ],
+          "id": "pl-plaaf-j-10b",
+          "configurationIds": [
+            "cfg-j-10b-default"
+          ]
         },
         {
           "aircraftId": "j-16",
           "column": "Multirole",
           "entryYear": 2015,
-          "sourceIds": ["src-casi-pla-primer-2024", "src-dod-china-2025"]
+          "sourceIds": [
+            "src-casi-pla-primer-2024",
+            "src-dod-china-2025"
+          ],
+          "id": "pl-plaaf-j-16",
+          "configurationIds": [
+            "cfg-j-16-default"
+          ]
         },
         {
           "aircraftId": "j-10c",
           "column": "Multirole",
           "entryYear": 2018,
-          "sourceIds": ["src-chinamil-j10c-service"]
+          "sourceIds": [
+            "src-pla-j10c-combat-duty"
+          ],
+          "id": "pl-plaaf-j-10c",
+          "configurationIds": [
+            "cfg-j-10c-default"
+          ],
+          "displayName": "J-10C",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "Domestic J-10C entered combat duty 16 April 2018; export-only J-10CE is excluded from this placement"
         },
         {
           "aircraftId": "q-5-family",
           "column": "Strike",
           "entryYear": 1970,
-          "sourceIds": ["src-casi-pla-primer-2024"]
+          "sourceIds": [
+            "src-china-economic-q5-retirement"
+          ],
+          "id": "pl-plaaf-q-5-family",
+          "configurationIds": [
+            "cfg-q-5-family-default"
+          ],
+          "displayName": "Q-5 family",
+          "operatorRole": "Fighter-derived attack aircraft",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "State-industry reporting describes the Chinese fleet as fully retired; the exact retirement year remains disputed because a 2018 secondary force table still estimated Q-5L/N inventory"
         },
         {
           "aircraftId": "j-16d",
           "column": "Electronic warfare",
           "entryYear": 2021,
-          "sourceIds": ["src-chinamil-j16d-service", "src-dod-china-2025"]
+          "sourceIds": [
+            "src-chinamil-j16d-service",
+            "src-dod-china-2025"
+          ],
+          "id": "pl-plaaf-j-16d",
+          "configurationIds": [
+            "cfg-j-16d-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "People's Liberation Army Air Force",
+          "People's Liberation Army Naval Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-pla-aviation-equipment-70-years",
+          "src-pla-j10-history",
+          "src-pla-j10c-combat-duty",
+          "src-pla-j20-combat-unit",
+          "src-pla-stealth-fighters-2025",
+          "src-pla-su35-commissioned-2018",
+          "src-casi-plan-aviation-reorg-2023",
+          "src-china-economic-q5-retirement"
+        ]
+      }
     },
     {
       "id": "royal-air-force",
@@ -851,105 +1808,277 @@
           "aircraftId": "meteor-f-family",
           "column": "Air superiority",
           "entryYear": 1944,
-          "sourceIds": ["src-raf-museum-collection"]
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-meteor-f-family",
+          "configurationIds": [
+            "cfg-meteor-f-family-default"
+          ]
         },
         {
           "aircraftId": "vampire-f-fb",
           "column": "Air superiority",
           "entryYear": 1946,
-          "sourceIds": ["src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "canadair-sabre-raf",
-          "column": "Air superiority",
-          "entryYear": 1953,
-          "sourceIds": ["src-raf-air-history"]
-        },
-        {
-          "aircraftId": "hunter-fighter",
-          "column": "Air superiority",
-          "entryYear": 1954,
-          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "swift-fighter",
-          "column": "Air superiority",
-          "entryYear": 1954,
-          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "typhoon-f2-fgr4",
-          "column": "Air superiority",
-          "entryYear": 2003,
-          "sourceIds": ["src-raf-current-aircraft"]
-        },
-        {
-          "aircraftId": "vampire-nf10",
-          "column": "Interceptors",
-          "entryYear": 1951,
-          "sourceIds": ["src-raf-museum-collection"]
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-vampire-f-fb",
+          "configurationIds": [
+            "cfg-vampire-f-fb-default"
+          ]
         },
         {
           "aircraftId": "meteor-nf",
           "column": "Interceptors",
           "entryYear": 1951,
-          "sourceIds": ["src-raf-museum-collection"]
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-meteor-nf",
+          "configurationIds": [
+            "cfg-meteor-nf-default"
+          ]
         },
         {
-          "aircraftId": "venom-nf",
+          "aircraftId": "vampire-nf10",
           "column": "Interceptors",
-          "entryYear": 1953,
-          "sourceIds": ["src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "javelin",
-          "column": "Interceptors",
-          "entryYear": 1956,
-          "sourceIds": ["src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "lightning-f-family",
-          "column": "Interceptors",
-          "entryYear": 1960,
-          "sourceIds": ["src-bae-heritage-fighters", "src-raf-museum-collection"]
-        },
-        {
-          "aircraftId": "phantom-fg1",
-          "column": "Interceptors",
-          "entryYear": 1969,
-          "sourceIds": ["src-raf-air-history"]
-        },
-        {
-          "aircraftId": "tornado-f",
-          "column": "Interceptors",
-          "entryYear": 1984,
-          "sourceIds": ["src-raf-air-history"]
-        },
-        {
-          "aircraftId": "phantom-f3",
-          "column": "Interceptors",
-          "entryYear": 1984,
-          "sourceIds": ["src-raf-air-history"]
-        },
-        {
-          "aircraftId": "phantom-fgr2",
-          "column": "Multirole",
-          "entryYear": 1969,
-          "sourceIds": ["src-raf-air-history"]
-        },
-        {
-          "aircraftId": "f-35b",
-          "column": "Multirole",
-          "entryYear": 2018,
-          "sourceIds": ["src-raf-current-aircraft"]
+          "entryYear": 1951,
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-vampire-nf10",
+          "configurationIds": [
+            "cfg-vampire-nf10-default"
+          ]
         },
         {
           "aircraftId": "venom-fb",
           "column": "Strike",
           "entryYear": 1952,
-          "sourceIds": ["src-raf-museum-collection"]
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-venom-fb",
+          "configurationIds": [
+            "cfg-venom-fb-default"
+          ]
+        },
+        {
+          "aircraftId": "canadair-sabre-raf",
+          "column": "Air superiority",
+          "entryYear": 1953,
+          "sourceIds": [
+            "src-raf-air-history"
+          ],
+          "id": "pl-royal-air-force-canadair-sabre-raf",
+          "configurationIds": [
+            "cfg-canadair-sabre-raf-default"
+          ]
+        },
+        {
+          "aircraftId": "venom-nf",
+          "column": "Interceptors",
+          "entryYear": 1953,
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-venom-nf",
+          "configurationIds": [
+            "cfg-venom-nf-default"
+          ]
+        },
+        {
+          "aircraftId": "hunter-fighter",
+          "column": "Air superiority",
+          "entryYear": 1954,
+          "sourceIds": [
+            "src-bae-heritage-fighters",
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-hunter-fighter",
+          "configurationIds": [
+            "cfg-hunter-fighter-default"
+          ]
+        },
+        {
+          "aircraftId": "swift-fighter",
+          "column": "Air superiority",
+          "entryYear": 1954,
+          "sourceIds": [
+            "src-bae-heritage-fighters",
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-swift-fighter",
+          "configurationIds": [
+            "cfg-swift-fighter-default"
+          ]
+        },
+        {
+          "aircraftId": "javelin",
+          "column": "Interceptors",
+          "entryYear": 1956,
+          "sourceIds": [
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-javelin",
+          "configurationIds": [
+            "cfg-javelin-default"
+          ]
+        },
+        {
+          "aircraftId": "lightning-f-family",
+          "column": "Interceptors",
+          "entryYear": 1960,
+          "sourceIds": [
+            "src-bae-heritage-fighters",
+            "src-raf-museum-collection"
+          ],
+          "id": "pl-royal-air-force-lightning-f-family",
+          "configurationIds": [
+            "cfg-lightning-f-family-default"
+          ]
+        },
+        {
+          "id": "pl-royal-air-force-harrier-gr1-gr3",
+          "aircraftId": "harrier-gr1-gr3",
+          "displayName": "Harrier GR.1/GR.3",
+          "operatorVariant": "GR.1 and GR.3",
+          "column": "Strike",
+          "entryYear": 1969,
+          "operatorStatus": "Retired",
+          "statusAsOf": "2010-12-15",
+          "operatorRole": "Ground attack / reconnaissance / close air support",
+          "sourceIds": [
+            "src-raf-mod-harrier-retirement-2010",
+            "src-raf-museum-harrier-gr3"
+          ],
+          "configurationIds": [
+            "cfg-harrier-gr1-gr3-gr1",
+            "cfg-harrier-gr1-gr3-gr3"
+          ]
+        },
+        {
+          "aircraftId": "phantom-fg1",
+          "column": "Interceptors",
+          "entryYear": 1969,
+          "sourceIds": [
+            "src-raf-air-history"
+          ],
+          "id": "pl-royal-air-force-phantom-fg1",
+          "configurationIds": [
+            "cfg-phantom-fg1-default"
+          ]
+        },
+        {
+          "aircraftId": "phantom-fgr2",
+          "column": "Multirole",
+          "entryYear": 1969,
+          "sourceIds": [
+            "src-raf-air-history"
+          ],
+          "id": "pl-royal-air-force-phantom-fgr2",
+          "configurationIds": [
+            "cfg-phantom-fgr2-default"
+          ]
+        },
+        {
+          "aircraftId": "phantom-f3",
+          "column": "Interceptors",
+          "entryYear": 1984,
+          "sourceIds": [
+            "src-raf-air-history"
+          ],
+          "id": "pl-royal-air-force-phantom-f3",
+          "configurationIds": [
+            "cfg-phantom-f3-default"
+          ]
+        },
+        {
+          "aircraftId": "tornado-f",
+          "column": "Interceptors",
+          "entryYear": 1984,
+          "sourceIds": [
+            "src-raf-air-history"
+          ],
+          "id": "pl-royal-air-force-tornado-f",
+          "configurationIds": [
+            "cfg-tornado-f-default"
+          ]
+        },
+        {
+          "id": "pl-royal-air-force-harrier-ii-gr5-gr7-gr9",
+          "aircraftId": "harrier-ii-gr5-gr7-gr9",
+          "displayName": "Harrier II GR.5/GR.7/GR.9",
+          "operatorVariant": "GR.5, GR.7/7A, and GR.9/9A",
+          "column": "Strike",
+          "entryYear": 1989,
+          "operatorStatus": "Retired",
+          "statusAsOf": "2010-12-15",
+          "operatorRole": "Ground attack / close air support",
+          "sourceIds": [
+            "src-raf-ahb-policy-1988-1992",
+            "src-raf-mod-harrier-retirement-2010",
+            "src-raf-museum-harrier-gr9-zg477"
+          ],
+          "configurationIds": [
+            "cfg-harrier-ii-gr5-gr7-gr9-gr5",
+            "cfg-harrier-ii-gr5-gr7-gr9-gr7",
+            "cfg-harrier-ii-gr5-gr7-gr9-gr9"
+          ]
+        },
+        {
+          "aircraftId": "typhoon-f2-fgr4",
+          "column": "Air superiority",
+          "entryYear": 2003,
+          "sourceIds": [
+            "src-raf-current-aircraft"
+          ],
+          "id": "pl-royal-air-force-typhoon-f2-fgr4",
+          "configurationIds": [
+            "cfg-typhoon-f2-fgr4-default"
+          ]
+        },
+        {
+          "aircraftId": "f-35b",
+          "column": "Multirole",
+          "entryYear": 2018,
+          "sourceIds": [
+            "src-raf-current-aircraft"
+          ],
+          "id": "pl-royal-air-force-f-35b",
+          "configurationIds": [
+            "cfg-f-35b-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Royal Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-raf-mod-harrier-retirement-2010",
+          "src-raf-ahb-policy-1988-1992"
+        ]
+      }
     },
     {
       "id": "french-air-force",
@@ -967,122 +2096,376 @@
           "aircraftId": "mystere-ii",
           "column": "Air superiority",
           "entryYear": 1955,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-mystere-ii"
+          ],
+          "id": "pl-french-air-force-mystere-ii",
+          "configurationIds": [
+            "cfg-mystere-ii-default"
+          ],
+          "displayName": "Mystère IIC",
+          "operatorVariant": "French Mystère II production fighter",
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1957"
         },
         {
           "aircraftId": "mistral-se535",
           "column": "Air superiority",
           "entryYear": 1952,
-          "sourceIds": ["src-musee-air"]
+          "sourceIds": [
+            "src-fr-museum-mistral"
+          ],
+          "id": "pl-french-air-force-mistral-se535",
+          "configurationIds": [
+            "cfg-mistral-se535-default"
+          ],
+          "displayName": "Mistral SE.535",
+          "operatorVariant": "French SE.535 production fighter",
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1961"
         },
         {
           "aircraftId": "ouragan",
           "column": "Air superiority",
           "entryYear": 1952,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-ouragan"
+          ],
+          "id": "pl-french-air-force-ouragan",
+          "configurationIds": [
+            "cfg-ouragan-default"
+          ],
+          "displayName": "MD 450 Ouragan",
+          "operatorVariant": "French Ouragan allocation",
+          "operatorRole": "Day fighter / fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1961"
         },
         {
           "aircraftId": "mystere-iv",
           "column": "Air superiority",
           "entryYear": 1955,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-mystere-iv"
+          ],
+          "id": "pl-french-air-force-mystere-iv",
+          "configurationIds": [
+            "cfg-mystere-iv-default"
+          ],
+          "displayName": "Mystère IVA",
+          "operatorVariant": "French Mystère IVA",
+          "operatorRole": "Day fighter / fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1982"
         },
         {
           "aircraftId": "super-mystere-b2",
           "column": "Air superiority",
           "entryYear": 1958,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-super-mystere"
+          ],
+          "id": "pl-french-air-force-super-mystere-b2",
+          "configurationIds": [
+            "cfg-super-mystere-b2-default"
+          ],
+          "displayName": "Super Mystère B2",
+          "operatorVariant": "French SMB2",
+          "operatorRole": "Supersonic day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1974"
         },
         {
           "aircraftId": "mirage-2000c",
           "column": "Air superiority",
           "entryYear": 1984,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-fr-mirage-2000c-retirement"
+          ],
+          "id": "pl-french-air-force-mirage-2000c",
+          "configurationIds": [
+            "cfg-mirage-2000c-default"
+          ],
+          "displayName": "Mirage 2000C RDM/RDI",
+          "operatorVariant": "French interceptor configurations",
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2022-06-23"
         },
         {
           "aircraftId": "vautour-iin",
           "column": "Interceptors",
           "entryYear": 1958,
           "displayName": "Vautour IIN",
-          "sourceIds": ["src-musee-air"]
+          "sourceIds": [
+            "src-musee-air"
+          ],
+          "id": "pl-french-air-force-vautour-iin",
+          "configurationIds": [
+            "cfg-vautour-iin-default"
+          ]
         },
         {
           "aircraftId": "f-86dl",
           "column": "Interceptors",
           "entryYear": 1956,
-          "displayName": "F-86K",
-          "sourceIds": ["src-musee-air"]
+          "displayName": "F-86K Sabre",
+          "sourceIds": [
+            "src-fr-museum-f86k"
+          ],
+          "id": "pl-french-air-force-f-86dl",
+          "configurationIds": [
+            "cfg-f-86dl-default"
+          ],
+          "operatorVariant": "French all-weather interceptor; current library binding requires correction",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1962"
         },
         {
           "aircraftId": "mirage-iiic",
           "column": "Interceptors",
           "entryYear": 1961,
-          "sourceIds": ["src-dassault-mirage3"]
+          "sourceIds": [
+            "src-dassault-mirage-iii"
+          ],
+          "id": "pl-french-air-force-mirage-iiic",
+          "configurationIds": [
+            "cfg-mirage-iiic-default"
+          ],
+          "displayName": "Mirage IIIC",
+          "operatorVariant": "French interceptor variant",
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1988"
         },
         {
           "aircraftId": "mirage-f1c",
           "column": "Interceptors",
           "entryYear": 1973,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-mirage-f1"
+          ],
+          "id": "pl-french-air-force-mirage-f1c",
+          "configurationIds": [
+            "cfg-mirage-f1c-default"
+          ],
+          "displayName": "Mirage F1C",
+          "operatorVariant": "French all-weather interceptor",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2003"
         },
         {
           "aircraftId": "mirage-iiie",
           "column": "Multirole",
           "entryYear": 1964,
-          "sourceIds": ["src-dassault-mirage3"]
+          "sourceIds": [
+            "src-dassault-mirage-iii"
+          ],
+          "id": "pl-french-air-force-mirage-iiie",
+          "configurationIds": [
+            "cfg-mirage-iiie-default"
+          ],
+          "displayName": "Mirage IIIE",
+          "operatorVariant": "French multirole and nuclear-strike variant",
+          "operatorRole": "Multirole / strike fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1994"
         },
         {
           "aircraftId": "mirage-5f",
-          "column": "Multirole",
+          "column": "Strike",
           "entryYear": 1972,
-          "sourceIds": ["src-c-aea-mirage5f", "src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-mirage-5"
+          ],
+          "id": "pl-french-air-force-mirage-5f",
+          "configurationIds": [
+            "cfg-mirage-5f-default"
+          ],
+          "displayName": "Mirage 5F",
+          "operatorVariant": "French low-level strike variant",
+          "operatorRole": "Strike fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1994-06-29"
         },
         {
           "aircraftId": "mirage-2000-5f",
-          "column": "Multirole",
+          "column": "Air superiority",
           "entryYear": 1999,
-          "sourceIds": ["src-aae-mirage2000-5f"]
+          "sourceIds": [
+            "src-fr-mirage-2000-5f"
+          ],
+          "id": "pl-french-air-force-mirage-2000-5f",
+          "configurationIds": [
+            "cfg-mirage-2000-5f-default"
+          ],
+          "displayName": "Mirage 2000-5F",
+          "operatorVariant": "37 converted French air-defense aircraft",
+          "operatorRole": "Air-superiority interceptor",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "rafale-c-b",
           "column": "Multirole",
           "entryYear": 2006,
-          "sourceIds": ["src-dassault-rafale-service"]
+          "sourceIds": [
+            "src-fr-rafale-f4"
+          ],
+          "id": "pl-french-air-force-rafale-c-b",
+          "configurationIds": [
+            "cfg-rafale-c-b-default"
+          ],
+          "displayName": "Rafale C/B",
+          "operatorVariant": "French single- and two-seat land-based variants",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "f-84bcdeg",
           "column": "Strike",
           "entryYear": 1951,
-          "displayName": "F-84G",
-          "sourceIds": ["src-escadrilles-f84"]
+          "displayName": "F-84E/G Thunderjet",
+          "sourceIds": [
+            "src-fr-imagesdefense-f84"
+          ],
+          "id": "pl-french-air-force-f-84bcdeg",
+          "configurationIds": [
+            "cfg-f-84bcdeg-default"
+          ],
+          "operatorVariant": "46 F-84E and 270 F-84G aircraft",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1957"
         },
         {
           "aircraftId": "f-84f",
           "column": "Strike",
-          "entryYear": 1956,
-          "displayName": "F-84F",
-          "sourceIds": ["src-thunderstreaks"]
+          "entryYear": 1955,
+          "displayName": "F-84F Thunderstreak",
+          "sourceIds": [
+            "src-fr-imagesdefense-f84f"
+          ],
+          "id": "pl-french-air-force-f-84f",
+          "configurationIds": [
+            "cfg-f-84f-default"
+          ],
+          "operatorVariant": "French fighter-bomber fleet",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1965"
         },
         {
           "aircraftId": "f-100-series",
           "column": "Strike",
           "entryYear": 1958,
           "displayName": "F-100D/F",
-          "sourceIds": ["src-musee-air"]
+          "sourceIds": [
+            "src-musee-air"
+          ],
+          "id": "pl-french-air-force-f-100-series",
+          "configurationIds": [
+            "cfg-f-100-series-default"
+          ]
         },
         {
           "aircraftId": "mirage-2000n-d",
           "column": "Strike",
           "entryYear": 1988,
-          "sourceIds": ["src-dga-mirage2000n"]
+          "displayName": "Mirage 2000N",
+          "sourceIds": [
+            "src-fr-mirage-2000d"
+          ],
+          "id": "pl-french-air-force-mirage-2000n-d",
+          "configurationIds": [
+            "cfg-mirage-2000n-d-default"
+          ],
+          "operatorVariant": "Combined identity pending mandatory N/D split",
+          "operatorRole": "Nuclear / conventional strike",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2017"
+        },
+        {
+          "aircraftId": "mirage-2000n-d",
+          "column": "Strike",
+          "entryYear": 1993,
+          "displayName": "Mirage 2000D",
+          "sourceIds": [
+            "src-fr-mirage-2000d"
+          ],
+          "id": "pl-french-air-force-mirage-2000n-d-2",
+          "configurationIds": [
+            "cfg-mirage-2000n-d-default"
+          ],
+          "operatorVariant": "Combined identity pending mandatory N/D split",
+          "operatorRole": "Conventional strike",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "mirage-f1ct",
           "column": "Strike",
           "entryYear": 1992,
-          "sourceIds": ["src-dassault-military"]
+          "sourceIds": [
+            "src-dassault-mirage-f1"
+          ],
+          "id": "pl-french-air-force-mirage-f1ct",
+          "configurationIds": [
+            "cfg-mirage-f1ct-default"
+          ],
+          "displayName": "Mirage F1CT",
+          "operatorVariant": "F1C airframes converted for tactical strike",
+          "operatorRole": "Strike fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2012"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "French Air and Space Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-fr-museum-mistral",
+          "src-dassault-ouragan",
+          "src-dassault-mystere-ii",
+          "src-dassault-mystere-iv",
+          "src-dassault-super-mystere",
+          "src-fr-imagesdefense-f84",
+          "src-fr-imagesdefense-f84f",
+          "src-fr-museum-f84f",
+          "src-fr-museum-f86k",
+          "src-dassault-mirage-iii",
+          "src-dassault-mirage-5",
+          "src-dassault-mirage-f1",
+          "src-fr-mirage-2000c-retirement",
+          "src-fr-mirage-2000-5f",
+          "src-fr-mirage-2000d",
+          "src-fr-rafale-f4"
+        ]
+      }
     },
     {
       "id": "indian-air-force",
@@ -1093,145 +2476,342 @@
         "Air superiority",
         "Interceptors",
         "Multirole",
-        "Strike"
+        "Strike",
+        "Reconnaissance"
       ],
       "placements": [
         {
           "aircraftId": "vampire-f-fb",
           "column": "Air superiority",
           "entryYear": 1948,
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-vampire-f-fb",
+          "configurationIds": [
+            "cfg-vampire-f-fb-default"
+          ]
         },
         {
           "aircraftId": "hunter-fighter",
           "column": "Air superiority",
           "entryYear": 1957,
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-hunter-fighter",
+          "configurationIds": [
+            "cfg-hunter-fighter-default"
+          ]
         },
         {
           "aircraftId": "mystere-iv",
           "column": "Air superiority",
           "entryYear": 1957,
-          "sourceIds": ["src-dassault-military", "src-iaf-history"]
+          "sourceIds": [
+            "src-dassault-military",
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-mystere-iv",
+          "configurationIds": [
+            "cfg-mystere-iv-default"
+          ]
         },
         {
           "aircraftId": "ouragan",
           "column": "Air superiority",
           "entryYear": 1953,
           "displayName": "Toofani",
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-ouragan",
+          "configurationIds": [
+            "cfg-ouragan-default"
+          ]
         },
         {
           "aircraftId": "gnat-ajeet",
           "column": "Air superiority",
           "entryYear": 1958,
-          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
+          "sourceIds": [
+            "src-hal-aircraft",
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-gnat-ajeet",
+          "configurationIds": [
+            "cfg-gnat-ajeet-default"
+          ]
         },
         {
-          "aircraftId": "mig-21-pf-family",
+          "aircraftId": "mig-21-f-f13",
           "column": "Air superiority",
           "entryYear": 1963,
-          "sourceIds": ["src-iaf-history"]
+          "displayName": "MiG-21F-13 (Type 74)",
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-mig-21-f-f13",
+          "configurationIds": [
+            "cfg-mig-21-f-f13-default"
+          ]
         },
         {
           "aircraftId": "mig-21-smt-bis",
           "column": "Air superiority",
           "entryYear": 1977,
           "displayName": "MiG-21bis",
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-mig-21-smt-bis",
+          "configurationIds": [
+            "cfg-mig-21-smt-bis-default"
+          ]
         },
         {
           "aircraftId": "mig-29-912-913",
           "column": "Air superiority",
-          "entryYear": 1987,
-          "sourceIds": ["src-iaf-history"]
+          "entryYear": 1986,
+          "sourceIds": [
+            "src-pib-mig29-1986"
+          ],
+          "id": "pl-indian-air-force-mig-29-912-913",
+          "configurationIds": [
+            "cfg-mig-29-912-913-default"
+          ],
+          "displayName": "MiG-29B (9.12B)",
+          "operatorVariant": "Indian 9.12B baseline aircraft; trainers excluded",
+          "operatorRole": "Air-defense interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2012"
         },
         {
           "aircraftId": "mig-21bison",
           "column": "Air superiority",
           "entryYear": 2001,
-          "sourceIds": ["src-iaf-history", "src-pib-india"]
+          "sourceIds": [
+            "src-pib-mig21-retirement-2025"
+          ],
+          "id": "pl-indian-air-force-mig-21bison",
+          "configurationIds": [
+            "cfg-mig-21bison-default"
+          ],
+          "operatorVariant": "MiG-21bis airframes converted to Bison standard",
+          "operatorRole": "Multirole interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2025-09-26",
+          "displayName": "MiG-21 Bison"
         },
         {
           "aircraftId": "mig-23m",
           "column": "Interceptors",
           "entryYear": 1982,
           "displayName": "MiG-23MF",
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-pib-mig23mf-223"
+          ],
+          "id": "pl-indian-air-force-mig-23m",
+          "configurationIds": [
+            "cfg-mig-23m-default"
+          ],
+          "operatorVariant": "Indian Air Force MiG-23MF",
+          "operatorRole": "Air-defense interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2007-03-31"
         },
         {
           "aircraftId": "mig-29smt-ubt-upg",
           "column": "Interceptors",
-          "entryYear": 2014,
+          "entryYear": 2012,
           "displayName": "MiG-29UPG",
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-migcorp-mig29upg-2012"
+          ],
+          "id": "pl-indian-air-force-mig-29smt-ubt-upg",
+          "configurationIds": [
+            "cfg-mig-29smt-ubt-upg-default"
+          ],
+          "operatorVariant": "Indian MiG-29UPG modernization",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "mirage-2000h",
           "column": "Multirole",
           "entryYear": 1985,
-          "sourceIds": ["src-dassault-military", "src-iaf-history"]
+          "sourceIds": [
+            "src-dassault-military",
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-mirage-2000h",
+          "configurationIds": [
+            "cfg-mirage-2000h-default"
+          ]
         },
         {
           "aircraftId": "su-30mki-family",
           "column": "Multirole",
           "entryYear": 2002,
           "displayName": "Su-30MKI",
-          "sourceIds": ["src-hal-aircraft", "src-pib-india"]
+          "sourceIds": [
+            "src-pib-su30mki-2002"
+          ],
+          "id": "pl-indian-air-force-su-30mki-family",
+          "configurationIds": [
+            "cfg-su-30mki-family-default"
+          ],
+          "operatorVariant": "Indian Su-30MKI",
+          "operatorRole": "Multirole / air-superiority fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "tejas-mk1",
           "column": "Multirole",
           "entryYear": 2016,
-          "displayName": "Tejas Mk 1",
-          "operatorVariant": "Mk 1 (No. 45 Squadron inducted 1 July 2016)",
-          "sourceIds": ["src-ada-tejas", "src-pib-india"]
+          "displayName": "Tejas Mk1",
+          "operatorVariant": "Tejas Mk1 IOC and FOC production aircraft",
+          "sourceIds": [
+            "src-pib-tejas-2016",
+            "src-pib-licensed-production-2019"
+          ],
+          "id": "pl-indian-air-force-tejas-mk1",
+          "configurationIds": [
+            "cfg-tejas-mk1-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "rafale-eh-dh",
           "column": "Multirole",
           "entryYear": 2020,
-          "sourceIds": ["src-pib-india", "src-dassault-military"]
+          "sourceIds": [
+            "src-pib-rafale-induction-2020"
+          ],
+          "id": "pl-indian-air-force-rafale-eh-dh",
+          "configurationIds": [
+            "cfg-rafale-eh-dh-default"
+          ],
+          "displayName": "Rafale EH/DH",
+          "operatorVariant": "Indian single-seat EH and two-seat DH aircraft",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "hf-24-marut",
           "column": "Strike",
           "entryYear": 1967,
-          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
+          "sourceIds": [
+            "src-hal-aircraft",
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-hf-24-marut",
+          "configurationIds": [
+            "cfg-hf-24-marut-default"
+          ]
         },
         {
           "aircraftId": "su-7b-family",
           "column": "Strike",
           "entryYear": 1968,
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-su-7b-family",
+          "configurationIds": [
+            "cfg-su-7b-family-default"
+          ]
         },
         {
           "aircraftId": "mig-25rb",
-          "column": "Strike",
+          "column": "Reconnaissance",
           "entryYear": 1981,
           "displayName": "MiG-25R Garuda",
-          "operatorVariant": "MiG-25R reconnaissance variant; No. 102 Squadron; retired 1 May 2006",
-          "sourceIds": ["src-pib-india", "src-testpilot-mig25rb"]
+          "operatorVariant": "Indian reconnaissance MiG-25R; trainer airframes excluded",
+          "sourceIds": [
+            "src-pib-mig25-retirement"
+          ],
+          "id": "pl-indian-air-force-mig-25rb",
+          "configurationIds": [
+            "cfg-mig-25rb-default"
+          ],
+          "operatorRole": "Strategic reconnaissance",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2006-05-01"
         },
         {
           "aircraftId": "mig-23b-bn",
           "column": "Strike",
           "entryYear": 1981,
           "displayName": "MiG-23BN",
-          "sourceIds": ["src-iaf-history"]
+          "sourceIds": [
+            "src-pib-mig23bn-retirement"
+          ],
+          "id": "pl-indian-air-force-mig-23b-bn",
+          "configurationIds": [
+            "cfg-mig-23b-bn-default"
+          ],
+          "operatorVariant": "Indian Air Force ground-attack MiG-23BN",
+          "operatorRole": "Fighter-derived strike aircraft",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2009-03-06"
         },
         {
           "aircraftId": "mig-27-md",
           "column": "Strike",
           "entryYear": 1986,
           "displayName": "MiG-27ML Bahadur",
-          "sourceIds": ["src-hal-aircraft", "src-iaf-history"]
+          "sourceIds": [
+            "src-hal-aircraft",
+            "src-iaf-history"
+          ],
+          "id": "pl-indian-air-force-mig-27-md",
+          "configurationIds": [
+            "cfg-mig-27-md-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Indian Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-pib-iaf-story-2024",
+          "src-pib-mig21-retirement-2025",
+          "src-pib-mig23bn-retirement",
+          "src-pib-mig29-1986",
+          "src-pib-su30mki-2002",
+          "src-pib-tejas-2016",
+          "src-pib-rafale-induction-2020"
+        ]
+      }
     },
     {
       "id": "german-air-force",
-      "title": "German Air Forces",
+      "title": "West German and Reunified Luftwaffe",
       "subtitle": "Operational fighter-airframe lineage of West Germany and the reunified Luftwaffe",
       "eraLabel": "1956—PRESENT",
       "columns": [
@@ -1247,67 +2827,191 @@
           "column": "Strike",
           "entryYear": 1956,
           "displayName": "F-84F Thunderstreak",
-          "sourceIds": ["src-bundeswehr-fighter-history"]
+          "sourceIds": [
+            "src-bundeswehr-luftwaffe-history"
+          ],
+          "id": "pl-german-air-force-f-84f",
+          "configurationIds": [
+            "cfg-f-84f-default"
+          ],
+          "operatorVariant": "West German fighter-bomber fleet",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1966"
         },
         {
           "aircraftId": "canadair-sabre-mk56",
           "column": "Air superiority",
           "entryYear": 1959,
-          "displayName": "Canadair Sabre Mk.5/6",
-          "sourceIds": ["src-bundeswehr-fighter-history"]
+          "displayName": "Canadair Sabre Mk.6",
+          "sourceIds": [
+            "src-bundeswehr-jg71"
+          ],
+          "id": "pl-german-air-force-canadair-sabre-mk56",
+          "configurationIds": [
+            "cfg-canadair-sabre-mk56-default"
+          ],
+          "operatorVariant": "Operational Mk.6 day fighter; training-only Mk.5 excluded",
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1966"
         },
         {
           "aircraftId": "f-86k",
           "column": "Interceptors",
-          "entryYear": 1961,
-          "sourceIds": ["src-bundeswehr-jg74"]
+          "entryYear": 1959,
+          "sourceIds": [
+            "src-flugrevue-f86k-germany"
+          ],
+          "id": "pl-german-air-force-f-86k",
+          "configurationIds": [
+            "cfg-f-86k-default"
+          ],
+          "displayName": "F-86K Sabre",
+          "operatorVariant": "West German all-weather interceptor",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1966"
         },
         {
           "aircraftId": "fiat-g91r",
           "column": "Strike",
-          "entryYear": 1961,
-          "displayName": "Fiat G.91R/3/R/4",
-          "sourceIds": ["src-bundeswehr-fighter-history"]
+          "entryYear": 1960,
+          "displayName": "Fiat G.91R/3",
+          "sourceIds": [
+            "src-archive-luftwaffe-g91"
+          ],
+          "id": "pl-german-air-force-fiat-g91r",
+          "configurationIds": [
+            "cfg-fiat-g91r-default"
+          ],
+          "operatorVariant": "Operational R/3; weapons-school R/4 excluded",
+          "operatorRole": "Fighter-bomber / tactical reconnaissance",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1982"
         },
         {
           "aircraftId": "f-104ac",
           "column": "Multirole",
           "entryYear": 1962,
           "displayName": "F-104G Starfighter",
-          "operatorVariant": "German F-104G multirole fighter and fighter-bomber",
-          "sourceIds": ["src-bundeswehr-f104"]
+          "operatorVariant": "German F-104G; current shared A/C identity binding requires replacement",
+          "sourceIds": [
+            "src-deutsches-museum-f104g"
+          ],
+          "id": "pl-german-air-force-f-104ac",
+          "configurationIds": [
+            "cfg-f-104ac-default"
+          ],
+          "operatorRole": "Interceptor / fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1991"
         },
         {
           "aircraftId": "f-4-series",
           "column": "Reconnaissance",
           "entryYear": 1971,
           "displayName": "RF-4E Phantom II",
-          "operatorVariant": "Unarmed tactical-reconnaissance derivative of the fighter airframe",
-          "sourceIds": ["src-bundeswehr-fighter-history"]
+          "operatorVariant": "German reconnaissance Phantom; separate identity required",
+          "sourceIds": [
+            "src-german-rf4e-whitepaper"
+          ],
+          "id": "pl-german-air-force-f-4-series",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorRole": "Tactical reconnaissance",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1994"
         },
         {
           "aircraftId": "f-4-series",
           "column": "Interceptors",
-          "entryYear": 1974,
+          "entryYear": 1973,
           "displayName": "F-4F Phantom II",
-          "sourceIds": ["src-bundeswehr-jg74", "src-bundeswehr-fighter-history"]
+          "sourceIds": [
+            "src-zmsbw-f4f"
+          ],
+          "id": "pl-german-air-force-f-4-series-2",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorVariant": "German F-4F and later ICE modernization; separate identity required",
+          "operatorRole": "Interceptor / multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2013"
         },
         {
           "aircraftId": "mig-29-912-913",
           "column": "Air superiority",
           "entryYear": 1990,
-          "displayName": "MiG-29G/GT",
-          "operatorVariant": "Former NVA MiG-29A/UB aircraft integrated into the reunified Luftwaffe",
+          "displayName": "MiG-29G",
+          "operatorVariant": "Germanized inherited 9.12A single-seaters; GT trainers excluded",
           "operatorStatus": "Retired",
-          "sourceIds": ["src-bundeswehr-mig29"]
+          "sourceIds": [
+            "src-bundeswehr-mig29-history"
+          ],
+          "id": "pl-german-air-force-mig-29-912-913",
+          "configurationIds": [
+            "cfg-mig-29-912-913-default"
+          ],
+          "operatorRole": "Air-defense fighter",
+          "statusAsOf": "2004"
         },
         {
           "aircraftId": "eurofighter-luftwaffe",
           "column": "Air superiority",
           "entryYear": 2004,
-          "sourceIds": ["src-bundeswehr-eurofighter", "src-bundeswehr-jg74"]
+          "sourceIds": [
+            "src-bundeswehr-eurofighter-service"
+          ],
+          "id": "pl-german-air-force-eurofighter-luftwaffe",
+          "configurationIds": [
+            "cfg-eurofighter-luftwaffe-default"
+          ],
+          "displayName": "Eurofighter",
+          "operatorVariant": "German single- and two-seat Eurofighter configurations",
+          "operatorRole": "Air-superiority / multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "West German Air Force",
+          "German Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-bundeswehr-luftwaffe-history",
+          "src-bundeswehr-jg71",
+          "src-flugrevue-f86k-germany",
+          "src-archive-luftwaffe-g91",
+          "src-deutsches-museum-f104g",
+          "src-german-rf4e-whitepaper",
+          "src-zmsbw-f4f",
+          "src-bundeswehr-mig29-history",
+          "src-bundeswehr-eurofighter-service",
+          "src-bundeswehr-eurofighter"
+        ]
+      }
     },
     {
       "id": "italian-air-force",
@@ -1326,55 +3030,136 @@
           "column": "Air superiority",
           "entryYear": 1950,
           "displayName": "DH.100 Vampire FB.52",
-          "operatorVariant": "Italian-built and British-supplied single-seat fighter-bomber",
-          "sourceIds": ["src-ami-vampire"]
+          "operatorVariant": "Italian FB.52 fighter-bomber",
+          "sourceIds": [
+            "src-ami-vampire"
+          ],
+          "id": "pl-italian-air-force-vampire-f-fb",
+          "configurationIds": [
+            "cfg-vampire-f-fb-default"
+          ],
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1959"
         },
         {
           "aircraftId": "f-84bcdeg",
           "column": "Strike",
           "entryYear": 1952,
           "displayName": "F-84G Thunderjet",
-          "sourceIds": ["src-ami-f84g"]
+          "sourceIds": [
+            "src-ami-f84g"
+          ],
+          "id": "pl-italian-air-force-f-84bcdeg",
+          "configurationIds": [
+            "cfg-f-84bcdeg-default"
+          ],
+          "operatorVariant": "Italian F-84G",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1957"
         },
         {
           "aircraftId": "f-84f",
           "column": "Strike",
           "entryYear": 1956,
           "displayName": "F-84F Thunderstreak",
-          "sourceIds": ["src-ami-f84f"]
+          "sourceIds": [
+            "src-ami-f84f"
+          ],
+          "id": "pl-italian-air-force-f-84f",
+          "configurationIds": [
+            "cfg-f-84f-default"
+          ],
+          "operatorVariant": "Italian F-84F",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1972"
         },
         {
           "aircraftId": "f-86aef",
           "column": "Air superiority",
           "entryYear": 1956,
-          "displayName": "Canadair F-86E Sabre Mk.4",
-          "operatorVariant": "Canadian-built Sabre Mk.4 in Italian fighter service",
-          "sourceIds": ["src-ami-f86e"]
+          "displayName": "Canadair CL-13 Sabre Mk.4 (F-86E(M))",
+          "operatorVariant": "Canadian-built Sabre Mk.4",
+          "sourceIds": [
+            "src-ami-f86ek"
+          ],
+          "id": "pl-italian-air-force-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ],
+          "operatorRole": "Day fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1965"
         },
         {
           "aircraftId": "f-86k",
           "column": "Interceptors",
           "entryYear": 1957,
-          "sourceIds": ["src-ami-f86k"]
+          "sourceIds": [
+            "src-ami-f86k"
+          ],
+          "id": "pl-italian-air-force-f-86k",
+          "configurationIds": [
+            "cfg-f-86k-default"
+          ],
+          "displayName": "F-86K Sabre",
+          "operatorVariant": "Fiat-assembled all-weather interceptor",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1973"
         },
         {
           "aircraftId": "fiat-g91r",
           "column": "Strike",
           "entryYear": 1958,
           "displayName": "Fiat G.91R",
-          "sourceIds": ["src-ami-g91"]
+          "sourceIds": [
+            "src-ami-g91"
+          ],
+          "id": "pl-italian-air-force-fiat-g91r",
+          "configurationIds": [
+            "cfg-fiat-g91r-default"
+          ],
+          "operatorVariant": "Italian camera-nose fighter-bomber variants",
+          "operatorRole": "Fighter-bomber / reconnaissance",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1993"
         },
         {
           "aircraftId": "f-104g-italy",
           "column": "Multirole",
           "entryYear": 1963,
-          "sourceIds": ["src-ami-f104"]
+          "sourceIds": [
+            "src-ami-f104"
+          ],
+          "id": "pl-italian-air-force-f-104g-italy",
+          "configurationIds": [
+            "cfg-f-104g-italy-default"
+          ],
+          "displayName": "F-104G Starfighter",
+          "operatorVariant": "Italian F-104G fighter and fighter-bomber configurations",
+          "operatorRole": "Interceptor / fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1994"
         },
         {
           "aircraftId": "f-104s-asa",
           "column": "Interceptors",
-          "entryYear": 1973,
-          "sourceIds": ["src-ami-f104s", "src-ami-f104"]
+          "entryYear": 1969,
+          "sourceIds": [
+            "src-ami-f104"
+          ],
+          "id": "pl-italian-air-force-f-104s-asa",
+          "configurationIds": [
+            "cfg-f-104s-asa-default"
+          ],
+          "displayName": "F-104S / ASA / ASA-M Starfighter",
+          "operatorVariant": "Combined record pending mandatory generation split",
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2004-10"
         },
         {
           "aircraftId": "tornado-f",
@@ -1382,31 +3167,121 @@
           "entryYear": 1995,
           "displayName": "Tornado ADV",
           "operatorVariant": "RAF Tornado F.3 aircraft leased for Italian air defence",
-          "sourceIds": ["src-ami-modern-transition"]
+          "sourceIds": [
+            "src-ami-modern-transition"
+          ],
+          "id": "pl-italian-air-force-tornado-f",
+          "configurationIds": [
+            "cfg-tornado-f-default"
+          ]
         },
         {
           "aircraftId": "f-16ab",
           "column": "Interceptors",
           "entryYear": 2003,
-          "displayName": "F-16A ADF",
-          "operatorVariant": "Peace Caesar leased air-defence fighters; combat-ready from 2004",
-          "sourceIds": ["src-ami-f16", "src-ami-modern-transition"]
+          "displayName": "F-16A ADF / F-16B",
+          "operatorVariant": "Peace Caesar interim air-defense lease fleet",
+          "sourceIds": [
+            "src-usaf-italy-f16-lease"
+          ],
+          "id": "pl-italian-air-force-f-16ab",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "operatorRole": "Air-defense interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2012-05"
         },
         {
           "aircraftId": "eurofighter-ami",
           "column": "Air superiority",
           "entryYear": 2004,
-          "sourceIds": ["src-ami-eurofighter", "src-ami-modern-transition"]
+          "sourceIds": [
+            "src-ami-eurofighter-20-years"
+          ],
+          "id": "pl-italian-air-force-eurofighter-ami",
+          "configurationIds": [
+            "cfg-eurofighter-ami-default"
+          ],
+          "displayName": "F-2000A / TF-2000A Typhoon",
+          "operatorVariant": "Italian single- and two-seat Eurofighter",
+          "operatorRole": "Air-defense / multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "f-35a",
           "column": "Multirole",
-          "entryYear": 2018,
+          "entryYear": 2016,
           "displayName": "F-35A Lightning II",
-          "operatorVariant": "32nd Wing aircraft integrated into national air defence; IOC in 2018",
-          "sourceIds": ["src-ami-f35"]
+          "operatorVariant": "Italian Air Force F-35A",
+          "sourceIds": [
+            "src-ami-f35a-assignment"
+          ],
+          "id": "pl-italian-air-force-f-35a",
+          "configurationIds": [
+            "cfg-f-35a-default"
+          ],
+          "operatorRole": "Multirole stealth fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
+        },
+        {
+          "aircraftId": "f-35b",
+          "column": "Multirole",
+          "entryYear": 2020,
+          "displayName": "F-35B Lightning II",
+          "operatorVariant": "Italian Air Force STOVL F-35B allocation",
+          "sourceIds": [
+            "src-ami-f35b-operations"
+          ],
+          "id": "pl-italian-air-force-f-35b",
+          "configurationIds": [
+            "cfg-f-35b-default"
+          ],
+          "operatorRole": "STOVL multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Italian Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-ami-vampire",
+          "src-ami-f84g",
+          "src-ami-f84f",
+          "src-ami-f86ek",
+          "src-ami-f86k",
+          "src-ami-g91",
+          "src-ami-f104",
+          "src-ami-f16-retirement",
+          "src-usaf-italy-f16-lease",
+          "src-ami-eurofighter-20-years",
+          "src-ami-f35a-assignment",
+          "src-ami-f35a-ioc",
+          "src-ami-f35b-operations"
+        ]
+      }
     },
     {
       "id": "swedish-air-force",
@@ -1423,45 +3298,138 @@
           "aircraftId": "saab-j29",
           "column": "Air superiority",
           "entryYear": 1951,
-          "displayName": "J 29A/B/F Tunnan",
-          "sourceIds": ["src-saab-tunnan"]
+          "displayName": "J 29A/B/E/F Tunnan",
+          "sourceIds": [
+            "src-aef-fpl29"
+          ],
+          "id": "pl-swedish-air-force-saab-j29",
+          "configurationIds": [
+            "cfg-saab-j29-default"
+          ],
+          "operatorVariant": "Current combined record pending required J 29F split",
+          "operatorRole": "Day fighter / fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1967"
         },
         {
           "aircraftId": "saab-j32b",
           "column": "Interceptors",
           "entryYear": 1958,
-          "sourceIds": ["src-saab-lansen"]
+          "sourceIds": [
+            "src-aef-j32b"
+          ],
+          "id": "pl-swedish-air-force-saab-j32b",
+          "configurationIds": [
+            "cfg-saab-j32b-default"
+          ],
+          "displayName": "J 32B Lansen",
+          "operatorVariant": "Two-seat all-weather fighter variant",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1973"
         },
         {
           "aircraftId": "saab-j35",
           "column": "Interceptors",
           "entryYear": 1960,
           "displayName": "J 35A/B/D/F/J Draken",
-          "sourceIds": ["src-saab-draken"]
+          "sourceIds": [
+            "src-aef-fpl35"
+          ],
+          "id": "pl-swedish-air-force-saab-j35",
+          "configurationIds": [
+            "cfg-saab-j35-default"
+          ],
+          "operatorVariant": "Current combined record pending required generation splits",
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1998"
         },
         {
           "aircraftId": "saab-ja37",
           "column": "Interceptors",
           "entryYear": 1980,
-          "displayName": "JA 37/JA 37D Viggen",
-          "sourceIds": ["src-saab-viggen"]
+          "displayName": "JA 37 / JA 37D Viggen",
+          "sourceIds": [
+            "src-aef-ja37"
+          ],
+          "id": "pl-swedish-air-force-saab-ja37",
+          "configurationIds": [
+            "cfg-saab-ja37-default"
+          ],
+          "operatorVariant": "Current combined record pending required JA 37D split",
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2004-12-08"
         },
         {
           "aircraftId": "saab-jas39-ad",
           "column": "Multirole",
           "entryYear": 1997,
           "displayName": "JAS 39A/B Gripen",
-          "sourceIds": ["src-saab-gripen-service"]
+          "sourceIds": [
+            "src-saab-gripen-first-squadron",
+            "src-swedish-af-final-gripen-ab"
+          ],
+          "id": "pl-swedish-air-force-saab-jas39-ad",
+          "configurationIds": [
+            "cfg-saab-jas39-ad-default"
+          ],
+          "operatorVariant": "Swedish first-generation single- and two-seat Gripen",
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2012-12-13"
         },
         {
           "aircraftId": "saab-jas39-ad",
           "column": "Multirole",
           "entryYear": 2004,
           "displayName": "JAS 39C/D Gripen",
-          "operatorVariant": "NATO-compatible Swedish C/D generation",
-          "sourceIds": ["src-swedish-armed-forces-gripen-cd"]
+          "operatorVariant": "Swedish internationally interoperable C/D standard",
+          "sourceIds": [
+            "src-saab-first-gripen-c-sweden",
+            "src-saab-gripen-c-factsheet"
+          ],
+          "id": "pl-swedish-air-force-saab-jas39-ad-2",
+          "configurationIds": [
+            "cfg-saab-jas39-ad-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Swedish Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-flygvapenmuseum-fighter-roster",
+          "src-aef-fpl29",
+          "src-aef-j32b",
+          "src-aef-fpl35",
+          "src-aef-ja37",
+          "src-saab-gripen-first-squadron"
+        ]
+      }
     },
     {
       "id": "japanese-air-self-defense-force",
@@ -1479,52 +3447,191 @@
           "column": "Air superiority",
           "entryYear": 1956,
           "displayName": "F-86F Sabre",
-          "operatorVariant": "US-supplied and Mitsubishi-built JASDF day fighters",
-          "sourceIds": ["src-jasdf-history-1950s"]
+          "operatorVariant": "US-supplied and Mitsubishi-built F-86F day fighters",
+          "sourceIds": [
+            "src-jasdf-official-history"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ],
+          "operatorRole": "Day fighter / support fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1982"
         },
         {
           "aircraftId": "f-86dl",
           "column": "Interceptors",
           "entryYear": 1958,
-          "displayName": "F-86D Sabre Dog",
-          "operatorVariant": "JASDF's first radar-equipped all-weather jet interceptor",
-          "sourceIds": ["src-jasdf-hamamatsu-history", "src-jasdf-miho-displays"]
+          "displayName": "F-86D Sabre",
+          "operatorVariant": "JASDF all-weather interceptor",
+          "sourceIds": [
+            "src-jasdf-hamamatsu-base-history"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-86dl",
+          "configurationIds": [
+            "cfg-f-86dl-default"
+          ],
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1968"
         },
         {
           "aircraftId": "f-104j",
           "column": "Interceptors",
           "entryYear": 1962,
-          "sourceIds": ["src-jasdf-miho-displays"]
+          "sourceIds": [
+            "src-nids-f104-commentary-363"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-104j",
+          "configurationIds": [
+            "cfg-f-104j-default"
+          ],
+          "displayName": "F-104J/DJ Starfighter",
+          "operatorVariant": "F-104J single-seat interceptor and F-104DJ conversion trainer",
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1986-03"
         },
         {
           "aircraftId": "f-4-series",
           "column": "Interceptors",
           "entryYear": 1971,
           "displayName": "F-4EJ Phantom II",
-          "operatorVariant": "Japanese air-defence Phantom; later upgraded to F-4EJ Kai",
-          "sourceIds": ["src-jasdf-miho-displays", "src-jasdf-hamamatsu-history"]
+          "operatorVariant": "Japanese air-defense Phantom before Kai modernization",
+          "sourceIds": [
+            "src-jasdf-f4-final-operation",
+            "src-jmod-wp2021-f4"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-4-series",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2021-03-17"
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Multirole",
+          "entryYear": 1974,
+          "displayName": "RF-4E Phantom II",
+          "operatorVariant": "Purpose-built, unarmed JASDF tactical-reconnaissance Phantom",
+          "sourceIds": [
+            "src-jmod-wp2021-f4"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-4-series-2",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorRole": "Tactical reconnaissance",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2020-03"
         },
         {
           "aircraftId": "f-15j",
           "column": "Air superiority",
           "entryYear": 1981,
-          "sourceIds": ["src-jasdf-history-1980s"]
+          "sourceIds": [
+            "src-mhi-f15j-official",
+            "src-jmod-f15-specification"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-15j",
+          "configurationIds": [
+            "cfg-f-15j-default"
+          ],
+          "displayName": "F-15J/DJ Eagle",
+          "operatorVariant": "Mitsubishi-built single-seat and two-seat JASDF variants",
+          "operatorRole": "Air-superiority interceptor",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "mitsubishi-f2",
           "column": "Multirole",
           "entryYear": 2000,
-          "sourceIds": ["src-jasdf-f2"]
+          "sourceIds": [
+            "src-mhi-f2-official",
+            "src-jasdf-hyakuri-f2"
+          ],
+          "id": "pl-japanese-air-self-defense-force-mitsubishi-f2",
+          "configurationIds": [
+            "cfg-mitsubishi-f2-default"
+          ],
+          "displayName": "F-2A/B",
+          "operatorVariant": "Single-seat F-2A and two-seat F-2B",
+          "operatorRole": "Multirole / maritime strike",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "f-35a",
           "column": "Multirole",
           "entryYear": 2018,
           "displayName": "F-35A Lightning II",
-          "operatorVariant": "JASDF Misawa-based fifth-generation fighter force",
-          "sourceIds": ["src-jasdf-f35-service"]
+          "operatorVariant": "JASDF conventional-takeoff F-35A",
+          "sourceIds": [
+            "src-jmod-f35a-misawa",
+            "src-jasdf-f35a-official"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-35a",
+          "configurationIds": [
+            "cfg-f-35a-default"
+          ],
+          "operatorRole": "Multirole stealth fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
+        },
+        {
+          "aircraftId": "f-35b",
+          "column": "Multirole",
+          "entryYear": 2025,
+          "displayName": "F-35B Lightning II",
+          "operatorVariant": "JASDF STOVL aircraft undergoing fielding and operationalization",
+          "sourceIds": [
+            "src-jmod-f35b-fielding-2026"
+          ],
+          "id": "pl-japanese-air-self-defense-force-f-35b",
+          "configurationIds": [
+            "cfg-f-35b-default"
+          ],
+          "operatorRole": "STOVL multirole fighter",
+          "operatorStatus": "Fielding / training",
+          "statusAsOf": "2026-01"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Japan Air Self-Defense Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-jasdf-official-history",
+          "src-nids-f104-commentary-363",
+          "src-jasdf-history-1970s",
+          "src-jasdf-history-1980s-audit",
+          "src-jmod-wp2021-f4",
+          "src-jasdf-f35a-official",
+          "src-jmod-f35b-fielding-2026"
+        ]
+      }
     },
     {
       "id": "israeli-air-force",
@@ -1544,89 +3651,247 @@
           "entryYear": 1953,
           "displayName": "Meteor F.8/NF.13",
           "operatorVariant": "Israel's first jet-fighter family, operated by 117 Squadron",
-          "sourceIds": ["src-israel-mod-early-jets"]
+          "sourceIds": [
+            "src-israel-mod-early-jets"
+          ],
+          "id": "pl-israeli-air-force-meteor-f-family",
+          "configurationIds": [
+            "cfg-meteor-f-family-default"
+          ]
         },
         {
           "aircraftId": "ouragan",
           "column": "Strike",
           "entryYear": 1955,
           "displayName": "MD.450 Ouragan",
-          "sourceIds": ["src-israel-mod-early-jets", "src-dassault-israel-fighters"]
+          "sourceIds": [
+            "src-israel-mod-early-jets",
+            "src-dassault-israel-fighters"
+          ],
+          "id": "pl-israeli-air-force-ouragan",
+          "configurationIds": [
+            "cfg-ouragan-default"
+          ]
         },
         {
           "aircraftId": "mystere-iv",
           "column": "Air superiority",
           "entryYear": 1956,
           "displayName": "Mystère IVA",
-          "sourceIds": ["src-israel-mod-french-fighters", "src-dassault-israel-fighters"]
+          "sourceIds": [
+            "src-israel-mod-french-fighters",
+            "src-dassault-israel-fighters"
+          ],
+          "id": "pl-israeli-air-force-mystere-iv",
+          "configurationIds": [
+            "cfg-mystere-iv-default"
+          ]
         },
         {
           "aircraftId": "super-mystere-b2",
           "column": "Air superiority",
           "entryYear": 1958,
-          "sourceIds": ["src-israel-mod-french-fighters", "src-dassault-israel-fighters"]
+          "sourceIds": [
+            "src-israel-mod-french-fighters",
+            "src-dassault-israel-fighters"
+          ],
+          "id": "pl-israeli-air-force-super-mystere-b2",
+          "configurationIds": [
+            "cfg-super-mystere-b2-default"
+          ]
         },
         {
           "aircraftId": "mirage-iiic",
           "column": "Interceptors",
           "entryYear": 1962,
           "displayName": "Mirage IIICJ Shahak",
-          "sourceIds": ["src-israel-mod-early-jets", "src-dassault-israel-fighters"]
+          "sourceIds": [
+            "src-israel-mod-early-jets",
+            "src-dassault-israel-fighters"
+          ],
+          "id": "pl-israeli-air-force-mirage-iiic",
+          "configurationIds": [
+            "cfg-mirage-iiic-default"
+          ]
         },
         {
           "aircraftId": "f-4-series",
           "column": "Multirole",
           "entryYear": 1969,
           "displayName": "F-4E Kurnass",
-          "sourceIds": ["src-idf-f4-service"]
+          "sourceIds": [
+            "src-idf-f4-service"
+          ],
+          "id": "pl-israeli-air-force-f-4-series",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ]
         },
         {
           "aircraftId": "iai-nesher",
           "column": "Air superiority",
           "entryYear": 1971,
-          "sourceIds": ["src-iai-history"]
+          "sourceIds": [
+            "src-iai-history"
+          ],
+          "id": "pl-israeli-air-force-iai-nesher",
+          "configurationIds": [
+            "cfg-iai-nesher-default"
+          ]
         },
         {
           "aircraftId": "iai-kfir",
           "column": "Multirole",
           "entryYear": 1975,
           "displayName": "Kfir C.1/C.2/C.7",
-          "sourceIds": ["src-iai-history"]
+          "sourceIds": [
+            "src-iai-history"
+          ],
+          "id": "pl-israeli-air-force-iai-kfir",
+          "configurationIds": [
+            "cfg-iai-kfir-default"
+          ]
         },
         {
           "aircraftId": "f-15ab",
           "column": "Air superiority",
           "entryYear": 1976,
           "displayName": "F-15A/B Baz",
-          "operatorVariant": "Israeli Baz air-superiority fleet",
-          "sourceIds": ["src-idf-f15-f16i-operations"]
+          "operatorVariant": "F-15A/B Baz; official 2024 reporting states the IAF continues to operate two Baz squadrons",
+          "sourceIds": [
+            "src-idf-baz-current-2024"
+          ],
+          "id": "pl-israeli-air-force-f-15ab",
+          "configurationIds": [
+            "cfg-f-15ab-default"
+          ],
+          "operatorRole": "Air-superiority / multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2024"
         },
         {
           "aircraftId": "f-16ab",
           "column": "Multirole",
           "entryYear": 1980,
           "displayName": "F-16A/B Netz",
-          "sourceIds": ["src-idf-f16-service"]
+          "sourceIds": [
+            "src-upi-netz-retirement-2016"
+          ],
+          "id": "pl-israeli-air-force-f-16ab",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2016-12-26",
+          "operatorVariant": "F-16A/B Netz; officially retired after 36 years of service"
+        },
+        {
+          "aircraftId": "f-15cd",
+          "column": "Air superiority",
+          "entryYear": 1982,
+          "displayName": "F-15C/D Baz",
+          "operatorVariant": "Later-model Baz air-superiority aircraft",
+          "sourceIds": [
+            "src-us-congress-israel-f15c"
+          ],
+          "id": "pl-israeli-air-force-f-15cd",
+          "configurationIds": [
+            "cfg-f-15cd-default"
+          ]
+        },
+        {
+          "aircraftId": "f-16cd",
+          "column": "Multirole",
+          "entryYear": 1987,
+          "displayName": "F-16C/D Barak",
+          "operatorVariant": "Israeli Block 30/40 Barak fleet",
+          "sourceIds": [
+            "src-nli-israel-f16c"
+          ],
+          "id": "pl-israeli-air-force-f-16cd",
+          "configurationIds": [
+            "cfg-f-16cd-default"
+          ]
         },
         {
           "aircraftId": "f-15i",
           "column": "Strike",
           "entryYear": 1998,
-          "sourceIds": ["src-idf-f15-f16i-operations"]
+          "sourceIds": [
+            "src-idf-f15-f16i-operations"
+          ],
+          "id": "pl-israeli-air-force-f-15i",
+          "configurationIds": [
+            "cfg-f-15i-default"
+          ]
         },
         {
           "aircraftId": "f-16i",
           "column": "Multirole",
           "entryYear": 2004,
-          "sourceIds": ["src-idf-f15-f16i-operations"]
+          "sourceIds": [
+            "src-israel-mod-f16i-current-2025"
+          ],
+          "id": "pl-israeli-air-force-f-16i",
+          "configurationIds": [
+            "cfg-f-16i-default"
+          ],
+          "operatorRole": "Long-range multirole strike fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025",
+          "operatorVariant": "F-16I Sufa; active fleet modernization program documented by the Israel Ministry of Defense",
+          "displayName": "F-16I Sufa"
         },
         {
           "aircraftId": "f-35i",
           "column": "Multirole",
-          "entryYear": 2017,
-          "sourceIds": ["src-idf-f35i-operational"]
+          "entryYear": 2016,
+          "sourceIds": [
+            "src-idf-f35-arrival-2016"
+          ],
+          "id": "pl-israeli-air-force-f-35i",
+          "configurationIds": [
+            "cfg-f-35i-default"
+          ],
+          "displayName": "F-35I Adir",
+          "operatorVariant": "Israeli F-35I Adir; first two aircraft arrived 12 December 2016",
+          "operatorRole": "Multirole stealth fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Israeli Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-idf-f35-arrival-2016",
+          "src-lockheed-f35-fastfacts-2026-02",
+          "src-israel-mod-third-f35-squadron",
+          "src-idf-baz-current-2024",
+          "src-upi-netz-retirement-2016",
+          "src-israel-mod-f16i-current-2025"
+        ]
+      }
     },
     {
       "id": "pakistan-air-force",
@@ -1644,7 +3909,13 @@
           "column": "Air superiority",
           "entryYear": 1956,
           "displayName": "F-86F Sabre",
-          "sourceIds": ["src-pakistan-app-legacy-fighters"]
+          "sourceIds": [
+            "src-pakistan-app-legacy-fighters"
+          ],
+          "id": "pl-pakistan-air-force-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ]
         },
         {
           "aircraftId": "f-104ac",
@@ -1652,7 +3923,13 @@
           "entryYear": 1961,
           "displayName": "F-104A Starfighter",
           "operatorVariant": "PAF supersonic interceptor fleet",
-          "sourceIds": ["src-pakistan-app-legacy-fighters"]
+          "sourceIds": [
+            "src-pakistan-app-legacy-fighters"
+          ],
+          "id": "pl-pakistan-air-force-f-104ac",
+          "configurationIds": [
+            "cfg-f-104ac-default"
+          ]
         },
         {
           "aircraftId": "j-6",
@@ -1660,51 +3937,184 @@
           "entryYear": 1966,
           "displayName": "F-6",
           "operatorVariant": "Chinese-built MiG-19 fighter in PAF service",
-          "sourceIds": ["src-pakistan-radio-current-fighters"]
+          "sourceIds": [
+            "src-pakistan-radio-current-fighters"
+          ],
+          "id": "pl-pakistan-air-force-j-6",
+          "configurationIds": [
+            "cfg-j-6-default"
+          ]
         },
         {
           "aircraftId": "mirage-iiie",
           "column": "Multirole",
           "entryYear": 1967,
           "displayName": "Mirage IIIEP",
-          "sourceIds": ["src-pakistan-radio-mirage"]
+          "sourceIds": [
+            "src-pakistan-radio-mirage"
+          ],
+          "id": "pl-pakistan-air-force-mirage-iiie",
+          "configurationIds": [
+            "cfg-mirage-iiie-default"
+          ]
         },
         {
           "aircraftId": "mirage-5f",
           "column": "Multirole",
           "entryYear": 1973,
           "displayName": "Mirage 5PA",
-          "sourceIds": ["src-pakistan-radio-mirage"]
+          "sourceIds": [
+            "src-pakistan-radio-mirage"
+          ],
+          "id": "pl-pakistan-air-force-mirage-5f",
+          "configurationIds": [
+            "cfg-mirage-5f-default"
+          ]
         },
         {
           "aircraftId": "f-16ab",
           "column": "Multirole",
           "entryYear": 1983,
           "displayName": "F-16A/B Block 15",
-          "sourceIds": ["src-pakistan-radio-current-fighters"]
+          "sourceIds": [
+            "src-flightglobal-pakistan-inventory-2025",
+            "src-pakistan-radio-current-fighters"
+          ],
+          "id": "pl-pakistan-air-force-f-16ab",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025",
+          "operatorVariant": "Baseline and MLU standards require a material configuration split; the annual inventory confirms continuing family service, not subtype counts"
+        },
+        {
+          "aircraftId": "f-16cd",
+          "column": "Multirole",
+          "entryYear": 2010,
+          "displayName": "F-16C/D Block 52",
+          "operatorVariant": "Twelve F-16C and six F-16D formed No. 5 Squadron; the annual inventory supports continuing family service",
+          "sourceIds": [
+            "src-flightglobal-pakistan-inventory-2025",
+            "src-afcent-pakistan-f16-squadron"
+          ],
+          "id": "pl-pakistan-air-force-f-16cd",
+          "configurationIds": [
+            "cfg-f-16cd-default"
+          ],
+          "operatorRole": "Multirole / precision-strike fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025"
         },
         {
           "aircraftId": "j-7e-g",
           "column": "Interceptors",
           "entryYear": 2002,
           "displayName": "F-7PG",
-          "sourceIds": ["src-pakistan-pid-jf17"]
+          "sourceIds": [
+            "src-flightglobal-pakistan-inventory-2025",
+            "src-dawn-f7pg-induction-2002"
+          ],
+          "id": "pl-pakistan-air-force-j-7e-g",
+          "configurationIds": [
+            "cfg-j-7e-g-default"
+          ],
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025",
+          "operatorVariant": "Pakistan-specific F-7MG derivative; the annual inventory proves continuing F-7 family presence but not an exact F-7PG subtype count"
         },
         {
           "aircraftId": "jf-17",
           "column": "Multirole",
           "entryYear": 2010,
-          "displayName": "JF-17 Block I/II/III",
-          "sourceIds": ["src-pakistan-pid-jf17", "src-pakistan-radio-current-fighters"]
+          "displayName": "JF-17 Block I/II",
+          "sourceIds": [
+            "src-flightglobal-pakistan-inventory-2025",
+            "src-pakistan-pid-jf17-blocks"
+          ],
+          "id": "pl-pakistan-air-force-jf-17",
+          "configurationIds": [
+            "cfg-jf-17-default"
+          ],
+          "operatorRole": "Light multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025",
+          "operatorVariant": "Block I and II interim combined placement pending their required material split; Block III is separate"
         },
         {
           "aircraftId": "j-10c",
           "column": "Air superiority",
           "entryYear": 2022,
-          "displayName": "J-10CE Dragon",
-          "sourceIds": ["src-pakistan-radio-j10c", "src-pakistan-radio-current-fighters"]
+          "displayName": "J-10CE",
+          "sourceIds": [
+            "src-radio-pakistan-pl15-2025",
+            "src-app-pakistan-j10ce-induction"
+          ],
+          "id": "pl-pakistan-air-force-j-10c",
+          "configurationIds": [
+            "cfg-j-10c-default"
+          ],
+          "operatorRole": "Multirole / air-defence fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2025",
+          "operatorVariant": "Pakistan export aircraft inducted 11 March 2022; 2025 operator reporting confirms operationalization and PL-15 without establishing an exact engine or total acquisition"
+        },
+        {
+          "id": "pl-pakistan-air-force-jf-17-block-iii-paf",
+          "aircraftId": "jf-17-block-iii-paf",
+          "column": "Multirole",
+          "entryYear": 2023,
+          "displayName": "JF-17 Block III",
+          "operatorVariant": "Janes reported induction beginning in mid-November 2023; operator reporting confirms operationalization by 2025",
+          "operatorRole": "Light multirole / air-defence fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "sourceIds": [
+            "src-janes-jf17-block3-induction",
+            "src-pac-jf17-exact"
+          ],
+          "configurationIds": [
+            "cfg-jf-17-block-iii-paf-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Pakistan Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-pac-jf17-exact",
+          "src-pakistan-pid-jf17-blocks",
+          "src-radio-pakistan-jf17-block3-production",
+          "src-janes-jf17-block3-induction",
+          "src-app-pakistan-j10ce-induction",
+          "src-lockheed-pakistan-block52",
+          "src-afcent-pakistan-f16-squadron",
+          "src-flightglobal-pakistan-inventory-2025",
+          "src-radio-pakistan-pl15-2025",
+          "src-dawn-f7pg-induction-2002"
+        ]
+      }
     },
     {
       "id": "republic-of-china-air-force",
@@ -1722,75 +4132,217 @@
           "column": "Multirole",
           "entryYear": 1953,
           "displayName": "F-84G Thunderjet",
-          "sourceIds": ["src-rocaf-aircraft-history", "src-rocaf-first-wing-history"]
+          "sourceIds": [
+            "src-rocaf-first-wing-exact"
+          ],
+          "id": "pl-republic-of-china-air-force-f-84bcdeg",
+          "configurationIds": [
+            "cfg-f-84bcdeg-default"
+          ],
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1964",
+          "operatorVariant": "ROCAF F-84G; generic family identity remains pending a material split"
         },
         {
           "aircraftId": "f-86aef",
           "column": "Air superiority",
-          "entryYear": 1958,
+          "entryYear": 1955,
           "displayName": "F-86F Sabre",
-          "sourceIds": ["src-rocaf-first-wing-history"]
+          "sourceIds": [
+            "src-rocaf-second-wing-exact"
+          ],
+          "id": "pl-republic-of-china-air-force-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ],
+          "operatorRole": "Air-superiority fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "ROCAF F-86F; operator conversion began 1 August 1955; exact retirement date remains a tracked evidence gap"
         },
         {
           "aircraftId": "f-100-series",
           "column": "Air superiority",
-          "entryYear": 1958,
+          "entryYear": 1960,
           "displayName": "F-100A Super Sabre",
-          "operatorVariant": "ROCAF F-100A/F fleet; combat-ready operations began with receipt and conversion training",
-          "sourceIds": ["src-rocaf-aircraft-history"]
+          "operatorVariant": "F-100A combat fleet; 1958 F-100F conversion trainers do not set the combat entry year",
+          "sourceIds": [
+            "src-rocaf-mnd-chronology"
+          ],
+          "id": "pl-republic-of-china-air-force-f-100-series",
+          "configurationIds": [
+            "cfg-f-100-series-default"
+          ],
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1984"
         },
         {
           "aircraftId": "f-104ac",
           "column": "Interceptors",
           "entryYear": 1960,
-          "displayName": "F-104A/B Starfighter",
-          "operatorVariant": "Initial ROCAF supersonic interceptor fleet",
-          "sourceIds": ["src-rocaf-f104-history"]
+          "displayName": "F-104A Starfighter",
+          "operatorVariant": "Initial F-104A/B delivery on 13 May 1960; current generic A/C identity requires a Taiwan-specific split",
+          "sourceIds": [
+            "src-rocaf-f104-service"
+          ],
+          "id": "pl-republic-of-china-air-force-f-104ac",
+          "configurationIds": [
+            "cfg-f-104ac-default"
+          ],
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1988-03-03"
         },
         {
           "aircraftId": "f-5ae",
           "column": "Multirole",
-          "entryYear": 1968,
+          "entryYear": 1965,
           "displayName": "F-5A/B Freedom Fighter",
-          "sourceIds": ["src-rocaf-first-wing-history"]
+          "sourceIds": [
+            "src-rocaf-mnd-chronology"
+          ],
+          "id": "pl-republic-of-china-air-force-f-5ae",
+          "configurationIds": [
+            "cfg-f-5ae-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1987-06-30",
+          "operatorVariant": "Operator entry was 1965; 1968 is a wing-conversion date"
         },
         {
           "aircraftId": "f-5ef",
           "column": "Multirole",
           "entryYear": 1974,
           "displayName": "F-5E/F Tiger II",
-          "operatorVariant": "ROCAF and AIDC-assembled Tiger II fleet",
-          "sourceIds": ["src-rocaf-first-wing-history"]
+          "operatorVariant": "ROCAF and AIDC-produced fleet; last F-5E/F and RF-5E service ended 4 July 2025",
+          "sourceIds": [
+            "src-rocaf-rf5e-retirement"
+          ],
+          "id": "pl-republic-of-china-air-force-f-5ef",
+          "configurationIds": [
+            "cfg-f-5ef-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2025-07-04"
         },
         {
           "aircraftId": "f-ck-1",
           "column": "Multirole",
-          "entryYear": 1994,
-          "displayName": "F-CK-1 Ching-Kuo",
-          "sourceIds": ["src-rocaf-third-wing-history"]
+          "entryYear": 1992,
+          "displayName": "F-CK-1A/B Ching-Kuo",
+          "sourceIds": [
+            "src-president-taiwan-idf-130"
+          ],
+          "id": "pl-republic-of-china-air-force-f-ck-1",
+          "configurationIds": [
+            "cfg-f-ck-1-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "Production A/B fleet; C/D were two development aircraft, not the operational fleet standard"
         },
         {
           "aircraftId": "f-16ab",
           "column": "Multirole",
           "entryYear": 1997,
           "displayName": "F-16A/B Block 20",
-          "operatorVariant": "Upgraded in service to F-16V standard from 2012 to 2023",
-          "sourceIds": ["src-rocaf-f16-block20"]
+          "operatorVariant": "Original 150-aircraft Block 20 configuration, superseded through fleet conversion to the F-16V standard",
+          "sourceIds": [
+            "src-rocaf-current-f16v"
+          ],
+          "id": "pl-republic-of-china-air-force-f-16ab",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2023"
+        },
+        {
+          "aircraftId": "f-16ab",
+          "column": "Multirole",
+          "entryYear": 2021,
+          "displayName": "F-16V Block 20",
+          "operatorVariant": "First operational F-16V unit commissioned 18 November 2021",
+          "sourceIds": [
+            "src-president-taiwan-f16v-2021"
+          ],
+          "id": "pl-republic-of-china-air-force-f-16ab-2",
+          "configurationIds": [
+            "cfg-f-16ab-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "mirage-2000-5ei",
           "column": "Interceptors",
           "entryYear": 1997,
           "displayName": "Mirage 2000-5EI/DI",
-          "sourceIds": ["src-rocaf-mirage-2000-5"]
+          "sourceIds": [
+            "src-rocaf-mirage-spec"
+          ],
+          "id": "pl-republic-of-china-air-force-mirage-2000-5ei",
+          "configurationIds": [
+            "cfg-mirage-2000-5ei-default"
+          ],
+          "operatorRole": "Interceptor",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorVariant": "48 single-seat EI and 12 two-seat DI aircraft; crew and cannon fit differ by configuration"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Republic of China Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-rocaf-mnd-chronology",
+          "src-rocaf-first-wing-exact",
+          "src-rocaf-second-wing-exact",
+          "src-rocaf-third-wing-exact",
+          "src-rocaf-fourth-wing-exact",
+          "src-rocaf-recon-history",
+          "src-rocaf-f104-service",
+          "src-aidc-f5ef",
+          "src-rocaf-rf5e-retirement",
+          "src-president-taiwan-idf-130",
+          "src-president-taiwan-f16v-2021",
+          "src-dsca-taiwan-f16-retrofit-145",
+          "src-rocaf-current-f16v",
+          "src-rocaf-mirage-spec"
+        ]
+      }
     },
     {
       "id": "republic-of-korea-air-force",
       "title": "Republic of Korea Air Force",
       "subtitle": "Operational fighter-airframe lineage of the ROKAF",
-      "eraLabel": "1955—PRESENT",
+      "eraLabel": "1950—PRESENT",
       "columns": [
         "Air superiority",
         "Interceptors",
@@ -1802,28 +4354,80 @@
           "column": "Air superiority",
           "entryYear": 1955,
           "displayName": "F-86F Sabre",
-          "sourceIds": ["src-rok-national-archives-air-force"]
+          "sourceIds": [
+            "src-rok-war-memorial-f86f"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-86aef",
+          "configurationIds": [
+            "cfg-f-86aef-default"
+          ],
+          "operatorRole": "Air-superiority fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1993-06-30"
         },
         {
           "aircraftId": "f-86dl",
           "column": "Interceptors",
           "entryYear": 1960,
           "displayName": "F-86D Sabre Dog",
-          "sourceIds": ["src-rok-national-archives-air-force"]
+          "sourceIds": [
+            "src-rok-archives-1960-f86d"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-86dl",
+          "configurationIds": [
+            "cfg-f-86dl-default"
+          ],
+          "operatorRole": "All-weather interceptor",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1972"
         },
         {
           "aircraftId": "f-5ae",
           "column": "Multirole",
           "entryYear": 1965,
           "displayName": "F-5A/B Freedom Fighter",
-          "sourceIds": ["src-rok-defense-daily-fighters"]
+          "sourceIds": [
+            "src-rok-war-memorial-f5a"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-5ae",
+          "configurationIds": [
+            "cfg-f-5ae-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2005-10-31"
         },
         {
           "aircraftId": "f-4-series",
           "column": "Multirole",
           "entryYear": 1969,
-          "displayName": "F-4D/E Phantom II",
-          "sourceIds": ["src-rok-government-f4d"]
+          "displayName": "F-4D Phantom II",
+          "sourceIds": [
+            "src-rok-policy-f4d"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-4-series",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2010-06-16"
+        },
+        {
+          "aircraftId": "f-4-series",
+          "column": "Multirole",
+          "entryYear": 1977,
+          "displayName": "F-4E Phantom II",
+          "sourceIds": [
+            "src-rok-pyeongtaek-fighter-history"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-4-series-2",
+          "configurationIds": [
+            "cfg-f-4-series-default"
+          ],
+          "operatorRole": "Multirole fighter / strike",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2024-06-07"
         },
         {
           "aircraftId": "f-5ef",
@@ -1831,7 +4435,16 @@
           "entryYear": 1974,
           "displayName": "F-5E/F Tiger II",
           "operatorVariant": "Includes Korean-produced KF-5E/F Jegong-ho aircraft",
-          "sourceIds": ["src-rok-defense-daily-fighters"]
+          "sourceIds": [
+            "src-rok-pyeongtaek-fighter-history"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-5ef",
+          "configurationIds": [
+            "cfg-f-5ef-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2023"
         },
         {
           "aircraftId": "f-16cd",
@@ -1839,30 +4452,139 @@
           "entryYear": 1986,
           "displayName": "F-16C/D Block 32",
           "operatorVariant": "Peace Bridge direct-purchase fleet",
-          "sourceIds": ["src-kai-kf16-history"]
+          "sourceIds": [
+            "src-rok-policy-kf16"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-16cd",
+          "configurationIds": [
+            "cfg-f-16cd-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "kf-16",
           "column": "Multirole",
           "entryYear": 1994,
           "displayName": "KF-16C/D Block 52",
-          "sourceIds": ["src-rok-kf16-deployment", "src-kai-kf16-history"]
+          "sourceIds": [
+            "src-rok-policy-kf16"
+          ],
+          "id": "pl-republic-of-korea-air-force-kf-16",
+          "configurationIds": [
+            "cfg-kf-16-default"
+          ],
+          "operatorRole": "Multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "f-15k",
-          "column": "Air superiority",
+          "column": "Multirole",
           "entryYear": 2005,
           "displayName": "F-15K Slam Eagle",
-          "sourceIds": ["src-rok-f15k-delivery"]
+          "sourceIds": [
+            "src-rok-policy-f15k"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-15k",
+          "configurationIds": [
+            "cfg-f-15k-default"
+          ],
+          "operatorRole": "Long-range multirole strike fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
         },
         {
           "aircraftId": "f-35a",
           "column": "Multirole",
           "entryYear": 2019,
           "displayName": "F-35A Lightning II",
-          "sourceIds": ["src-dapa-f35a-delivery"]
+          "sourceIds": [
+            "src-dapa-f35a-first-delivery"
+          ],
+          "id": "pl-republic-of-korea-air-force-f-35a",
+          "configurationIds": [
+            "cfg-f-35a-default"
+          ],
+          "operatorRole": "Stealth multirole fighter",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27"
+        },
+        {
+          "id": "pl-republic-of-korea-air-force-fa-50",
+          "aircraftId": "fa-50",
+          "column": "Multirole",
+          "entryYear": 2014,
+          "displayName": "FA-50 Fighting Eagle",
+          "operatorVariant": "Operational deployment ceremony held 30 October 2014; first deliveries preceded full deployment",
+          "operatorRole": "Light combat aircraft",
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "sourceIds": [
+            "src-korea-policy-fa50-deployment",
+            "src-kai-fa50"
+          ],
+          "configurationIds": [
+            "cfg-fa-50-default"
+          ]
+        },
+        {
+          "id": "pl-republic-of-korea-air-force-f-51d-rokaf",
+          "aircraftId": "f-51d-rokaf",
+          "column": "Multirole",
+          "entryYear": 1950,
+          "displayName": "F-51D Mustang",
+          "operatorVariant": "Initial ten-aircraft combat fleet received in July 1950",
+          "operatorRole": "Fighter-bomber",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1957",
+          "sourceIds": [
+            "src-rok-policy-f51d"
+          ],
+          "configurationIds": [
+            "cfg-f-51d-rokaf-default"
+          ]
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Republic of Korea Air Force"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-rok-policy-f51d",
+          "src-rok-war-memorial-f86f",
+          "src-rok-archives-1960-f86d",
+          "src-rok-war-memorial-f5a",
+          "src-rok-pyeongtaek-fighter-history",
+          "src-rok-policy-f4d",
+          "src-rok-policy-kf16",
+          "src-rok-policy-f15k",
+          "src-dapa-f35a-first-delivery",
+          "src-korea-policy-fa50-first-flight",
+          "src-korea-policy-fa50-deployment",
+          "src-kai-fa50",
+          "src-mbc-fa50-60-delivered"
+        ]
+      }
     },
     {
       "id": "royal-canadian-air-force",
@@ -1872,6 +4594,7 @@
       "columns": [
         "Air superiority",
         "Interceptors",
+        "Strike / reconnaissance",
         "Multirole"
       ],
       "placements": [
@@ -1880,52 +4603,154 @@
           "column": "Air superiority",
           "entryYear": 1948,
           "displayName": "Vampire F.3",
-          "sourceIds": ["src-rcaf-reserve-vampire"]
+          "sourceIds": [
+            "src-rcaf-reserve-vampire",
+            "src-rcaf-historical-aircraft"
+          ],
+          "id": "pl-royal-canadian-air-force-vampire-f-fb",
+          "configurationIds": [
+            "cfg-vampire-f-fb-default"
+          ],
+          "operatorVariant": "de Havilland D.H.100 Vampire F.3",
+          "operatorStatus": "Retired",
+          "statusAsOf": "2026-07-27",
+          "operatorRole": "Fighter and fighter-interceptor"
         },
         {
           "aircraftId": "canadair-sabre-rcaf",
           "column": "Air superiority",
           "entryYear": 1951,
-          "displayName": "Canadair Sabre Mk.2-6",
-          "sourceIds": ["src-rcaf-korea-cold-war-fighters"]
+          "displayName": "Canadair F-86 Sabre",
+          "sourceIds": [
+            "src-rcaf-korea-cold-war-fighters",
+            "src-rcaf-sabre-facts"
+          ],
+          "id": "pl-royal-canadian-air-force-canadair-sabre-rcaf",
+          "configurationIds": [
+            "cfg-canadair-sabre-rcaf-default"
+          ],
+          "operatorVariant": "CL-13 Sabre Mk.2, Mk.4, Mk.5 and Mk.6",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1970",
+          "operatorRole": "Fighter"
         },
         {
           "aircraftId": "cf-100",
           "column": "Interceptors",
           "entryYear": 1953,
           "displayName": "CF-100 Canuck",
-          "sourceIds": ["src-rcaf-cf100", "src-rcaf-korea-cold-war-fighters"]
+          "sourceIds": [
+            "src-rcaf-cf100",
+            "src-rcaf-korea-cold-war-fighters"
+          ],
+          "id": "pl-royal-canadian-air-force-cf-100",
+          "configurationIds": [
+            "cfg-cf-100-default"
+          ],
+          "operatorStatus": "Retired",
+          "statusAsOf": "1981",
+          "operatorRole": "All-weather fighter-interceptor"
         },
         {
           "aircraftId": "cf-101",
           "column": "Interceptors",
           "entryYear": 1961,
           "displayName": "CF-101 Voodoo",
-          "sourceIds": ["src-rcaf-425-history"]
+          "sourceIds": [
+            "src-rcaf-425-history"
+          ],
+          "id": "pl-royal-canadian-air-force-cf-101",
+          "configurationIds": [
+            "cfg-cf-101-default"
+          ],
+          "operatorStatus": "Retired",
+          "statusAsOf": "1985",
+          "operatorRole": "All-weather fighter-interceptor"
         },
         {
           "aircraftId": "cf-104",
-          "column": "Multirole",
+          "column": "Strike / reconnaissance",
           "entryYear": 1962,
           "displayName": "CF-104 Starfighter",
-          "sourceIds": ["src-rcaf-cf104", "src-rcaf-cf104-delivery"]
+          "sourceIds": [
+            "src-rcaf-cf104",
+            "src-rcaf-cf104-delivery"
+          ],
+          "id": "pl-royal-canadian-air-force-cf-104",
+          "configurationIds": [
+            "cfg-cf-104-default"
+          ],
+          "operatorVariant": "CF-104/CF-104D",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1984",
+          "operatorRole": "Fighter, strike, and photo-reconnaissance aircraft"
         },
         {
           "aircraftId": "cf-5",
           "column": "Multirole",
           "entryYear": 1968,
-          "displayName": "CF-5A/D Freedom Fighter",
-          "sourceIds": ["src-rcaf-434-history"]
+          "displayName": "CF-116 Freedom Fighter",
+          "sourceIds": [
+            "src-rcaf-434-history",
+            "src-rcaf-419-cf5-retirement"
+          ],
+          "id": "pl-royal-canadian-air-force-cf-5",
+          "configurationIds": [
+            "cfg-cf-5-default"
+          ],
+          "operatorVariant": "CF-5A/CF-5D",
+          "operatorStatus": "Retired",
+          "statusAsOf": "1995-06",
+          "operatorRole": "Operational trainer and light tactical fighter"
         },
         {
-          "aircraftId": "fa-18ab",
+          "aircraftId": "cf-188",
           "column": "Multirole",
-          "entryYear": 1984,
+          "entryYear": 1982,
           "displayName": "CF-188A/B Hornet",
-          "operatorVariant": "Commonly designated CF-18 in Canadian service",
-          "sourceIds": ["src-rcaf-409-cf18"]
+          "operatorVariant": "Commonly called CF-18",
+          "sourceIds": [
+            "src-rcaf-cf188-current",
+            "src-rcaf-current-aircraft",
+            "src-rcaf-squadron-lineages"
+          ],
+          "id": "pl-rcaf-cf-188",
+          "configurationIds": [
+            "cfg-cf-188-default"
+          ],
+          "operatorStatus": "Operational",
+          "statusAsOf": "2026-07-27",
+          "operatorRole": "Multirole fighter"
         }
-      ]
+      ],
+      "scope": {
+        "asOf": "2026-07-27",
+        "includedServices": [
+          "Royal Canadian Air Force",
+          "Canadian Armed Forces Air Command"
+        ],
+        "includedRoles": [
+          "fighter",
+          "interceptor",
+          "fighter-derived strike",
+          "fighter-derived reconnaissance",
+          "fighter-derived electronic warfare",
+          "operational combat derivative"
+        ],
+        "excludedRoles": [
+          "dedicated bomber",
+          "transport",
+          "pure trainer",
+          "unrelated dedicated attack aircraft",
+          "prototype",
+          "demonstrator",
+          "paper project"
+        ],
+        "rosterSourceIds": [
+          "src-rcaf-historical-aircraft",
+          "src-rcaf-current-aircraft"
+        ]
+      }
     }
   ]
 }

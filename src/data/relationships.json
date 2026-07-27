@@ -1,0 +1,2401 @@
+{
+  "schemaVersion": 1,
+  "trees": {
+    "united-states": [
+      {
+        "id": "rel-united-states-001",
+        "from": "f-80abc",
+        "to": "f-86aef",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-002",
+        "from": "f-15ab",
+        "to": "f-15cd",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-003",
+        "from": "f-15cd",
+        "to": "f-22a",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-004",
+        "from": "f-106ab",
+        "to": "f-15ab",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-005",
+        "from": "f-94-series",
+        "to": "f-102a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-006",
+        "from": "f-89-series",
+        "to": "f-102a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-007",
+        "from": "f-86dl",
+        "to": "f-102a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-008",
+        "from": "f-102a",
+        "to": "f-106ab",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-009",
+        "from": "f-86aef",
+        "to": "f-100-series",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-011",
+        "from": "f-16ab",
+        "to": "f-16cd",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-014",
+        "from": "f-84bcdeg",
+        "to": "f-84f",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-015",
+        "from": "f-86aef",
+        "to": "f-86h",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-016",
+        "from": "f-100-series",
+        "to": "f-105bdf",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-018",
+        "from": "f-105g",
+        "to": "f-4g",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-019",
+        "from": "f-105bdf",
+        "to": "f-105g",
+        "type": "converted_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-020",
+        "from": "f-4-series",
+        "to": "f-4g",
+        "type": "converted_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-021",
+        "from": "f-16cd",
+        "to": "f-35a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-022",
+        "from": "fh-1",
+        "to": "f2h-series",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-024",
+        "from": "f9f-panther",
+        "to": "f9f-8",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-025",
+        "from": "f9f-8",
+        "to": "f8-series",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-026",
+        "from": "mf-3b",
+        "to": "f3b",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "The missile-armed MF-3B is the child variant of the F-3B family; exact provenance remains pending.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-027",
+        "from": "f3b",
+        "to": "f-4-series",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-028",
+        "from": "f8-series",
+        "to": "f-4-series",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-029",
+        "from": "f-4-series",
+        "to": "f-14abd",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-030",
+        "from": "f-14abd",
+        "to": "fa-18ef",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-031",
+        "from": "f-4-series",
+        "to": "fa-18ab",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-032",
+        "from": "fa-18ab",
+        "to": "fa-18cd",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-033",
+        "from": "fa-18cd",
+        "to": "fa-18ef",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-038",
+        "from": "f10b",
+        "to": "ef-10b",
+        "type": "converted_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-040",
+        "from": "f1c",
+        "to": "af-1e",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-united-states-042",
+        "from": "fa-18ef",
+        "to": "ea-18g",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "soviet-russian": [
+      {
+        "id": "rel-soviet-russian-001",
+        "from": "yak-15",
+        "to": "yak-17",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-002",
+        "from": "yak-17",
+        "to": "yak-23",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-003",
+        "from": "yak-15",
+        "to": "mig-9",
+        "type": "competed_against",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-004",
+        "from": "mig-9",
+        "to": "mig-15-bis",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-005",
+        "from": "la-15",
+        "to": "mig-15-bis",
+        "type": "competed_against",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-006",
+        "from": "mig-15-bis",
+        "to": "mig-17-f",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-007",
+        "from": "mig-17-f",
+        "to": "mig-19-s",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-008",
+        "from": "mig-19-s",
+        "to": "mig-21-f-f13",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-009",
+        "from": "mig-21-f-f13",
+        "to": "mig-23s",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-010",
+        "from": "mig-23s",
+        "to": "mig-23m",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-011",
+        "from": "mig-23m",
+        "to": "mig-23ml-family",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-012",
+        "from": "mig-23ml-family",
+        "to": "mig-29-912-913",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-013",
+        "from": "mig-29-912-913",
+        "to": "mig-29s-se",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-014",
+        "from": "mig-29s-se",
+        "to": "mig-29smt-ubt-upg",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-015",
+        "from": "mig-29smt-ubt-upg",
+        "to": "mig-35s-ub",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-016",
+        "from": "su-7",
+        "to": "su-7b-family",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-017",
+        "from": "su-7",
+        "to": "su-9",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-018",
+        "from": "su-9",
+        "to": "su-11",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-019",
+        "from": "su-11",
+        "to": "su-15",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-020",
+        "from": "su-15",
+        "to": "su-15t-tm",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-021",
+        "from": "mig-17-f",
+        "to": "mig-17-interceptors",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-022",
+        "from": "mig-17-interceptors",
+        "to": "mig-19-interceptors",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-023",
+        "from": "mig-19-s",
+        "to": "mig-19-interceptors",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-024",
+        "from": "mig-19-interceptors",
+        "to": "mig-21-pf-family",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-025",
+        "from": "mig-21-f-f13",
+        "to": "mig-21-pf-family",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-026",
+        "from": "mig-21-pf-family",
+        "to": "mig-23p",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-027",
+        "from": "yak-25-m-k",
+        "to": "yak-28p",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-028",
+        "from": "yak-28p",
+        "to": "su-15",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-029",
+        "from": "su-15t-tm",
+        "to": "mig-25p",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-030",
+        "from": "mig-25p",
+        "to": "mig-25pd-pds",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-031",
+        "from": "mig-25p",
+        "to": "mig-25rb",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-032",
+        "from": "mig-25rb",
+        "to": "mig-25bm",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-033",
+        "from": "mig-23ml-family",
+        "to": "mig-23p",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-034",
+        "from": "mig-23p",
+        "to": "mig-31",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-035",
+        "from": "mig-25pd-pds",
+        "to": "mig-31",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-036",
+        "from": "mig-25p",
+        "to": "mig-31",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-037",
+        "from": "su-15t-tm",
+        "to": "mig-31",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-038",
+        "from": "tu-128",
+        "to": "mig-31",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-039",
+        "from": "mig-31",
+        "to": "mig-31b-bs",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-040",
+        "from": "mig-31b-bs",
+        "to": "mig-31bm-bsm",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-041",
+        "from": "mig-31bm-bsm",
+        "to": "mig-31k-i",
+        "type": "converted_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-042",
+        "from": "mig-21-f-f13",
+        "to": "mig-21-s-sm",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-043",
+        "from": "mig-21-s-sm",
+        "to": "mig-21-smt-bis",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-044",
+        "from": "su-7b-family",
+        "to": "su-17",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-045",
+        "from": "su-17",
+        "to": "su-17m-m2",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-046",
+        "from": "su-17m-m2",
+        "to": "su-17m3-m4",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-047",
+        "from": "mig-23s",
+        "to": "mig-23b-bn",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-048",
+        "from": "mig-23b-bn",
+        "to": "mig-27-md",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-049",
+        "from": "mig-27-md",
+        "to": "mig-27k",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-050",
+        "from": "yak-28-bli",
+        "to": "yak-28pp",
+        "type": "converted_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-051",
+        "from": "su-27-spub",
+        "to": "su-27sm-sm3-skm",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-052",
+        "from": "su-27-spub",
+        "to": "su-30-k",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-053",
+        "from": "su-30-k",
+        "to": "su-30sm-sme",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-054",
+        "from": "su-30-k",
+        "to": "su-30m2",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-055",
+        "from": "su-30sm-sme",
+        "to": "su-30sm2",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-056",
+        "from": "su-35s-sk",
+        "to": "su-30sm2",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-057",
+        "from": "su-27-spub",
+        "to": "su-34",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-058",
+        "from": "su-27sm-sm3-skm",
+        "to": "su-35s-sk",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-059",
+        "from": "su-27-spub",
+        "to": "su-35s-sk",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-060",
+        "from": "su-35s-sk",
+        "to": "su-57-e",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-061",
+        "from": "su-27-spub",
+        "to": "su-33",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-062",
+        "from": "yak-38m",
+        "to": "su-33",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-063",
+        "from": "su-33",
+        "to": "mig-29k-kub",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-064",
+        "from": "mig-29-912-913",
+        "to": "mig-29k-kub",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-soviet-russian-065",
+        "from": "mig-29k-kub",
+        "to": "mig-35s-ub",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "plaaf": [
+      {
+        "id": "rel-plaaf-001",
+        "from": "mig-15-bis",
+        "to": "j-5",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-002",
+        "from": "j-5",
+        "to": "j-6",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-003",
+        "from": "j-6",
+        "to": "mig-21-f-f13",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-004",
+        "from": "j-6",
+        "to": "q-5-family",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-005",
+        "from": "j-6",
+        "to": "j-8-i-family",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-006",
+        "from": "mig-21-f-f13",
+        "to": "j-7-i-ii",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-007",
+        "from": "j-7-i-ii",
+        "to": "j-7c-d",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-008",
+        "from": "j-7-i-ii",
+        "to": "j-7e-g",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-009",
+        "from": "j-7-i-ii",
+        "to": "j-8-i-family",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-010",
+        "from": "j-8-i-family",
+        "to": "j-8ii-family",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-011",
+        "from": "j-7e-g",
+        "to": "j-10a-as",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-012",
+        "from": "j-8ii-family",
+        "to": "j-10a-as",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-013",
+        "from": "j-10a-as",
+        "to": "j-10b",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-014",
+        "from": "j-10b",
+        "to": "j-10c",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-015",
+        "from": "su-27-spub",
+        "to": "j-11a",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-016",
+        "from": "j-11a",
+        "to": "j-11b-bs",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-017",
+        "from": "su-27-spub",
+        "to": "su-30mkk-mk2",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-018",
+        "from": "j-11b-bs",
+        "to": "j-16",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-019",
+        "from": "su-30mkk-mk2",
+        "to": "j-16",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-020",
+        "from": "j-16",
+        "to": "j-16d",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-021",
+        "from": "su-27-spub",
+        "to": "su-35s-sk",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-022",
+        "from": "j-11b-bs",
+        "to": "j-20-a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-023",
+        "from": "j-10c",
+        "to": "j-20-a",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-plaaf-024",
+        "from": "su-35s-sk",
+        "to": "j-20-a",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "french-air-force": [
+      {
+        "id": "rel-french-air-force-001",
+        "from": "mistral-se535",
+        "to": "ouragan",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-002",
+        "from": "mistral-se535",
+        "to": "mystere-ii",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-003",
+        "from": "ouragan",
+        "to": "mystere-ii",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "Dassault identifies the Mystère II as a direct aerodynamic development of the Ouragan.",
+        "sourceIds": [
+          "src-dassault-mystere-ii"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-004",
+        "from": "mystere-ii",
+        "to": "mystere-iv",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The Mystère IV continued Dassault’s Mystère fighter development line.",
+        "sourceIds": [
+          "src-dassault-mystere-iv"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-005",
+        "from": "mystere-iv",
+        "to": "super-mystere-b2",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The Super Mystère B2 was the supersonic development of the Mystère fighter line.",
+        "sourceIds": [
+          "src-dassault-super-mystere"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-006",
+        "from": "super-mystere-b2",
+        "to": "mirage-iiic",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-007",
+        "from": "vautour-iin",
+        "to": "mirage-iiic",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-008",
+        "from": "f-86dl",
+        "to": "mirage-iiic",
+        "type": "operational_replacement",
+        "basis": "inferred",
+        "rationale": "The Mirage IIIC succeeded the F-86K in the French all-weather interceptor mission; this is operational succession, not airframe derivation.",
+        "sourceIds": [
+          "src-fr-museum-f86k"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-009",
+        "from": "mirage-iiic",
+        "to": "mirage-iiie",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "Dassault records the Mirage IIIE as a material development within the Mirage III family.",
+        "sourceIds": [
+          "src-dassault-mirage-iii"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-010",
+        "from": "mirage-iiic",
+        "to": "mirage-f1c",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-011",
+        "from": "mirage-iiie",
+        "to": "mirage-2000c",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-012",
+        "from": "mirage-iiie",
+        "to": "mirage-5f",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "Dassault records the Mirage 5 as a simplified strike development of the Mirage IIIE.",
+        "sourceIds": [
+          "src-dassault-mirage-5"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-013",
+        "from": "f-84bcdeg",
+        "to": "f-84f",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-014",
+        "from": "f-84f",
+        "to": "f-100-series",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-015",
+        "from": "f-100-series",
+        "to": "mirage-5f",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-016",
+        "from": "mirage-f1c",
+        "to": "mirage-f1ct",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "French Mirage F1CT aircraft were conversions of Mirage F1C airframes.",
+        "sourceIds": [
+          "src-dassault-mirage-f1"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-017",
+        "from": "mirage-f1c",
+        "to": "mirage-2000c",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-018",
+        "from": "mirage-2000c",
+        "to": "mirage-2000-5f",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The French Mirage 2000-5F fleet was produced by conversion of Mirage 2000C/B airframes.",
+        "sourceIds": [
+          "src-fr-mirage-2000-5f"
+        ]
+      },
+      {
+        "id": "rel-french-air-force-019",
+        "from": "mirage-2000c",
+        "to": "mirage-2000n-d",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-020",
+        "from": "mirage-f1ct",
+        "to": "mirage-2000n-d",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-021",
+        "from": "mirage-2000-5f",
+        "to": "rafale-c-b",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-022",
+        "from": "mirage-2000n-d",
+        "to": "rafale-c-b",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-french-air-force-023",
+        "from": "mirage-2000c",
+        "to": "rafale-c-b",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "indian-air-force": [
+      {
+        "id": "rel-indian-air-force-001",
+        "from": "vampire-f-fb",
+        "to": "ouragan",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-002",
+        "from": "ouragan",
+        "to": "mystere-iv",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-003",
+        "from": "vampire-f-fb",
+        "to": "hunter-fighter",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-004",
+        "from": "hunter-fighter",
+        "to": "gnat-ajeet",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-005",
+        "from": "gnat-ajeet",
+        "to": "mig-21-f-f13",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-006",
+        "from": "mystere-iv",
+        "to": "mig-21-f-f13",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-007",
+        "from": "mig-21-f-f13",
+        "to": "mig-21-smt-bis",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-008",
+        "from": "mig-21-smt-bis",
+        "to": "mig-21bison",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-009",
+        "from": "mig-21bison",
+        "to": "tejas-mk1",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-010",
+        "from": "mig-21-smt-bis",
+        "to": "mig-29-912-913",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-011",
+        "from": "mig-29-912-913",
+        "to": "mig-29smt-ubt-upg",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-012",
+        "from": "mig-23m",
+        "to": "mig-29-912-913",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-013",
+        "from": "hf-24-marut",
+        "to": "mig-27-md",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-014",
+        "from": "su-7b-family",
+        "to": "mig-23b-bn",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-015",
+        "from": "mig-23b-bn",
+        "to": "mig-27-md",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-016",
+        "from": "mirage-2000h",
+        "to": "rafale-eh-dh",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-017",
+        "from": "mig-29-912-913",
+        "to": "su-30mki-family",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-018",
+        "from": "su-30mki-family",
+        "to": "rafale-eh-dh",
+        "type": "technology_influence",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-indian-air-force-019",
+        "from": "tejas-mk1",
+        "to": "rafale-eh-dh",
+        "type": "competed_against",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "royal-air-force": [
+      {
+        "id": "rel-royal-air-force-001",
+        "from": "meteor-f-family",
+        "to": "meteor-nf",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-002",
+        "from": "vampire-f-fb",
+        "to": "vampire-nf10",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-003",
+        "from": "vampire-f-fb",
+        "to": "venom-fb",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-004",
+        "from": "vampire-nf10",
+        "to": "venom-nf",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-005",
+        "from": "meteor-f-family",
+        "to": "canadair-sabre-raf",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-006",
+        "from": "canadair-sabre-raf",
+        "to": "hunter-fighter",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-007",
+        "from": "swift-fighter",
+        "to": "hunter-fighter",
+        "type": "competed_against",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-008",
+        "from": "meteor-nf",
+        "to": "javelin",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-009",
+        "from": "venom-nf",
+        "to": "javelin",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-010",
+        "from": "hunter-fighter",
+        "to": "lightning-f-family",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-011",
+        "from": "javelin",
+        "to": "lightning-f-family",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-012",
+        "from": "lightning-f-family",
+        "to": "phantom-fg1",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-013",
+        "from": "lightning-f-family",
+        "to": "phantom-fgr2",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-014",
+        "from": "phantom-fg1",
+        "to": "phantom-fgr2",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-015",
+        "from": "phantom-fgr2",
+        "to": "phantom-f3",
+        "type": "variant_of",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-016",
+        "from": "phantom-fg1",
+        "to": "tornado-f",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-017",
+        "from": "phantom-f3",
+        "to": "tornado-f",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-018",
+        "from": "tornado-f",
+        "to": "typhoon-f2-fgr4",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-019",
+        "from": "phantom-fgr2",
+        "to": "typhoon-f2-fgr4",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-royal-air-force-hunter-to-harrier",
+        "from": "hunter-fighter",
+        "to": "harrier-gr1-gr3",
+        "type": "operational_replacement",
+        "basis": "inferred",
+        "rationale": "The Harrier assumed fighter-derived tactical ground-attack and reconnaissance duties in the RAF; this is an operational lineage link, not an airframe derivation.",
+        "sourceIds": [
+          "src-raf-museum-harrier-gr3"
+        ]
+      },
+      {
+        "id": "rel-royal-air-force-harrier-generations",
+        "from": "harrier-gr1-gr3",
+        "to": "harrier-ii-gr5-gr7-gr9",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The RAF Museum identifies the GR.5/7/9 as the second-generation Harrier family and the official historical study describes the GR.5 as an improvement over the GR.3.",
+        "sourceIds": [
+          "src-raf-ahb-policy-1988-1992",
+          "src-raf-museum-age-uncertainty-guide"
+        ]
+      },
+      {
+        "id": "rel-royal-air-force-harrier-to-f35b",
+        "from": "harrier-ii-gr5-gr7-gr9",
+        "to": "f-35b",
+        "type": "mission_successor",
+        "basis": "inferred",
+        "rationale": "The F-35B restored British STOVL fixed-wing combat capability after Harrier retirement; the link is mission succession rather than airframe development.",
+        "sourceIds": [
+          "src-raf-mod-harrier-retirement-2010"
+        ]
+      }
+    ],
+    "german-air-force": [
+      {
+        "id": "rel-german-air-force-001",
+        "from": "f-84f",
+        "to": "fiat-g91r",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-german-air-force-003",
+        "from": "canadair-sabre-mk56",
+        "to": "f-104ac",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Canadair Sabre Mk.6 aircraft equipped JG 71 before its conversion to the F-104G.",
+        "sourceIds": [
+          "src-bundeswehr-jg71"
+        ]
+      },
+      {
+        "id": "rel-german-air-force-004",
+        "from": "f-86k",
+        "to": "f-104ac",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "F-86K interceptor units transitioned to the F-104G; this is an operator succession link.",
+        "sourceIds": [
+          "src-flugrevue-f86k-germany"
+        ]
+      },
+      {
+        "id": "rel-german-air-force-006",
+        "from": "mig-29-912-913",
+        "to": "eurofighter-luftwaffe",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Eurofighter assumed the Luftwaffe fighter mission from the MiG-29G at JG 73.",
+        "sourceIds": [
+          "src-bundeswehr-eurofighter-service"
+        ]
+      },
+      {
+        "id": "rel-german-air-force-f104g-to-f4f",
+        "from": "f-104ac",
+        "to": "f-4-series",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The F-4F replaced Starfighter interceptor capability in German fighter units.",
+        "sourceIds": [
+          "src-zmsbw-f4f"
+        ]
+      },
+      {
+        "id": "rel-german-air-force-f4f-to-eurofighter",
+        "from": "f-4-series",
+        "to": "eurofighter-luftwaffe",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Eurofighter assumed the Luftwaffe fighter mission from the F-4F.",
+        "sourceIds": [
+          "src-bundeswehr-eurofighter-service"
+        ]
+      }
+    ],
+    "italian-air-force": [
+      {
+        "id": "rel-italian-air-force-001",
+        "from": "vampire-f-fb",
+        "to": "f-84bcdeg",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-italian-air-force-002",
+        "from": "f-84bcdeg",
+        "to": "f-84f",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The F-84F directly replaced the F-84G in Italian fighter-bomber units.",
+        "sourceIds": [
+          "src-ami-f84f"
+        ]
+      },
+      {
+        "id": "rel-italian-air-force-004",
+        "from": "f-84f",
+        "to": "fiat-g91r",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-italian-air-force-005",
+        "from": "f-86k",
+        "to": "f-104g-italy",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-italian-air-force-006",
+        "from": "f-104g-italy",
+        "to": "f-104s-asa",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The F-104S and subsequent ASA standards are direct Italian Starfighter developments.",
+        "sourceIds": [
+          "src-ami-f104"
+        ]
+      },
+      {
+        "id": "rel-italian-air-force-007",
+        "from": "f-104s-asa",
+        "to": "tornado-f",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-italian-air-force-008",
+        "from": "f-104s-asa",
+        "to": "f-16ab",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The leased F-16 ADF fleet provided an interim air-defense bridge after the Starfighter.",
+        "sourceIds": [
+          "src-usaf-italy-f16-lease"
+        ]
+      },
+      {
+        "id": "rel-italian-air-force-009",
+        "from": "f-16ab",
+        "to": "eurofighter-ami",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Eurofighter assumed national air-defense duties from the interim F-16 fleet.",
+        "sourceIds": [
+          "src-ami-eurofighter-20-years"
+        ]
+      }
+    ],
+    "swedish-air-force": [
+      {
+        "id": "rel-swedish-air-force-001",
+        "from": "saab-j29",
+        "to": "saab-j32b",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-swedish-air-force-002",
+        "from": "saab-j29",
+        "to": "saab-j35",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-swedish-air-force-003",
+        "from": "saab-j32b",
+        "to": "saab-j35",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-swedish-air-force-004",
+        "from": "saab-j35",
+        "to": "saab-ja37",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-swedish-air-force-005",
+        "from": "saab-ja37",
+        "to": "saab-jas39-ad",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "japanese-air-self-defense-force": [
+      {
+        "id": "rel-japanese-air-self-defense-force-001",
+        "from": "f-86aef",
+        "to": "f-104j",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-002",
+        "from": "f-86dl",
+        "to": "f-104j",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-003",
+        "from": "f-104j",
+        "to": "f-4-series",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-004",
+        "from": "f-4-series",
+        "to": "f-15j",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-005",
+        "from": "f-15j",
+        "to": "f-35a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-006",
+        "from": "f-4-series",
+        "to": "mitsubishi-f2",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "israeli-air-force": [
+      {
+        "id": "rel-israeli-air-force-001",
+        "from": "meteor-f-family",
+        "to": "ouragan",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-002",
+        "from": "ouragan",
+        "to": "mystere-iv",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-003",
+        "from": "mystere-iv",
+        "to": "super-mystere-b2",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-004",
+        "from": "super-mystere-b2",
+        "to": "mirage-iiic",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-005",
+        "from": "mirage-iiic",
+        "to": "iai-nesher",
+        "type": "derived_from",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-006",
+        "from": "iai-nesher",
+        "to": "iai-kfir",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-007",
+        "from": "f-4-series",
+        "to": "f-15ab",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-008",
+        "from": "f-4-series",
+        "to": "f-16ab",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-009",
+        "from": "f-15ab",
+        "to": "f-15i",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-010",
+        "from": "f-16ab",
+        "to": "f-16i",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-011",
+        "from": "f-15i",
+        "to": "f-35i",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-israeli-air-force-012",
+        "from": "f-16i",
+        "to": "f-35i",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "pakistan-air-force": [
+      {
+        "id": "rel-pakistan-air-force-001",
+        "from": "f-86aef",
+        "to": "f-104ac",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-002",
+        "from": "f-86aef",
+        "to": "j-6",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-003",
+        "from": "f-104ac",
+        "to": "mirage-iiie",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-004",
+        "from": "mirage-iiie",
+        "to": "mirage-5f",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-005",
+        "from": "j-6",
+        "to": "j-7e-g",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-006",
+        "from": "mirage-5f",
+        "to": "jf-17",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-007",
+        "from": "j-7e-g",
+        "to": "jf-17",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-008",
+        "from": "f-16ab",
+        "to": "jf-17",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-pakistan-air-force-009",
+        "from": "jf-17",
+        "to": "j-10c",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "republic-of-china-air-force": [
+      {
+        "id": "rel-republic-of-china-air-force-001",
+        "from": "f-84bcdeg",
+        "to": "f-86aef",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-002",
+        "from": "f-86aef",
+        "to": "f-100-series",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-003",
+        "from": "f-86aef",
+        "to": "f-104ac",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-004",
+        "from": "f-100-series",
+        "to": "f-5ae",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-005",
+        "from": "f-104ac",
+        "to": "f-5ef",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-006",
+        "from": "f-5ae",
+        "to": "f-5ef",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-007",
+        "from": "f-5ef",
+        "to": "f-ck-1",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-008",
+        "from": "f-ck-1",
+        "to": "f-16ab",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-china-air-force-009",
+        "from": "f-ck-1",
+        "to": "mirage-2000-5ei",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "republic-of-korea-air-force": [
+      {
+        "id": "rel-republic-of-korea-air-force-001",
+        "from": "f-86aef",
+        "to": "f-86dl",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-002",
+        "from": "f-86aef",
+        "to": "f-5ae",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-003",
+        "from": "f-86dl",
+        "to": "f-4-series",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-004",
+        "from": "f-5ae",
+        "to": "f-5ef",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-005",
+        "from": "f-4-series",
+        "to": "f-16cd",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-006",
+        "from": "f-5ef",
+        "to": "kf-16",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-007",
+        "from": "f-16cd",
+        "to": "kf-16",
+        "type": "direct_development",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-008",
+        "from": "f-4-series",
+        "to": "f-15k",
+        "type": "operational_replacement",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-009",
+        "from": "kf-16",
+        "to": "f-35a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-010",
+        "from": "f-15k",
+        "to": "f-35a",
+        "type": "mission_successor",
+        "basis": "pending",
+        "rationale": "Legacy relationship migrated for source and semantics review.",
+        "sourceIds": []
+      }
+    ],
+    "royal-canadian-air-force": [
+      {
+        "id": "rel-royal-canadian-air-force-001",
+        "from": "vampire-f-fb",
+        "to": "canadair-sabre-rcaf",
+        "type": "operational_replacement",
+        "basis": "inferred",
+        "rationale": "RCAF post-war history documents the transition from Vampire to Sabre operations.",
+        "sourceIds": [
+          "src-rcaf-reserve-vampire"
+        ],
+        "sourceId": "src-rcaf-reserve-vampire"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-002",
+        "from": "canadair-sabre-rcaf",
+        "to": "cf-100",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The official history states that CF-100 squadrons replaced Sabre squadrons for all-weather defence.",
+        "sourceIds": [
+          "src-rcaf-cf104-delivery"
+        ],
+        "sourceId": "src-rcaf-cf104-delivery"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-003",
+        "from": "cf-100",
+        "to": "cf-101",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Official wing history describes replacement of CF-100 by CF-101.",
+        "sourceIds": [
+          "src-rcaf-425-history"
+        ],
+        "sourceId": "src-rcaf-425-history"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-004",
+        "from": "canadair-sabre-rcaf",
+        "to": "cf-104",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The official CF-104 history says it was selected to replace the F-86 Sabre.",
+        "sourceIds": [
+          "src-rcaf-cf104"
+        ],
+        "sourceId": "src-rcaf-cf104"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-006",
+        "from": "cf-101",
+        "to": "cf-188",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The CF-18 entered service as replacement for the CF-101.",
+        "sourceIds": [
+          "src-rcaf-cf18-replacements"
+        ],
+        "sourceId": "src-rcaf-cf18-replacements"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-007",
+        "from": "cf-104",
+        "to": "cf-188",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The CF-18 entered service as replacement for the CF-104.",
+        "sourceIds": [
+          "src-rcaf-cf18-replacements"
+        ],
+        "sourceId": "src-rcaf-cf18-replacements"
+      },
+      {
+        "id": "rel-royal-canadian-air-force-008",
+        "from": "cf-5",
+        "to": "cf-188",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The CF-18 entered service as replacement for the CF-5.",
+        "sourceIds": [
+          "src-rcaf-cf18-replacements"
+        ],
+        "sourceId": "src-rcaf-cf18-replacements"
+      }
+    ]
+  }
+}

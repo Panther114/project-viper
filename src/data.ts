@@ -5,6 +5,90 @@ import type { TechTreeId } from './relationships'
 /** A vertical lineage lane. Each sheet defines its own column names. */
 export type Category = string
 
+export type VerificationState =
+  | 'verified'
+  | 'supported'
+  | 'estimated'
+  | 'pending-verification'
+
+export type NumberRange = { min: number; max: number }
+
+export type AircraftFacts = {
+  crew: {
+    min: number
+    max: number
+    roles: string[]
+    configurationIds: string[]
+    verification: VerificationState
+  }
+  engines: Array<{
+    count: number
+    manufacturer?: string
+    model: string
+    type: string
+    dryThrustKn?: number
+    afterburningThrustKn?: number
+    configurationIds: string[]
+    verification: VerificationState
+  }>
+  speeds: Array<{
+    kind: 'maximum' | 'cruise' | 'supercruise'
+    values: NumberRange
+    unit: 'mach' | 'km/h' | 'kn'
+    conditions: string
+    configurationIds: string[]
+    verification: VerificationState
+  }>
+  ranges: Array<{
+    kind: 'ferry' | 'combat-radius' | 'mission-radius' | 'maximum' | 'unspecified'
+    values: NumberRange
+    unit: 'km' | 'nm'
+    conditions: string
+    configurationIds: string[]
+    verification: VerificationState
+  }>
+  stations: Array<{
+    location: 'internal' | 'external'
+    kind: 'hardpoint' | 'weapon-station' | 'bay'
+    counts: NumberRange
+    notes: string
+    configurationIds: string[]
+    verification: VerificationState
+  }>
+  weapons: Array<{
+    designation: string
+    category: string
+    integration: 'operational' | 'historical' | 'tested' | 'planned' | 'reported-compatible'
+    from?: string
+    to?: string
+    configurationIds: string[]
+    verification: VerificationState
+  }>
+  quantities: Array<{
+    type: 'production' | 'acquired' | 'delivered' | 'converted' | 'ordered' | 'planned'
+    count: number
+    scope: string
+    operator?: string
+    exactness: 'exact' | 'minimum' | 'approximate' | 'reported'
+    includesPrototypes: boolean
+    asOf?: string
+    notes?: string
+    verification: VerificationState
+  }>
+  rcs: {
+    valuesM2: NumberRange
+    aspect: string
+    band: string
+    polarization: string
+    configuration: string
+    method: 'reported-public' | 'engineering-estimate'
+    methodVersion: string
+    confidence: 'low' | 'medium' | 'high'
+    limitations: string
+    verification: VerificationState
+  }
+}
+
 /** Canonical aircraft identity and facts, independent of any tech tree. */
 export type AircraftIdentity = {
   id: string
@@ -12,7 +96,7 @@ export type AircraftIdentity = {
   fullName: string
   maker: string
   role: string
-  status: 'Operational' | 'Retired' | 'Prototype' | 'Development'
+  status: 'Operational' | 'Fielding / training' | 'Retired' | 'Prototype' | 'Development'
   aliases?: string[]
   summary: string
   crew: string
@@ -27,11 +111,18 @@ export type AircraftIdentity = {
   rcsEstimate: string
   built: number
   operatorCountries: string[]
-  images: { top: string; threeQuarter: string }
+  images: {
+    status: 'available' | 'pending'
+    top: string | null
+    threeQuarter: string | null
+  }
+  configurations: Array<{ id: string; label: string; notes?: string }>
+  facts: AircraftFacts
 }
 
 /** One aircraft's position in one tech tree, with service-specific overrides. */
 export type AircraftPlacement = {
+  id: string
   aircraftId: string
   column: Category
   /** Induction or first operational delivery to the named service (not first flight). */
@@ -40,8 +131,14 @@ export type AircraftPlacement = {
   displayName?: string
   /** Service-specific operational state, when it differs from the global family status. */
   operatorStatus?: AircraftIdentity['status']
+  /** Date on which the operator-specific status was checked. */
+  statusAsOf?: string
+  /** Operator-specific mission role, when it differs from the shared identity. */
+  operatorRole?: string
   /** Exact subvariant used by that service. */
   operatorVariant?: string
+  /** Canonical identity configurations represented by this operator placement. */
+  configurationIds: string[]
   /** Provenance source IDs from aircraft-research.json for this placement's service-specific claims. */
   sourceIds?: string[]
 }
@@ -60,7 +157,7 @@ export type Aircraft = AircraftIdentity & {
 }
 
 export type AircraftLibrary = {
-  schemaVersion: 3
+  schemaVersion: 4
   aircraft: AircraftIdentity[]
 }
 
@@ -71,6 +168,13 @@ export type TechTreeDefinition = {
   eraLabel: string
   columns: Category[]
   placements: AircraftPlacement[]
+  scope: {
+    asOf: string
+    includedServices: string[]
+    includedRoles: string[]
+    excludedRoles: string[]
+    rosterSourceIds: string[]
+  }
 }
 
 type TechTreeCatalog = {
@@ -104,11 +208,13 @@ export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
         ? `${identity.maker} ${placement.displayName}`
         : identity.fullName,
       status: placement.operatorStatus ?? identity.status,
+      service: placement.operatorStatus ?? identity.service,
+      role: placement.operatorRole ?? identity.role,
       category: placement.column,
       entryYear: placement.entryYear,
       operatorVariant: placement.operatorVariant,
       sourceIds: placement.sourceIds ?? [],
-      placementKey: `${placement.aircraftId}|${placement.column}|${placement.entryYear}|${placement.displayName ?? ''}`,
+      placementKey: placement.id,
     }
   })
 }

@@ -31,6 +31,8 @@ const required = [
   'built',
   'operatorCountries',
   'images',
+  'configurations',
+  'facts',
 ]
 const forbiddenIdentityFields = [
   'year',
@@ -42,19 +44,20 @@ const forbiddenIdentityFields = [
   'configs',
 ]
 
-if (![2, 3].includes(library.schemaVersion)) {
+if (library.schemaVersion !== 4) {
   throw new Error(`Unsupported aircraft library schema: ${library.schemaVersion}`)
 }
 if (!Array.isArray(library.aircraft) || !library.aircraft.length) {
   throw new Error('Unified aircraft library records are missing')
 }
-if (research.schemaVersion !== 1) {
+if (research.schemaVersion !== 2) {
   throw new Error(`Unsupported aircraft research schema: ${research.schemaVersion}`)
 }
 if (!Array.isArray(research.sources)) throw new Error('Aircraft research sources are missing')
 if (!Array.isArray(research.claims)) throw new Error('Aircraft research claims are missing')
 
 const ids = new Set()
+const validIdentityStatuses = new Set(['Operational', 'Retired'])
 for (const [index, record] of library.aircraft.entries()) {
   const missing = required.filter((key) => !(key in record))
   if (missing.length) throw new Error(`Aircraft record ${index} is missing: ${missing.join(', ')}`)
@@ -67,6 +70,14 @@ for (const [index, record] of library.aircraft.entries()) {
   }
   if (ids.has(record.id)) throw new Error(`Duplicate aircraft id: ${record.id}`)
   ids.add(record.id)
+  if (!validIdentityStatuses.has(record.status)) {
+    throw new Error(
+      `${record.id}.status must be one of: ${[...validIdentityStatuses].join(', ')}`,
+    )
+  }
+  if (record.service !== record.status) {
+    throw new Error(`${record.id}.service must exactly match status`)
+  }
   if (!Number.isInteger(record.built) || record.built < 0) {
     throw new Error(`${record.id}.built must be a non-negative integer`)
   }
@@ -99,8 +110,12 @@ for (const [index, record] of library.aircraft.entries()) {
   }
   if (
     typeof record.images !== 'object' ||
-    typeof record.images.top !== 'string' ||
-    typeof record.images.threeQuarter !== 'string'
+    !['available', 'pending'].includes(record.images.status) ||
+    (record.images.status === 'available' &&
+      (typeof record.images.top !== 'string' ||
+        typeof record.images.threeQuarter !== 'string')) ||
+    (record.images.status === 'pending' &&
+      (record.images.top !== null || record.images.threeQuarter !== null))
   ) {
     throw new Error(`${record.id}.images is invalid`)
   }
@@ -122,21 +137,42 @@ for (const [index, source] of research.sources.entries()) {
   sourceIds.add(source.id)
 }
 const claimKeys = new Set()
-const validConfidence = new Set(['high', 'medium', 'low', 'estimated', 'incomplete', 'disputed'])
+const claimIds = new Set()
+const validConfidence = new Set(['high', 'medium', 'low'])
+const placementIdSet = new Set(
+  treeCatalog.trees.flatMap((tree) => tree.placements.map((placement) => placement.id)),
+)
+const configurationIdSet = new Set(
+  library.aircraft.flatMap((aircraft) =>
+    aircraft.configurations.map((configuration) => configuration.id),
+  ),
+)
 for (const claim of research.claims) {
   if (typeof claim.id !== 'string' || !claim.id) {
     throw new Error(`Invalid research claim id: ${claim.id}`)
   }
-  if (!ids.has(claim.variantId)) {
-    throw new Error(`${claim.id} references unknown aircraft: ${claim.variantId}`)
+  if (claimIds.has(claim.id)) throw new Error(`Duplicate research claim id: ${claim.id}`)
+  claimIds.add(claim.id)
+  const validSubject =
+    (claim.subject.kind === 'identity' && ids.has(claim.subject.id)) ||
+    (claim.subject.kind === 'placement' && placementIdSet.has(claim.subject.id)) ||
+    (claim.subject.kind === 'configuration' && configurationIdSet.has(claim.subject.id)) ||
+    (claim.subject.kind === 'scope' &&
+      treeCatalog.trees.some((tree) => tree.id === claim.subject.id)) ||
+    claim.subject.kind === 'relationship' ||
+    claim.subject.kind === 'quantity'
+  if (!validSubject) {
+    throw new Error(
+      `${claim.id} references unknown ${claim.subject.kind}: ${claim.subject.id}`,
+    )
   }
   if (!sourceIds.has(claim.sourceId)) {
     throw new Error(`${claim.id} references unknown source: ${claim.sourceId}`)
   }
-  if (typeof claim.field !== 'string' || !claim.field || !('value' in claim)) {
-    throw new Error(`${claim.id} is missing its field or value`)
+  if (typeof claim.path !== 'string' || !claim.path || !('value' in claim)) {
+    throw new Error(`${claim.id} is missing its path or value`)
   }
-  const claimKey = `${claim.variantId}|${claim.field}|${claim.sourceId}|${JSON.stringify(claim.value)}`
+  const claimKey = `${claim.subject.kind}|${claim.subject.id}|${claim.path}|${claim.sourceId}|${JSON.stringify(claim.value)}`
   if (claimKeys.has(claimKey)) throw new Error(`Duplicate research claim: ${claimKey}`)
   claimKeys.add(claimKey)
   if (!validConfidence.has(claim.confidence)) {
@@ -162,18 +198,40 @@ for (const tree of treeCatalog.trees) {
   if (!Array.isArray(tree.placements) || !tree.placements.length) {
     throw new Error(`${tree.id} placements are missing`)
   }
+  if (
+    typeof tree.scope !== 'object' ||
+    !/^\d{4}-\d{2}-\d{2}$/.test(tree.scope.asOf) ||
+    !Array.isArray(tree.scope.includedServices) ||
+    !tree.scope.includedServices.length ||
+    !Array.isArray(tree.scope.includedRoles) ||
+    !Array.isArray(tree.scope.excludedRoles) ||
+    !Array.isArray(tree.scope.rosterSourceIds)
+  ) {
+    throw new Error(`${tree.id}.scope is incomplete`)
+  }
   if (!/^\d{4}—PRESENT$/.test(tree.eraLabel)) {
     throw new Error(`${tree.id}.eraLabel must use YYYY—PRESENT`)
   }
   const placedKeys = new Set()
-  const validStatuses = new Set(['Operational', 'Retired', 'Prototype', 'Development'])
+  const placementIds = new Set()
+  const validStatuses = new Set([
+    'Operational',
+    'Fielding / training',
+    'Retired',
+    'Prototype',
+    'Development',
+  ])
   const placementKeys = new Set([
     'aircraftId',
+    'id',
     'column',
     'entryYear',
     'displayName',
     'operatorStatus',
+    'statusAsOf',
+    'operatorRole',
     'operatorVariant',
+    'configurationIds',
     'sourceIds',
   ])
   for (const placement of tree.placements) {
@@ -185,6 +243,20 @@ for (const tree of treeCatalog.trees) {
       throw new Error(`${tree.id} references unknown aircraft: ${placement.aircraftId}`)
     }
     const identity = library.aircraft.find((record) => record.id === placement.aircraftId)
+    if (typeof placement.id !== 'string' || !placement.id || placementIds.has(placement.id)) {
+      throw new Error(`${tree.id}/${placement.aircraftId} has an invalid or duplicate placement id`)
+    }
+    placementIds.add(placement.id)
+    if (
+      !Array.isArray(placement.configurationIds) ||
+      !placement.configurationIds.length ||
+      placement.configurationIds.some(
+        (configurationId) =>
+          !identity.configurations.some((configuration) => configuration.id === configurationId),
+      )
+    ) {
+      throw new Error(`${placement.id}.configurationIds is missing or references an unknown configuration`)
+    }
     const resolvedStatus = placement.operatorStatus ?? identity.status
     if (resolvedStatus === 'Prototype' || resolvedStatus === 'Development') {
       throw new Error(`${tree.id}/${placement.aircraftId} is not an operational production aircraft`)
@@ -211,6 +283,18 @@ for (const tree of treeCatalog.trees) {
     }
     if (placement.operatorStatus !== undefined && !validStatuses.has(placement.operatorStatus)) {
       throw new Error(`${tree.id}/${placement.aircraftId}.operatorStatus must be one of: ${[...validStatuses].join(', ')}`)
+    }
+    if (
+      placement.statusAsOf !== undefined &&
+      !/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/.test(placement.statusAsOf)
+    ) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.statusAsOf has invalid precision`)
+    }
+    if (
+      placement.operatorRole !== undefined &&
+      (typeof placement.operatorRole !== 'string' || !placement.operatorRole.trim())
+    ) {
+      throw new Error(`${tree.id}/${placement.aircraftId}.operatorRole must be non-empty`)
     }
     if (placement.operatorVariant !== undefined && (typeof placement.operatorVariant !== 'string' || !placement.operatorVariant.trim())) {
       throw new Error(`${tree.id}/${placement.aircraftId}.operatorVariant must be a non-empty string`)
@@ -239,7 +323,10 @@ for (const tree of treeCatalog.trees) {
 }
 
 for (const record of library.aircraft) {
-  for (const [view, imagePath] of Object.entries(record.images)) {
+  for (const [view, imagePath] of [
+    ['top', record.images.top],
+    ['threeQuarter', record.images.threeQuarter],
+  ]) {
     // Incomplete image pairs are tracked by audit-coverage.mjs. When a path is
     // present, validation still guarantees that it resolves to a real asset.
     if (!imagePath) continue
