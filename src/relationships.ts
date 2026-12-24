@@ -23,6 +23,7 @@ export type RelationshipType =
   | 'derived_from'
   | 'competed_against'
   | 'technology_influence'
+  | 'logical_progression'
   | 'mission_successor'
   | 'operational_replacement'
   | 'redesignated_as'
@@ -32,6 +33,8 @@ export type Relationship = {
   id: string
   from: string
   to: string
+  fromPlacementId?: string
+  toPlacementId?: string
   type: RelationshipType
   basis: 'direct' | 'inferred' | 'pending'
   rationale: string

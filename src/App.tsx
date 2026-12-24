@@ -29,8 +29,10 @@ import { defaultSheet, sheets, type LineageSheet, type SheetId } from './sheets'
 /* ── layout geometry (chronology canvas, 0–1000 x-space) ─────────── */
 /** Shared timeline shown by every lineage sheet. */
 const TIMELINE_DECADES = [1940, 1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020]
+const CANVAS_WIDTH = 1000
+const NODE_HEIGHT = 30
 /** Minimum vertical gap between stacked nodes in a column (global anti-collision). */
-const MIN_NODE_GAP = 38
+const MIN_NODE_GAP = 44
 const Y_SCALE_EARLY = 20
 const Y_SCALE_LATE = 14
 const TREE_TOP = 76
@@ -40,7 +42,11 @@ const yFor = (entryYear: number) =>
     : TREE_TOP + (1980 - 1940) * Y_SCALE_EARLY + (entryYear - 1980) * Y_SCALE_LATE
 
 /** Left gutter for decade labels; remaining width split evenly across columns. */
-const GUTTER = 42
+const GUTTER_LEFT = 42
+/** Right edge margin leaves an outer routing gutter beside the final lane. */
+const GUTTER_RIGHT = 30
+/** Node width as a fraction of the lane; the rest of each lane is a routing gutter. */
+const NODE_WIDTH_RATIO = 0.68
 
 const SHEET_TAB_META: Record<SheetId, { shortLabel: string; flagIso: string }> = {
   'united-states': { shortLabel: 'USAF', flagIso: 'us' },
@@ -60,78 +66,395 @@ const SHEET_TAB_META: Record<SheetId, { shortLabel: string; flagIso: string }> =
   'royal-canadian-air-force': { shortLabel: 'RCAF', flagIso: 'ca' },
 }
 
+type GutterGeometry = {
+  left: number
+  right: number
+  center: number
+  width: number
+}
+
 type TreeLayout = {
+  columns: Category[]
   nodeY: Map<string, number>
+  decadeY: Map<number, number>
   height: number
+  minWidth: number
   columnWidth: number
+  nodeWidth: number
   nodeWidthPct: number
+  colIndex: (category: Category) => number
   colCenter: (category: Category) => number
   xFor: (category: Category) => number
+  nodeRight: (category: Category) => number
+  /** Gutter index 1..columns.length: inner gutters, then the outer right gutter. */
+  gutter: (index: number) => GutterGeometry
 }
 
 function createTreeLayout(columns: Category[], items: Aircraft[]): TreeLayout {
   const nodeY = new Map<string, number>()
+  // A dense lane can stretch a decade. Shift every subsequent band together
+  // so a crowded run of 1950s fighters never extends into a later decade.
+  const decadeY = new Map<number, number>()
   let treeContentBottom = TREE_TOP
-
-  columns.forEach((category) => {
-    let last = 50
-    items
-      .filter((item) => item.category === category)
-      .sort((a, b) => a.entryYear - b.entryYear || a.name.localeCompare(b.name))
-      .forEach((item) => {
-        const y = Math.max(yFor(item.entryYear), last + MIN_NODE_GAP)
+  for (const decade of TIMELINE_DECADES) {
+    const top = treeContentBottom
+    decadeY.set(decade, top)
+    treeContentBottom = top + yFor(decade + 10) - yFor(decade)
+    for (const category of columns) {
+      let next = top + 12
+      const entries = items
+        .filter((item) => item.category === category && Math.floor(item.entryYear / 10) * 10 === decade)
+        .sort((a, b) => a.entryYear - b.entryYear || a.name.localeCompare(b.name))
+      for (const item of entries) {
+        const y = Math.max(top + yFor(item.entryYear) - yFor(decade), next)
         nodeY.set(item.placementKey, y)
-        last = y
-        treeContentBottom = Math.max(treeContentBottom, y + 48)
-      })
-  })
+        next = y + MIN_NODE_GAP
+      }
+      treeContentBottom = Math.max(treeContentBottom, next)
+    }
+  }
 
-  const columnWidth = (1000 - GUTTER) / Math.max(columns.length, 1)
-  const nodeWidth = columnWidth * 0.78
+  const columnCount = Math.max(columns.length, 1)
+  const columnWidth = (CANVAS_WIDTH - GUTTER_LEFT - GUTTER_RIGHT) / columnCount
+  const nodeWidth = columnWidth * NODE_WIDTH_RATIO
+  const colIndex = (category: Category) => columns.indexOf(category)
   const colCenter = (category: Category) =>
-    GUTTER + (Math.max(columns.indexOf(category), 0) + 0.5) * columnWidth
+    GUTTER_LEFT + (Math.max(colIndex(category), 0) + 0.5) * columnWidth
+  const xFor = (category: Category) => colCenter(category) - nodeWidth / 2
+  const nodeRight = (category: Category) => xFor(category) + nodeWidth
+  const gutter = (index: number): GutterGeometry => {
+    if (index < columns.length) {
+      const left = nodeRight(columns[Math.max(index - 1, 0)])
+      const right = xFor(columns[Math.max(index, 1)])
+      return { left, right, center: (left + right) / 2, width: Math.max(right - left, 0) }
+    }
+    const lastColumn = columns[columns.length - 1]
+    const left = lastColumn ? nodeRight(lastColumn) : CANVAS_WIDTH - GUTTER_RIGHT
+    const right = CANVAS_WIDTH - 8
+    return { left, right, center: (left + right) / 2, width: Math.max(right - left, 0) }
+  }
 
   return {
+    columns,
     nodeY,
-    height: Math.max(1320, Math.ceil(treeContentBottom + 40)),
+    decadeY,
+    height: Math.max(1320, Math.ceil(treeContentBottom + 32)),
+    minWidth: Math.max(760, columns.length * 140),
     columnWidth,
-    nodeWidthPct: (nodeWidth / 1000) * 100,
+    nodeWidth,
+    nodeWidthPct: (nodeWidth / CANVAS_WIDTH) * 100,
+    colIndex,
     colCenter,
-    xFor: (category) => colCenter(category) - nodeWidth / 2,
+    xFor,
+    nodeRight,
+    gutter,
   }
 }
 
+/* ── relationship endpoints and logical-progression classification ── */
+type AircraftLookup = {
+  byPlacement: Map<string, Aircraft>
+  byAircraft: Map<string, Aircraft>
+}
+
+function createAircraftLookup(items: Aircraft[]): AircraftLookup {
+  const byPlacement = new Map<string, Aircraft>()
+  const byAircraft = new Map<string, Aircraft>()
+  for (const item of items) {
+    byPlacement.set(item.placementKey, item)
+    if (!byAircraft.has(item.id)) byAircraft.set(item.id, item)
+  }
+  return { byPlacement, byAircraft }
+}
+
+function relationshipEndpoints(rel: Relationship, lookup: AircraftLookup) {
+  const from =
+    (rel.fromPlacementId && lookup.byPlacement.get(rel.fromPlacementId)) ||
+    lookup.byAircraft.get(rel.from)
+  const to =
+    (rel.toPlacementId && lookup.byPlacement.get(rel.toPlacementId)) ||
+    lookup.byAircraft.get(rel.to)
+  return { from, to }
+}
+
+/**
+ * Direct-basis links are documented lineage. Inferred/pending basis links and the
+ * dedicated logical_progression type are unverified logical progression and receive
+ * a distinct line style in the canvas and legend.
+ */
+function isLogicalRelationship(rel: Relationship) {
+  return rel.type === 'logical_progression' || rel.basis !== 'direct'
+}
+
+type RouteSlot = 'source' | 'target' | 'only'
+
+type RouteDraft = {
+  rel: Relationship
+  fromKey: string
+  toKey: string
+  kind: 'same' | 'cross' | 'vertical'
+  sy: number
+  ty: number
+  corridorY: number
+  sourceGutter: number
+  targetGutter: number
+  startX: number
+  endX: number
+  tracks: Partial<Record<RouteSlot, { gutter: number; track: number }>>
+}
+
+type RelationshipRoute = {
+  rel: Relationship
+  fromKey: string
+  toKey: string
+  d: string
+}
+
+function findCorridorY(
+  layout: TreeLayout,
+  itemsByColumn: Map<Category, Aircraft[]>,
+  fromColumn: number,
+  toColumn: number,
+  sy: number,
+  ty: number,
+) {
+  const step = toColumn > fromColumn ? 1 : -1
+  const blocked: Array<[number, number]> = []
+  for (let index = fromColumn + step; index !== toColumn; index += step) {
+    const category = layout.columns[index]
+    for (const item of itemsByColumn.get(category) ?? []) {
+      const y = layout.nodeY.get(item.placementKey)
+      if (y === undefined) continue
+      blocked.push([y - 4, y + NODE_HEIGHT + 4])
+    }
+  }
+  const mid = (sy + ty) / 2
+  if (!blocked.length) return mid
+
+  const merged: Array<[number, number]> = []
+  for (const [start, end] of blocked.sort((a, b) => a[0] - b[0])) {
+    const previous = merged[merged.length - 1]
+    if (!previous || start > previous[1]) merged.push([start, end])
+    else previous[1] = Math.max(previous[1], end)
+  }
+
+  const minY = 44
+  const maxY = layout.height - 8
+  const gaps: Array<[number, number]> = []
+  let cursor = minY
+  for (const [start, end] of merged) {
+    if (end <= cursor) continue
+    if (start > maxY) break
+    if (start > cursor) gaps.push([cursor, Math.min(start, maxY)])
+    cursor = Math.max(cursor, end)
+  }
+  if (cursor < maxY) gaps.push([cursor, maxY])
+
+  let best = mid
+  let bestDistance = Infinity
+  for (const [start, end] of gaps) {
+    const candidate = Math.min(Math.max(mid, start), end)
+    const distance = Math.abs(candidate - mid)
+    if (distance < bestDistance) {
+      bestDistance = distance
+      best = candidate
+    }
+  }
+  return best
+}
+
+function buildRelationshipRoutes(sheet: LineageSheet, layout: TreeLayout): RelationshipRoute[] {
+  const lookup = createAircraftLookup(sheet.aircraft)
+  const itemsByColumn = new Map<Category, Aircraft[]>()
+  for (const item of sheet.aircraft) {
+    const list = itemsByColumn.get(item.category) ?? []
+    list.push(item)
+    itemsByColumn.set(item.category, list)
+  }
+
+  const drafts: RouteDraft[] = []
+  const gutterSegments = new Map<
+    number,
+    Array<{ draft: RouteDraft; slot: RouteSlot; start: number; end: number }>
+  >()
+  const addSegment = (draft: RouteDraft, slot: RouteSlot, gutter: number, start: number, end: number) => {
+    const list = gutterSegments.get(gutter) ?? []
+    list.push({ draft, slot, start: Math.min(start, end), end: Math.max(start, end) })
+    gutterSegments.set(gutter, list)
+  }
+  const overlappingCount = (gutter: number, start: number, end: number) =>
+    (gutterSegments.get(gutter) ?? []).filter(
+      (segment) => segment.start < end && segment.end > start,
+    ).length
+
+  for (const rel of sheet.relationships) {
+    const { from, to } = relationshipEndpoints(rel, lookup)
+    if (!from || !to) continue
+    const fromIndex = layout.colIndex(from.category)
+    const toIndex = layout.colIndex(to.category)
+    if (fromIndex < 0 || toIndex < 0) continue
+
+    const sy = (layout.nodeY.get(from.placementKey) ?? 0) + NODE_HEIGHT / 2
+    const ty = (layout.nodeY.get(to.placementKey) ?? 0) + NODE_HEIGHT / 2
+
+    if (fromIndex === toIndex) {
+      const start = Math.min(sy, ty)
+      const end = Math.max(sy, ty)
+      const blocked = itemsByColumn.get(from.category)?.some((item) => {
+        const center = (layout.nodeY.get(item.placementKey) ?? 0) + NODE_HEIGHT / 2
+        return center > start && center < end
+      })
+      if (!blocked) {
+        const x = layout.colCenter(from.category)
+        drafts.push({
+          rel, fromKey: from.placementKey, toKey: to.placementKey, kind: 'vertical',
+          sy: start + NODE_HEIGHT / 2, ty: end - NODE_HEIGHT / 2,
+          startX: x, endX: x, corridorY: sy, sourceGutter: fromIndex,
+          targetGutter: toIndex, tracks: {},
+        })
+        continue
+      }
+      const leftGutter = fromIndex
+      const rightGutter = fromIndex + 1
+      let gutter = rightGutter
+      if (fromIndex > 0) {
+        const leftOverlap = overlappingCount(leftGutter, start, end)
+        const rightOverlap = overlappingCount(rightGutter, start, end)
+        if (leftOverlap < rightOverlap) gutter = leftGutter
+      }
+      const useLeft = gutter === leftGutter
+      const portX = useLeft ? layout.xFor(from.category) : layout.nodeRight(from.category)
+      const draft: RouteDraft = {
+        rel,
+        fromKey: from.placementKey,
+        toKey: to.placementKey,
+        kind: 'same',
+        sy,
+        ty,
+        corridorY: sy,
+        sourceGutter: gutter,
+        targetGutter: gutter,
+        startX: portX,
+        endX: portX,
+        tracks: {},
+      }
+      drafts.push(draft)
+      addSegment(draft, 'only', gutter, start, end)
+      continue
+    }
+
+    const movingRight = toIndex > fromIndex
+    const sourceGutter = movingRight ? fromIndex + 1 : fromIndex
+    const targetGutter = movingRight ? toIndex : toIndex + 1
+    const startX = movingRight ? layout.nodeRight(from.category) : layout.xFor(from.category)
+    const endX = movingRight ? layout.xFor(to.category) : layout.nodeRight(to.category)
+    const shareGutter = sourceGutter === targetGutter
+    const corridorY = shareGutter
+      ? ty
+      : findCorridorY(layout, itemsByColumn, fromIndex, toIndex, sy, ty)
+    const draft: RouteDraft = {
+      rel,
+      fromKey: from.placementKey,
+      toKey: to.placementKey,
+      kind: 'cross',
+      sy,
+      ty,
+      corridorY,
+      sourceGutter,
+      targetGutter,
+      startX,
+      endX,
+      tracks: {},
+    }
+    drafts.push(draft)
+    if (shareGutter) {
+      addSegment(draft, 'only', sourceGutter, sy, ty)
+    } else {
+      addSegment(draft, 'source', sourceGutter, sy, corridorY)
+      addSegment(draft, 'target', targetGutter, corridorY, ty)
+    }
+  }
+
+  // Allocate non-overlapping parallel tracks inside each gutter.
+  const gutterTrackCount = new Map<number, number>()
+  for (const [gutter, segments] of gutterSegments) {
+    const sorted = [...segments].sort((a, b) => a.start - b.start || a.end - b.end)
+    const trackEnds: number[] = []
+    for (const segment of sorted) {
+      let track = trackEnds.findIndex((end) => end <= segment.start + 0.5)
+      if (track < 0) {
+        track = trackEnds.length
+        trackEnds.push(segment.end)
+      } else {
+        trackEnds[track] = segment.end
+      }
+      segment.draft.tracks[segment.slot] = { gutter, track }
+    }
+    gutterTrackCount.set(gutter, Math.max(trackEnds.length, 1))
+  }
+
+  const trackX = (gutter: number, track: number) => {
+    const geometry = layout.gutter(gutter)
+    const count = gutterTrackCount.get(gutter) ?? 1
+    if (count <= 1) return geometry.center
+    const spacing = Math.min(6, Math.max(geometry.width - 8, 0) / (count - 1))
+    return geometry.center + (track - (count - 1) / 2) * spacing
+  }
+  const plannedX = (draft: RouteDraft, slot: RouteSlot) => {
+    const assigned = draft.tracks[slot]
+    if (!assigned) return draft.startX
+    return trackX(assigned.gutter, assigned.track)
+  }
+
+  return drafts.map((draft) => {
+    if (draft.kind === 'vertical') {
+      return {
+        rel: draft.rel,
+        fromKey: draft.fromKey,
+        toKey: draft.toKey,
+        d: `M${draft.startX},${draft.sy} V${draft.ty}`,
+      }
+    }
+    if (draft.kind === 'same') {
+      const gx = plannedX(draft, 'only')
+      return {
+        rel: draft.rel,
+        fromKey: draft.fromKey,
+        toKey: draft.toKey,
+        d: `M${draft.startX},${draft.sy} H${gx} V${draft.ty} H${draft.endX}`,
+      }
+    }
+    if (draft.sourceGutter === draft.targetGutter) {
+      const gx = plannedX(draft, 'only')
+      return {
+        rel: draft.rel,
+        fromKey: draft.fromKey,
+        toKey: draft.toKey,
+        d: `M${draft.startX},${draft.sy} H${gx} V${draft.ty} H${draft.endX}`,
+      }
+    }
+    const gxSource = plannedX(draft, 'source')
+    const gxTarget = plannedX(draft, 'target')
+    return {
+      rel: draft.rel,
+      fromKey: draft.fromKey,
+      toKey: draft.toKey,
+      d: `M${draft.startX},${draft.sy} H${gxSource} V${draft.corridorY} H${gxTarget} V${draft.ty} H${draft.endX}`,
+    }
+  })
+}
+
 /* ── helpers ─────────────────────────────────────────────────────── */
-function conciseMetric(label: string, value: string) {
+function conciseMetric(label: 'Role' | 'First flight', value: string) {
   const text = value.trim()
   if (/^not publicly available|^research pending|^claim pending|^not applicable/i.test(text))
     return 'N/P'
   if (label === 'Role')
-    return text.replace(/\s+and\s+/gi, ' / ').replace(/\s*\/\s*/g, ' / ')
-  if (label === 'First flight') return text.replace(/\s+\(.+?\)$/, '')
-  if (label === 'Maximum speed') {
-    const matches = [...text.matchAll(/Mach\s*[\d.]+|[\d,]+(?:\.\d+)?\s*(?:mph|km\/h|knots)/gi)].map(
-      (m) => (/^Mach/i.test(m[0]) ? m[0].replace(/\s+/g, ' ') : m[0].replace(/\s+/g, '')),
-    )
-    return matches.length ? matches.join(' / ') : text.split(';')[0].replace(/\s+for\s+.+$/i, '')
-  }
-  if (label === 'Range') {
-    const match = text.match(/[\d,]+(?:\.\d+)?\s*(?:nautical miles|miles|nm|mi|km)/i)
-    return match
-      ? match[0]
-          .replace(/\s+nautical miles/i, ' nm')
-          .replace(/\s+miles/i, ' mi')
-          .replace(/\s+(nm|mi|km)/i, ' $1')
-      : text.split(';')[0].replace(/\s+for\s+.+$/i, '')
-  }
-  if (label === 'Internal slots' || label === 'External slots')
     return text
-      .split(';')[0]
-      .replace(/\s+(?:on|for|as)\s+.+$/i, '')
-      .replace(/\.$/, '')
-  if (label === 'RCS estimate') return text.split(';')[0].replace(/not publicly available/gi, 'N/P')
-  if (label === 'Airframes built') return text
-  return text.split(';')[0].replace(/\.$/, '')
+      .replace(/,\s+and\s+/gi, ' / ')
+      .replace(/\s+and\s+/gi, ' / ')
+      .replace(/\s*\/\s*/g, ' / ')
+  return text.replace(/\s+\(.+?\)$/, '')
 }
 
 function OperatorFlags({ item }: { item: Aircraft }) {
@@ -139,9 +462,9 @@ function OperatorFlags({ item }: { item: Aircraft }) {
   const names = flags.map((f) => f.name).join(', ')
   return (
     <ul className="operator-flags" aria-label={`Operators: ${names}`}>
-      {flags.map(({ name, iso }) => (
+      {flags.map(({ name, iso, textOnly }) => (
         <li key={`${iso}-${name}`} title={name}>
-          <img
+          {!textOnly && <img
             src={flagImageUrl(iso)}
             alt=""
             width={16}
@@ -154,8 +477,8 @@ function OperatorFlags({ item }: { item: Aircraft }) {
               const fallback = el.nextElementSibling as HTMLElement | null
               if (fallback) fallback.hidden = false
             }}
-          />
-          <span className="operator-flag-fallback" hidden>
+          />}
+          <span className="operator-flag-fallback" hidden={!textOnly}>
             {iso.toUpperCase()}
           </span>
           <span className="visually-hidden">{name}</span>
@@ -165,8 +488,15 @@ function OperatorFlags({ item }: { item: Aircraft }) {
   )
 }
 
+function statusSlug(status: string) {
+  return status
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+}
+
 function statusClass(status: Aircraft['status']) {
-  return `status-pill status-${status.toLowerCase()}`
+  return `status-pill status-${statusSlug(status)}`
 }
 
 function matchesQuery(item: Aircraft, q: string) {
@@ -175,7 +505,9 @@ function matchesQuery(item: Aircraft, q: string) {
     item.name,
     item.fullName,
     item.maker,
-    item.role,
+    item.operatorRole,
+    item.operatorStatus,
+    item.statusAsOf ?? '',
     item.category,
     ...(item.aliases ?? []),
     ...(item.operatorVariant ? [item.operatorVariant] : []),
@@ -288,12 +620,14 @@ function Node({
       className={[
         'aircraft-node',
         item.status === 'Operational' ? 'operational' : '',
+        item.status === 'Fielding / training' ? 'fielding' : '',
         selected ? 'selected' : '',
         related && !selected ? 'related' : '',
         dimmed ? 'dimmed' : '',
       ]
         .filter(Boolean)
         .join(' ')}
+      data-status={item.status}
       style={{
         left: `${(layout.xFor(item.category) / 1000) * 100}%`,
         top: layout.nodeY.get(item.placementKey),
@@ -304,7 +638,7 @@ function Node({
         e.currentTarget.focus({ preventScroll: true })
         onSelect()
       }}
-      title={`${item.fullName} · ${item.entryYear} · ${item.status}`}
+      title={`${item.fullName} · ${item.entryYear} · ${item.operatorStatus} · ${item.operatorRole}`}
       aria-pressed={selected}
     >
       <span className="node-name">{item.name}</span>
@@ -319,7 +653,6 @@ function Tree({
   items,
   selected,
   relatedIds,
-  relationships,
   onSelect,
   onDeselect,
 }: {
@@ -328,11 +661,11 @@ function Tree({
   items: Aircraft[]
   selected: Aircraft | null
   relatedIds: Set<string> | null
-  relationships: Relationship[]
   onSelect: (a: Aircraft) => void
   onDeselect: () => void
 }) {
   const visible = useMemo(() => new Set(items.map((a) => a.placementKey)), [items])
+  const routes = useMemo(() => buildRelationshipRoutes(sheet, layout), [sheet, layout])
 
   return (
     <div
@@ -342,11 +675,16 @@ function Tree({
         onDeselect()
       }}
     >
-      <div className="tree" id="lineage" style={{ height: layout.height }}>
+      <div
+        className="tree"
+        id="lineage"
+        style={{ height: layout.height, minWidth: layout.minWidth }}
+      >
         <div className="type-row">
           {sheet.columns.map((c) => (
             <span
               key={c}
+              title={c}
               style={{
                 left: `${(layout.colCenter(c) / 1000) * 100}%`,
                 width: `${(layout.columnWidth / 1000) * 100}%`,
@@ -365,42 +703,38 @@ function Tree({
           />
         ))}
         {TIMELINE_DECADES.map((y) => (
-          <div className="year-band" key={y} style={{ top: yFor(y) }}>
+          <div className="year-band" key={y} style={{ top: layout.decadeY.get(y) }}>
             <b>{y}s</b>
           </div>
         ))}
         <svg
           className="connections"
-          viewBox={`0 0 1000 ${layout.height}`}
+          viewBox={`0 0 ${CANVAS_WIDTH} ${layout.height}`}
           preserveAspectRatio="none"
           style={{ height: layout.height }}
           aria-hidden="true"
         >
-          {relationships.map((rel, index) => {
-            const p = sheet.aircraft.find((x) => x.id === rel.from)!
-            const a = sheet.aircraft.find((x) => x.id === rel.to)!
-            const active = selected && (a.placementKey === selected.placementKey || p.placementKey === selected.placementKey)
-            const bothVisible = visible.has(a.placementKey) && visible.has(p.placementKey)
-            const px = layout.colCenter(p.category)
-            const py = (layout.nodeY.get(p.placementKey) ?? 0) + 34
-            const ax = layout.colCenter(a.category)
-            const ay = layout.nodeY.get(a.placementKey) ?? 0
-            const mid = py + Math.max(8, (ay - py) / 2)
-            const d =
-              Math.abs(px - ax) < 0.5
-                ? `M${px},${py} V${ay}`
-                : `M${px},${py} V${mid} H${ax} V${ay}`
+          {routes.map(({ rel, fromKey, toKey, d }) => {
+            const active =
+              selected && (toKey === selected.placementKey || fromKey === selected.placementKey)
+            const bothVisible = visible.has(toKey) && visible.has(fromKey)
+            const logical = isLogicalRelationship(rel)
+            const className = [
+              'rel-path',
+              logical ? 'path-logical' : 'path-documented',
+              active ? 'path-active' : '',
+              !bothVisible ? 'path-dim' : '',
+            ]
+              .filter(Boolean)
+              .join(' ')
             return (
               <path
-                key={`${rel.from}-${rel.to}-${index}`}
+                key={rel.id}
+                data-relationship-id={rel.id}
                 data-type={rel.type}
-                className={
-                  active
-                    ? 'path-active'
-                    : bothVisible
-                      ? `path-${rel.type}`
-                      : 'path-dim'
-                }
+                data-basis={rel.basis}
+                data-logical={logical ? 'true' : 'false'}
+                className={className}
                 d={d}
               />
             )
@@ -460,20 +794,23 @@ function DetailDrawer({
           </div>
         )}
         <div>
+          <dt>Operator status</dt>
+          <dd>
+            {item.operatorStatus}
+            {item.statusAsOf ? ` · as of ${item.statusAsOf}` : ''}
+          </dd>
+        </div>
+        <div>
+          <dt>Operator role</dt>
+          <dd>{conciseMetric('Role', item.operatorRole)}</dd>
+        </div>
+        <div>
           <dt>First flight</dt>
           <dd>{conciseMetric('First flight', item.firstFlight)}</dd>
         </div>
         <div>
-          <dt>Role</dt>
-          <dd>{conciseMetric('Role', item.role)}</dd>
-        </div>
-        <div>
           <dt>Manufacturer</dt>
           <dd>{item.maker}</dd>
-        </div>
-        <div>
-          <dt>Service</dt>
-          <dd>{item.service}</dd>
         </div>
       </dl>
       <div className="silhouette">
@@ -499,6 +836,7 @@ function DetailDrawer({
 
 function FilterPanel({
   columns,
+  statuses,
   category,
   setCategory,
   status,
@@ -506,6 +844,7 @@ function FilterPanel({
   onClose,
 }: {
   columns: Category[]
+  statuses: string[]
   category: string
   setCategory: (s: string) => void
   status: string
@@ -534,10 +873,9 @@ function FilterPanel({
       <label htmlFor="filter-status">Program status</label>
       <select id="filter-status" value={status} onChange={(e) => setStatus(e.target.value)}>
         <option>All statuses</option>
-        <option>Operational</option>
-        <option>Retired</option>
-        <option>Prototype</option>
-        <option>Development</option>
+        {statuses.map((s) => (
+          <option key={s}>{s}</option>
+        ))}
       </select>
       <button
         type="button"
@@ -581,7 +919,7 @@ function SearchOverlay({
             ref={inputRef}
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search designation, manufacturer, role…"
+            placeholder="Search designation, manufacturer, role, status…"
             aria-label="Search aircraft"
           />
           <kbd className="search-kbd">Esc</kbd>
@@ -601,10 +939,16 @@ function SearchOverlay({
                 <span className="search-result-main">
                   <b>{a.name}</b>
                   <small>{a.fullName}</small>
+                  <small className="search-result-role">{a.operatorRole}</small>
                 </span>
                 <span className="search-result-meta">
                   <em>{a.entryYear}</em>
-                  <span className={statusClass(a.status)}>{a.status}</span>
+                  <span
+                    className={statusClass(a.operatorStatus)}
+                    title={a.statusAsOf ? `${a.operatorStatus} · as of ${a.statusAsOf}` : a.operatorStatus}
+                  >
+                    {a.operatorStatus}
+                  </span>
                 </span>
               </button>
             ))
@@ -655,8 +999,8 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
   const details: [string, string][] = [
     ['Manufacturer', item.maker],
     ['Designation', item.name],
-    ['Status', item.status],
-    ['Role', item.role],
+    ['Status', item.statusAsOf ? `${item.operatorStatus} · as of ${item.statusAsOf}` : item.operatorStatus],
+    ['Role', item.operatorRole],
     ['First flight', item.firstFlight],
     ['Maximum speed', formatSpeeds(item)],
     ['Range', formatRanges(item)],
@@ -670,15 +1014,6 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
     ['Loadout', formatWeapons(item)],
     ['Aliases', item.aliases?.join(' · ') || 'None'],
   ]
-
-  const plainLabels = new Set([
-    'Manufacturer',
-    'Designation',
-    'Status',
-    'Recorded airframes',
-    'Loadout',
-    'Aliases',
-  ])
 
   return (
     <main className="record-page" id="aircraft">
@@ -723,15 +1058,15 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
             {label === 'Operators' ? (
               <OperatorFlags item={item} />
             ) : (
-              <strong>{plainLabels.has(label) ? value : conciseMetric(label, value)}</strong>
+              <strong>{value}</strong>
             )}
           </div>
         ))}
       </section>
       <p className="record-data-note">
-        RCS values are comparative engineering estimates, not measured specifications; aspect,
-        frequency band, aircraft configuration, and external stores can materially change the
-        result. Recorded-airframe totals may describe new production, operator acquisitions, or
+        Provisional values describe the aircraft family and may vary by service variant.
+        Illustrations may show a related variant. Radar cross-section estimates depend on aspect,
+        frequency band, aircraft configuration and external stores. Recorded-airframe totals may describe new production, operator acquisitions, or
         conversions when the public record does not separate them.
       </p>
 
@@ -773,19 +1108,28 @@ export default function App() {
     [activeSheet, category, status],
   )
 
+  const statusOptions = useMemo(() => {
+    const order = ['Operational', 'Fielding / training', 'Retired', 'Prototype', 'Development']
+    const present = new Set(activeSheet.aircraft.map((a) => a.operatorStatus))
+    const ordered = order.filter((status) => present.has(status as Aircraft['status']))
+    for (const status of present) {
+      if (!ordered.includes(status)) ordered.push(status)
+    }
+    return ordered
+  }, [activeSheet])
+
   const relatedIds = useMemo(() => {
     if (!selected) return null
-    // Collect RELATED aircraft IDs (not the selected one) from relationships
-    const relatedIdSet = new Set<string>()
-    for (const rel of activeSheet.relationships) {
-      if (rel.from === selected.id) relatedIdSet.add(rel.to)
-      if (rel.to === selected.id) relatedIdSet.add(rel.from)
-    }
-    // Map aircraft IDs to placementKeys; start with only the selected placement
-    // so duplicate placements with the same ID don't cross-highlight
+    const lookup = createAircraftLookup(activeSheet.aircraft)
     const relatedPlacementKeys = new Set<string>([selected.placementKey])
-    for (const a of activeSheet.aircraft) {
-      if (relatedIdSet.has(a.id)) relatedPlacementKeys.add(a.placementKey)
+    for (const rel of activeSheet.relationships) {
+      const { from, to } = relationshipEndpoints(rel, lookup)
+      if (from?.placementKey === selected.placementKey && to) {
+        relatedPlacementKeys.add(to.placementKey)
+      }
+      if (to?.placementKey === selected.placementKey && from) {
+        relatedPlacementKeys.add(from.placementKey)
+      }
     }
     return relatedPlacementKeys
   }, [activeSheet, selected])
@@ -948,7 +1292,6 @@ export default function App() {
               items={filtered}
               selected={selected}
               relatedIds={relatedIds}
-              relationships={activeSheet.relationships}
               onSelect={setSelected}
               onDeselect={() => setSelected(null)}
             />
@@ -981,6 +1324,7 @@ export default function App() {
         {filterOpen && (
           <FilterPanel
             columns={activeSheet.columns}
+            statuses={statusOptions}
             category={category}
             setCategory={setCategory}
             status={status}
@@ -1017,12 +1361,17 @@ export default function App() {
           </div>
         )}
         {mobileList.map((a) => (
-          <button type="button" key={a.placementKey} onClick={() => openRecord(a)}>
+          <button
+            type="button"
+            key={a.placementKey}
+            title={`${a.fullName} · ${a.operatorStatus} · ${a.operatorRole}`}
+            onClick={() => openRecord(a)}
+          >
             <em>{a.entryYear}</em>
             <span>
               <b>{a.name}</b>
               <small>
-                {a.category} · {a.status}
+                {a.category} · {a.operatorStatus} · {conciseMetric('Role', a.operatorRole)}
               </small>
             </span>
             <ChevronRight size={16} strokeWidth={1.5} />
@@ -1045,16 +1394,16 @@ export default function App() {
             Filter
           </button>
         </div>
-        <div className="legend">
-          <span>
-            <i className="leg-direct" />
-            Direct lineage
+        <div className="legend" aria-label="Relationship line legend">
+          <span title="Basis direct: documented development, variant, successor, replacement or influence link">
+            <i className="leg-doc" />
+            Documented lineage
           </span>
-          <span>
-            <i className="leg-dash" />
-            Derivative / influence
+          <span title="Basis inferred or pending, or relationship type logical_progression: unverified logical progression, not documented lineage">
+            <i className="leg-logical" />
+            Logical progression
           </span>
-          <span>
+          <span title="Links connected to the selected aircraft">
             <i className="leg-active" />
             Active lineage
           </span>

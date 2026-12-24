@@ -99,3 +99,51 @@ test('coverage candidates use explicit dispositions', () => {
     assert.ok(candidate.rationale.trim(), `${candidate.id} lacks rationale`)
   }
 })
+
+test('service status and role are explicit for every placement', () => {
+  for (const { placements } of catalog.trees) {
+    for (const p of placements) {
+      assert.ok(p.operatorStatus, p.id)
+      assert.ok(p.operatorRole?.trim(), p.id)
+      if (p.column === 'Reconnaissance') assert.match(p.operatorRole, /recon|photo/i, p.id)
+      if (p.column === 'Electronic warfare') {
+        assert.match(p.operatorRole, /electronic|jammer|wild weasel|suppression|SEAD|anti-radiation/i, p.id)
+      }
+    }
+  }
+})
+
+test('operator-specific variants retain separate identities and service records', () => {
+  const records = new Map(catalog.trees.flatMap((t) => t.placements.map((p) => [p.id, p])))
+  for (const [key, expected] of Object.entries({
+    'pl-french-air-force-f-86dl': 'f-86k',
+    'pl-german-air-force-f-104ac': 'f-104g-germany',
+    'pl-japanese-air-self-defense-force-f-4-series': 'f-4ej',
+    'pl-japanese-air-self-defense-force-f-4-series-2': 'rf-4e',
+    'pl-french-air-force-mirage-2000n-d': 'mirage-2000n',
+    'pl-french-air-force-mirage-2000n-d-2': 'mirage-2000d',
+  })) assert.equal(records.get(key)?.aircraftId, expected, key)
+  const gripen = catalog.trees.find((t) => t.id === 'swedish-air-force').placements
+    .filter((p) => p.aircraftId === 'saab-jas39-ad')
+  assert.deepEqual(gripen.map((p) => p.operatorStatus), ['Retired', 'Operational'])
+})
+
+test('editorial links have a rationale and no ambiguous service endpoints', () => {
+  for (const tree of catalog.trees) {
+    for (const edge of relationships.trees[tree.id]) {
+      if (edge.type === 'logical_progression') {
+        assert.equal(edge.basis, 'inferred')
+        assert.ok(edge.rationale.trim())
+      }
+      const years = []
+      for (const side of ['from', 'to']) {
+        const id = edge[side + 'PlacementId']
+        const matches = tree.placements.filter((p) =>
+          p.aircraftId === edge[side] && (!id || p.id === id))
+        assert.equal(matches.length, 1, edge.id)
+        years.push(matches[0].entryYear)
+      }
+      if (edge.type === 'logical_progression') assert.ok(years[0] <= years[1], edge.id)
+    }
+  }
+})

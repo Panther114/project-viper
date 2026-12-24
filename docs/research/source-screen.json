@@ -1,0 +1,2825 @@
+[
+  {
+    "source": "src-swarm-63952adf",
+    "aircraft": [
+      "f-80abc",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7ee24bd6",
+    "aircraft": [
+      "f-80abc",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-cec9a8b8",
+    "aircraft": [
+      "f-15ab",
+      "f-15cd"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-15ab",
+      "f-15cd"
+    ]
+  },
+  {
+    "source": "src-swarm-3bc471d8",
+    "aircraft": [
+      "f-15ab",
+      "f-15cd"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-aadb1573",
+    "aircraft": [
+      "f-15cd",
+      "f-22a"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-aa821677",
+    "aircraft": [
+      "f-15cd",
+      "f-15e",
+      "f-15ex",
+      "f-22a"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-15cd",
+      "f-15e",
+      "f-15ex",
+      "f-22a"
+    ]
+  },
+  {
+    "source": "src-swarm-39acccb5",
+    "aircraft": [
+      "f-102a",
+      "f-106ab",
+      "f-15ab",
+      "f-89-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-102a",
+      "f-106ab",
+      "f-15ab"
+    ]
+  },
+  {
+    "source": "src-swarm-c98a1ff0",
+    "aircraft": [
+      "f-102a",
+      "f-106ab",
+      "f-15ab",
+      "f-86dl",
+      "f-89-series",
+      "f-94-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-102a",
+      "f-106ab",
+      "f-15ab",
+      "f-86dl",
+      "f-89-series",
+      "f-94-series"
+    ]
+  },
+  {
+    "source": "src-swarm-0263938b",
+    "aircraft": [
+      "f-102a",
+      "f-86dl",
+      "f-94-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ef55f9c1",
+    "aircraft": [
+      "f-102a",
+      "f-106ab"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b4fda2bd",
+    "aircraft": [
+      "f-100-series",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-bb285083",
+    "aircraft": [
+      "f-100-series",
+      "f-86aef"
+    ],
+    "http": 200,
+    "format": "non-html"
+  },
+  {
+    "source": "src-swarm-4f1b1747",
+    "aircraft": [
+      "f-16ab",
+      "f-16cd"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-16ab",
+      "f-16cd"
+    ]
+  },
+  {
+    "source": "src-swarm-09f992c8",
+    "aircraft": [
+      "f-16ab",
+      "f-16cd"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-16ab",
+      "f-16cd"
+    ]
+  },
+  {
+    "source": "src-swarm-b88e751e",
+    "aircraft": [
+      "f-84bcdeg",
+      "f-84f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-53605f94",
+    "aircraft": [
+      "f-86aef",
+      "f-86h"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-eb63233f",
+    "aircraft": [
+      "f-86aef",
+      "f-86h"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-86aef",
+      "f-86h"
+    ]
+  },
+  {
+    "source": "src-swarm-0e90e94d",
+    "aircraft": [
+      "f-100-series",
+      "f-105bdf"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-77cc5332",
+    "aircraft": [
+      "f-100-series",
+      "f-105bdf"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-18a5dbb5",
+    "aircraft": [
+      "f-105g",
+      "f-4g"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4f8d40d4",
+    "aircraft": [
+      "f-105g",
+      "f-4-series",
+      "f-4g"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7667f561",
+    "aircraft": [
+      "f-105bdf",
+      "f-105g"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4432128f",
+    "aircraft": [
+      "f-105bdf",
+      "f-105g"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-51934abe",
+    "aircraft": [
+      "f-16cd",
+      "f-35a"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a253c7f6",
+    "aircraft": [
+      "f-16cd",
+      "f-35a"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-35a"
+    ]
+  },
+  {
+    "source": "src-swarm-ca9cef03",
+    "aircraft": [
+      "f2h-series",
+      "fh-1"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-93d2485b",
+    "aircraft": [
+      "f8-series",
+      "f9f-8"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f8-series",
+      "f9f-8"
+    ]
+  },
+  {
+    "source": "src-swarm-b27b7ff0",
+    "aircraft": [
+      "f-4-series",
+      "f8-series",
+      "f9f-8"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-591724e0",
+    "aircraft": [
+      "f-4-series",
+      "f3b"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-5a464ae3",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-64b2dafb",
+    "aircraft": [
+      "f-4-series",
+      "f3b",
+      "f8-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-f08a45c8",
+    "aircraft": [
+      "f-14abd",
+      "f-4-series",
+      "fa-18ab",
+      "fa-18cd",
+      "fa-18ef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-c2159e40",
+    "aircraft": [
+      "ef-10b",
+      "f10b"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "ef-10b",
+      "f10b"
+    ]
+  },
+  {
+    "source": "src-swarm-9dc10c93",
+    "aircraft": [
+      "af-1e",
+      "f1c"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f1c"
+    ]
+  },
+  {
+    "source": "src-swarm-3ed5565d",
+    "aircraft": [
+      "ea-18g",
+      "fa-18ef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-15ccf874",
+    "aircraft": [
+      "ea-18g",
+      "fa-18ef"
+    ],
+    "http": 200,
+    "format": "non-html"
+  },
+  {
+    "source": "src-swarm-060256c2",
+    "aircraft": [
+      "yak-15",
+      "yak-17"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "yak-15",
+      "yak-17"
+    ]
+  },
+  {
+    "source": "src-swarm-b2b78454",
+    "aircraft": [
+      "yak-17",
+      "yak-23"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-3cf8f04a",
+    "aircraft": [
+      "mig-15-bis",
+      "mig-9",
+      "yak-15"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-15-bis",
+      "mig-9",
+      "yak-15"
+    ]
+  },
+  {
+    "source": "src-swarm-94518560",
+    "aircraft": [
+      "la-15",
+      "mig-15-bis",
+      "mig-9"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-6e778b84",
+    "aircraft": [
+      "la-15",
+      "mig-15-bis"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-153a917a",
+    "aircraft": [
+      "mig-15-bis",
+      "mig-17-f",
+      "mig-17-interceptors",
+      "mig-19-interceptors"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-21da891c",
+    "aircraft": [
+      "mig-17-f",
+      "mig-17-interceptors",
+      "mig-19-interceptors",
+      "mig-19-s"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4e4b40d7",
+    "aircraft": [
+      "mig-19-s",
+      "mig-21-f-f13"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-e002c468",
+    "aircraft": [
+      "mig-21-f-f13",
+      "mig-21-pf-family",
+      "mig-23b-bn",
+      "mig-23m",
+      "mig-23ml-family",
+      "mig-23p",
+      "mig-23s",
+      "mig-29-912-913"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-161e9381",
+    "aircraft": [
+      "mig-23ml-family",
+      "mig-29-912-913"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-9729da9e",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29s-se",
+      "mig-29smt-ubt-upg"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-c494c3ee",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29s-se"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-29-912-913",
+      "mig-29s-se"
+    ]
+  },
+  {
+    "source": "src-swarm-84edc660",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29k-kub",
+      "mig-29s-se",
+      "mig-29smt-ubt-upg"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-29-912-913",
+      "mig-29k-kub",
+      "mig-29s-se",
+      "mig-29smt-ubt-upg"
+    ]
+  },
+  {
+    "source": "src-swarm-0c422e2b",
+    "aircraft": [
+      "mig-29k-kub",
+      "mig-29smt-ubt-upg",
+      "mig-35s-ub"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-e9bf5540",
+    "aircraft": [
+      "su-17",
+      "su-7",
+      "su-7b-family"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-7",
+      "su-7b-family"
+    ]
+  },
+  {
+    "source": "src-swarm-0d619b07",
+    "aircraft": [
+      "su-11",
+      "su-15",
+      "su-7",
+      "su-9"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-11",
+      "su-15",
+      "su-7",
+      "su-9"
+    ]
+  },
+  {
+    "source": "src-swarm-8872148b",
+    "aircraft": [
+      "su-11",
+      "su-9"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ed2e82fa",
+    "aircraft": [
+      "mig-31",
+      "su-11",
+      "su-15",
+      "su-15t-tm",
+      "yak-28p"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-d4217711",
+    "aircraft": [
+      "mig-19-interceptors",
+      "mig-21-f-f13",
+      "mig-21-pf-family"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-19-interceptors",
+      "mig-21-f-f13",
+      "mig-21-pf-family"
+    ]
+  },
+  {
+    "source": "src-swarm-3290eb86",
+    "aircraft": [
+      "mig-19-interceptors",
+      "mig-21-f-f13",
+      "mig-21-pf-family",
+      "mig-21-s-sm",
+      "mig-21-smt-bis"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21-f-f13",
+      "mig-21-pf-family",
+      "mig-21-s-sm",
+      "mig-21-smt-bis"
+    ]
+  },
+  {
+    "source": "src-swarm-487d9ce4",
+    "aircraft": [
+      "mig-21-pf-family",
+      "mig-23ml-family",
+      "mig-23p",
+      "mig-25p",
+      "mig-25pd-pds",
+      "mig-31",
+      "mig-31b-bs",
+      "mig-31bm-bsm",
+      "mig-31k-i",
+      "su-15t-tm"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-a8c9dbcb",
+    "aircraft": [
+      "su-15",
+      "yak-25-m-k",
+      "yak-28p"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ceb85746",
+    "aircraft": [
+      "yak-25-m-k",
+      "yak-28p"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a9438e0a",
+    "aircraft": [],
+    "http": 406
+  },
+  {
+    "source": "src-swarm-c4423f41",
+    "aircraft": [
+      "mig-25p",
+      "mig-25pd-pds",
+      "mig-31"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-66a44f8a",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-db08463e",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-458037e4",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-c6ca1395",
+    "aircraft": [
+      "mig-23p",
+      "mig-25pd-pds",
+      "mig-31",
+      "tu-128"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-39d2ce36",
+    "aircraft": [
+      "mig-31",
+      "tu-128"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1bf5ec9b",
+    "aircraft": [
+      "mig-31",
+      "mig-31b-bs"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-219de340",
+    "aircraft": [
+      "mig-31b-bs",
+      "mig-31bm-bsm"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-31b-bs",
+      "mig-31bm-bsm"
+    ]
+  },
+  {
+    "source": "src-swarm-06e7e3f6",
+    "aircraft": [
+      "mig-31b-bs",
+      "mig-31bm-bsm"
+    ],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-5d166f0a",
+    "aircraft": [
+      "mig-31bm-bsm",
+      "mig-31k-i"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b864c7ad",
+    "aircraft": [
+      "mig-21-pf-family",
+      "mig-21-s-sm"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21-pf-family",
+      "mig-21-s-sm"
+    ]
+  },
+  {
+    "source": "src-swarm-0a976ba9",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-46f958ac",
+    "aircraft": [
+      "mig-21-s-sm",
+      "mig-21-smt-bis"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-65c9e9c5",
+    "aircraft": [
+      "su-17",
+      "su-17m-m2",
+      "su-7b-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-edc39e86",
+    "aircraft": [
+      "su-17",
+      "su-17m-m2",
+      "su-17m3-m4"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-3c961478",
+    "aircraft": [
+      "su-17m-m2",
+      "su-17m3-m4"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-17m-m2",
+      "su-17m3-m4"
+    ]
+  },
+  {
+    "source": "src-swarm-5fbcaaaf",
+    "aircraft": [
+      "mig-23b-bn",
+      "mig-23s",
+      "mig-27-md",
+      "mig-27k"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-d6db495c",
+    "aircraft": [
+      "yak-28-bli",
+      "yak-28pp"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-4d6bc56e",
+    "aircraft": [
+      "yak-28-bli",
+      "yak-28pp"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-50eb661c",
+    "aircraft": [
+      "su-27-spub",
+      "su-27sm-sm3-skm"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-8f2ed552",
+    "aircraft": [
+      "su-27-spub",
+      "su-27sm-sm3-skm",
+      "su-33",
+      "su-34"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-fb946635",
+    "aircraft": [
+      "su-27-spub",
+      "su-30-k"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b5e63265",
+    "aircraft": [
+      "su-27-spub",
+      "su-30-k",
+      "su-30sm-sme",
+      "su-30sm2",
+      "su-35s-sk"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-27-spub",
+      "su-30-k",
+      "su-30sm-sme",
+      "su-30sm2",
+      "su-35s-sk"
+    ]
+  },
+  {
+    "source": "src-swarm-d42d0b03",
+    "aircraft": [
+      "su-27-spub",
+      "su-30-k",
+      "su-30sm-sme"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-33e26b04",
+    "aircraft": [
+      "su-30-k",
+      "su-30sm-sme",
+      "su-30sm2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-30-k",
+      "su-30sm-sme",
+      "su-30sm2"
+    ]
+  },
+  {
+    "source": "src-swarm-1ec85237",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-2127e36f",
+    "aircraft": [
+      "su-27-spub",
+      "su-34"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b2192aa9",
+    "aircraft": [
+      "su-27-spub",
+      "su-35s-sk"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-167b1f20",
+    "aircraft": [
+      "su-35s-sk",
+      "su-57-e"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-97c4488f",
+    "aircraft": [
+      "su-35s-sk",
+      "su-57-e"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-77b9ab5f",
+    "aircraft": [
+      "su-27-spub",
+      "su-33",
+      "yak-38m"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-6a97a5bf",
+    "aircraft": [
+      "su-33",
+      "yak-38m"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-977ed5bd",
+    "aircraft": [
+      "mig-29k-kub",
+      "su-33"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-5c418221",
+    "aircraft": [
+      "mig-29k-kub",
+      "su-33"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a52893cd",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29k-kub",
+      "su-33"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-8846acc0",
+    "aircraft": [
+      "mig-29k-kub",
+      "mig-35s-ub"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7557b2e4",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-11a9b961",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-2d533599",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-fbcdf30b",
+    "aircraft": [
+      "j-5",
+      "j-6"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ce443b46",
+    "aircraft": [
+      "j-5",
+      "j-6"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-6"
+    ]
+  },
+  {
+    "source": "src-swarm-3d7d25c2",
+    "aircraft": [
+      "j-7-i-ii",
+      "j-7c-d",
+      "j-7e-g",
+      "mig-21-f-f13"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-8bd8ac61",
+    "aircraft": [
+      "j-7-i-ii",
+      "j-7c-d",
+      "j-7e-g",
+      "mig-21-f-f13"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-2fe14e8d",
+    "aircraft": [
+      "j-6",
+      "q-5-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-00959750",
+    "aircraft": [
+      "j-6",
+      "q-5-family"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-6",
+      "q-5-family"
+    ]
+  },
+  {
+    "source": "src-swarm-495a0ad7",
+    "aircraft": [
+      "j-7-i-ii",
+      "j-8-i-family",
+      "j-8ii-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-bd929139",
+    "aircraft": [
+      "j-7-i-ii",
+      "j-8-i-family"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-7-i-ii",
+      "j-8-i-family"
+    ]
+  },
+  {
+    "source": "src-swarm-1da856bd",
+    "aircraft": [
+      "j-7-i-ii",
+      "mig-21-f-f13"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-7-i-ii",
+      "mig-21-f-f13"
+    ]
+  },
+  {
+    "source": "src-swarm-13c2465a",
+    "aircraft": [
+      "j-8-i-family",
+      "j-8ii-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-5b38a79e",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-6530e5fd",
+    "aircraft": [
+      "j-10a-as",
+      "j-10b",
+      "j-10c"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7107347e",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-7b0251d9",
+    "aircraft": [
+      "j-10a-as",
+      "j-10b"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-3b54e2e5",
+    "aircraft": [
+      "j-10b",
+      "j-10c"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-10b",
+      "j-10c"
+    ]
+  },
+  {
+    "source": "src-swarm-a9dd2100",
+    "aircraft": [
+      "j-11a",
+      "j-11b-bs",
+      "su-27-spub"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-11a",
+      "j-11b-bs",
+      "su-27-spub"
+    ]
+  },
+  {
+    "source": "src-swarm-b415a159",
+    "aircraft": [
+      "j-11a",
+      "su-27-spub"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-f877af5b",
+    "aircraft": [
+      "j-11a",
+      "su-27-spub"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-bcf35f6c",
+    "aircraft": [
+      "j-11a",
+      "j-11b-bs",
+      "j-16",
+      "su-30mkk-mk2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-11a",
+      "j-11b-bs",
+      "j-16",
+      "su-30mkk-mk2"
+    ]
+  },
+  {
+    "source": "src-swarm-eec3f5f6",
+    "aircraft": [
+      "j-11a",
+      "j-11b-bs"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-11a",
+      "j-11b-bs"
+    ]
+  },
+  {
+    "source": "src-swarm-264101b7",
+    "aircraft": [
+      "su-27-spub",
+      "su-30mkk-mk2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-8b6babb9",
+    "aircraft": [
+      "su-27-spub",
+      "su-30mkk-mk2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "su-27-spub",
+      "su-30mkk-mk2"
+    ]
+  },
+  {
+    "source": "src-swarm-ec8f0b72",
+    "aircraft": [
+      "j-11b-bs",
+      "j-16",
+      "su-30mkk-mk2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-2815403a",
+    "aircraft": [
+      "j-11b-bs",
+      "j-16",
+      "j-16d"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-16",
+      "j-16d"
+    ]
+  },
+  {
+    "source": "src-swarm-befdcbd7",
+    "aircraft": [
+      "j-16",
+      "su-30mkk-mk2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-16",
+      "su-30mkk-mk2"
+    ]
+  },
+  {
+    "source": "src-swarm-9fd1d184",
+    "aircraft": [
+      "j-16",
+      "j-16d"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-16",
+      "j-16d"
+    ]
+  },
+  {
+    "source": "src-swarm-bd9ad4bb",
+    "aircraft": [
+      "j-11b-bs",
+      "j-20-a"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7ec34aa4",
+    "aircraft": [
+      "j-11b-bs",
+      "j-20-a"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-20-a"
+    ]
+  },
+  {
+    "source": "src-swarm-491b5a61",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-f77c05d0",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-18ba1e3b",
+    "aircraft": [
+      "meteor-f-family",
+      "meteor-nf"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-39c9d324",
+    "aircraft": [
+      "meteor-f-family",
+      "meteor-nf"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-29583fc5",
+    "aircraft": [
+      "vampire-f-fb",
+      "vampire-nf10",
+      "venom-nf"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "vampire-nf10"
+    ]
+  },
+  {
+    "source": "src-swarm-3a8d0eab",
+    "aircraft": [
+      "javelin",
+      "vampire-f-fb",
+      "venom-fb",
+      "venom-nf"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ed53b9ec",
+    "aircraft": [
+      "vampire-f-fb",
+      "venom-fb"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-0eaca31e",
+    "aircraft": [
+      "vampire-nf10",
+      "venom-nf"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "vampire-nf10"
+    ]
+  },
+  {
+    "source": "src-swarm-8c18c085",
+    "aircraft": [
+      "canadair-sabre-raf",
+      "meteor-f-family"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-635f3774",
+    "aircraft": [
+      "canadair-sabre-raf",
+      "hunter-fighter",
+      "meteor-f-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-10603a6b",
+    "aircraft": [
+      "canadair-sabre-raf",
+      "hunter-fighter",
+      "lightning-f-family"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-4e915772",
+    "aircraft": [
+      "hunter-fighter",
+      "swift-fighter"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-8b9f0bf7",
+    "aircraft": [
+      "hunter-fighter",
+      "swift-fighter"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a271ac2e",
+    "aircraft": [
+      "javelin",
+      "meteor-nf"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-6394c377",
+    "aircraft": [
+      "hunter-fighter",
+      "javelin",
+      "lightning-f-family",
+      "phantom-fgr2"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-e5037bf7",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4ec69071",
+    "aircraft": [
+      "phantom-fg1",
+      "tornado-f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-51bc93c8",
+    "aircraft": [
+      "lightning-f-family",
+      "phantom-fgr2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "phantom-fgr2"
+    ]
+  },
+  {
+    "source": "src-swarm-17ec7c86",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-e0f762d3",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1549d3c3",
+    "aircraft": [
+      "tornado-f",
+      "typhoon-f2-fgr4"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-fb8d6ba2",
+    "aircraft": [
+      "tornado-f",
+      "typhoon-f2-fgr4"
+    ],
+    "http": 200,
+    "format": "non-html"
+  },
+  {
+    "source": "src-swarm-ea397b83",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-f1c",
+      "mirage-iiic",
+      "mistral-se535",
+      "mystere-ii",
+      "super-mystere-b2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-70ce2c6b",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-140c4d2d",
+    "aircraft": [
+      "mistral-se535",
+      "mystere-ii"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-db8d5c63",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-f1c",
+      "mirage-iiic",
+      "mistral-se535",
+      "mystere-ii"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-e12929f5",
+    "aircraft": [
+      "mirage-iiic",
+      "super-mystere-b2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-beb1ea83",
+    "aircraft": [
+      "mirage-iiic",
+      "super-mystere-b2"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "super-mystere-b2"
+    ]
+  },
+  {
+    "source": "src-swarm-bca97b93",
+    "aircraft": [
+      "mirage-iiic",
+      "vautour-iin"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1ad282b7",
+    "aircraft": [
+      "mirage-iiic",
+      "vautour-iin"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-09938716",
+    "aircraft": [
+      "mirage-iiic",
+      "vautour-iin"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-27ef49f0",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-3ff1bb5d",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-c2c65a62",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-f1c",
+      "mirage-iiic",
+      "mirage-iiie"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b0cba8c4",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-iiie"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1edadc08",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-2000n-d",
+      "mirage-iiie",
+      "rafale-c-b"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-18a4ec39",
+    "aircraft": [
+      "f-100-series",
+      "f-84bcdeg",
+      "f-84f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1f5b4ec5",
+    "aircraft": [
+      "f-84bcdeg",
+      "f-84f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ebb3e321",
+    "aircraft": [
+      "f-84bcdeg",
+      "f-84f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-19dd7950",
+    "aircraft": [
+      "f-100-series",
+      "f-84f"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-90ec181f",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-602ded0d",
+    "aircraft": [
+      "mirage-2000c",
+      "mirage-f1c"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b00964ec",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-78dd7082",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-506ef4e8",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-b6f1efc9",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4588505f",
+    "aircraft": [],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-bf169631",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-d7edce5d",
+    "aircraft": [],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-dead63ac",
+    "aircraft": [
+      "mirage-2000n-d",
+      "rafale-c-b"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mirage-2000n-d"
+    ]
+  },
+  {
+    "source": "src-swarm-1e8757d6",
+    "aircraft": [
+      "mirage-2000n-d",
+      "rafale-c-b"
+    ],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-f2a4670b",
+    "aircraft": [],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-dd705413",
+    "aircraft": [
+      "mystere-iv",
+      "ouragan",
+      "vampire-f-fb"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-ac9e14a4",
+    "aircraft": [
+      "mig-21-f-f13",
+      "mystere-iv",
+      "ouragan"
+    ],
+    "error": "ReadTimeout"
+  },
+  {
+    "source": "src-swarm-33997186",
+    "aircraft": [
+      "mystere-iv",
+      "ouragan"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-fe8557a6",
+    "aircraft": [
+      "hunter-fighter",
+      "vampire-f-fb"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-b0533804",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ca9d6e77",
+    "aircraft": [
+      "mig-21-f-f13",
+      "mig-21-smt-bis",
+      "mystere-iv"
+    ],
+    "http": 200,
+    "format": "non-html"
+  },
+  {
+    "source": "src-swarm-eeb4b974",
+    "aircraft": [
+      "mig-21-f-f13",
+      "mig-21-smt-bis"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21-f-f13",
+      "mig-21-smt-bis"
+    ]
+  },
+  {
+    "source": "src-swarm-060486c9",
+    "aircraft": [
+      "mig-21bison",
+      "tejas-mk1"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21bison",
+      "tejas-mk1"
+    ]
+  },
+  {
+    "source": "src-swarm-392690f5",
+    "aircraft": [
+      "mig-21bison",
+      "tejas-mk1"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21bison"
+    ]
+  },
+  {
+    "source": "src-swarm-9fde822d",
+    "aircraft": [
+      "mig-21bison",
+      "tejas-mk1"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21bison",
+      "tejas-mk1"
+    ]
+  },
+  {
+    "source": "src-swarm-ee1a5b4e",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a1289c1e",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29smt-ubt-upg"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-29-912-913",
+      "mig-29smt-ubt-upg"
+    ]
+  },
+  {
+    "source": "src-swarm-180846fb",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29smt-ubt-upg"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-29-912-913",
+      "mig-29smt-ubt-upg"
+    ]
+  },
+  {
+    "source": "src-swarm-11e9cb05",
+    "aircraft": [
+      "mig-29-912-913",
+      "mig-29smt-ubt-upg"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7bd7a800",
+    "aircraft": [
+      "mig-23m",
+      "mig-29-912-913"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-23m",
+      "mig-29-912-913"
+    ]
+  },
+  {
+    "source": "src-swarm-aa0552b9",
+    "aircraft": [
+      "hf-24-marut",
+      "mig-23b-bn",
+      "mig-23m",
+      "mig-27-md",
+      "mig-29-912-913",
+      "su-7b-family"
+    ],
+    "http": 406
+  },
+  {
+    "source": "src-swarm-9daf4ed3",
+    "aircraft": [
+      "hf-24-marut",
+      "mig-27-md"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-46417388",
+    "aircraft": [
+      "mig-23b-bn",
+      "su-7b-family"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-23b-bn"
+    ]
+  },
+  {
+    "source": "src-swarm-ecd352e0",
+    "aircraft": [
+      "mig-23b-bn",
+      "su-7b-family"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-f812f8f6",
+    "aircraft": [
+      "mig-23b-bn",
+      "mig-27-md"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-23b-bn",
+      "mig-27-md"
+    ]
+  },
+  {
+    "source": "src-swarm-af3cc377",
+    "aircraft": [
+      "mirage-2000h",
+      "rafale-eh-dh"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mirage-2000h"
+    ]
+  },
+  {
+    "source": "src-swarm-b83127e3",
+    "aircraft": [
+      "mirage-2000h",
+      "rafale-eh-dh"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-f11163ca",
+    "aircraft": [
+      "mirage-2000h",
+      "rafale-eh-dh"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-87680206",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-ac94ef14",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-0e1ca20e",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-e0ce936c",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-49b3fbbf",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-56d27123",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-913493d7",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-97cad315",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-212ec152",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-d1f435e0",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-6a25b0ba",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-72a2f6e3",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-95fc54a7",
+    "aircraft": [
+      "f-104g-italy",
+      "f-86k"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-e6b12090",
+    "aircraft": [
+      "f-104g-italy",
+      "f-86k"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-f323d209",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-17fa8ba8",
+    "aircraft": [
+      "saab-j29",
+      "saab-j32b",
+      "saab-j35"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "saab-j29",
+      "saab-j32b",
+      "saab-j35"
+    ]
+  },
+  {
+    "source": "src-swarm-ad5ce660",
+    "aircraft": [
+      "saab-j29",
+      "saab-j32b"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "saab-j29",
+      "saab-j32b"
+    ]
+  },
+  {
+    "source": "src-swarm-835fb2b1",
+    "aircraft": [
+      "saab-j29",
+      "saab-j35"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "saab-j29",
+      "saab-j35"
+    ]
+  },
+  {
+    "source": "src-swarm-393f59bc",
+    "aircraft": [
+      "saab-j29",
+      "saab-j32b",
+      "saab-j35",
+      "saab-ja37"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "saab-j29",
+      "saab-j35"
+    ]
+  },
+  {
+    "source": "src-swarm-9ac06789",
+    "aircraft": [
+      "saab-j35",
+      "saab-ja37",
+      "saab-jas39-ad"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "saab-j35",
+      "saab-ja37",
+      "saab-jas39-ad"
+    ]
+  },
+  {
+    "source": "src-swarm-07fb687b",
+    "aircraft": [
+      "saab-ja37",
+      "saab-jas39-ad"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-4cab7718",
+    "aircraft": [
+      "f-104j",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-06117f01",
+    "aircraft": [
+      "f-104j",
+      "f-15j",
+      "f-4-series",
+      "f-86aef",
+      "f-86dl"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-bd4223f5",
+    "aircraft": [
+      "f-104j",
+      "f-86aef"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-104j"
+    ]
+  },
+  {
+    "source": "src-swarm-a982515a",
+    "aircraft": [
+      "f-104j",
+      "f-86dl"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7a885a35",
+    "aircraft": [
+      "f-104j",
+      "f-86dl"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-104j",
+      "f-86dl"
+    ]
+  },
+  {
+    "source": "src-swarm-a5023f91",
+    "aircraft": [
+      "f-104j",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-df259e1a",
+    "aircraft": [
+      "f-104j",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-c9e45490",
+    "aircraft": [
+      "f-15j",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4d8d6893",
+    "aircraft": [
+      "f-15j",
+      "f-4-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-15j",
+      "f-4-series"
+    ]
+  },
+  {
+    "source": "src-swarm-dc3c27e6",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-a8aade4f",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-fcb56a2f",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-99521b2a",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-4879aa87",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-16b82908",
+    "aircraft": [
+      "meteor-f-family",
+      "mystere-iv",
+      "ouragan"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-6f58a25b",
+    "aircraft": [
+      "mystere-iv",
+      "ouragan"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-3da3c7bc",
+    "aircraft": [
+      "mystere-iv",
+      "super-mystere-b2"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-fc373e11",
+    "aircraft": [
+      "mirage-iiic",
+      "mystere-iv",
+      "super-mystere-b2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-63b48ccb",
+    "aircraft": [
+      "mirage-iiic",
+      "super-mystere-b2"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-af57edd4",
+    "aircraft": [
+      "iai-nesher",
+      "mirage-iiic"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-0cc96741",
+    "aircraft": [
+      "iai-kfir",
+      "iai-nesher",
+      "mirage-iiic"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-efa2a080",
+    "aircraft": [
+      "iai-kfir",
+      "iai-nesher"
+    ],
+    "http": 247
+  },
+  {
+    "source": "src-swarm-f2767fd5",
+    "aircraft": [
+      "f-15ab",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ddfd470c",
+    "aircraft": [
+      "f-15ab",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-fab3810a",
+    "aircraft": [
+      "f-16ab",
+      "f-4-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-16ab"
+    ]
+  },
+  {
+    "source": "src-swarm-e9f7ac94",
+    "aircraft": [
+      "f-16ab",
+      "f-4-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-16ab"
+    ]
+  },
+  {
+    "source": "src-swarm-4672b896",
+    "aircraft": [
+      "f-15ab",
+      "f-15i"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7782b87a",
+    "aircraft": [
+      "f-15ab",
+      "f-15i"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-8d0459b8",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-230b3b48",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-928bde01",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-db579d51",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-a22e665b",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1badec41",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-aeda40a1",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-93ba9a2a",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-034a14ea",
+    "aircraft": [
+      "f-104ac",
+      "mirage-iiie"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-26776b20",
+    "aircraft": [
+      "f-86aef",
+      "f-86dl",
+      "j-6"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-a93c4159",
+    "aircraft": [
+      "f-86aef",
+      "j-6"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-86aef"
+    ]
+  },
+  {
+    "source": "src-swarm-1964ddba",
+    "aircraft": [
+      "f-86aef",
+      "j-6"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-86aef",
+      "j-6"
+    ]
+  },
+  {
+    "source": "src-swarm-05d62def",
+    "aircraft": [
+      "f-104ac",
+      "mirage-iiie"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-104ac"
+    ]
+  },
+  {
+    "source": "src-swarm-e69888e8",
+    "aircraft": [
+      "f-104ac",
+      "mirage-5f",
+      "mirage-iiie"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mirage-5f"
+    ]
+  },
+  {
+    "source": "src-swarm-9c619c2d",
+    "aircraft": [
+      "mirage-5f",
+      "mirage-iiie"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-87e65558",
+    "aircraft": [
+      "j-6",
+      "j-7e-g"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-6"
+    ]
+  },
+  {
+    "source": "src-swarm-91ec59c2",
+    "aircraft": [
+      "j-6",
+      "j-7e-g"
+    ],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-5b37bebc",
+    "aircraft": [
+      "j-6",
+      "j-7e-g"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "j-7e-g"
+    ]
+  },
+  {
+    "source": "src-swarm-b6ce2fad",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-9571aaa9",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-dd6c4456",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-03736ad5",
+    "aircraft": [],
+    "error": "ConnectionError"
+  },
+  {
+    "source": "src-swarm-e7fc9f8f",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-41a993d2",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-52becb56",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-5dcf083d",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-83c1e3ea",
+    "aircraft": [
+      "f-5ef",
+      "f-84bcdeg",
+      "f-86aef",
+      "f-ck-1"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-5ef",
+      "f-84bcdeg",
+      "f-86aef"
+    ]
+  },
+  {
+    "source": "src-swarm-9f7d2d9a",
+    "aircraft": [
+      "f-84bcdeg",
+      "f-86aef"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-86aef"
+    ]
+  },
+  {
+    "source": "src-swarm-d0391235",
+    "aircraft": [
+      "f-84bcdeg",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-2552a462",
+    "aircraft": [
+      "f-100-series",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-3832f0bf",
+    "aircraft": [
+      "f-100-series",
+      "f-86aef"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-100-series"
+    ]
+  },
+  {
+    "source": "src-swarm-e7dcca8e",
+    "aircraft": [
+      "f-100-series",
+      "f-104ac",
+      "f-5ef",
+      "f-86aef",
+      "f-ck-1"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-104ac",
+      "f-86aef"
+    ]
+  },
+  {
+    "source": "src-swarm-460a2917",
+    "aircraft": [
+      "f-104ac",
+      "f-86aef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-d3323235",
+    "aircraft": [
+      "f-104ac",
+      "f-86aef"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-104ac"
+    ]
+  },
+  {
+    "source": "src-swarm-24d73f52",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-424fb49f",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-7459519b",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-8b4cf2ea",
+    "aircraft": [
+      "f-5ae",
+      "f-5ef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-101d3b81",
+    "aircraft": [
+      "f-5ae",
+      "f-5ef"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-fe4b1a2c",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-7f72d090",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-038cbffc",
+    "aircraft": [
+      "f-86aef",
+      "f-86dl"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-427dfa78",
+    "aircraft": [
+      "f-4-series",
+      "f-5ae",
+      "f-86aef",
+      "f-86dl"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-4-series",
+      "f-5ae",
+      "f-86aef",
+      "f-86dl"
+    ]
+  },
+  {
+    "source": "src-swarm-671f76b2",
+    "aircraft": [
+      "f-5ae",
+      "f-86aef"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-5ae",
+      "f-86aef"
+    ]
+  },
+  {
+    "source": "src-swarm-49986104",
+    "aircraft": [
+      "f-4-series",
+      "f-5ae",
+      "f-5ef",
+      "f-86dl"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-4-series",
+      "f-5ae",
+      "f-5ef"
+    ]
+  },
+  {
+    "source": "src-swarm-2b31b465",
+    "aircraft": [
+      "f-4-series",
+      "f-86dl"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-aeafc95d",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-25a029c5",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-57c06b3d",
+    "aircraft": [
+      "f-15k",
+      "f-4-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-888faee7",
+    "aircraft": [
+      "f-15k",
+      "f-4-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-15k",
+      "f-4-series"
+    ]
+  },
+  {
+    "source": "src-swarm-9058b2d4",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-c2ed7ec5",
+    "aircraft": [],
+    "http": 200,
+    "designationMatches": []
+  },
+  {
+    "source": "src-swarm-6b4a237a",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-343fe355",
+    "aircraft": [
+      "f-16cd",
+      "kf-16"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-0aa5e8d2",
+    "aircraft": [
+      "f-16cd",
+      "kf-16"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-066cd3fd",
+    "aircraft": [
+      "f-16cd",
+      "kf-16"
+    ],
+    "http": 200,
+    "format": "non-html"
+  },
+  {
+    "source": "src-swarm-cf2c13d6",
+    "aircraft": [
+      "f-15k",
+      "f-4-series"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "f-4-series"
+    ]
+  },
+  {
+    "source": "src-swarm-4692339c",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-d3a823e3",
+    "aircraft": [],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-9271267c",
+    "aircraft": [
+      "f-86aef",
+      "f-86dl"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-519ca96b",
+    "aircraft": [
+      "f-80abc",
+      "f-94-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-ac749996",
+    "aircraft": [
+      "f-80abc",
+      "f-94-series"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-2b00d464",
+    "aircraft": [
+      "f-15e",
+      "f-15ex"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-18edf234",
+    "aircraft": [
+      "f-15e",
+      "f-15ex"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-1e5828c7",
+    "aircraft": [
+      "mig-21-pf-family",
+      "mig-21-s-sm"
+    ],
+    "http": 200,
+    "designationMatches": [
+      "mig-21-pf-family",
+      "mig-21-s-sm"
+    ]
+  },
+  {
+    "source": "src-swarm-3bce0546",
+    "aircraft": [
+      "f-104j",
+      "f-15j"
+    ],
+    "http": 403
+  },
+  {
+    "source": "src-swarm-81aa30b2",
+    "aircraft": [
+      "f-104j",
+      "f-15j"
+    ],
+    "http": 403
+  }
+]

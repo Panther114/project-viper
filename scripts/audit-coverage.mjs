@@ -76,7 +76,6 @@ const requiredPlacementFacts = placements.flatMap((placement) => {
     ['entryYear', placement.entryYear],
     ['serviceStatus', placement.operatorStatus ?? identity.status],
     ['role', placement.operatorRole ?? identity.role],
-    ['column', placement.column],
     ['eligibility', true],
   ]
   if (placement.statusAsOf) facts.push(['statusAsOf', placement.statusAsOf])
@@ -135,7 +134,9 @@ const firstFlightYearPlacements = placements
   .map((placement) => placement.id)
 
 const relationships = Object.values(relationshipCatalog.trees).flat()
-const unsupportedRelationships = relationships.filter(
+const editorialLinks = relationships.filter((link) => link.type === 'logical_progression')
+const historicalRelationships = relationships.filter((link) => link.type !== 'logical_progression')
+const unsupportedRelationships = historicalRelationships.filter(
   (relationship) =>
     relationship.basis === 'pending' ||
     !relationship.sourceIds.length ||
@@ -170,7 +171,8 @@ console.log(`  unsupported required placement facts: ${unsupportedPlacementFacts
 console.log(`  pending structured identity facts: ${pendingIdentityFacts.length}`)
 console.log(`  unsupported identity first-flight/role facts: ${unsupportedIdentityScalars.length}`)
 console.log(`  unresolved same-year entry reviews: ${firstFlightYearPlacements.length}`)
-console.log(`  unsupported relationships: ${unsupportedRelationships.length}`)
+console.log(`  editorial progression links: ${editorialLinks.length}`)
+console.log(`  historical relationships awaiting evidence: ${unsupportedRelationships.length}`)
 console.log(`  trees without roster sources: ${treesWithoutRosterSources.length}`)
 console.log(`  identities without complete image pairs: ${missingImages.length}`)
 console.log(`  identities reusing another image pair: ${reusedImagePairs.length}`)

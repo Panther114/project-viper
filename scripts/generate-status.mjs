@@ -35,7 +35,6 @@ const unsupportedPlacementFacts = placements.flatMap((placement) => {
     ['entryYear', placement.entryYear],
     ['serviceStatus', placement.operatorStatus ?? identity.status],
     ['role', placement.operatorRole ?? identity.role],
-    ['column', placement.column],
     ['eligibility', true],
   ]
   if (placement.statusAsOf) facts.push(['statusAsOf', placement.statusAsOf])
@@ -73,6 +72,7 @@ const unresolvedCandidates = coverage.candidates.filter(
 )
 const unsupportedRelationships = Object.values(relationships.trees)
   .flat()
+  .filter((link) => link.type !== 'logical_progression')
   .filter(
     (relationship) =>
       relationship.basis === 'pending' ||
@@ -107,7 +107,7 @@ for (const aircraft of library.aircraft) {
 const lines = [
   '# Project Viper Data Status',
   '',
-  `Generated: 2026-07-27. Current scope: ${catalog.trees.length} trees, ${placements.length} placements, ${library.aircraft.length} identities, ${research.sources.length} sources, ${research.claims.length} claims, and ${Object.values(relationships.trees).flat().length} relationships.`,
+  `Generated: ${new Date().toISOString().slice(0, 10)}. Current scope: ${catalog.trees.length} trees, ${placements.length} placements, ${library.aircraft.length} identities, ${research.sources.length} sources, ${research.claims.length} claims, and ${Object.values(relationships.trees).flat().length} relationships.`,
   '',
   '## A. Factual inaccuracies and tree completeness',
   '',

@@ -1,0 +1,69 @@
+[
+ {
+  "tree": "united-states",
+  "frm": "f-86aef",
+  "to": "f-86dl",
+  "type": "derived_from",
+  "basis": "direct",
+  "conf": "high",
+  "evidence": [
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198076/north-american-f-86d-sabre/",
+   "https://en.wikipedia.org/wiki/North_American_F-86D_Sabre"
+  ],
+  "note": "NMUSAF states North American started with the basic airframe of its F-86A to create the F-86D all-weather interceptor, initially designated F-95. Although only about 25% commonality remained (hence derived_from rather than variant_of), the Sabre Dog's lineage from the F-86 should be shown."
+ },
+ {
+  "tree": "united-states",
+  "frm": "f-80abc",
+  "to": "f-94-series",
+  "type": "derived_from",
+  "basis": "direct",
+  "conf": "high",
+  "evidence": [
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196109/lockheed-f-94a-starfire/",
+   "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198078/lockheed-f-94c-starfire/"
+  ],
+  "note": "NMUSAF states the F-94A was developed from the T-33 Shooting Star (itself derived from the F-80) and its F-94C factsheet calls the F-94 series a development of the P-80 Shooting Star. The production pure trainer T-33 is excluded, but the F-94 interceptor lineage from the F-80 should be drawn."
+ },
+ {
+  "tree": "united-states",
+  "frm": "f-15e",
+  "to": "f-15ex",
+  "type": "derived_from",
+  "basis": "direct",
+  "conf": "high",
+  "evidence": [
+   "https://www.aflcmc.af.mil/News/Article-Display/Article/2887757/this-week-in-aflcmc-history",
+   "https://www.airandspaceforces.com/weapons/f-15ex/",
+   "https://www.congress.gov/crs-product/IF11521"
+  ],
+  "note": "AFLCMC records the F-15E was developed from an F-15B (71-0291) as a dual-role fighter. Air & Space Forces Magazine and CRS record the F-15EX is based on the two-seat F-15QA (a further development of the F-15E Advanced Eagle family) and is the replacement for the legacy F-15C/D. Leaving F-15E and F-15EX unconnected breaks the tree's central modern Eagle lineage."
+ },
+ {
+  "tree": "soviet-russian",
+  "frm": "mig-21-pf-family",
+  "to": "mig-21-s-sm",
+  "type": "derived_from",
+  "basis": "direct",
+  "conf": "high",
+  "evidence": [
+   "https://www.airwar.ru/enc/fighter/mig21s.html",
+   "https://www.airwar.ru/enc/spy/mig21r.html"
+  ],
+  "note": "Both the MiG-21S and MiG-21R were developed from the MiG-21PF/PFM interceptor airframe; the current tree misses both links."
+ },
+ {
+  "tree": "japanese-air-self-defense-force",
+  "frm": "f-104j",
+  "to": "f-15j",
+  "type": "operational_replacement",
+  "basis": "direct",
+  "conf": "high",
+  "evidence": [
+   "https://ja.wikipedia.org/wiki/%E7%AC%AC202%E9%A3%9B%E8%A1%8C%E9%9A%8A_(%E8%88%AA%E7%A9%BA%E8%87%AA%E8%A1%9B%E9%9A%8A)",
+   "https://ja.wikipedia.org/wiki/%E7%AC%AC203%E9%A3%9B%E8%A1%8C%E9%9A%8A_(%E8%88%AA%E7%A9%BA%E8%87%AA%E8%A1%9B%E9%9A%8A)",
+   "https://ja.wikipedia.org/wiki/F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)"
+  ],
+  "note": "F-104J interceptors were directly replaced by F-15J aircraft in the 200-series squadrons: the 202nd Squadron flew F-104J/DJ from 1964 to 1981 before converting to the F-15J in December 1981/1982, and the 203rd Squadron flew F-104J/DJ from 1964 to 1983 before converting to the F-15J in 1983-1984. The last F-104J was retired in March 1986 as F-15J numbers grew. This is a major missing lineage edge that the current F-104J -> F-4 -> F-15J chain hides."
+ }
+]

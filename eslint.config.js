@@ -5,7 +5,7 @@ import reactHooks from 'eslint-plugin-react-hooks';
 import reactRefresh from 'eslint-plugin-react-refresh';
 
 export default tseslint.config(
-  {ignores:['dist','node_modules','vite.config.js','vite.config.d.ts']},
+  {ignores:['.claude/scratch/**','dist','node_modules','vite.config.js','vite.config.d.ts']},
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {files:['scripts/**/*.mjs'],languageOptions:{ecmaVersion:2022,globals:globals.node}},

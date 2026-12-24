@@ -21,7 +21,8 @@
     "validate:schema": "node scripts/validate-schema.mjs",
     "validate:evidence": "node scripts/validate-evidence.mjs",
     "validate:rcs": "node scripts/validate-rcs.mjs",
-    "validate": "node scripts/validate-schema.mjs && node scripts/validate-data.mjs && node scripts/validate-evidence.mjs && node scripts/validate-relationships.mjs && node scripts/validate-ledgers.mjs && node scripts/validate-rcs.mjs && node scripts/check-generated-artifacts.mjs",
+    "validate:images": "node scripts/validate-images.mjs",
+    "validate": "node scripts/validate-images.mjs && node scripts/validate-schema.mjs && node scripts/validate-data.mjs && node scripts/validate-evidence.mjs && node scripts/validate-relationships.mjs && node scripts/validate-ledgers.mjs && node scripts/validate-rcs.mjs && node scripts/check-generated-artifacts.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4200 --strictPort"
   },
   "engines": {

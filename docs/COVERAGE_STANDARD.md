@@ -36,8 +36,17 @@ eligible. Dedicated bomber, transport, trainer, and attack-aircraft lineages do 
   reference remains unavailable.
 - **Estimated:** an explicitly labelled engineering estimate, currently used only for
   public RCS ranges.
-- **Pending:** retained only in the library while evidence is incomplete; it must not
-  be promoted to a main tree.
+- **Pending:** credible service placements and family specifications may appear
+  before every source passage has been reviewed. Provisional specifications
+  remain labelled. A missing quantity never implies zero production.
+
+## Operational scope exceptions
+
+The RAF Harrier GR generations and the ROKAF FA-50 remain as operational combat
+branches. The Soviet Yak-28B/L/I remains as a strike-family reference for the
+interceptor and electronic warfare variants. The US F-5 placement represents
+the 1965 combat evaluation in Vietnam. These four cases preserve the existing
+tree scope without extending eligibility to all bombers, trainers or trials.
 
 The validator enforces structural facts that can be proven mechanically: production
 count, operational status, service year not predating first flight, valid provenance
@@ -81,8 +90,11 @@ Korea) without weakening the eligibility or sourcing standard.
 - Every placement has an operator-accurate designation, entry year, status, and
   provenance.
 - Shared identities do not leak one operator's designation into another tree.
-- Relationships describe documented development, conversion, or service succession;
-  visual convenience alone is not a relationship.
+- Each tree forms one connected graph. Documented relationships require reviewed
+  evidence. An inferred progression may connect related roles, generations or
+  parallel variants without asserting direct development or service replacement.
+  These links require a rationale and a distinct visual treatment. Editorial lane
+  choices and logical progression links are outside the historical evidence audit.
 - No prototype, demonstrator, dedicated non-fighter lineage, or speculative future
   aircraft appears in a main tree.
 - `npm run validate`, `npm run audit`, `npm run lint`, and `npm run build` pass.

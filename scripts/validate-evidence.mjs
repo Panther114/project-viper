@@ -146,7 +146,6 @@ if (process.argv.includes('--strict')) {
       'entryYear',
       'serviceStatus',
       'role',
-      'column',
       'eligibility',
     ]
     if (placement.statusAsOf) paths.push('statusAsOf')
@@ -186,6 +185,7 @@ if (process.argv.includes('--strict')) {
     if (pending.length) missing.push(`${aircraft.id}/facts (${pending.length} pending)`)
   }
   for (const relationship of relationships.values()) {
+    if (relationship.type === 'logical_progression') continue
     if (
       relationship.basis === 'pending' ||
       !relationship.sourceIds.length ||

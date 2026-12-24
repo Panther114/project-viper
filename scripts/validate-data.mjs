@@ -281,7 +281,7 @@ for (const tree of treeCatalog.trees) {
     if (placement.displayName !== undefined && (typeof placement.displayName !== 'string' || !placement.displayName.trim())) {
       throw new Error(`${tree.id}/${placement.aircraftId}.displayName must be a non-empty string`)
     }
-    if (placement.operatorStatus !== undefined && !validStatuses.has(placement.operatorStatus)) {
+    if (!validStatuses.has(placement.operatorStatus)) {
       throw new Error(`${tree.id}/${placement.aircraftId}.operatorStatus must be one of: ${[...validStatuses].join(', ')}`)
     }
     if (
@@ -290,10 +290,7 @@ for (const tree of treeCatalog.trees) {
     ) {
       throw new Error(`${tree.id}/${placement.aircraftId}.statusAsOf has invalid precision`)
     }
-    if (
-      placement.operatorRole !== undefined &&
-      (typeof placement.operatorRole !== 'string' || !placement.operatorRole.trim())
-    ) {
+    if (typeof placement.operatorRole !== 'string' || !placement.operatorRole.trim()) {
       throw new Error(`${tree.id}/${placement.aircraftId}.operatorRole must be non-empty`)
     }
     if (placement.operatorVariant !== undefined && (typeof placement.operatorVariant !== 'string' || !placement.operatorVariant.trim())) {

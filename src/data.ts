@@ -129,12 +129,12 @@ export type AircraftPlacement = {
   entryYear: number
   /** Service-accurate designation and variant, when it differs from the shared identity. */
   displayName?: string
-  /** Service-specific operational state, when it differs from the global family status. */
-  operatorStatus?: AircraftIdentity['status']
+  /** Service-specific operational state. */
+  operatorStatus: AircraftIdentity['status']
   /** Date on which the operator-specific status was checked. */
   statusAsOf?: string
   /** Operator-specific mission role, when it differs from the shared identity. */
-  operatorRole?: string
+  operatorRole: string
   /** Exact subvariant used by that service. */
   operatorVariant?: string
   /** Canonical identity configurations represented by this operator placement. */
@@ -148,6 +148,10 @@ export type Aircraft = AircraftIdentity & {
   category: Category
   /** Service-entry year used for the timeline (resolved from the placement). */
   entryYear: number
+  operatorStatus: AircraftIdentity['status']
+  operatorRole: string
+  /** Date on which the operator-specific status was checked. */
+  statusAsOf?: string
   /** Exact subvariant used by the named service, when a placement override is set. */
   operatorVariant?: string
   /** Research source IDs backing this placement's service-specific claims. */
@@ -190,8 +194,10 @@ export const aircraftLibrary = library.aircraft
 export const techTreeDefinitions = techTreeCatalog.trees
 
 /** Join tree-specific placement to the shared identity without duplicating database records.
- *  Placement overrides (displayName, operatorStatus, operatorVariant, sourceIds) replace the
- *  shared identity's name/status so a service tree shows service-accurate labels and state.
+ *  Placement overrides (displayName, operatorStatus, operatorRole, operatorVariant, statusAsOf,
+ *  sourceIds) replace the shared identity's name/status/role so a service tree shows
+ *  service-accurate labels and state. `service` mirrors the resolved status because the shared
+ *  library keeps `service` as a status-compatible legacy field.
  *  When displayName is set, fullName is rewritten to `${maker} ${displayName}` so the UI
  *  does not leak other countries' variant designations into the wrong service tree. */
 export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
@@ -201,15 +207,21 @@ export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
       throw new Error(`${tree.id} references unknown aircraft: ${placement.aircraftId}`)
     }
     const name = placement.displayName ?? identity.name
+    const serviceName = name.toLowerCase().startsWith(identity.maker.toLowerCase() + ' ')
+      ? name
+      : `${identity.maker} ${name}`
+    const operatorStatus = placement.operatorStatus
+    const operatorRole = placement.operatorRole
     return {
       ...identity,
       name,
-      fullName: placement.displayName
-        ? `${identity.maker} ${placement.displayName}`
-        : identity.fullName,
-      status: placement.operatorStatus ?? identity.status,
-      service: placement.operatorStatus ?? identity.service,
-      role: placement.operatorRole ?? identity.role,
+      fullName: placement.displayName ? serviceName : identity.fullName,
+      status: operatorStatus,
+      service: operatorStatus,
+      role: operatorRole,
+      operatorStatus,
+      operatorRole,
+      statusAsOf: placement.statusAsOf,
       category: placement.column,
       entryYear: placement.entryYear,
       operatorVariant: placement.operatorVariant,

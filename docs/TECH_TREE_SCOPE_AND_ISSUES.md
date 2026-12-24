@@ -257,3 +257,79 @@ is empty.
 - Generated image integrity — PASSED: 72 WebP assets with valid transparent
   backgrounds, usable foreground area, minimum dimensions, and no material green
   spill.
+
+## Phase 1 — role-lane restructuring and relationship audit (2026-12-20)
+
+An independent audit (DeepSeek workers with web search, one pass over every tree, aircraft record and image pair) found
+that the former mission columns mixed roles and service branches. All 15 trees were restructured into role lanes.
+
+### Lane definitions
+
+Lanes describe the role in which the **displayed operator** fielded the aircraft. They are an editorial layout, not
+a sourced fact; `column` claims were therefore removed from the evidence ledger and are no longer required by
+`validate-evidence --strict` or `npm run audit`.
+
+| Lane | Contents |
+|---|---|
+| Fighters | Day fighters and air-superiority fighters |
+| Interceptors | All-weather and point-defence interceptors, including air-defence fighters |
+| Fighters & interceptors | Combined lane used where either role has fewer than two placements |
+| Multirole | Aircraft fielded in several roles from the start or after modernisation |
+| Strike | Fighter-bombers and ground-attack derivatives |
+| Multirole & strike | Combined lane used where either role has fewer than two placements |
+| Reconnaissance | Fighter-derived reconnaissance aircraft |
+| Electronic warfare | Jamming and SEAD derivatives |
+| Naval fighters / Naval strike | Retained for the USAF and VVS/VKS trees by owner preference |
+
+### Applied changes
+
+- 279 placements reassigned to lanes; misplaced entries corrected (for example MiG-23MF and MiG-29UPG out of "Interceptors",
+  F-16 ADF out of an air-superiority lane, MiG-29KR/KUBR out of "Naval strike", MiG-25RB into "Reconnaissance").
+- 38 relationships removed as not documented development, conversion or service succession; 16 re-typed; 5 added; 157 annotated
+  with a rationale, a reachable source and a `pending` claim awaiting human review. 223 relationships remain.
+- Entry years corrected where evidence was high-confidence: F-22A (2005), MiG-29S (1994), ROCAF F-100A (1959). The superseded
+  accepted claims were returned to `pending`.
+- 318 swarm-cited web references were registered as tier C sources (`unreviewed-web-reference`); all were reachability-checked.
+
+### Deferred at the end of Phase 1 (historical snapshot)
+
+- **Operator-specific identities.** Shared records leak the wrong variant into several trees (for example F-104A/C used for the
+  Luftwaffe F-104G, F-86D/L for the French F-86K, one Mirage 2000N/D record for two placements, F-4 for JASDF F-4EJ and RF-4E).
+  Splitting requires new library records, configurations and images.
+- **Missing eligible aircraft** (about 95 candidates across all trees, chiefly reconnaissance variants) and 70 candidates proposed
+  for explicit exclusion.
+- **Medium-confidence entry years** (about 33) and 93 proposed relationships that reference aircraft not yet placed.
+- Scope decisions flagged for the owner: RAF Harrier GR placements, Yak-28B/L/I as a bomber, FA-50 in the ROKAF tree, F-5A in the USAF tree.
+
+## Phase 1.5 and Phase 2 integration (2026-12-20)
+
+### Graph and operator data
+
+All 15 trees have one connected component each, measured by placement rather than
+aircraft identity. The 291 placements use 209 identities and 294 links. Of the
+links, 71 represent editorial progression. The additional 223 retain historical
+relationship types. Only 23 links use the solid direct style. A dashed path
+indicates a logical or unconfirmed connection. The validator checks every
+endpoint, including repeated placements, and rejects disconnected components.
+The timeline expands crowded decades across every lane.
+
+All placements have an explicit service status and role. New identities separate
+the German F-104G, Taiwanese F-104A/B, F-4EJ, RF-4E, F-4F, F-4D, F-4E and Mirage
+2000N and 2000D. The French F-86K uses the existing K identity. Twelve additional
+placements use shared family records, including four Swedish aircraft. The
+[roster review](ROSTER_REVIEW.md) maps 165 proposals to 153 ledger targets.
+The [coverage standard](COVERAGE_STANDARD.md) explains the four retained exceptions.
+
+### Evidence and asset limitations
+
+The [research archive](research/README.md) records proposal inputs and the
+reference screen. Service years and specifications from the audit remain
+provisional unless reviewed. The US F-5 entry follows the
+[National Museum of the US Air Force](https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196074/northrop-yf-5a-freedom-fighter/).
+The Swedish Vampire dates are consistent with the
+[Swedish aviation inventory](https://www.aef.se/Flygvapnet/PDF-dokument/Det_bevingade_verket/5_Bevingade_verket_Jaktfalken.pdf#page=3).
+
+The Yak-28B/L/I and Su-17 WebP files were restored from the PNG originals.
+Validation checks referenced WebP containers and frame headers. Five identities
+still lack complete image pairs. Shared artwork remains provisional, including
+the new variants. The strict evidence audit remains separate from tree validation.

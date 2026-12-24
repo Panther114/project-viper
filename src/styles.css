@@ -32,11 +32,13 @@ html[data-theme='dark'] {
   --shadow-drawer: -16px 0 40px oklch(4% 0.01 250 / 0.45);
 
   --status-op: oklch(72% 0.14 145);
+  --status-field: oklch(76% 0.11 85);
   --status-ret: oklch(62% 0.02 250);
   --status-proto: oklch(72% 0.12 75);
   --status-dev: oklch(70% 0.14 250);
 
-  --path: oklch(42% 0.02 250);
+  --path: oklch(46% 0.02 250);
+  --path-logical: oklch(74% 0.13 195);
   --path-dim: oklch(28% 0.016 250 / 0.35);
   --path-active: var(--accent);
   --grid-line: oklch(94% 0.01 95 / 0.028);
@@ -86,11 +88,13 @@ html[data-theme='light'] {
   --shadow-drawer: -12px 0 32px oklch(30% 0.02 250 / 0.1);
 
   --status-op: oklch(42% 0.12 145);
+  --status-field: oklch(52% 0.11 75);
   --status-ret: oklch(48% 0.02 250);
   --status-proto: oklch(48% 0.11 70);
   --status-dev: oklch(45% 0.12 250);
 
-  --path: oklch(55% 0.02 250);
+  --path: oklch(52% 0.02 250);
+  --path-logical: oklch(48% 0.12 195);
   --path-dim: oklch(70% 0.014 250 / 0.4);
   --path-active: var(--accent);
   --grid-line: oklch(20% 0.02 250 / 0.055);
@@ -174,6 +178,12 @@ img {
   color: var(--status-op);
   border-color: color-mix(in oklch, var(--status-op) 40%, var(--line));
   background: color-mix(in oklch, var(--status-op) 10%, transparent);
+}
+
+.status-fielding-training {
+  color: var(--status-field);
+  border-color: color-mix(in oklch, var(--status-field) 45%, var(--line));
+  background: color-mix(in oklch, var(--status-field) 12%, transparent);
 }
 
 .status-retired {
@@ -401,7 +411,7 @@ img {
 .tree-scroll {
   flex: 1;
   min-height: 0;
-  overflow-x: hidden;
+  overflow-x: auto;
   overflow-y: auto;
   background-color: var(--bg);
   background-image:
@@ -490,35 +500,39 @@ img {
   fill: none;
   stroke: var(--path);
   stroke-width: 1.15;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
   transition:
     stroke var(--dur) var(--ease),
     opacity var(--dur) var(--ease),
     stroke-width var(--dur) var(--ease);
 }
 
-.connections .path-dim {
-  stroke: var(--path-dim);
-  opacity: 0.35;
+/* Documented lineage: direct basis, solid neutral stroke. */
+.connections .rel-path[data-basis='direct'] {
+  stroke: var(--path);
+  stroke-dasharray: none;
 }
 
-.connections .path-active {
+/* Logical progression: inferred/pending basis or the logical_progression type. */
+.connections .rel-path[data-basis='inferred'],
+.connections .rel-path[data-basis='pending'],
+.connections .rel-path[data-type='logical_progression'],
+.connections .rel-path.path-logical {
+  stroke: var(--path-logical);
+  stroke-dasharray: 6 4;
+  opacity: 0.9;
+}
+
+.connections .rel-path.path-dim {
+  stroke: var(--path-dim);
+  opacity: 0.22;
+}
+
+.connections .rel-path.path-active {
   stroke: var(--path-active);
   stroke-width: 2;
-  opacity: 1;
-}
-
-.connections path[data-type='technology_influence'],
-.connections path[data-type='mission_successor'],
-.connections path[data-type='operational_replacement'] {
-  stroke-dasharray: 5 5;
-  opacity: 0.7;
-}
-
-.connections path[data-type='converted_from'] {
-  stroke-dasharray: 2 3;
-}
-
-.connections .path-active[data-type] {
   opacity: 1;
 }
 
@@ -568,6 +582,11 @@ img {
 
 .aircraft-node.operational {
   border-color: color-mix(in oklch, var(--text) 72%, var(--node-border));
+}
+
+.aircraft-node.fielding {
+  border-color: color-mix(in oklch, var(--status-field) 62%, var(--node-border));
+  border-style: dashed;
 }
 
 .aircraft-node.related {
@@ -968,6 +987,11 @@ html[data-theme='dark'] .silhouette:hover img {
   white-space: nowrap;
 }
 
+.search-result-main .search-result-role {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
 .search-result-meta {
   flex-shrink: 0;
   display: flex;
@@ -1044,24 +1068,32 @@ html[data-theme='dark'] .silhouette:hover img {
 .legend {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 12px;
+  min-width: 0;
 }
 
 .legend span {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
 }
 
 .legend i {
   display: block;
-  width: 18px;
+  width: 20px;
   height: 0;
   border-top: 1.5px solid var(--path);
 }
 
-.legend .leg-dash {
+.legend .leg-doc {
+  border-top-color: var(--path);
+}
+
+.legend .leg-logical {
+  border-top-color: var(--path-logical);
   border-top-style: dashed;
 }
 
@@ -1464,6 +1496,10 @@ body:has(.record-page) {
 
 /* ── responsive ──────────────────────────────────────────────────── */
 @media (max-width: 1100px) {
+  .legend-hint {
+    display: none;
+  }
+
   .record-summary {
     grid-template-columns: 1fr;
     padding: 22px 20px;

@@ -55,6 +55,8 @@ COPILOT.md
 docs/*
 !docs/TECH_TREE_SCOPE_AND_ISSUES.md
 !docs/COVERAGE_STANDARD.md
+!docs/ROSTER_REVIEW.md
+!docs/research/
 
 # local QA screenshots / experimental outputs (not source)
 qa/

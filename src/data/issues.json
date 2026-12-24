@@ -16,10 +16,20 @@
       "dependencies": [
         "french-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-french-air-force-f-86dl-designation",
+        "claim-pl-french-air-force-f-86dl-entryYear",
+        "claim-pl-french-air-force-f-86dl-serviceStatus",
+        "claim-pl-french-air-force-f-86dl-statusAsOf",
+        "claim-pl-french-air-force-f-86dl-role",
+        "claim-pl-french-air-force-f-86dl-eligibility",
+        "claim-pl-french-air-force-f-86dl-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Rebound pl-french-air-force-f-86dl to the F-86K identity and cfg-f-86k-default; updated the F-86K placement operatorVariant claim and the French F-86K relationship endpoint."
     },
     {
       "id": "issue-cov-french-air-force-meteor-nf11",
@@ -156,10 +166,27 @@
       "dependencies": [
         "french-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-french-air-force-mirage-2000n-d-designation",
+        "claim-pl-french-air-force-mirage-2000n-d-entryYear",
+        "claim-pl-french-air-force-mirage-2000n-d-serviceStatus",
+        "claim-pl-french-air-force-mirage-2000n-d-statusAsOf",
+        "claim-pl-french-air-force-mirage-2000n-d-role",
+        "claim-pl-french-air-force-mirage-2000n-d-eligibility",
+        "claim-pl-french-air-force-mirage-2000n-d-operatorVariant",
+        "claim-pl-french-air-force-mirage-2000n-d-2-designation",
+        "claim-pl-french-air-force-mirage-2000n-d-2-entryYear",
+        "claim-pl-french-air-force-mirage-2000n-d-2-serviceStatus",
+        "claim-pl-french-air-force-mirage-2000n-d-2-statusAsOf",
+        "claim-pl-french-air-force-mirage-2000n-d-2-role",
+        "claim-pl-french-air-force-mirage-2000n-d-2-eligibility",
+        "claim-pl-french-air-force-mirage-2000n-d-2-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created mirage-2000n and mirage-2000d; rebound pl-french-air-force-mirage-2000n-d and pl-french-air-force-mirage-2000n-d-2; updated French relationship endpoints and pending claim configuration references; removed the obsolete combined identity claims."
     },
     {
       "id": "issue-cov-french-air-force-vampire",
@@ -216,10 +243,20 @@
       "dependencies": [
         "german-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-german-air-force-f-104ac-designation",
+        "claim-pl-german-air-force-f-104ac-entryYear",
+        "claim-pl-german-air-force-f-104ac-serviceStatus",
+        "claim-pl-german-air-force-f-104ac-statusAsOf",
+        "claim-pl-german-air-force-f-104ac-role",
+        "claim-pl-german-air-force-f-104ac-eligibility",
+        "claim-pl-german-air-force-f-104ac-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created f-104g-germany with cfg-f-104g-germany-default; rebound pl-german-air-force-f-104ac and the German lineage relationships; retained shared F-104A/C images as explicit placeholders."
     },
     {
       "id": "issue-cov-german-air-force-f-4f",
@@ -236,10 +273,20 @@
       "dependencies": [
         "german-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-german-air-force-f-4-series-2-designation",
+        "claim-pl-german-air-force-f-4-series-2-entryYear",
+        "claim-pl-german-air-force-f-4-series-2-serviceStatus",
+        "claim-pl-german-air-force-f-4-series-2-statusAsOf",
+        "claim-pl-german-air-force-f-4-series-2-role",
+        "claim-pl-german-air-force-f-4-series-2-eligibility",
+        "claim-pl-german-air-force-f-4-series-2-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created f-4f with cfg-f-4f-default; rebound pl-german-air-force-f-4-series-2 and German lineage relationships; retained shared F-4 family images as explicit placeholders."
     },
     {
       "id": "issue-cov-german-air-force-f-4f-ice",
@@ -356,10 +403,20 @@
       "dependencies": [
         "german-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-german-air-force-f-4-series-designation",
+        "claim-pl-german-air-force-f-4-series-entryYear",
+        "claim-pl-german-air-force-f-4-series-serviceStatus",
+        "claim-pl-german-air-force-f-4-series-statusAsOf",
+        "claim-pl-german-air-force-f-4-series-role",
+        "claim-pl-german-air-force-f-4-series-eligibility",
+        "claim-pl-german-air-force-f-4-series-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created rf-4e with cfg-rf-4e-default; rebound pl-german-air-force-f-4-series to the RF-4E identity and updated its operatorVariant claim."
     },
     {
       "id": "issue-cov-german-air-force-rf-84f",
@@ -1036,10 +1093,20 @@
       "dependencies": [
         "japanese-air-self-defense-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-japanese-air-self-defense-force-f-4-series-designation",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-entryYear",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-serviceStatus",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-statusAsOf",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-role",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-eligibility",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created f-4ej with cfg-f-4ej-default; rebound pl-japanese-air-self-defense-force-f-4-series and Japanese lineage relationships."
     },
     {
       "id": "issue-cov-japanese-air-self-defense-force-f-4ej-kai",
@@ -1076,10 +1143,20 @@
       "dependencies": [
         "japanese-air-self-defense-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-designation",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-entryYear",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-serviceStatus",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-statusAsOf",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-role",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-eligibility",
+        "claim-pl-japanese-air-self-defense-force-f-4-series-2-operatorVariant"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created rf-4e with cfg-rf-4e-default; rebound pl-japanese-air-self-defense-force-f-4-series-2 and updated the pending entry claim configuration reference."
     },
     {
       "id": "issue-cov-japanese-air-self-defense-force-rf-4ej",
@@ -2118,10 +2195,25 @@
       "dependencies": [
         "republic-of-korea-air-force integration packet"
       ],
-      "status": "open",
-      "evidenceClaimIds": [],
+      "status": "resolved",
+      "evidenceClaimIds": [
+        "claim-pl-republic-of-korea-air-force-f-4-series-designation",
+        "claim-pl-republic-of-korea-air-force-f-4-series-entryYear",
+        "claim-pl-republic-of-korea-air-force-f-4-series-serviceStatus",
+        "claim-pl-republic-of-korea-air-force-f-4-series-statusAsOf",
+        "claim-pl-republic-of-korea-air-force-f-4-series-role",
+        "claim-pl-republic-of-korea-air-force-f-4-series-eligibility",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-designation",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-entryYear",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-serviceStatus",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-statusAsOf",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-role",
+        "claim-pl-republic-of-korea-air-force-f-4-series-2-eligibility"
+      ],
       "reviewer": "project-viper-audit",
-      "openedAt": "2026-07-27"
+      "openedAt": "2026-07-27",
+      "resolvedAt": "2026-12-20",
+      "resolution": "Created f-4d and f-4e; rebound the ROKAF F-4D/F-4E and Israeli F-4E placements and their lineage relationship endpoints; updated pending F-4E claim configuration references."
     },
     {
       "id": "issue-cov-republic-of-korea-air-force-f-51d",

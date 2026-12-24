@@ -1,20 +1,31 @@
 import type { Aircraft } from './data'
 
+// Keep the uncertainty visible when the only value is a family-level estimate.
+function provisional(value: string) {
+  return !value || /pending|unknown|not available|undisclosed/i.test(value)
+    ? 'Not established'
+    : value + ' (provisional)'
+}
+
 export function formatBuilt(item: Aircraft): string {
-  const quantities = item.facts.quantities.filter(
-    (quantity) => quantity.verification !== 'pending-verification',
-  )
-  if (!quantities.length) return 'Pending verification'
-  return quantities
-    .map((quantity) => `${quantity.count} ${quantity.type} (${quantity.scope})`)
-    .join('; ')
+  const recorded = item.facts.quantities.filter((q) => q.count > 0)
+  const supported = recorded.filter((q) => q.verification !== 'pending-verification')
+  const quantities = supported.length ? supported : recorded
+  if (!quantities.length) return 'Not established'
+  return quantities.map((q) => {
+    const prefix = q.exactness === 'approximate' ? 'About ' : q.exactness === 'minimum' ? 'At least ' : ''
+    const date = q.asOf ? ` as of ${q.asOf}` : ''
+    const type = q.type === 'production' ? 'built' : q.type
+    const value = `${prefix}${q.count} ${type}${date} · ${q.scope}`
+    return q.verification === 'pending-verification' ? provisional(value) : value
+  }).join('; ')
 }
 
 const formatRange = (min: number, max: number) => (min === max ? String(min) : `${min}–${max}`)
 
 export function formatCrew(item: Aircraft): string {
   const { min, max, verification } = item.facts.crew
-  return verification === 'pending-verification' ? 'Pending verification' : formatRange(min, max)
+  return verification === 'pending-verification' ? provisional(item.crew) : formatRange(min, max)
 }
 
 export function formatEngines(item: Aircraft): string {
@@ -23,7 +34,7 @@ export function formatEngines(item: Aircraft): string {
   )
   return engines.length
     ? engines.map((engine) => `${engine.count}× ${engine.model}`).join('; ')
-    : 'Pending verification'
+    : provisional(item.engine)
 }
 
 export function formatSpeeds(item: Aircraft): string {
@@ -37,7 +48,7 @@ export function formatSpeeds(item: Aircraft): string {
             `${formatRange(speed.values.min, speed.values.max)} ${speed.unit} (${speed.kind}; ${speed.conditions})`,
         )
         .join('; ')
-    : 'Pending verification'
+    : provisional(item.speed)
 }
 
 export function formatRanges(item: Aircraft): string {
@@ -51,7 +62,7 @@ export function formatRanges(item: Aircraft): string {
             `${formatRange(range.values.min, range.values.max)} ${range.unit} (${range.kind}; ${range.conditions})`,
         )
         .join('; ')
-    : 'Pending verification'
+    : provisional(item.range)
 }
 
 export function formatStations(item: Aircraft, location: 'internal' | 'external'): string {
@@ -67,7 +78,7 @@ export function formatStations(item: Aircraft, location: 'internal' | 'external'
             `${formatRange(station.counts.min, station.counts.max)} ${station.kind}${station.notes ? ` (${station.notes})` : ''}`,
         )
         .join('; ')
-    : 'Pending verification'
+    : provisional(location === 'internal' ? item.internalSlots : item.externalSlots)
 }
 
 export function formatWeapons(item: Aircraft): string {
@@ -78,7 +89,7 @@ export function formatWeapons(item: Aircraft): string {
     ? weapons
         .map((weapon) => `${weapon.designation} [${weapon.integration}]`)
         .join('; ')
-    : 'Pending verification'
+    : provisional(item.loadout)
 }
 
 export function formatRcs(item: Aircraft): string {
@@ -101,7 +112,23 @@ export function operatorCountries(item: Aircraft): string[] {
  * ISO 3166-1 alpha-2 (lowercase) for flag assets.
  * Yugoslavia → yu (historical); Taiwan → tw.
  */
+// Historical South Vietnam uses an internal code to distinguish the two flags.
+const TEXT_BADGES: Record<string, string> = {
+  'South Vietnam': 'rv',
+  'Republic of the Congo': 'cg',
+  'Guinea-Bissau': 'gw',
+  'Burkina Faso': 'bf',
+  Madagascar: 'mg',
+  Mozambique: 'mz',
+  Mongolia: 'mn',
+  Guinea: 'gn',
+  Mali: 'ml',
+  Laos: 'la',
+  Moldova: 'md',
+}
+
 const COUNTRY_ISO: Record<string, string> = {
+  ...TEXT_BADGES,
   Afghanistan: 'af',
   Albania: 'al',
   Algeria: 'dz',
@@ -212,7 +239,7 @@ const COUNTRY_ISO: Record<string, string> = {
   Zimbabwe: 'zw',
 }
 
-export type OperatorFlag = { name: string; iso: string }
+export type OperatorFlag = { name: string; iso: string; textOnly: boolean }
 
 const VECTOR_FLAG_ISOS = new Set(['cs', 'cn', 'dd', 'fr', 'gb', 'in', 'ru', 'su', 'us'])
 
@@ -220,6 +247,7 @@ export function operatorFlags(item: Aircraft): OperatorFlag[] {
   return operatorCountries(item).map((name) => ({
     name,
     iso: COUNTRY_ISO[name] ?? 'un',
+    textOnly: Object.hasOwn(TEXT_BADGES, name),
   }))
 }
 
