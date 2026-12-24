@@ -2,6 +2,7 @@ import aircraftLibraryJson from './data/aircraft-library.json'
 import techTreesJson from './data/tech-trees.json'
 import provenanceJson from './data/provenance-index.json'
 import type { TechTreeId } from './relationships'
+import { asset } from './asset'
 
 /** A vertical lineage lane. Each sheet defines its own column names. */
 export type Category = string
@@ -137,6 +138,11 @@ export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
     const operatorRole = placement.operatorRole
     return {
       ...identity,
+      images: {
+        ...identity.images,
+        top: identity.images.top && asset(identity.images.top),
+        threeQuarter: identity.images.threeQuarter && asset(identity.images.threeQuarter),
+      },
       name,
       fullName: placement.displayName ? serviceName : identity.fullName,
       status: operatorStatus,

@@ -1,4 +1,5 @@
 import type { Aircraft } from './data'
+import { asset } from './asset'
 
 /** Appends "(estimate)" or "(derived)" so unsupported precision is never implied. */
 export function flagged(item: Aircraft, field: string, value: string): string {
@@ -169,5 +170,5 @@ export function operatorFlags(item: Aircraft): OperatorFlag[] {
 export function flagImageUrl(iso: string): string {
   // Historical flags and prominent tree/operator countries use local SVGs so
   // flag backdrops stay crisp at high-DPI sizes.
-  return `/flags/${iso}.${VECTOR_FLAG_ISOS.has(iso) ? 'svg' : 'png'}`
+  return asset(`/flags/${iso}.${VECTOR_FLAG_ISOS.has(iso) ? 'svg' : 'png'}`)
 }

@@ -17,6 +17,7 @@ import {
   formatBuilt,
   operatorFlags,
 } from './fleet-facts'
+import { asset } from './asset'
 import type { Relationship } from './relationships'
 import { defaultSheet, sheets, type LineageSheet, type SheetId } from './sheets'
 
@@ -516,7 +517,7 @@ function Logo({ theme }: { theme: 'dark' | 'light' }) {
   return (
     <div className="brand">
       <img
-        src={`/brand/project-viper-${theme === 'dark' ? 'light' : 'dark'}.webp`}
+        src={asset(`/brand/project-viper-${theme === 'dark' ? 'light' : 'dark'}.webp`)}
         alt=""
         width={28}
         height={28}
@@ -1228,8 +1229,8 @@ export default function App() {
       if (a.images.top) urls.add(a.images.top)
       if (a.images.threeQuarter) urls.add(a.images.threeQuarter)
     }
-    urls.add('/brand/project-viper-dark.webp')
-    urls.add('/brand/project-viper-light.webp')
+    urls.add(asset('/brand/project-viper-dark.webp'))
+    urls.add(asset('/brand/project-viper-light.webp'))
     for (const a of sheets.flatMap((sheet) => sheet.aircraft)) {
       for (const { iso } of operatorFlags(a)) urls.add(flagImageUrl(iso))
     }
