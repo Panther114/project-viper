@@ -70,6 +70,18 @@ retained when available, and generated family illustrations are stored locally.
 Production warms the local image cache in a bounded queue after the first render so
 navigation between records does not trigger repeated image downloads.
 
+## Image generation
+
+Missing illustrations are produced with the Codex CLI image tool. The command
+skips finished aircraft, so it can be repeated after a usage limit resets:
+
+```bash
+python scripts/generate-aircraft-images.py
+```
+
+Generated artwork is not evidence of an aircraft's configuration and should be
+reviewed before it is committed.
+
 ## Image background removal
 
 ```bash

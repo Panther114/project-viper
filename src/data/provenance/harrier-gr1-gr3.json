@@ -169,8 +169,8 @@
     },
     "rcsEstimate": {
       "status": "estimated",
-      "note": "Size and shaping comparison with contemporaries; no public measurement.",
-      "value": "Engineering estimate pending v1 method review"
+      "note": "Analyst estimate for a subsonic single-engine attack airframe with exposed intakes; no published figure was found.",
+      "value": "5-10 m²"
     },
     "built": {
       "value": 122,

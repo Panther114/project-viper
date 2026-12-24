@@ -2930,15 +2930,15 @@
       "internalSlots": "0",
       "externalSlots": "5",
       "loadout": "2× 30 mm ADEN pods; SNEB rocket pods; AIM-9 Sidewinder; iron, BL755 and laser-guided bombs; reconnaissance pod; drop tanks",
-      "rcsEstimate": "Engineering estimate pending v1 method review",
+      "rcsEstimate": "5-10 m²",
       "built": 122,
       "operatorCountries": [
         "United Kingdom"
       ],
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/harrier-gr1-gr3_Top_View.webp",
+        "threeQuarter": "/aircraft/harrier-gr1-gr3_Front_View.webp"
       },
       "configurations": [
         {
@@ -2969,15 +2969,15 @@
       "internalSlots": "0",
       "externalSlots": "8",
       "loadout": "AIM-9 Sidewinder; AGM-65 Maverick; CRV7; Paveway II/III/IV; 540/1,000 lb bombs; reconnaissance and targeting pods",
-      "rcsEstimate": "Engineering estimate pending v1 method review",
+      "rcsEstimate": "3-7 m²",
       "built": 96,
       "operatorCountries": [
         "United Kingdom"
       ],
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/harrier-ii-gr5-gr7-gr9_Top_View.webp",
+        "threeQuarter": "/aircraft/harrier-ii-gr5-gr7-gr9_Front_View.webp"
       },
       "configurations": [
         {
@@ -8557,9 +8557,9 @@
         "Malaysia"
       ],
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/fa-50_Top_View.webp",
+        "threeQuarter": "/aircraft/fa-50_Front_View.webp"
       },
       "configurations": [
         {
@@ -8596,9 +8596,9 @@
         "South Korea"
       ],
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-51d-rokaf_Top_View.webp",
+        "threeQuarter": "/aircraft/f-51d-rokaf_Front_View.webp"
       },
       "configurations": [
         {
@@ -8635,9 +8635,9 @@
         "Pakistan"
       ],
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/jf-17-block-iii-paf_Top_View.webp",
+        "threeQuarter": "/aircraft/jf-17-block-iii-paf_Front_View.webp"
       },
       "configurations": [
         {
@@ -8996,7 +8996,7 @@
       "internalSlots": "0",
       "externalSlots": "2 wingtip stations",
       "loadout": "20 mm M61 Vulcan (F-104A; the F-104B has no cannon); AIM-9 Sidewinder",
-      "rcsEstimate": "Pending engineering estimate",
+      "rcsEstimate": "3-5 m²",
       "built": 179,
       "operatorCountries": [
         "Taiwan"
@@ -9017,9 +9017,9 @@
     {
       "id": "a-7",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/a-7_Top_View.webp",
+        "threeQuarter": "/aircraft/a-7_Front_View.webp"
       },
       "configurations": [
         {
@@ -9055,9 +9055,9 @@
     {
       "id": "ea-7l",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/ea-7l_Top_View.webp",
+        "threeQuarter": "/aircraft/ea-7l_Front_View.webp"
       },
       "configurations": [
         {
@@ -9090,9 +9090,9 @@
     {
       "id": "f-101b",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-101b_Top_View.webp",
+        "threeQuarter": "/aircraft/f-101b_Front_View.webp"
       },
       "configurations": [
         {
@@ -9126,9 +9126,9 @@
     {
       "id": "f-104g-rocaf",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-104g-rocaf_Top_View.webp",
+        "threeQuarter": "/aircraft/f-104g-rocaf_Front_View.webp"
       },
       "configurations": [
         {
@@ -9161,9 +9161,9 @@
     {
       "id": "f-14bd",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-14bd_Top_View.webp",
+        "threeQuarter": "/aircraft/f-14bd_Front_View.webp"
       },
       "configurations": [
         {
@@ -9196,9 +9196,9 @@
     {
       "id": "f-4e-kurnass-2000",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-4e-kurnass-2000_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4e-kurnass-2000_Front_View.webp"
       },
       "configurations": [
         {
@@ -9231,9 +9231,9 @@
     {
       "id": "f-4ej-kai",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-4ej-kai_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4ej-kai_Front_View.webp"
       },
       "configurations": [
         {
@@ -9266,9 +9266,9 @@
     {
       "id": "f-7p",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f-7p_Top_View.webp",
+        "threeQuarter": "/aircraft/f-7p_Front_View.webp"
       },
       "configurations": [
         {
@@ -9301,9 +9301,9 @@
     {
       "id": "f2h-2p",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f2h-2p_Top_View.webp",
+        "threeQuarter": "/aircraft/f2h-2p_Front_View.webp"
       },
       "configurations": [
         {
@@ -9336,9 +9336,9 @@
     {
       "id": "f3h-2n",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f3h-2n_Top_View.webp",
+        "threeQuarter": "/aircraft/f3h-2n_Front_View.webp"
       },
       "configurations": [
         {
@@ -9371,9 +9371,9 @@
     {
       "id": "f7u-3m",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f7u-3m_Top_View.webp",
+        "threeQuarter": "/aircraft/f7u-3m_Front_View.webp"
       },
       "configurations": [
         {
@@ -9406,9 +9406,9 @@
     {
       "id": "f9f-5p",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f9f-5p_Top_View.webp",
+        "threeQuarter": "/aircraft/f9f-5p_Front_View.webp"
       },
       "configurations": [
         {
@@ -9441,9 +9441,9 @@
     {
       "id": "f9f-6",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f9f-6_Top_View.webp",
+        "threeQuarter": "/aircraft/f9f-6_Front_View.webp"
       },
       "configurations": [
         {
