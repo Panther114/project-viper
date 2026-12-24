@@ -1,0 +1,256 @@
+{
+  "id": "mig-35s-ub",
+  "sources": {
+    "m35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-35&oldid=1392472536"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-35S and MiG-35UB",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Russian Aerospace Forces received the first two serially produced MiG-35s"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Advanced light multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m35",
+          "is a Russian multirole fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-35 is a further development of the MiG-29M/M2 and MiG-29K/KUB fighters. The Russian Aerospace Forces received the first two serially produced aircraft on 17 June 2019 from an order of six, and service numbers have remained very small.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m35",
+          "it is a further development of the MiG-29M/M2 and MiG-29K/KUB fighters"
+        ],
+        [
+          "m35",
+          "On 17 June 2019, Russian Aerospace Forces received the first two serially produced MiG-35s"
+        ],
+        [
+          "m35",
+          "The first batch of six MiG-35s was ordered in August 2018"
+        ],
+        [
+          "m35",
+          "Number built | 6+ serial"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Crew: 1 or 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,100 km/h at altitude (Mach 2.25 maximum)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Maximum speed: 2,100 km/h (1,300 mph, 1,100 kn) at altitude"
+        ],
+        [
+          "m35",
+          "Maximum speed: Mach 2.25"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,100 km; 3,000 km ferry with three drop tanks; 1,000 km combat radius",
+      "status": "derived",
+      "evidence": [
+        [
+          "m35",
+          "Range: 2,100 km"
+        ],
+        [
+          "m35",
+          "Ferry range: 3,000 km"
+        ],
+        [
+          "m35",
+          "Combat range: 1,000 km"
+        ]
+      ],
+      "note": "Combined from the specification block."
+    },
+    "engine": {
+      "value": "2× Klimov RD-33MK afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Powerplant: 2 × Klimov RD-33MK afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2016-12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "First flight | December 2016"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m35",
+          "Hardpoints: 9 hardpoints with a capacity of up to 6,500 kg"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Hardpoints: 9 hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-73 and R-77 air-to-air missiles; air-to-surface missiles; guided bombs; rockets; targeting pod; drop tanks; up to 6,500 kg of stores",
+      "status": "derived",
+      "evidence": [
+        [
+          "m35",
+          "1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon with 100 rounds"
+        ],
+        [
+          "m35",
+          "with a capacity of up to 6,500 kg"
+        ],
+        [
+          "m35",
+          "T220 targeting pod"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "1-5 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 6,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Number built | 6+ serial"
+        ]
+      ],
+      "note": "Serial aircraft; test aircraft excluded."
+    },
+    "builtScope": {
+      "value": "Serial MiG-35S/UB",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "Primary user | Russian Aerospace Forces"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-35s-ub": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2019,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m35",
+              "On 17 June 2019, Russian Aerospace Forces received the first two serially produced MiG-35s"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m35",
+              "Status | In service"
+            ]
+          ],
+          "note": "Very small numbers."
+        },
+        "operatorRole": {
+          "value": "Advanced light multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m35",
+              "is a Russian multirole fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-015": {
+      "tree": "soviet-russian",
+      "from": "mig-29smt-ubt-upg",
+      "to": "mig-35s-ub",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive land-based MiG-29 family standards in Russian service."
+      },
+      "status": "editorial"
+    },
+    "rel-soviet-russian-065": {
+      "tree": "soviet-russian",
+      "from": "mig-29k-kub",
+      "to": "mig-35s-ub",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-35 is a further development of the MiG-29M/M2 and MiG-29K/KUB fighters."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m35",
+          "it is a further development of the MiG-29M/M2 and MiG-29K/KUB fighters"
+        ]
+      ]
+    }
+  }
+}

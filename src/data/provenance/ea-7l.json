@@ -1,0 +1,237 @@
+{
+  "id": "ea-7l",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=LTV_A-7_Corsair_II&oldid=1385336622"
+    },
+    "q": {
+      "url": "https://en.wikipedia.org/w/index.php?title=VAQ-34&oldid=1285977631"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "EA-7L Corsair II",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "LTV",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "LTV EA-7L Corsair II",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft and used by VAQ-34."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Electronic warfare aggressor aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft and used by VAQ-34."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The EA-7L was a two-seat electronic aggressor conversion of the TA-7C Corsair II trainer, of which eight were produced. It was used by VAQ-34, a tactical electronic warfare squadron formed to train ship crews against electronic and cruise missile threats. The aircraft were upgraded to A-7E mechanical standards in 1984, and VAQ-34 was disestablished in 1993.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft and used by VAQ-34. These were upgraded to A-7E mechanical standards in 1984."
+        ],
+        [
+          "q",
+          "The squadron was formed to provide realistic training for ship crews to counter Soviet electronic and cruise-missile threats"
+        ],
+        [
+          "q",
+          "leading to VAQ-34's disestablishment on 5 October 1993"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft"
+        ]
+      ],
+      "note": "Conversion of the two-seat TA-7C."
+    },
+    "speed": {
+      "value": "about 1,100 km/h at sea level",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 600 kn (690 mph, 1,100 km/h) at sea level"
+        ]
+      ],
+      "note": "No EA-7L figure published; the A-7E value is used. Plausible range 1,050-1,100 km/h."
+    },
+    "range": {
+      "value": "about 2,000 km",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,070 nmi (1,231 mi, 1,981 km) maximum internal fuel"
+        ]
+      ],
+      "note": "No EA-7L figure published; the A-7E internal-fuel range is 1,981 km. Plausible range 1,700-2,400 km."
+    },
+    "engine": {
+      "value": "1× Allison TF41-A-402",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "including the 8 EA-7Ls, were re-engined with the TF41-A-402"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1983",
+      "status": "estimated",
+      "note": "No first-flight date found; the conversions served VAQ-34, established in 1983. Plausible range 1983-1984."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6× under-wing and 2× fuselage pylon stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6× under-wing and 2× fuselage pylon stations"
+        ]
+      ],
+      "note": "Airframe station count of the A-7; stores carried by the EA-7L are not documented."
+    },
+    "loadout": {
+      "value": "Electronic countermeasures and missile-simulation pods; no routine armament",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "electronic aggressor aircraft"
+        ]
+      ],
+      "note": "Equipment inferred from the aggressor mission; specific pods are not listed."
+    },
+    "built": {
+      "value": 8,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "TA-7C conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "q",
+          "was a Tactical Electronic Warfare Squadron of the U.S. Navy"
+        ]
+      ],
+      "note": "VAQ-34 was a U.S. Navy squadron."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-8A/B/C/D/E/H/J/K/L; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-ea-7l": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1984,
+          "status": "estimated",
+          "evidence": [
+            [
+              "q",
+              "It was established on 1 March 1983"
+            ],
+            [
+              "w",
+              "These were upgraded to A-7E mechanical standards in 1984."
+            ]
+          ],
+          "note": "The squadron was established in March 1983 and the conversions were upgraded in 1984; the delivery year is not stated. Plausible range 1983-1984."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "q",
+              "leading to VAQ-34's disestablishment on 5 October 1993"
+            ]
+          ],
+          "note": "The only operating squadron was disestablished in 1993."
+        },
+        "operatorRole": {
+          "value": "Electronic warfare aggressor aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "8 TA-7Cs modified into electronic aggressor aircraft"
+            ]
+          ]
+        }
+      },
+      "column": "Electronic warfare"
+    }
+  },
+  "relationships": {
+    "rel-united-states-ea-7l": {
+      "tree": "united-states",
+      "from": "a-7",
+      "to": "ea-7l",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The EA-7L was converted from TA-7C two-seat Corsair IIs."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "8 TA-7Cs modified into electronic aggressor aircraft"
+        ]
+      ],
+      "fromPlacementId": "pl-united-states-a-7"
+    }
+  }
+}

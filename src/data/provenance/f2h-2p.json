@@ -1,0 +1,249 @@
+{
+  "id": "f2h-2p",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F2H_Banshee&oldid=1374799728"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F2H-2P Banshee",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "McDonnell F2H-2P Banshee",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat photo-reconnaissance version with lengthened nose housing six cameras"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based photo-reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F2H-2P photo reconnaissance version"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F2H-2P was the photo-reconnaissance version of the F2H-2 Banshee, with six cameras in a lengthened nose, and was the U.S. Navy's first jet-powered carrier-based reconnaissance aircraft. It flew reconnaissance missions in the Korean War, primarily with the Marine Corps, and Marine F2H-2Ps overflew possible Chinese staging areas in 1955. It was superseded by the F9F-8P Cougar.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "had six cameras in a 2 ft 5 in (0.74 m) longer nose and was the US Navy's first jet-powered carrier-based reconnaissance aircraft"
+        ],
+        [
+          "w",
+          "The F2H-2P flew reconnaissance missions during the Korean War, primarily with the USMC."
+        ],
+        [
+          "w",
+          "Marine F2H-2Ps performing 27 overflights of possible Chinese staging areas"
+        ],
+        [
+          "w",
+          "the F2H-2P was superseded by the F9F-8P"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat photo-reconnaissance version"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "about 930 km/h at sea level",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 580 mph (930 km/h, 500 kn) at sea level"
+        ]
+      ],
+      "note": "No F2H-2P performance published on the page; the listed Banshee figure is used. Plausible range 900-930 km/h."
+    },
+    "range": {
+      "value": "about 2,700 km ferry",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,710 mi (2,760 km, 1,490 nmi) with two 170-gal drop tanks"
+        ]
+      ],
+      "note": "No F2H-2P figure on the page; the listed Banshee ferry range is 2,760 km. Plausible range 2,400-2,800 km."
+    },
+    "engine": {
+      "value": "2× Westinghouse J34-WE-34",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F2H-2 was the basis for three sub-variants."
+        ],
+        [
+          "w",
+          "Powered by Westinghouse J34-WE-34 engines"
+        ]
+      ],
+      "note": "Engine of the F2H-2 airframe on which the -2P is based."
+    },
+    "firstFlight": {
+      "value": "1950-10-12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight was on 12 October 1950"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "six cameras in a 2 ft 5 in"
+        ]
+      ],
+      "note": "No weapon bay; the nose holds cameras."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "could carry a pair of underwing pods"
+        ]
+      ],
+      "note": "The page mentions a pair of underwing pods; wingtip tanks are additional. Station count otherwise unpublished."
+    },
+    "loadout": {
+      "value": "Six cameras; underwing photoflash pods; no guns documented",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "six cameras"
+        ],
+        [
+          "w",
+          "could carry a pair of underwing pods"
+        ]
+      ],
+      "note": "Camera nose replaced the fighter armament bay."
+    },
+    "built": {
+      "value": 89,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "housing six cameras, 89 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F2H-2P (another passage on the same page states 90)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "primarily with the USMC"
+        ],
+        [
+          "w",
+          "was the US Navy's first jet-powered carrier-based reconnaissance aircraft"
+        ]
+      ],
+      "note": "Marine Corps and Navy use documented; no export of the -2P is recorded."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F2H-1/2/3/4; no public measurement.",
+      "value": "4-9 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f2h-2p": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "First flight was on 12 October 1950"
+            ]
+          ],
+          "note": "No page consulted dates the first squadron delivery; first flight was October 1950 and the type flew in the Korean War. Plausible range 1951-1952."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "1960 USN, USMC (F2H-2P)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based photo-reconnaissance aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The F2H-2P photo reconnaissance version"
+            ]
+          ]
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f2h-2p": {
+      "tree": "united-states",
+      "from": "f2h-series",
+      "to": "f2h-2p",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F2H-2P was a photo-reconnaissance sub-variant of the F2H-2."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F2H-2 was the basis for three sub-variants."
+        ]
+      ]
+    }
+  }
+}

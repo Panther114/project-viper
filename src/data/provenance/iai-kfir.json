@@ -1,0 +1,277 @@
+{
+  "id": "iai-kfir",
+  "sources": {
+    "kf": {
+      "url": "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566"
+    },
+    "fk": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=240415943"
+    },
+    "hk": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146"
+    },
+    "ne": {
+      "url": "https://en.wikipedia.org/w/index.php?title=IAI_Nesher&oldid=1375876382"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Israel Aircraft Industries Kfir C.1",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.1: Basic production variant without canards."
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Kfir C.1",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Israel Aircraft Industries",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Young Lion",
+        "F-21A"
+      ],
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "Kfir C.1 production",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "is an Israeli all-weather multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Kfir C.1 was the initial production version of the Kfir, which combined the Mirage 5-based airframe with a licence-built General Electric J79 engine and Israeli avionics. It entered Israeli Air Force service in 1975. Twenty-five aircraft were later leased to the United States as F-21A adversary fighters.",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "based on the French Dassault Mirage 5, with Israeli avionics and an Israeli license-built version of the General Electric J79 turbojet engine (J79-J1E)"
+        ],
+        [
+          "kf",
+          "Kfir C.1: Basic production variant without canards."
+        ],
+        [
+          "kf",
+          "The Kfir entered service with the IAF in 1975"
+        ],
+        [
+          "kf",
+          "Between 1985 and 1989, the United States Navy and United States Marine Corps leased 25 examples of the Kfir C.1"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.3 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Maximum speed: Mach 2.3"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,000 km combat radius (attack)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Combat range: 1,000 or 670 km (620 or 420 mi, 540 or 360 nmi) Depends on if in attack or interceptor configuration"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-J1E afterburning turbojet (IAI-built)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Powerplant: 1 × IAl Bedek-built General Electric J79-J1E turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1973-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "made its first flight in June 1973"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ],
+        [
+          "kf",
+          "2 more hardpoints under the air intakes"
+        ]
+      ],
+      "note": "The C.7 has nine external stations and added two over earlier marks."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 553 cannon; Sidewinder or Python AAMs; guided and unguided bombs; rockets; reconnaissance pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Guns: 2× Rafael-built 30 mm (1.18 in) DEFA 553 cannon with 140 rpg"
+        ],
+        [
+          "kf",
+          "Missiles: 4× AIM-9 Sidewinders or Python-series AAMs"
+        ],
+        [
+          "kf",
+          "including bombs such as the Mark 80 series, Paveway series of LGBs"
+        ],
+        [
+          "kf",
+          "Rockets: FFAR and Zuni unguided air-to-ground rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "built": {
+      "value": 27,
+      "status": "sourced",
+      "evidence": [
+        [
+          "fk",
+          "Kfir C-1 : première version, construite à 27 exemplaires seulement"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel",
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Israeli Air Force"
+        ],
+        [
+          "kf",
+          "United States Navy and United States Marine Corps leased 25 examples of the Kfir C.1"
+        ]
+      ],
+      "note": "Israeli service and the United States lease of C.1 airframes."
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-iai-kfir": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "displayName": {
+          "value": "Kfir C.1",
+          "status": "editorial"
+        },
+        "entryYear": {
+          "value": 1975,
+          "status": "sourced",
+          "evidence": [
+            [
+              "kf",
+              "The Kfir entered service with the IAF in 1975"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "hk",
+              "1975–1996 (כ־21 שנים)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "kf",
+              "is an Israeli all-weather multirole combat aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-006": {
+      "tree": "israeli-air-force",
+      "from": "iai-nesher",
+      "to": "iai-kfir",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Kfir was developed from the Nesher by replacing the Atar engine with the General Electric J79 and adding Israeli avionics."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "The Kfir programme originated in the quest to develop a more capable version of the IAI Nesher"
+        ],
+        [
+          "ne",
+          "The principal difference of this derivative was the replacement of the Atar engine by an Israeli-built General Electric J79 engine."
+        ]
+      ]
+    }
+  }
+}

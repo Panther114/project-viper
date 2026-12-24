@@ -1,0 +1,250 @@
+{
+  "id": "mig-27k",
+  "sources": {
+    "m27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185"
+    },
+    "ru27": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-27&oldid=156815212"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-27K",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "The MiG-27K was the most advanced Soviet variant"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Precision-strike aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "with a laser designator and compatibility with TV-guided electro-optical weapons"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-27K was the most advanced Soviet version of the MiG-27. It carried the Kaira-23 laser and television sighting system, a laser designator and TV-guided weapons. About 200 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "The MiG-27K was the most advanced Soviet variant, with a laser designator and compatibility with TV-guided electro-optical weapons"
+        ],
+        [
+          "m27",
+          "laser-television sighting system Kayra-23 MiG-27K"
+        ],
+        [
+          "m27",
+          "Around 200 were built"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,885 km/h (Mach 1.7) at 8,000 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Maximum speed: 1,885 km/h (1,171 mph, 1,018 kn) / M1.7 at 8,000 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,500 km ferry; 780 km combat radius with external tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Ferry range: 2,500 km"
+        ],
+        [
+          "m27",
+          "Combat range: 780 km"
+        ]
+      ],
+      "note": "Combined from the MiG-27K specification block."
+    },
+    "engine": {
+      "value": "1× Tumansky R-29B-300 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Powerplant: 1 × Tumansky R-29-B-300 afterburning turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1974",
+      "status": "estimated",
+      "note": "No dated first flight for the MiG-27K was found; estimated between the 1972 first flight of the MiG-23BM and adoption in 1976."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Hardpoints: 1 × centerline, 4 × fuselage and 2 × wing glove pylons"
+        ]
+      ],
+      "note": "All listed stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru27",
+          "на 7 узлах подвески вооружения"
+        ]
+      ],
+      "note": "Two further fixed underwing pylons can be fitted for ferry use."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-6-30 rotary cannon; laser- and TV-guided air-to-surface weapons; bombs; rockets; gun pods; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "1 × 30 mm Gryazev-Shipunov GSh-6-30 rotary cannon"
+        ],
+        [
+          "m27",
+          "with a laser designator and compatibility with TV-guided electro-optical weapons"
+        ],
+        [
+          "ru27",
+          "СППУ-22"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 197,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru27",
+          "Всего изготовлено 197 машин"
+        ]
+      ],
+      "note": "The English article states around 200."
+    },
+    "builtScope": {
+      "value": "MiG-27K production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Belarus",
+        "Ukraine",
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "The MiG-27K was the most advanced Soviet variant"
+        ],
+        [
+          "m27",
+          "The Belarusian Air Force inherited a small number of MiG-27K"
+        ],
+        [
+          "m27",
+          "The Ukrainian Air Force has retired their MiG-27M/D/K"
+        ],
+        [
+          "m27",
+          "The Air Force of the Russian Federation inherited most of the Soviet MiG-27s"
+        ]
+      ],
+      "note": "Successor states that inherited the type."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-27k": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "derived",
+          "evidence": [
+            [
+              "ru27",
+              "до принятия на вооружение в 1976 году именовался МиГ-23БК"
+            ]
+          ],
+          "note": "Year of formal adoption."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "Retired | 1993 (Russia)"
+            ]
+          ],
+          "note": "Russian retirement."
+        },
+        "operatorRole": {
+          "value": "Precision-strike aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "compatibility with TV-guided electro-optical weapons"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-049": {
+      "tree": "soviet-russian",
+      "from": "mig-27-md",
+      "to": "mig-27k",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-27K was the most advanced Soviet variant of the MiG-27."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "The MiG-27K was the most advanced Soviet variant"
+        ]
+      ]
+    }
+  }
+}

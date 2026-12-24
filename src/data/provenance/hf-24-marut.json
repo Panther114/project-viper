@@ -1,0 +1,216 @@
+{
+  "id": "hf-24-marut",
+  "sources": {
+    "marut": {
+      "url": "https://en.wikipedia.org/w/index.php?title=HAL_HF-24_Marut&oldid=1392514780"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "HAL HF-24 Marut Mk.1",
+      "status": "derived",
+      "evidence": [
+        [
+          "marut",
+          "The HAL HF-24 Marut (\"Spirit of the Tempest\") is an Indian jet fighter aircraft"
+        ]
+      ],
+      "note": "Designation and mark combined."
+    },
+    "role": {
+      "value": "Fighter-bomber / ground-attack aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "primarily as a fighter-bomber in the ground attack role"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The HF-24 Marut was the first Indian-developed jet fighter, designed at HAL under Kurt Tank. Its Orpheus engines left it short of power, and it served mainly as a fighter-bomber, including in the 1971 war. A total of 147 were manufactured, all for the Indian Air Force, which began phasing the type out in the 1980s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "marut",
+          "The aircraft was the first Indian-developed jet fighter."
+        ],
+        [
+          "marut",
+          "The Marut was designed by the German aeronautical engineer Kurt Tank"
+        ],
+        [
+          "marut",
+          "Due to the insufficient power of the Orpheus 703"
+        ],
+        [
+          "marut",
+          "A total of 147 Maruts were manufactured, with the Indian Air Force (IAF) being the sole operator. By 1982, the Marut was becoming increasingly obsolescent"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.93 (1,112 km/h at sea level)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Maximum speed: 1,112 km/h (691 mph, 600 kn) at sea level"
+        ],
+        [
+          "marut",
+          "Maximum speed: Mach 0.93"
+        ]
+      ]
+    },
+    "range": {
+      "value": "396 km combat radius",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Combat range: 396 km (246 mi, 214 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Bristol Siddeley Orpheus 703 turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Powerplant: 2 × Bristol Siddeley Orpheus Mk 703 turbojets"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1961-06-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "On 17 June 1961, the type conducted it"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "marut",
+          "Rockets: Retractable Matra pack of 50× 2.68 in (68 mm) rockets"
+        ]
+      ],
+      "note": "One retractable rocket pack in the fuselage."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Bombs: Up to 4,000 lb (1,800 kg) on four wing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 30 mm ADEN cannon; retractable 68 mm rocket pack; up to 1,800 kg of bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "Guns: 4× 30 mm (1.18 in) ADEN cannon with 120 rpg"
+        ],
+        [
+          "marut",
+          "Retractable Matra pack of 50× 2.68 in (68 mm) rockets"
+        ],
+        [
+          "marut",
+          "Bombs: Up to 4,000 lb (1,800 kg) on four wing pylons"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 147,
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "A total of 147 Maruts were manufactured"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All HF-24, including 18 two-seat trainers",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "marut",
+          "with the Indian Air Force (IAF) being the sole operator"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-hf-24-marut": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1967,
+          "status": "sourced",
+          "evidence": [
+            [
+              "marut",
+              "On 1 April 1967, the first production Marut was officially accepted by the IAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "marut",
+              "Retired | 1990 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / ground-attack aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "marut",
+              "primarily as a fighter-bomber in the ground attack role"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

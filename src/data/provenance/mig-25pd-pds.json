@@ -1,0 +1,282 @@
+{
+  "id": "mig-25pd-pds",
+  "sources": {
+    "m25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640"
+    },
+    "ru25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-25PD and MiG-25PDS",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "MiG-25PD (Izdeliye 84D)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Upgraded high-speed interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "An improved single-seat all-weather interceptor of which 104 were produced"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-25PD was an improved interceptor with a Saphir-25 radar, infrared search and track and improved R-15BD-300 engines, developed after the 1976 defection compromised the MiG-25P. MiG-25PDS aircraft were MiG-25Ps upgraded to the same standard. The outer pylons could carry four R-60 missiles.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "beginning in 1976, the Soviets developed an updated version with a new fire control system, the MiG-25PD"
+        ],
+        [
+          "m25",
+          "supplemented by an Infrared search and track"
+        ],
+        [
+          "m25",
+          "is equipped with improved R-15BD-300 engines, avionics, and the Safir-25"
+        ],
+        [
+          "m25",
+          "The outermost pylons can carry four R-60 air-to-air missiles"
+        ],
+        [
+          "m25",
+          "It is an upgraded version of 459 MiG-25Ps to the newly built MiG-25PD specification from 1979"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.83 (3,000 km/h) at altitude, operational limit",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "The maximum speed of Mach 2.83 (3,000 km/h) is allowed for no more than 5 minutes"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,250 km supersonic / 1,730 km subsonic without tank; up to 2,400 km with 5,300 L tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Дальность полёта со сверхзвуковой скоростью (М=2,35), без ПТБ, с 4 Р-40 составляла 1250 км; с дозвуковой скоростью — 1730 км. С использованием ПТБ дальность возрастала до 2400 км"
+        ]
+      ],
+      "note": "MiG-25PD with four R-40 missiles."
+    },
+    "engine": {
+      "value": "2× Tumansky R-15BD-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "is equipped with improved R-15BD-300 engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1977-11-19",
+      "status": "estimated",
+      "note": "No dated first flight was found in the sources consulted; range 1976-1978."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески"
+        ]
+      ],
+      "note": "Weapons and stores are carried on external pylons; no weapon bay exists."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески | 4"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "R-40RD/TD long-range missiles; R-60/R-60M short-range missiles; no gun",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "4 × R-40RD air-to-air missiles with 15 g launch overload and improved range (MiG-25PD)"
+        ],
+        [
+          "m25",
+          "4 × R-60/R-60M dogfight air-to-air missiles (MiG-25PD)"
+        ]
+      ],
+      "note": "Condensed armament listing."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 104,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "104 were produced between 1978 and 1984"
+        ]
+      ],
+      "note": "New-build MiG-25PD only; PDS conversions of MiG-25P are not counted."
+    },
+    "builtScope": {
+      "value": "New-build MiG-25PD",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Algeria",
+        "Iraq",
+        "Libya",
+        "Syria",
+        "Turkmenistan",
+        "Azerbaijan",
+        "Belarus",
+        "Ukraine"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "entered service in 1979"
+        ],
+        [
+          "ru25",
+          "Алжир — 11 МиГ-25ПДС"
+        ],
+        [
+          "ru25",
+          "19 МиГ-25ПД/ПДС"
+        ],
+        [
+          "m25",
+          "MiG-25PD interceptor, MiG-25PU trainer and MiG-25RBK reconnaissance aircraft in the late 1970s"
+        ],
+        [
+          "m25",
+          "put 30 MiG-25PD interceptors"
+        ],
+        [
+          "ru25",
+          "это Миг-25ПД, МиГ-25РБ, МиГ-25РУ и ПУ"
+        ],
+        [
+          "m25",
+          "including 13 MiG-25PDs"
+        ],
+        [
+          "ru25",
+          "~80 МиГ-25ПДС"
+        ],
+        [
+          "ru25",
+          "Перехватчик на вооружении ПВО СССР"
+        ]
+      ],
+      "note": "Turkmenistan and Russia are inferred from inherited MiG-25 fleets; variant not separately documented."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-25pd-pds": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1979,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m25",
+              "It entered service in 1979"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru25",
+              "разведчик на вооружении России более 40 лет — до 2013 года"
+            ],
+            [
+              "ru25",
+              "Перехватчик на вооружении ПВО СССР более 20 лет — с 1970 и до середины 1990-х годов"
+            ]
+          ],
+          "note": "All Russian MiG-25 versions had left service by 2013."
+        },
+        "operatorRole": {
+          "value": "Upgraded high-speed interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "An improved single-seat all-weather interceptor"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-030": {
+      "tree": "soviet-russian",
+      "from": "mig-25p",
+      "to": "mig-25pd-pds",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-25PD was an updated version of the MiG-25P with a new fire control system; MiG-25PDS aircraft were upgraded MiG-25Ps."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "the Soviets developed an updated version with a new fire control system, the MiG-25PD"
+        ],
+        [
+          "m25",
+          "It is an upgraded version of 459 MiG-25Ps"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": "su-7",
+  "sources": {
+    "e7": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-7&oldid=1384724939"
+    },
+    "r7": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-7&oldid=156288707"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-7",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "The Sukhoi Su-7 (NATO designation name: Fitter-A)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Supersonic day fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "The only production version that was a tactical air superiority fighter."
+        ]
+      ],
+      "note": "Role wording condensed; the production fighter was a tactical air-superiority type."
+    },
+    "summary": {
+      "value": "The Su-7 was a supersonic swept-wing front-line fighter developed by the Sukhoi design bureau in the mid-1950s. Only the initial fighter batch of about 132 aircraft was built before production priority passed to other types, and it remained in service until the mid-1960s. The design led to the Su-7B series, which became the main Soviet fighter-bomber of the 1960s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "a swept wing, supersonic fighter aircraft developed by the Soviet Union in 1955"
+        ],
+        [
+          "e7",
+          "Manufactured 1957–1960 with 132 built. Remained in operational service until 1965."
+        ],
+        [
+          "e7",
+          "The Su-7B and its variants became the main Soviet ground-attack aircraft of the 1960s."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2 at altitude (2,120 km/h)",
+      "status": "estimated",
+      "evidence": [
+        [
+          "e7",
+          "set a Soviet speed record of 2,170 km/h"
+        ]
+      ],
+      "note": "Russian reference tables give 2,120 km/h; the S-1 prototype reached Mach 2.04. Quote audit: Speed 2,120 km/h not quoted; quote gives 2,170 km/h record."
+    },
+    "range": {
+      "value": "About 1,875 km at high altitude",
+      "status": "estimated",
+      "note": "The airwar.ru specification table for the Su-7 fighter gives 1,875 km; no cleanly quotable labelled statement was obtained. Plausible range 1,100-1,900 km."
+    },
+    "engine": {
+      "value": "1× Lyulka AL-7F-1 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "Powerplant: 1 × Lyulka AL-7F-1 afterburning turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1955-09-07",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "The S-1 first flew on 7 September 1955"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "stations for 2,000 kg (4,400 lb) of disposable stores"
+        ]
+      ],
+      "note": "The aircraft has external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Fighter version: two wing stations for weapons and two fuselage tank stations; later fighter-bombers had six."
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; unguided rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "Guns: 2 × 30 mm Nudelman-Rikhter NR-30 autocannons"
+        ],
+        [
+          "e7",
+          "Rockets: UB-16-57U rocket pods for S-5 rockets"
+        ]
+      ],
+      "note": "Armament of the Su-7 family specification; guns are common to all versions."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 132,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "Manufactured 1957–1960 with 132 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Su-7 (Su-7A) fighter only",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "r7",
+          "Истребители Су-7 эксплуатировались в частях ВВС и ПВО СССР на Дальнем Востоке до 1966 года."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-7": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "sourced",
+          "evidence": [
+            [
+              "r7",
+              "Первый вылет в строевом полку на Су-7 состоялся 11 июня 1959 года"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e7",
+              "Remained in operational service until 1965."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e7",
+              "The only production version that was a tactical air superiority fighter."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

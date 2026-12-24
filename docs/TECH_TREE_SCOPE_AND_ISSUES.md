@@ -333,3 +333,30 @@ The Yak-28B/L/I and Su-17 WebP files were restored from the PNG originals.
 Validation checks referenced WebP containers and frame headers. Five identities
 still lack complete image pairs. Shared artwork remains provisional, including
 the new variants. The strict evidence audit remains separate from tree validation.
+
+## Source verification of the trees and text (2026-12-24)
+
+This section supersedes the evidence-ledger statements in earlier sections.
+
+Every aircraft, placement and historical link was checked against fetched pages
+and recorded in `src/data/provenance/` (see [VERIFICATION.md](VERIFICATION.md)).
+The former claim ledger and the duplicated structured facts were removed.
+
+| Measure | Result |
+|---|---|
+| Aircraft records | 279 (70 added) |
+| Placements | 379 (88 added) |
+| Links | 387, of which 145 are editorial progression |
+| Entries sourced / derived / estimated / editorial | 2,258 / 2,436 / 768 / 688 |
+| Unresolved coverage candidates | 0 |
+
+Lanes now include Reconnaissance wherever a tree holds two or more
+reconnaissance placements.
+
+### Remaining limitations
+
+- Of 226 cited pages, 219 are Wikipedia revisions. Primary sources are largely
+  absent.
+- Estimated values are not facts. They are marked in the interface.
+- The quote relevance review was a single pass by a small model.
+- 75 aircraft have no image pair and 61 reuse another pair (image phase).

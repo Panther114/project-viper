@@ -1,0 +1,346 @@
+{
+  "id": "ouragan",
+  "sources": {
+    "ou": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=1387097693"
+    },
+    "my2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re&oldid=1368362544"
+    },
+    "fou": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=240342634"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "ou",
+          "The Dassault M.D.450 Ouragan (French: Hurricane) is a French fighter-bomber developed and produced by Dassault Aviation."
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault M.D.450 Ouragan"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "is a French fighter-bomber developed and produced by Dassault Aviation"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Ouragan was the first French-designed jet combat aircraft to enter production and played a key role in restoring the French aviation industry after the Second World War. It was operated by France, India, Israel and El Salvador, and Israeli aircraft fought in the Suez Crisis and the Six-Day War. Its design led to the Mystère series.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ou",
+          "the distinction of being the first jet-powered French-designed combat aircraft to enter production"
+        ],
+        [
+          "ou",
+          "The Ouragan was operated by France, India, Israel and El Salvador. While in Israeli service, the type participated in both the Suez Crisis and the Six-Day War."
+        ],
+        [
+          "my2",
+          "It was a straightforward development of the successful Dassault Ouragan."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.76 (940 km/h at sea level)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Maximum speed: Mach 0.76"
+        ],
+        [
+          "ou",
+          "Maximum speed: 940 km/h (580 mph, 510 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "450 km combat; 920 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Combat range: 450 km (280 mi, 240 nmi)"
+        ],
+        [
+          "ou",
+          "Ferry range: 920 km (570 mi, 500 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Nene 104B centrifugal turbojet (Hispano-Suiza-built)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Powerplant: 1 × Rolls-Royce Nene Mk.104B centrifugal-flow turbojet engine"
+        ],
+        [
+          "ou",
+          "being fitted with a Hispano-Suiza-built Nene 104B engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "On 28 February 1949, the first prototype of the Ouragan fighter conducted its first flight"
+        ]
+      ],
+      "value": "1949-02-28"
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ou",
+          "Bombs: 908 kg (2,002 lb) of payload on four external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Bombs: 908 kg (2,002 lb) of payload on four external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano-Suiza HS.404 cannon; Brandt T-10 or SNEB rockets; bombs; napalm; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "Guns: 4× 20 mm Hispano-Suiza HS.404 cannon"
+        ],
+        [
+          "ou",
+          "Rockets: 16× 105 mm (4.1 in) Brandt T-10"
+        ],
+        [
+          "ou",
+          "napalm bombs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "builtScope": {
+      "value": "French-order production plus new aircraft for India",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 421,
+      "status": "estimated",
+      "note": "French Wikipedia gives 350 production aircraft and India ordered 71 new-build; whether the two overlap is unclear and English Wikipedia says over 567. Plausible range 350-470.",
+      "evidence": [
+        [
+          "fou",
+          "Au total, la production s'élèvera à 350 exemplaires."
+        ],
+        [
+          "ou",
+          "India placed an order for 71 Ouragans"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "India",
+        "Israel",
+        "El Salvador"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "The Ouragan was operated by France, India, Israel and El Salvador."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-ouragan": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "sourced",
+          "evidence": [
+            [
+              "fou",
+              "La carrière opérationnelle des Ouragan dans l'Armée de l'air débute en novembre 1952"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "In 1961, the last Ouragans were displaced from operational units"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "is a French fighter-bomber developed and produced by Dassault Aviation"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French Ouragan allocation",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "French Air Force operated 370 examples including prototypes."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-indian-air-force-ouragan": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "The first four Ouragans were delivered by air in late October 1953"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "being withdrawn fully from frontline service in 1965"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "reportedly carrying out airstrikes in support of Indian Army forces"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-israeli-air-force-ouragan": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "By 1955, the IAF had received at least 75 aircraft"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "In 1975, the IAF sold 18 Ouragans to El Salvador"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / close air support",
+          "status": "derived",
+          "evidence": [
+            [
+              "ou",
+              "for the purpose of performing close air support operations"
+            ]
+          ],
+          "note": "Assigned to close air support squadrons."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-001": {
+      "tree": "french-air-force",
+      "from": "mistral-se535",
+      "to": "ouragan",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mistral to the French-designed Ouragan."
+      },
+      "status": "editorial"
+    },
+    "rel-indian-air-force-001": {
+      "tree": "indian-air-force",
+      "from": "vampire-f-fb",
+      "to": "ouragan",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Vampire to the Ouragan in Indian service."
+      },
+      "status": "editorial"
+    },
+    "rel-israeli-air-force-001": {
+      "tree": "israeli-air-force",
+      "from": "meteor-f-family",
+      "to": "ouragan",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Meteor to the Ouragan as the Israeli jet fighter-bomber."
+      },
+      "status": "editorial"
+    }
+  }
+}

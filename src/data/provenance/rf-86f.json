@@ -1,0 +1,447 @@
+{
+  "id": "rf-86f",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+    },
+    "m": {
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196410/north-american-rf-86f-haymaker-sabre/"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "RF-86F",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "North American",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "North American RF-86F Sabre",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "North American RF-86F “Haymaker” Sabre"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Tactical photo reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Some F-86F-30s converted with three cameras for reconnaissance"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The RF-86F was a photo reconnaissance conversion of the F-86F Sabre. U.S. Air Force \"Haymaker\" aircraft had their armament removed to make room for cameras and flew overflights of Soviet, North Korean and Chinese territory. Conversions also served with Japan, Taiwan and South Korea.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Some F-86F-30s converted with three cameras for reconnaissance"
+        ],
+        [
+          "m",
+          "The armament was removed to allow for the cameras"
+        ],
+        [
+          "m",
+          "they secretly overflew Soviet, North Korean and communist Chinese territory"
+        ],
+        [
+          "w",
+          "also 18 Japan Self-Defense Forces (JASDF) aircraft similarly converted"
+        ],
+        [
+          "w",
+          "with 320 F-86Fs and seven RF-86Fs"
+        ],
+        [
+          "w",
+          "and 10 RF-86Fs"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "F-86 single-seat airframe."
+    },
+    "speed": {
+      "value": "Approx. 1,050 km/h (650 mph)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Maximum speed: Approx. 650 mph"
+        ]
+      ],
+      "note": "Converted from miles per hour."
+    },
+    "range": {
+      "value": "Approx. 3,060 km (1,900 miles)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Range: Approx. 1,900 miles"
+        ]
+      ],
+      "note": "Converted from miles."
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "Engine: 5,910-lbs. thrust J47-GE-27 jet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1954",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m",
+          "In March 1954 the 15th Tactical Reconnaissance Squadron deployed to Komaki Air Base, Japan, receiving eight newly-modified \"Haymakers.\""
+        ]
+      ],
+      "note": "Haymaker aircraft were delivered in March 1954; no separate first-flight date is documented. Quote audit: firstFlight 1954 is a deployment date; quote gives no first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "The armament was removed to allow for the cameras"
+        ]
+      ],
+      "note": "Camera bays only; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2 (drop tanks)",
+      "status": "estimated",
+      "note": "Stations used for drop tanks assumed from the F-86F; not documented for the conversion."
+    },
+    "loadout": {
+      "value": "Unarmed; cameras",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "The armament was removed to allow for the cameras"
+        ]
+      ]
+    },
+    "built": {
+      "value": 40,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "also 18 Japan Self-Defense Forces (JASDF) aircraft similarly converted"
+        ]
+      ],
+      "note": "No total is published in the consulted pages. Documented batches are 18 Japanese conversions, 7 Taiwanese, 10 South Korean and 8 USAF Haymakers, with overlap between USAF and allied airframes; plausible range 35-45."
+    },
+    "builtScope": {
+      "value": "RF-86F conversions; RF-86A excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Japan",
+        "Taiwan",
+        "South Korea"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "It was transferred to the South Korean air force (ROKAF) in 1958"
+        ],
+        [
+          "w",
+          "also 18 Japan Self-Defense Forces (JASDF) aircraft similarly converted"
+        ],
+        [
+          "w",
+          "with 320 F-86Fs and seven RF-86Fs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-86A/E/F; no public measurement.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-rf-86f": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m",
+              "In March 1954 the 15th Tactical Reconnaissance Squadron deployed to Komaki Air Base"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No dated retirement source; the USAF type was withdrawn in the late 1950s."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m",
+              "The RF-86F filled an important gap until more capable reconnaissance aircraft became available."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-86F Haymaker Sabre",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-japanese-air-self-defense-force-rf-86f": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "a total of 18 F-models were converted to reconnaissance version in 1962"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Retirement in about 1977-1979 is recorded in project research notes and was not verified in a consulted page."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "converted to reconnaissance version in 1962"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "18 converted F-86F",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "a total of 18 F-models were converted to reconnaissance version in 1962"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-86F Sabre",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-republic-of-china-air-force-rf-86f": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "with 320 F-86Fs and seven RF-86Fs having been delivered"
+            ]
+          ],
+          "note": "Recorded in project research notes; the consulted page shows seven delivered by June 1958. Plausible range 1955-1958."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Withdrawn from operational use about 1957 according to project research notes; not verified."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Some F-86F-30s converted with three cameras for reconnaissance"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Seven RF-86F delivered by June 1958",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "By June 1958, the Republic of China on Taiwan had built up an impressive fighter force, with 320 F-86Fs and seven RF-86Fs"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-86F Sabre",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-republic-of-korea-air-force-rf-86f": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "derived",
+          "evidence": [
+            [
+              "m",
+              "It was transferred to the South Korean air force (ROKAF) in 1958"
+            ],
+            [
+              "w",
+              "and 10 RF-86Fs, beginning 20 June 1955"
+            ]
+          ],
+          "note": "Sources conflict: the operator list dates F-86F and RF-86F acquisition from June 1955, while the museum aircraft was transferred to the ROKAF in 1958. Plausible range 1955-1958."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The last F-86s retired in 1990."
+            ]
+          ],
+          "note": "The museum aircraft flew into the 1980s; the last F-86s retired in 1990."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Some F-86F-30s converted with three cameras for reconnaissance"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "10 RF-86F",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "and 10 RF-86Fs, beginning 20 June 1955"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-86F Sabre",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-rf-86f": {
+      "tree": "united-states",
+      "from": "f-86aef",
+      "to": "rf-86f",
+      "value": {
+        "type": "converted_from",
+        "rationale": "RF-86F aircraft were reconnaissance conversions of F-86F Sabres."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Some F-86F-30s converted with three cameras for reconnaissance"
+        ]
+      ]
+    },
+    "rel-japanese-air-self-defense-force-rf-86f": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-86aef",
+      "to": "rf-86f",
+      "value": {
+        "type": "converted_from",
+        "rationale": "Eighteen Japanese F-86F fighters were converted to reconnaissance aircraft in 1962."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "a total of 18 F-models were converted to reconnaissance version in 1962"
+        ]
+      ]
+    },
+    "rel-republic-of-china-air-force-rf-86f": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-86aef",
+      "to": "rf-86f",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The RF-86F was a reconnaissance conversion of the F-86F."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Some F-86F-30s converted with three cameras for reconnaissance"
+        ]
+      ],
+      "note": "Inferred from the quoted statement."
+    },
+    "rel-republic-of-korea-air-force-rf-86f": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-86aef",
+      "to": "rf-86f",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The RF-86F was a reconnaissance conversion of the F-86F."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Some F-86F-30s converted with three cameras for reconnaissance"
+        ]
+      ],
+      "note": "Inferred from the quoted statement."
+    }
+  }
+}

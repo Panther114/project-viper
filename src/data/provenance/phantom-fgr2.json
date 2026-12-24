@@ -1,0 +1,265 @@
+{
+  "id": "phantom-fgr2",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674"
+    },
+    "f": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "l": {
+      "url": "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "Up to 18,650 lb (8,460 kg) of weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "All stations are external; missiles sit in fuselage recesses."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "9-17 m²"
+    },
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "F-4M Phantom FGR.2"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement.",
+      "value": "McDonnell Douglas Phantom FGR.2"
+    },
+    "role": {
+      "value": "Multirole fighter / strike / reconnaissance / interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the RAF still needed aircraft for the long-range strike, close air support, and reconnaissance roles."
+        ],
+        [
+          "w",
+          "becoming the first unit to operate the variant in the air defence role."
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "summary": {
+      "value": "The Phantom FGR.2 (F-4M) was the RAF's Spey-powered Phantom, first ordered for strike, close air support and reconnaissance. It entered operational service in 1969 and from 1974 took on air defence as Jaguars assumed the attack tasks. The last were retired in 1992.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the RAF still needed aircraft for the long-range strike, close air support, and reconnaissance roles."
+        ],
+        [
+          "w",
+          "The Phantom entered operational service as part of RAF Strike Command in May 1969"
+        ],
+        [
+          "w",
+          "In October 1974, No. 111 Squadron was declared operational on the Phantom FGR.2, becoming the first unit to operate the variant in the air defence role."
+        ],
+        [
+          "w",
+          "Then, as more Jaguars were delivered, Phantoms were released"
+        ],
+        [
+          "w",
+          "Retired | 1 November 1992"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "speed": {
+      "value": "about Mach 1.9",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.9"
+        ]
+      ],
+      "note": "F-4K specification applied to the similar Spey-powered F-4M."
+    },
+    "range": {
+      "value": "about 2,816 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,750 mi (2,816 km, 1,520 nmi)"
+        ]
+      ],
+      "note": "F-4K ferry figure; the F-4M figure is not separately quoted."
+    },
+    "engine": {
+      "value": "2× Rolls-Royce Spey 202",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "while the FGR.2 had the Mark 202"
+        ]
+      ],
+      "note": "Later engine marks may differ."
+    },
+    "firstFlight": {
+      "value": "1967-02-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 17 February 1967"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-9; AIM-7 Sparrow or Skyflash; SUU-23/A gun pod; Matra 116 rocket pods; 540/1,000 lb bombs; BL755; B28/B43/B57 nuclear bombs; reconnaissance pod; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "4 × AIM-7 Sparrow or Skyflash in fuselage recesses"
+        ],
+        [
+          "w",
+          "SUU-23/A gun pod on centreline pylon with up to 1,200 rounds (RAF aircraft only)"
+        ],
+        [
+          "w",
+          "Matra Type 116 rocket pods (RAF aircraft)"
+        ],
+        [
+          "w",
+          "Mix of 540 lb and 1000 lb free-fall or retarded bombs"
+        ],
+        [
+          "w",
+          "B28/B43/B57 tactical nuclear weapons"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "built": {
+      "value": 116,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 118 (incl. 2 prototypes) |"
+        ]
+      ],
+      "note": "118 less 2 prototypes = 116."
+    },
+    "builtScope": {
+      "value": "FGR.2 production (prototypes excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "was one of the principal combat aircraft of the United Kingdom (UK)"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-phantom-fgr2": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Phantom entered operational service as part of RAF Strike Command in May 1969"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1 November 1992"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / strike / reconnaissance / interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the RAF still needed aircraft for the long-range strike, close air support, and reconnaissance roles."
+            ],
+            [
+              "w",
+              "becoming the first unit to operate the variant in the air defence role."
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-013": {
+      "tree": "royal-air-force",
+      "from": "lightning-f-family",
+      "to": "phantom-fgr2",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "RAF Germany Lightning air-defence units converted to the Phantom FGR.2 in 1976-1977."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "l",
+          "in the low-level air defence role until disbanded in 1977 when the role was taken over by the Phantom FGR2."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "id": "mirage-f1ct",
+  "sources": {
+    "f1": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+    },
+    "ff1": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=241258027"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "The Mirage F1CT is a ground attack version of the Mirage F1C-200."
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage F1CT"
+    },
+    "role": {
+      "value": "Tactical strike / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "The Mirage F1CT is a ground attack version of the Mirage F1C-200."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage F1CT was a ground-attack conversion of surplus French Mirage F1C-200 interceptors, launched in 1988 to replace ageing Mirage IIIE and Mirage 5 aircraft. It received an improved radar with air-to-ground modes, an improved navigation and attack system, a laser rangefinder and new ejection seats. The first converted aircraft flew on 3 May 1991.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "in 1988 it launched a conversion programme to turn these aircraft into interim ground attack aircraft to replace elderly Mirage IIIEs and Mirage 5s"
+        ],
+        [
+          "f1",
+          "with the radar upgraded with the additional air-to-ground modes of the Cyrano IVM-R, an improved navigation/attack system fitted, with a laser rangefinder fitted under the nose"
+        ],
+        [
+          "f1",
+          "It was fitted with new Mk 10 ejection seats"
+        ],
+        [
+          "f1",
+          "the first flying on 3 May 1991"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Crew: 1"
+        ],
+        [
+          "f1",
+          "a ground attack version of the Mirage F1C-200"
+        ]
+      ],
+      "note": "Converted from the single-seat F1C-200."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "425 km combat with 14 bombs; 3,300 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Combat range: 425 km (264 mi, 229 nmi) hi-lo-hi"
+        ],
+        [
+          "f1",
+          "Ferry range: 3,300 km (2,100 mi, 1,800 nmi) with maximum external fuel"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 9K-50 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Powerplant: 1 × SNECMA Atar 9K-50 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Two prototypes were converted by Dassault, the first flying on 3 May 1991"
+        ]
+      ],
+      "value": "1991-05-03"
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "One centreline, four underwing and two wingtip pylons."
+    },
+    "loadout": {
+      "value": "30 mm DEFA 553 cannon; Magic AAMs; laser-guided and free-fall bombs; rockets; drop tanks",
+      "status": "estimated",
+      "note": "Cannon and Magic follow the F1 family fit; the ground-attack stores are not listed for the CT in the sources consulted.",
+      "evidence": [
+        [
+          "f1",
+          "Matra R550 Magics on wingtip pylons"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, conventional swept wing and untreated intakes."
+    },
+    "built": {
+      "value": 55,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ff1",
+          "(55 F1 C-200 ravitaillables en vol convertis pour l'Armée de l'air au début des années 1990)"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Upgraded F1C-200 for the French Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-f1ct": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1992,
+          "status": "estimated",
+          "note": "First conversion flew in May 1991 and conversions ran to 1995; 1992 is the usual service date but was not found in the sources. Range 1992-1993.",
+          "evidence": [
+            [
+              "f1",
+              "with a further 55 converted by the workshops of the French Air Force at Clermont Ferrand by 1995"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "f1",
+              "The French Air Force's last Mirage F1 fighters were retired from operational service on 13 June 2014."
+            ]
+          ],
+          "note": "All French Mirage F1 variants had left service by June 2014."
+        },
+        "operatorRole": {
+          "value": "Strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "The Mirage F1CT is a ground attack version of the Mirage F1C-200."
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F1C airframes converted for tactical strike",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "Upgraded F1C-200 for the French Air Force to replace the Mirage IIIE in the close air support role."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-016": {
+      "tree": "french-air-force",
+      "from": "mirage-f1c",
+      "to": "mirage-f1ct",
+      "value": {
+        "type": "converted_from",
+        "rationale": "French Mirage F1CT aircraft were converted from surplus Mirage F1C-200 interceptors."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Upgraded F1C-200 for the French Air Force"
+        ]
+      ]
+    }
+  }
+}

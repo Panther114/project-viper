@@ -1,0 +1,241 @@
+{
+  "id": "f-15i",
+  "sources": {
+    "f15e": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107"
+    },
+    "he15": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Boeing F-15I Ra'am",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "The F-15I is operated by the Israeli Air Force where it is known as the Ra'am"
+        ]
+      ],
+      "note": "Designation and Hebrew name combined."
+    },
+    "builtScope": {
+      "value": "F-15I aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Long-range strike fighter / air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "It is a dual-seat ground attack aircraft"
+        ],
+        [
+          "f15e",
+          "succeeding the F-4 Phantom II. It is used akin to a strategic bomber due to its long range"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-15I Ra'am is Israel's two-seat derivative of the F-15E with Pratt & Whitney F100-PW-229 engines. Israel fitted its own electronic-warfare suite, and the government announced the purchase in 1994 to obtain a long-range strike aircraft after the Gulf War.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "It is a dual-seat ground attack aircraft powered by two Pratt & Whitney F100-PW-229 engines, and is based on the F-15E."
+        ],
+        [
+          "f15e",
+          "Israel installed its own Elisra ASPS electronic warfare suite"
+        ],
+        [
+          "f15e",
+          "On 27 January 1994, the Israeli government announced their intention to buy 21 modified F-15Es"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "It is a dual-seat ground attack aircraft"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.5",
+      "status": "estimated",
+      "note": "No F-15I-specific figure found; it is taken from the F-15E on which it is based.",
+      "evidence": [
+        [
+          "f15e",
+          "Maximum speed: Mach 2.5, 1,650 mph (2,655 km/h) at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 3,900 km ferry",
+      "status": "estimated",
+      "note": "F-15E figure with conformal and external tanks; Israeli configuration may differ.",
+      "evidence": [
+        [
+          "f15e",
+          "Ferry range: 2,100 nmi (2,400 mi, 3,900 km) with conformal fuel tanks and three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney F100-PW-229",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "powered by two Pratt & Whitney F100-PW-229 engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1997-09",
+      "status": "estimated",
+      "note": "No dated statement found; first Israeli aircraft flew in 1997, shortly before delivery in early 1998.",
+      "evidence": [
+        [
+          "he15",
+          "ב-1998 רכשה ישראל גרסה של F-15E, דגם F-15I"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ],
+      "note": "F-15E-type airframe without a weapon bay."
+    },
+    "externalSlots": {
+      "value": "15",
+      "status": "estimated",
+      "note": "Station count depends on rack configuration; 11 to 19 is plausible.",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1; Python 4/5, AIM-9 and AIM-120; guided bombs and standoff weapons; drop tanks",
+      "status": "estimated",
+      "note": "Israeli weapon integration is only partly published; list is based on F-15E armament and Israeli practice.",
+      "evidence": [
+        [
+          "f15e",
+          "8× AIM-120 AMRAAM"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "10-15 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 25,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "Israeli Air Force – 25 F-15I aircraft in use as of January 2014"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "The F-15I is operated by the Israeli Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-f-15i": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1998,
+          "status": "sourced",
+          "evidence": [
+            [
+              "he15",
+              "ב-1998 רכשה ישראל גרסה של F-15E, דגם F-15I"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "he15",
+              "וכן טייסת נוספת - טייסת 69 (\"הפטישים\"), המפעילה מטוסי F-15I (\"רעם\")"
+            ]
+          ],
+          "note": "Squadron use is described as current."
+        },
+        "operatorRole": {
+          "value": "Long-range strike fighter / air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15e",
+              "It is a dual-seat ground attack aircraft"
+            ],
+            [
+              "f15e",
+              "long range, high munition capacity and advanced systems"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-009": {
+      "tree": "israeli-air-force",
+      "from": "f-15ab",
+      "to": "f-15i",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-15I is based on the F-15E, which was developed from the F-15 Eagle."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "and is based on the F-15E."
+        ],
+        [
+          "f15e",
+          "derived from the McDonnell Douglas F-15 Eagle"
+        ]
+      ],
+      "note": "Inferred from the quoted statements."
+    }
+  }
+}

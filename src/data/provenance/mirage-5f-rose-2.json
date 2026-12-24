@@ -1,0 +1,225 @@
+{
+  "id": "mirage-5f-rose-2",
+  "create": true,
+  "sources": {
+    "rose": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Project_ROSE&oldid=1351802155"
+    },
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Mirage 5F ROSE II",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Dassault Mirage 5F ROSE II",
+      "status": "derived",
+      "evidence": [
+        [
+          "rose",
+          "Mirage 5F ROSE II"
+        ]
+      ],
+      "note": "Designation from the upgrade programme."
+    },
+    "maker": {
+      "value": "Dassault Aviation / Pakistan Aeronautical Complex",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "Ex-French Mirage 5F aircraft upgraded under ROSE II",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Night attack / strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "The FLIR sensors enable the Mirage 5 ROSE fighters to specialise in the night-time attack role."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "Mirage 5F ROSE II aircraft were ex-French Mirage 5Fs upgraded for Pakistan with new cockpit displays, navigation and attack systems, defensive aids and a forward-looking infrared sensor. Twenty were upgraded.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5Fs were also bought in the late 1990s from the French Air Force. Twenty of them were upgraded with new cockpit equipments"
+        ],
+        [
+          "m5",
+          "a forward-looking infrared (FLIR) sensor"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,350 km/h at 12,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Maximum speed: 2,350 km/h"
+        ]
+      ],
+      "note": "Figure for the basic airframe; no upgrade-specific value published."
+    },
+    "range": {
+      "value": "1,250 km combat",
+      "status": "estimated",
+      "note": "No upgrade-specific range published; based on the basic airframe."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Powerplant: 1 × SNECMA Atar 9C afterburning turbojet"
+        ]
+      ],
+      "note": "The avionics upgrade retained the basic engine."
+    },
+    "firstFlight": {
+      "value": "1999",
+      "status": "estimated",
+      "note": "No first flight date of an upgraded aircraft found; range 1998-2001."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "No internal weapon bay on the Mirage III/5 airframe."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "Station count of the basic airframe."
+    },
+    "loadout": {
+      "value": "30 mm DEFA cannon; bombs; air-to-air missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "The Mirage 5 retained the IIIE's twin DEFA guns"
+        ],
+        [
+          "m5",
+          "including a variety of bombs, reconnaissance pods or Drop tanks"
+        ]
+      ],
+      "note": "Basic Mirage 5 weapon fit; no upgrade-specific weapon list was found."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and untreated intakes."
+    },
+    "built": {
+      "value": 20,
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "20 Mirage 5Fs were overhauled and upgraded in France to ROSE II standards."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "Project ROSE (\"Retrofit of Strike Element\") was a program by the Pakistan Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-mirage-5f-rose-2": {
+      "tree": "pakistan-air-force",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 1999,
+          "status": "derived",
+          "evidence": [
+            [
+              "rose",
+              "were delivered to Pakistan by air between 1999 and 2001"
+            ]
+          ],
+          "note": "Ex-French aircraft were flown to Pakistan between 1999 and 2001."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "about 90 Mirage 5EF, 5F, 5PA in different ROSE Configurations are in active service with the PAF alongside 69 Mirage IIIs of various configurations"
+            ]
+          ],
+          "note": "ROSE-configured Mirages remain in PAF service."
+        },
+        "operatorRole": {
+          "value": "Night attack / strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "The FLIR sensors enable the Mirage 5 ROSE fighters to specialise in the night-time attack role."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-pakistan-air-force-mirage-5f-rose-2": {
+      "tree": "pakistan-air-force",
+      "from": "mirage-5f",
+      "to": "mirage-5f-rose-2",
+      "value": {
+        "type": "converted_from",
+        "rationale": "Former French Mirage 5F aircraft were upgraded to the ROSE II standard."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "20 Mirage 5Fs were overhauled and upgraded in France to ROSE II standards."
+        ]
+      ]
+    }
+  }
+}

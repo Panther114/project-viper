@@ -1,0 +1,196 @@
+{
+  "id": "swift-fighter",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Supermarine Swift is a British single-seat jet fighter aircraft"
+        ]
+      ],
+      "note": "F.1, F.2 and F.4 marks.",
+      "value": "Supermarine Swift F.1, F.2, and F.4"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Swift entered service as an interceptor aircraft with the RAF in 1954."
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "Day fighter"
+    },
+    "summary": {
+      "value": "The Supermarine Swift was the RAF's first swept-wing fighter, entering service with No. 56 Squadron in February 1954. A spate of accidents led to grounding, and the fighter variants were withdrawn after a short time in service in favour of the Hawker Hunter. The later FR.5 reconnaissance variant had a more successful career.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "With its introduction, the Swift became the RAF's first swept-wing aircraft."
+        ],
+        [
+          "w",
+          "due to a spate of accidents incurred by the type, the Swift was grounded for a time"
+        ],
+        [
+          "w",
+          "All fighter variants of the Swift were withdrawn from service by the RAF after a short time in service, to be replaced by the more capable Hawker Hunter."
+        ],
+        [
+          "w",
+          "The FR.5 was the last Swift variant to enter service with the RAF"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,150 km/h at sea level",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 620 kn (710 mph, 1,150 km/h) at sea level"
+        ]
+      ],
+      "note": "Specification is for the Avon 114 reheated variant."
+    },
+    "range": {
+      "value": "1,014.0 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 547.5 nmi (630.1 mi, 1,014.0 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Avon 109 (F.1/F.2) or Avon 114 (F.4)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "powered by a single 7,500 lbf (33.4 kN)-thrust Avon 109 engine"
+        ],
+        [
+          "w",
+          "powered by a Rolls-Royce Avon 114 afterburning turbojet engine, armed with four 30-mm ADEN cannons."
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "firstFlight": {
+      "value": "1951",
+      "status": "estimated",
+      "note": "The Type 541 prototype is usually dated to August 1951; the source gives only the production F.1 flight of 25 August 1952."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay on the airframe."
+    },
+    "externalSlots": {
+      "value": "0-2",
+      "status": "estimated",
+      "note": "The source lists no pylons for the fighter marks; drop tanks or bombs on up to two stations."
+    },
+    "loadout": {
+      "value": "2-4× 30 mm ADEN cannon",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "armed with two 30 mm ADEN cannons."
+        ],
+        [
+          "w",
+          "except for being fitted with two extra ADENs"
+        ]
+      ],
+      "note": "F.1 two cannon, F.2 and F.4 four cannon."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "4-8 m²"
+    },
+    "built": {
+      "value": 43,
+      "status": "estimated",
+      "note": "F.1: 18 and F.2: 16 are stated; the F.4 count is not given (about 9 to 39 in different accounts). Range about 43-73; the source total of 197 includes FR.5, F.3 and F.7."
+    },
+    "builtScope": {
+      "value": "F.1, F.2 and F.4 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "that was operated by the Royal Air Force (RAF)."
+        ]
+      ],
+      "note": "RAF only."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-swift-fighter": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In February 1954, the Swift F 1 entered service with the RAF"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "All fighter variants of the Swift were withdrawn from service by the RAF after a short time in service"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the Swift entered service as an interceptor aircraft with the RAF in 1954."
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    }
+  }
+}

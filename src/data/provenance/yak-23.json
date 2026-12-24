@@ -1,0 +1,245 @@
+{
+  "id": "yak-23",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y23",
+          "The Yakovlev Yak-23"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Yakovlev Design Bureau Yak-23"
+    },
+    "role": {
+      "value": "Light jet fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "y23",
+          "is an early Soviet jet fighter with a straight wing"
+        ]
+      ],
+      "note": "Condensed from the description of a straight-wing jet fighter."
+    },
+    "summary": {
+      "value": "The Yak-23 was a straight-wing jet fighter developed from the Yak-17 with a reverse-engineered British engine. It was inferior in performance to the swept-wing MiG-15 and was built in limited numbers. Many were exported to Soviet-aligned air forces, and Romania retained the type until 1960.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y23",
+          "It was developed from the Yak-17 in the late 1940s and used a reverse-engineered copy of a British engine."
+        ],
+        [
+          "y23",
+          "it was inferior in performance to the swept-wing Mikoyan-Gurevich MiG-15"
+        ],
+        [
+          "y23",
+          "Yak-23s were withdrawn by the late 1950s, except in Romania which used them until 1960."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "925 km/h at sea level (about Mach 0.75)",
+      "status": "derived",
+      "evidence": [
+        [
+          "y23",
+          "Maximum speed: 925 km/h (575 mph, 499 kn) at sea level"
+        ]
+      ],
+      "note": "Mach number computed from the sea-level speed."
+    },
+    "range": {
+      "value": "1,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "Range: 1,200 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Klimov RD-500 turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "Powerplant: 1 × Klimov RD-500 centrifugal-flow turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1947-07-08",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "the aircraft first flew on 8 July 1947"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y23",
+          "Guns: 2 × 23 mm Nudelman-Rikhter NR-23"
+        ]
+      ],
+      "note": "No weapon bay is listed."
+    },
+    "externalSlots": {
+      "value": "0-2",
+      "status": "estimated",
+      "note": "The cited pages list gun armament only; a provision of up to two underwing stations for tanks or light bombs is assumed and not documented."
+    },
+    "loadout": {
+      "value": "2× 23 mm Nudelman-Rikhter NR-23 cannon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "Guns: 2 × 23 mm Nudelman-Rikhter NR-23 with 90 rpg"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 316,
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "only 316 Yak-23 aircraft were built before production ended in 1951"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production aircraft; three prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Albania",
+        "Bulgaria",
+        "Czechoslovakia",
+        "North Korea",
+        "Poland",
+        "Romania"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "Albanian Air Force - The first aircraft was received in 1951."
+        ],
+        [
+          "y23",
+          "Bulgarian Air Force - Received over 100 aircraft"
+        ],
+        [
+          "y23",
+          "Czechoslovak Air Force - Received 20 aircraft in 1949."
+        ],
+        [
+          "y23",
+          "Korean People's Army Air Force - A small number were used in the Korean War."
+        ],
+        [
+          "y23",
+          "Polish Air Force - Received about 100 aircraft"
+        ],
+        [
+          "y23",
+          "Romanian Air Force - Received 62 aircraft in 1951"
+        ],
+        [
+          "y23",
+          "Soviet Air Force - Operated aircraft between 1949 and 1951."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-23": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y23",
+              "In late 1949 they entered Soviet air force service."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y23",
+              "Soviet Air Force - Operated aircraft between 1949 and 1951."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Light jet fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "y23",
+              "is an early Soviet jet fighter with a straight wing"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-002": {
+      "tree": "soviet-russian",
+      "from": "yak-17",
+      "to": "yak-23",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Yak-23 was developed from the Yak-17 in the late 1940s."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "y23",
+          "It was developed from the Yak-17 in the late 1940s"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-23&oldid=1371049643"
+    }
+  }
+}

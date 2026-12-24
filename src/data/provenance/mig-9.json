@@ -1,0 +1,238 @@
+{
+  "id": "mig-9",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "The Mikoyan-Gurevich MiG-9"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-9"
+    },
+    "role": {
+      "value": "Jet fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "was the first turbojet fighter developed by Mikoyan-Gurevich"
+        ]
+      ],
+      "note": "The source describes a turbojet fighter and does not use the term day fighter."
+    },
+    "summary": {
+      "value": "The MiG-9 was the first turbojet fighter developed by Mikoyan-Gurevich and used reverse-engineered German BMW 003 engines. It suffered persistent engine flameouts when the guns were fired at high altitude. It was quickly replaced by the MiG-15, and many airframes were transferred to China.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "was the first turbojet fighter developed by Mikoyan-Gurevich in the years immediately after World War II. It used reverse-engineered German BMW 003 engines."
+        ],
+        [
+          "m9",
+          "it suffered from persistent problems with engine flameouts when firing its guns at high altitudes due to gun gas ingestion"
+        ],
+        [
+          "m9",
+          "The MiG-9 was quickly replaced by the MiG-15."
+        ],
+        [
+          "m9",
+          "At least 372 were transferred to the People's Liberation Army Air Force in 1950"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "864 km/h at sea level (Mach 0.7)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "Maximum speed: 864 km/h (537 mph, 467 kn) at sea level"
+        ],
+        [
+          "m9",
+          "Maximum speed: Mach 0.7"
+        ]
+      ]
+    },
+    "range": {
+      "value": "800 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "Range: 800 km (500 mi, 430 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× RD-20 axial-flow turbojets",
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "Powerplant: 2 × RD-20 axial-flow turbojet engines"
+        ]
+      ],
+      "note": "Production variants with the RD-20; RD-21 versions remained prototypes."
+    },
+    "firstFlight": {
+      "value": "1946-04-24",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "First flight | 24 April 1946"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "with the standard armament of one 37 mm Nudelman N-37 autocannon"
+        ]
+      ],
+      "note": "No bay or external store station is listed; the armament is gun-only."
+    },
+    "externalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m9",
+          "with the standard armament of one 37 mm Nudelman N-37 autocannon"
+        ]
+      ],
+      "note": "No bay or external store station is listed; the armament is gun-only."
+    },
+    "loadout": {
+      "value": "1× 37 mm Nudelman N-37 cannon; 2× 23 mm Nudelman-Suranov NS-23 cannon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "with the standard armament of one 37 mm Nudelman N-37 autocannon, with 40 rounds, and two 23 mm Nudelman-Suranov NS-23 guns"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "3-7 m²"
+    },
+    "built": {
+      "value": 610,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "In total, 610 aircraft were built, including prototypes"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all MiG-9 airframes including prototypes (the source does not separate them)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "China"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "Former operators\n[edit | edit source]\nSoviet Union\nSoviet Air Forces\nChina\nPeople's Liberation Army Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-9": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1947,
+          "status": "derived",
+          "evidence": [
+            [
+              "rm9",
+              "1947 год"
+            ],
+            [
+              "m9",
+              "They were manufactured in March–April 1947"
+            ]
+          ],
+          "note": "Russian Wikipedia gives 1947 as the start of service; English Wikipedia gives 1948. Production aircraft were delivered in spring 1947."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m9",
+              "Status | Retired |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Jet fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m9",
+              "was the first turbojet fighter developed by Mikoyan-Gurevich"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-003": {
+      "tree": "soviet-russian",
+      "from": "yak-15",
+      "to": "mig-9",
+      "value": {
+        "type": "competed_against",
+        "rationale": "The Yak-15 and MiG-9 were parallel first-generation Soviet jet fighters; both first flew on 24 April 1946 after a coin toss decided the order."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "on 24 April 1946 representatives from Mikoyan-Gurevich and the Yakovlev OKB tossed a coin to determine which aircraft would be the first Soviet jet to fly"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m9": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-9&oldid=1385468173"
+    },
+    "rm9": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-9&oldid=156796831"
+    }
+  }
+}

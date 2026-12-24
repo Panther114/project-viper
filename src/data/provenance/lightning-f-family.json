@@ -1,0 +1,304 @@
+{
+  "id": "lightning-f-family",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+    },
+    "h": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+    },
+    "j": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Gloster_Javelin&oldid=1381610158"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The English Electric Lightning is a British fighter aircraft"
+        ],
+        [
+          "w",
+          "Lightning F.6"
+        ]
+      ],
+      "note": "F.1, F.1A, F.2, F.2A, F.3, F.3A and F.6 marks.",
+      "value": "English Electric Lightning F.1, F.1A, F.2, F.2A, F.3, F.3A, and F.6"
+    },
+    "role": {
+      "value": "Supersonic point-defense interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "that served as an interceptor from 1960 to 1988."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The English Electric Lightning was a British twin-engine interceptor, capable of more than Mach 2, that served from 1960 to 1988. Its engines were vertically stacked and longitudinally staggered behind a notched delta wing. Climb and speed were exceptional, but early fuel capacity restricted range, which later marks improved.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "served as an interceptor from 1960 to 1988. It is capable of a top speed above Mach 2."
+        ],
+        [
+          "w",
+          "the twin-engine arrangement, notched delta wing, and low-mounted tailplane. The vertically stacked and longitudinally staggered engines"
+        ],
+        [
+          "w",
+          "The Lightning has an exceptional rate of climb, ceiling, and speed"
+        ],
+        [
+          "w",
+          "the initially limited fuel supply meant that its missions were dictated to a high degree by its limited range"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.0 (later marks); Mach 1.7 (F.1/F.2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "had a maximum speed of Mach 2.0 (2,133 km/h; 1,326 mph) at 36,000 feet (11,000 m)"
+        ]
+      ],
+      "note": "Later marks; F.1/F.2 limited to Mach 1.7."
+    },
+    "range": {
+      "value": "1,367 km; 2,000 km ferry with tanks (F.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 849 mi (1,367 km, 738 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 920 mi (1,500 km, 800 nmi) internal fuel; 1,100 nmi (1,300 mi; 2,000 km) with external tanks"
+        ]
+      ],
+      "note": "F.6 figures."
+    },
+    "engine": {
+      "value": "2× Rolls-Royce Avon 200- or 300-series",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Rolls-Royce Avon 301R afterburning turbojet engines"
+        ],
+        [
+          "w",
+          "A Lightning fitted with Avon 200-series engines"
+        ]
+      ],
+      "note": "200-series engines on early marks."
+    },
+    "firstFlight": {
+      "value": "1954-08-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "on the morning of 4 August 1954, WG760, piloted by Roland Beamont, flew for the first time"
+        ]
+      ],
+      "note": "P.1 prototype."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 2 × forward fuselage, 2 × overwing pylon stations"
+        ]
+      ],
+      "note": "Cannon in the nose or ventral pack; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 2 × forward fuselage, 2 × overwing pylon stations"
+        ]
+      ],
+      "note": "F.6: two fuselage and two overwing."
+    },
+    "loadout": {
+      "value": "2× 30 mm ADEN (selected marks); 2× Firestreak or Red Top; overwing tanks (F.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× 30 mm (1.181 in) ADEN cannon"
+        ],
+        [
+          "w",
+          "Missiles: 2× de Havilland Firestreak or 2 × Red Top (missile) on fuselage"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "5-11 m²"
+    },
+    "built": {
+      "value": 216,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a total of 19 built (and one static test airframe)"
+        ],
+        [
+          "w",
+          "a total of 28 built."
+        ],
+        [
+          "w",
+          "A total of 44 built with 31 later modified to F.2A standard"
+        ],
+        [
+          "w",
+          "A total of 70 built"
+        ],
+        [
+          "w",
+          "A total of 16 built, known also as an F.3 Interim version"
+        ],
+        [
+          "w",
+          "A total of 39 built (also nine converted from F.3 and 15 from F.3A)."
+        ]
+      ],
+      "note": "19 + 28 + 44 + 70 + 16 + 39 = 216 new-build RAF fighters; F.2A and F.6 conversions not counted twice; trainers, export F.53 and prototypes excluded."
+    },
+    "builtScope": {
+      "value": "new-build F.1, F.1A, F.2, F.3, F.3A and F.6",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom",
+        "Kuwait",
+        "Saudi Arabia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Royal Air Force operated the Lightning from 1959 to 1988."
+        ],
+        [
+          "w",
+          "Royal Saudi Air Force operated the Lightning from 1967 to 1986."
+        ],
+        [
+          "w",
+          "Kuwait Air Force operated both the F.53K (12) single-seat fighter"
+        ]
+      ],
+      "note": "Includes export operators of the type (F.52 were converted F.2s; F.53 exports)."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-lightning-f-family": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Lightning F.1 entered frontline squadron service with 74 Squadron"
+            ],
+            [
+              "w",
+              "from 11 July 1960."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 30 April 1988 (RAF) |"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Supersonic point-defense interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "that served as an interceptor from 1960 to 1988."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-010": {
+      "tree": "royal-air-force",
+      "from": "hunter-fighter",
+      "to": "lightning-f-family",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The Lightning took over the interceptor role from the Hunter F.6 in the RAF."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "h",
+          "The Hunter F.6 was retired from its day fighter role in the RAF by 1963, being replaced by the much faster English Electric Lightning interceptor."
+        ]
+      ]
+    },
+    "rel-royal-air-force-011": {
+      "tree": "royal-air-force",
+      "from": "javelin",
+      "to": "lightning-f-family",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Lightning replaced the Javelin in the interceptor role."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "j",
+          "The Javelin was replaced in the interceptor role by the English Electric Lightning"
+        ]
+      ]
+    }
+  }
+}

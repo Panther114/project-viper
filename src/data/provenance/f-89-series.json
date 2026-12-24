@@ -1,0 +1,221 @@
+{
+  "id": "f-89-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Northrop_F-89_Scorpion&oldid=1376043156"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Northrop F-89 Scorpion",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Northrop F-89 Scorpion is an all-weather, twin-engined interceptor aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Northrop F-89 Scorpion is an all-weather, twin-engined interceptor aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-89 Scorpion was a twin-engine, two-seat all-weather interceptor and the first jet-powered aircraft designed as an interceptor to enter service. The F-89D replaced cannon with wingtip rocket pods, and the F-89J became the only variant to carry the Genie nuclear rocket. A total of 1,050 were produced.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was the first jet-powered aircraft designed as an interceptor to enter service"
+        ],
+        [
+          "w",
+          "a crew of two seated in tandem"
+        ],
+        [
+          "w",
+          "deletion of the six 20-millimeter cannons in favor of 104 rockets in wing pods"
+        ],
+        [
+          "w",
+          "The F-89J became the only"
+        ],
+        [
+          "w",
+          "A total of 1,050 Scorpions of all variants were produced."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,038 km/h (645 mph) at 3,200 m (F-89D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 645 mph (1,038 km/h, 560 kn) at 10,600 ft (3,200 m)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,198 km ferry (F-89D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,366 mi (2,198 km, 1,187 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "2× Allison J35-A-35",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Allison J35-A-35 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1948-08-16",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 16 August 1948, the prototype performed its maiden flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "104 rockets in wing pods"
+        ]
+      ],
+      "note": "No internal weapon bay; armament in nose guns, wingtip pods and pylons."
+    },
+    "externalSlots": {
+      "value": "4 (two wingtip pods, two underwing pylons on F-89J)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "fitted a pylon under each wing for a single MB-1 Genie nuclear rocket"
+        ]
+      ],
+      "note": "Stations of the F-89J."
+    },
+    "loadout": {
+      "value": "20 mm cannon (early models); 104× FFAR rockets (F-89D); AIM-4 Falcon and FFAR (F-89H); AIR-2 Genie and Falcon (F-89J)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First production version, eight built. Fitted with a revised tailplane and six cannon armaments."
+        ],
+        [
+          "w",
+          "104 rockets in wing pods"
+        ],
+        [
+          "w",
+          "six Hughes GAR-1/GAR-2 Falcon missiles, and 42 Folding Fin Aircraft Rockets (FFAR)"
+        ],
+        [
+          "w",
+          "two MB-1 (later AIR-2) Genie nuclear-armed rocket and four Falcon missiles"
+        ]
+      ]
+    },
+    "built": {
+      "value": 1050,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 1,050 Scorpions of all variants were produced."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all production variants, prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Primary user | United States Air Force"
+        ]
+      ],
+      "note": "Only U.S. operators are listed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "10-20 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-89-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During June 1951, the Scorpion entered service with the 84th Fighter-Interceptor Squadron."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1969"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is an all-weather, twin-engined interceptor aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

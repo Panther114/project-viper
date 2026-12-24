@@ -1,0 +1,241 @@
+{
+  "id": "cf-5",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_CF-5&oldid=1392823017"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Canadair CF-5 (officially designated the CF-116 Freedom Fighter)"
+        ]
+      ],
+      "note": "CF-5A and CF-5D.",
+      "value": "Canadair CF-5A/D Freedom Fighter"
+    },
+    "role": {
+      "value": "Light tactical fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It is a light, supersonic, twin engine, daylight air superiority fighter"
+        ]
+      ],
+      "note": "Condensed; also used for tactical fighter training."
+    },
+    "summary": {
+      "value": "The CF-5 (officially CF-116) was a Canadair licence-built version of the Northrop F-5, fitted with an in-flight refuelling probe and Orenda-built engines. Canadair built 89 single-seat and 46 two-seat aircraft for the Canadian Forces, which took first delivery late in 1968. The type later served mainly in training roles until retirement in June 1995.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "is a Canadian license-built localised model of the Northrop F-5 Freedom Fighter."
+        ],
+        [
+          "w",
+          "the CF-5 was equipped with in-flight refuelling probe"
+        ],
+        [
+          "w",
+          "It was also powered by Orenda-built General Elec"
+        ],
+        [
+          "w",
+          "89 single-seat aircraft and 46 dual-seat aircraft were produced for the Canadian Forces by Canadair"
+        ],
+        [
+          "w",
+          "At the end of 1968, the Canadian Forces took delivery of its first aircraft"
+        ],
+        [
+          "w",
+          "until retired in June 1995."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: one–two"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.4"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,400 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 875 mi (1,400 km, 760 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Orenda-built GE J85-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Orenda-built GE J85-15 turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1968-05-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 6 May 1968 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 5 with a capacity of 7,000 lb (3,200 kg)"
+        ]
+      ],
+      "note": "Only external stations listed."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 5 with a capacity of 7,000 lb (3,200 kg)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 20 mm M39A2; AIM-9 Sidewinder; bombs; rockets; reconnaissance nose; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× 20 mm (0.787 in) Pontiac M39A2 cannons in the nose"
+        ],
+        [
+          "w",
+          "Other: drop tanks for extended range"
+        ],
+        [
+          "w",
+          "50 interchangeable camera noses built"
+        ]
+      ],
+      "note": "Air-to-air and ground stores per the F-5 family."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "1-3 m²"
+    },
+    "built": {
+      "value": 135,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "89 single-seat aircraft and 46 dual-seat aircraft were produced for the Canadian Forces by Canadair"
+        ]
+      ],
+      "note": "89 + 46 = 135."
+    },
+    "builtScope": {
+      "value": "CF-5A/D for the Canadian Forces (Dutch NF-5s excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Botswana",
+        "Canada",
+        "Venezuela"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "13 sold to Botswana and 16 sold to Venezuela."
+        ]
+      ],
+      "note": "Operators of CF-5A/D airframes; NF-5 operators are excluded."
+    }
+  },
+  "placements": {
+    "pl-royal-canadian-air-force-cf-5": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "At the end of 1968, the Canadian Forces took delivery of its first aircraft"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired from Canadian service in 1995, still in service with some countries"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Operational trainer and light tactical fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "434 Squadron was assigned to perform lead-in tactical fighter training"
+            ],
+            [
+              "w",
+              "Two frontline squadrons and one training squadron were equipped with the type."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "operatorVariant": {
+          "value": "CF-5A/CF-5D",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "CF-5D : Two-seat training version for the Canadian Forces, CF-116D."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  }
+}

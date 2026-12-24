@@ -1,0 +1,270 @@
+{
+  "id": "f-4f",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-4F Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Simplified late model F-4E for West German Air Force"
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All F-4F aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Interceptor / multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "the F-4Fs used by JG-71 and JG-74 were employed in the air-to-air role"
+        ],
+        [
+          "f4x",
+          "were used in air-to-air and air-to-ground roles."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4F was a simplified, lighter late-model F-4E for the West German Air Force, built with leading-edge slats and originally unable to use the AIM-7. The later ICE upgrade added the APG-65 radar and AIM-120. The type was retired in June 2013.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Roughly 1,500 kilograms (3,300 lb) lighter"
+        ],
+        [
+          "f4v",
+          "All built with leading edge slats."
+        ],
+        [
+          "f4v",
+          "ability to use AIM-7 Sparrow."
+        ],
+        [
+          "f4x",
+          "This involved the APG-65 radar and AIM-120 AMRAAM as the main elements"
+        ],
+        [
+          "f4x",
+          "The German Air Force retired its last operational F-4F Phantom IIs on 29 June 2013."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Simplified late model F-4E for West German Air Force"
+        ],
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "F-4E engines."
+    },
+    "firstFlight": {
+      "value": "1973-03-18",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "The F-4F first flew on 18 March 1973"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AGM-65, Mk 82 and cluster bombs; AIM-120 after ICE",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "Weapons used on the F-4F included the Mk 82 unguided bomb, BL755 cluster bomb unit and AIM-9 Sidewinders."
+        ],
+        [
+          "f4x",
+          "the capability to use the AGM-65 Maverick was added"
+        ],
+        [
+          "f4",
+          "upgraded Hellenic F-4E and German F-4F ICE carry AIM-120 AMRAAM"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 175,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4x",
+          "175 F-4F"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "for West German Air Force with increased compatibility with RF-4E."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-german-air-force-f-4-series-2": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4F 1973 to 2013"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4x",
+              "The German Air Force retired its last operational F-4F Phantom IIs on 29 June 2013."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "The F-4F ICE program offered a reasonably inexpensive and capable aircraft for the interceptor role"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "German F-4F with later ICE modernization",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "The \"ICE\" (Improved Combat Efficiency) program commenced in 1983"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-4F Phantom II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-german-air-force-f104g-to-f4f": {
+      "tree": "german-air-force",
+      "from": "f-104g-germany",
+      "to": "f-4f",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-4F procurement was designed to succeed the F-104 in Luftwaffe fighter service."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "The fighter contract was designed to prevent the loss rates that had plagued F-104 in Luftwaffe service from repeating."
+        ]
+      ],
+      "note": "Inferred from the quoted statements."
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "j-8-i-family",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229"
+    },
+    "mw": {
+      "url": "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Shenyang J-8 (Chinese"
+        ],
+        [
+          "w",
+          "J-8 I (later the J-8A)"
+        ]
+      ],
+      "note": "Designations of the original and improved versions.",
+      "value": "Shenyang J-8 and J-8I"
+    },
+    "role": {
+      "value": "High-altitude interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mw",
+          "The J-8 was designed during the Cold War as a high-speed interceptor"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-8 was conceived in the early 1960s as an enlarged, twin-engine development of the MiG-21F and J-7 layout. It formally entered service in March 1980. The improved J-8I added radar, and about 100 were built before production ended in 1987.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was conceived in the early 1960s as a low-risk program based on enlarging the Mikoyan-Gurevich MiG-21F"
+        ],
+        [
+          "w",
+          "it formally entered service on 2 March 1980"
+        ],
+        [
+          "w",
+          "The J-8 I replaced the radar rangefinder with the SR-4 radar"
+        ],
+        [
+          "w",
+          "only about 100 were built before production ended in 1987"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.2 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "about 1,500-2,000 km",
+      "status": "estimated",
+      "note": "No value is published for the original J-8 marks in the cited pages."
+    },
+    "engine": {
+      "value": "2× Liyang WP-7B afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The aircraft was powered by two Liyang WP-7B afterburning turbojets."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1969-07-05",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-8: 5 July 1969"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two Type 30-1 (Nudelman-Rikhter NR-30) cannons were mounted under the cockpit."
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "There were three hardpoints"
+        ]
+      ],
+      "note": "Original J-8 station count."
+    },
+    "loadout": {
+      "value": "2× 30 mm cannon (J-8) or 1× 23 mm cannon (J-8I); PL-2B air-to-air missiles; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two Type 30-1 (Nudelman-Rikhter NR-30) cannons were mounted under the cockpit."
+        ],
+        [
+          "w",
+          "PL-4 failed and the PL-2B"
+        ]
+      ],
+      "note": "Cannon and missiles quoted; other stores condensed."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 100,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "only about 100 were built before production ended in 1987"
+        ]
+      ],
+      "note": "The quoted figure is for the J-8I; the few original J-8s are not separately counted (plausible total 100-150)."
+    },
+    "builtScope": {
+      "value": "J-8 and J-8I",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "in the People's Republic of China (PRC)"
+        ]
+      ],
+      "note": "Domestic type only."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-8-i-family": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1980,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "it formally entered service on 2 March 1980"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No cited page dates the withdrawal of the original J-8 and J-8I; they are treated as retired."
+        },
+        "operatorRole": {
+          "value": "High-altitude interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "mw",
+              "the J-7 for intercepting high-altitude bombers"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-009": {
+      "tree": "plaaf",
+      "from": "j-7-i-ii",
+      "to": "j-8-i-family",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The J-8 was conceived by enlarging the MiG-21F layout then produced in China as the J-7."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "based on enlarging the Mikoyan-Gurevich MiG-21F, a version of which the PRC was producing as the Chengdu J-7"
+        ]
+      ]
+    }
+  }
+}

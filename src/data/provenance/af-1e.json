@@ -1,0 +1,239 @@
+{
+  "id": "af-1e",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_FJ-4_Fury&oldid=1388202225"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American FJ-4B / AF-1E Fury",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the FJ-4 became the F-1E and the FJ-4B the AF-1E"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter-bomber / ground attack",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat ground-attack close support version with six underwing pylons"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The AF-1E was the 1962 designation of the North American FJ-4B Fury, the ground attack version of the FJ-4. It had a stronger wing with six underwing stations, stronger landing gear and additional airbrakes. It could carry AGM-12 Bullpup missiles, Sidewinders and a nuclear bomb. AF-1Es served with U.S. Naval Reserve units until the late 1960s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the FJ-4 became the F-1E and the FJ-4B the AF-1E. AF-1Es served with United States Naval Reserve units until the late 1960s."
+        ],
+        [
+          "w",
+          "This had a stronger wing with six instead of four underwing stations and stronger landing gear. Additional aerodynamic brakes"
+        ],
+        [
+          "w",
+          "5x AGM-12 Bullpup + Control pod (FJ-4B)"
+        ],
+        [
+          "w",
+          "a single Mk 7, Mk 12, B28 or B43 nuclear bomb"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,094 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 680 mph (1,094 km/h, 590 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,250 km with drop tanks and 2 AIM-9",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 2,020 mi (3,250 km, 1,760 nmi) with 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Wright J65-W-16A",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wright J65-W-16A turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1956-12",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "The first FJ-4 flew on 28 October 1954"
+        ]
+      ],
+      "note": "No page consulted gives the first FJ-4B flight; the FJ-4 first flew on 28 October 1954 and the FJ-4B followed. Plausible range 1956."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "This had a stronger wing with six instead of four underwing stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat ground-attack close support version with six underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; AGM-12 Bullpup; 70 mm and Zuni rockets; bombs; nuclear bomb",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.787 in) Colt Mk 12 cannon (144 rpg, 576 rounds in total)"
+        ],
+        [
+          "w",
+          "5x AGM-12 Bullpup + Control pod (FJ-4B)"
+        ],
+        [
+          "w",
+          "4x LAU-10 Zuni rocket pods"
+        ],
+        [
+          "w",
+          "a single Mk 7, Mk 12, B28 or B43 nuclear bomb"
+        ]
+      ]
+    },
+    "built": {
+      "value": 222,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "six underwing pylons, 222 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "FJ-4B production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "swept-wing carrier-capable fighter-bomber for the United States Navy and Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-af-1e": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "estimated",
+          "note": "No page consulted dates the first FJ-4B squadron delivery; 1957 is retained. Plausible range 1956-1957."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "AF-1Es served with United States Naval Reserve units until the late 1960s."
+            ]
+          ],
+          "note": "Naval Reserve units flew the AF-1E until the late 1960s."
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter-bomber / ground attack",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Single-seat ground-attack close support version with six underwing pylons"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "FJ-4B Fury (later AF-1E)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-040": {
+      "tree": "united-states",
+      "remove": true,
+      "note": "Replaced by rel-united-states-af-1e from the FJ-4, which this link skipped."
+    },
+    "rel-united-states-af-1e": {
+      "tree": "united-states",
+      "from": "fj-4",
+      "to": "af-1e",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The FJ-4B was the ground attack version of the FJ-4 with a strengthened wing and six underwing stations."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the last 71 were modified in the FJ-4B ground-attack version"
+        ]
+      ]
+    }
+  }
+}

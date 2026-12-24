@@ -1,0 +1,302 @@
+{
+  "id": "su-30mkk-mk2",
+  "sources": {
+    "emkk": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKK&oldid=1386955040"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30MKK and Su-30MK2",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "The Sukhoi Su-30MKK (NATO reporting name: Flanker-G)"
+        ],
+        [
+          "emkk",
+          "Sukhoi Su-30MK2"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Long-range multirole and maritime-strike fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "is a Russian multirole fighter"
+        ],
+        [
+          "emkk",
+          "integrated the Kh-31A anti-ship missile"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-30MKK is a multirole fighter derived from the Su-30MK and developed from 1998 to Chinese requirements for a Flanker with strike capabilities. It was built by KnAAPO at Komsomolsk-on-Amur and has twelve hardpoints and AL-31F engines. The Su-30MK2 added anti-ship capability with the Kh-31A missile and was also adopted by Venezuela and Vietnam.",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "It was developed in 1998 to Chinese requirements for a Sukhoi Su-27 with strike capabilities."
+        ],
+        [
+          "emkk",
+          "was chosen as the manufacturer"
+        ],
+        [
+          "emkk",
+          "are added for a total of 12"
+        ],
+        [
+          "emkk",
+          "The engines are two Saturn AL-31F turbofans."
+        ],
+        [
+          "emkk",
+          "integrated the Kh-31A anti-ship missile"
+        ],
+        [
+          "emkk",
+          "Russia, Venezuela and Vietnam adopted variants of the Su-30MK2"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 (2,120 km/h) at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,000 km at cruise altitude; 1,270 km at low altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) with 24,900 kilograms (54,900 lb) take-off weight at cruise altitude, or 1,270 kilometres (790 mi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn/Lyulka AL-31F afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "Powerplant: 2 × Lyulka AL-31F afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1999-05",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "it first flew as a Su-30MKK in May 1999"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "are added for a total of 12"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "are added for a total of 12"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77 missiles; Kh-29T, Kh-59ME, Kh-31P and Kh-31A missiles; KAB-500L/KAB-1500L guided bombs; unguided bombs and rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "Guns: 1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "emkk",
+          "R-73E"
+        ],
+        [
+          "emkk",
+          "Kh-59ME"
+        ],
+        [
+          "emkk",
+          "KAB-1500L laser-guided bomb"
+        ],
+        [
+          "emkk",
+          "integrated the Kh-31A anti-ship missile"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 175,
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "38 ordered in 1999 and delivered in 2000 and 2001. Another 38 ordered in 2001 and delivered by 2003."
+        ],
+        [
+          "emkk",
+          "24 ordered in 2003 and delivered in 2004 to the PLANAF"
+        ],
+        [
+          "emkk",
+          "Four ordered in 2003 and delivered in 2004. Eight ordered in 2009 and delivered by 2011. 12 ordered in 2010 and delivered by 2012. 12 ordered in 2013 and delivered by 2016."
+        ],
+        [
+          "emkk",
+          "24 ordered in 2006 and delivered by 2008."
+        ],
+        [
+          "emkk",
+          "three ordered in 2008 and delivered by 2009, and another six ordered 2012"
+        ],
+        [
+          "emkk",
+          "6 ordered in 2010 for US$635 million and delivered by 2012."
+        ]
+      ],
+      "note": "China 38+38 MKK and 24 MK2, Vietnam 4+8+12+12, Venezuela 24, Indonesia 3+6, Uganda 6."
+    },
+    "builtScope": {
+      "value": "Su-30MKK and Su-30MK2 deliveries (Russian Su-30M2 excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Vietnam",
+        "Venezuela",
+        "Indonesia",
+        "Uganda"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "China was the first operator of the Su-30MKK and Su-30MK2."
+        ],
+        [
+          "emkk",
+          "Vietnam People's Air Force: 35 Su-30MK2"
+        ],
+        [
+          "emkk",
+          "Venezuelan Air Force: 14 Su-30MKV"
+        ],
+        [
+          "emkk",
+          "Indonesian Air Force: 9 or 11 Su-30MK2"
+        ],
+        [
+          "emkk",
+          "Uganda Air Force: 6 Su-30MK2"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-plaaf-su-30mkk-mk2": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2000,
+          "status": "sourced",
+          "evidence": [
+            [
+              "emkk",
+              "Deliveries began to the People's Liberation Army Air Force (PLANAF) in December 2000."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "emkk",
+              "73 Su-30MKK (as of 2024"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Long-range multirole and maritime-strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "emkk",
+              "is a Russian multirole fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "Su-30MKK",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-017": {
+      "tree": "plaaf",
+      "from": "su-27-spub",
+      "to": "su-30mkk-mk2",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-30MKK was derived from the Su-30MK to meet Chinese requirements for a Su-27 with strike capabilities."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "It was developed in 1998 to Chinese requirements for a Sukhoi Su-27 with strike capabilities."
+        ]
+      ]
+    }
+  }
+}

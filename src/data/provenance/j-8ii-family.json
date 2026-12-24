@@ -1,0 +1,260 @@
+{
+  "id": "j-8ii-family",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229"
+    },
+    "mw": {
+      "url": "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The J-8II/J-8B"
+        ],
+        [
+          "w",
+          "J-8H: Development of the J-8D"
+        ]
+      ],
+      "note": "Designations from the variant list.",
+      "value": "Shenyang J-8II interceptor family"
+    },
+    "role": {
+      "value": "All-weather interceptor / multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-8D was developed into the J-8H fighter/strike aircraft."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-8II, later J-8B, was a major redesign of the J-8 with side intakes, a solid radome for fire-control radar and more powerful engines, cleared for production and service in 1988. Later versions include the J-8D with in-flight refuelling, the J-8H and the J-8F with PL-12 missiles.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-8II/J-8B (NATO reporting name: Finback-B) was a major development of the J-8"
+        ],
+        [
+          "w",
+          "replaced the distinctive nose air intake with a conventional radome and side air intakes"
+        ],
+        [
+          "w",
+          "was cleared for production and service in 1988"
+        ],
+        [
+          "w",
+          "J-8D: Improved J-8B with IFR probe"
+        ],
+        [
+          "w",
+          "J-8H: Development of the J-8D for the fighter/strike role."
+        ],
+        [
+          "mw",
+          "The J-8F, the most advanced interceptor variant, introduced compatibility with the integrated modern PL-12"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.2 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,000 km combat radius with three drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 1,000 km (620 mi, 540 nmi) radius with 3x drop tanks"
+        ]
+      ],
+      "note": "Figure quoted for the export F-8 IIM."
+    },
+    "engine": {
+      "value": "2× WP-13A-II (J-8B) or WP-13B (later versions) afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "replaced by the more powerful WP-13A-II turbojets"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × Guizhou WP-13B afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1984-06-12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-8B: 12 June 1984"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a single Type 23-III cannon was carried"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The number of external hardpoints increased to seven"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm Type 23-III cannon; PL-5, PL-9, PL-11 and PL-12 air-to-air missiles; YJ-91 anti-radiation missiles; rockets; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "a single Type 23-III cannon was carried"
+        ],
+        [
+          "w",
+          "Missiles: 6 x PL-5 AAM or PL-9 AAM"
+        ],
+        [
+          "w",
+          "PL-11 and YJ-91 anti-radiation missiles"
+        ],
+        [
+          "mw",
+          "integrated modern PL-12"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 300,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Number built | At least 408 |"
+        ]
+      ],
+      "note": "At least 408 aircraft of the whole J-8 family were built, of which about 100 were J-8I; plausible range 250-320."
+    },
+    "builtScope": {
+      "value": "J-8B, D, F and H",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Navy Air Force: 24 J-8F"
+        ]
+      ],
+      "note": "Chinese air force and naval aviation."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-8ii-family": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1988,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "was cleared for production and service in 1988"
+            ]
+          ],
+          "note": "Year of clearance for production and service."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "mw",
+              "has continued to rapidly withdraw remaining J-8 interceptors from service"
+            ],
+            [
+              "mw",
+              "The last J-8s are expected to be retired by the end of 2026."
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor / multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The J-8D was developed into the J-8H fighter/strike aircraft."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-010": {
+      "tree": "plaaf",
+      "from": "j-8-i-family",
+      "to": "j-8ii-family",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The J-8II reworked about 70 percent of the J-8, replacing the nose intake with a radome and side intakes for a larger radar."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "70% of the J-8's airframe structure and systems were reworked."
+        ]
+      ]
+    }
+  }
+}

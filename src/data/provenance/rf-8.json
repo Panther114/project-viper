@@ -1,0 +1,251 @@
+{
+  "id": "rf-8",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Vought_F-8_Crusader&oldid=1389558781"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "RF-8 Crusader",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Vought",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Vought RF-8A/G Crusader",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E"
+        ],
+        [
+          "w",
+          "modernized RF-8As."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based photo-reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The RF-8A was an unarmed photo-reconnaissance version of the F-8 Crusader with cameras in place of guns and missiles, and 144 were built; modernized aircraft became RF-8Gs. RF-8As flew low-level missions over Cuba during the 1962 Missile Crisis. RF-8Gs served longer than the fighter variants, the last leaving Naval Reserve service in March 1987.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the RF-8A was equipped with cameras rather than guns and missiles"
+        ],
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E, 144 built."
+        ],
+        [
+          "w",
+          "modernized RF-8As."
+        ],
+        [
+          "w",
+          "RF-8As flew extremely hazardous low-level photo reconnaissance missions over Cuba"
+        ],
+        [
+          "w",
+          "until the disestablishment of VFP-306 in 1984 and VFP-206 on 29 March 1987"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat airframe of the F-8."
+    },
+    "speed": {
+      "value": "about Mach 1.7 at altitude",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ],
+      "note": "No RF-8 performance published on the page; based on the F-8E figure of Mach 1.8 and the earlier RF-8A engine. Plausible range Mach 1.5-1.8."
+    },
+    "range": {
+      "value": "about 2,700 km ferry",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,507 nmi (1,734 mi, 2,791 km) with external fuel"
+        ]
+      ],
+      "note": "No RF-8 figure on the page; the F-8E ferry range is 2,791 km. Plausible range 2,200-2,800 km."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J57",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E"
+        ]
+      ],
+      "note": "The F8U-1E base engine (J57-P-4A) is inferred; the RF-8G engine mark is not stated on the page."
+    },
+    "firstFlight": {
+      "value": "1956",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "On 16 July 1957, Major John H. Glenn Jr, USMC, completed the first supersonic transcontinental flight in a F8U-1P"
+        ]
+      ],
+      "note": "No page consulted dates the first F8U-1P flight; it was flying by July 1957. Plausible range 1956-1957."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "equipped with cameras rather than guns and missiles"
+        ]
+      ],
+      "note": "No weapon bay; cameras installed."
+    },
+    "externalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version"
+        ]
+      ],
+      "note": "Unarmed; external fuel provision not documented on the page (0-2)."
+    },
+    "loadout": {
+      "value": "Reconnaissance cameras; unarmed",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "equipped with cameras rather than guns and missiles"
+        ]
+      ],
+      "note": "From the description of the variant."
+    },
+    "built": {
+      "value": 144,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E, 144 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F8U-1P / RF-8A new production; RF-8G were modernized RF-8As",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Navy's VFP-62 and VFP-63 squadrons and the Marines' VMCJ-2"
+        ]
+      ],
+      "note": "Only U.S. Navy and Marine use is recorded for the reconnaissance version."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-8A/B/C/D/E/H/J/K/L; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-rf-8": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "On 16 July 1957, Major John H. Glenn Jr, USMC, completed the first supersonic transcontinental flight in a F8U-1P"
+            ]
+          ],
+          "note": "Squadron entry of the RF-8A is not dated on the page; the prototype F8U-1P was flying in July 1957. Plausible range 1957-1958."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "29 March 1987 (photo reconnaissance, U.S. Naval Reserve)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based photo-reconnaissance aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "unarmed photo-reconnaissance version of F8U-1E"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-8A/G Crusader",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-rf-8": {
+      "tree": "united-states",
+      "from": "f8-series",
+      "to": "rf-8",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-8A was an unarmed photo-reconnaissance version of the F8U-1E Crusader."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "id": "mig-21bison",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ],
+      "note": "Designation combined with the upgrade description.",
+      "value": "Mikoyan-Gurevich MiG-21 Bison (Type 75 upgrade)"
+    },
+    "role": {
+      "value": "Upgraded multirole interceptor / fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ],
+        [
+          "m21v",
+          "The MiG-21UPG upgrade also includes compatibility with new air-to-air weaponry, like the R-27, R-77 and R-73 missiles"
+        ]
+      ],
+      "note": "Condensed from the upgrade description."
+    },
+    "summary": {
+      "value": "The MiG-21 Bison was an upgrade of Indian MiG-21bis aircraft with the Kopyo radar, a revised cockpit and compatibility with R-73 and R-77 missiles. A contract for 125 aircraft was signed in 1996. The type was retired from Indian Air Force service in 2025.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ],
+        [
+          "m21v",
+          "The aircraft are equipped with the Phazotron Kopyo (Spear) radar"
+        ],
+        [
+          "m21v",
+          "The MiG-21UPG upgrade also includes compatibility with new air-to-air weaponry, like the R-27, R-77 and R-73 missiles"
+        ],
+        [
+          "m21v",
+          "A contract for the upgrade of 125 Indian Air Force aircraft was signed in January 1996"
+        ],
+        [
+          "m21",
+          "Indian Air Force – retired from operational service on 26 September 2025"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "Crew: 1"
+        ],
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ],
+      "note": "Single-seat MiG-21bis airframe."
+    },
+    "speed": {
+      "value": "Mach 2.05 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Figure for the MiG-21bis airframe."
+    },
+    "range": {
+      "value": "about 1,200-1,450 km",
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "без ПТБ: 1225 км"
+        ]
+      ],
+      "note": "Based on the MiG-21bis airframe with and without a drop tank; no Bison-specific figure was found."
+    },
+    "engine": {
+      "value": "1× Tumansky R-25-300 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "Powerplant: 1 × Tumansky R-25-300 afterburning turbojet"
+        ],
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ],
+      "note": "Engine of the MiG-21bis airframe."
+    },
+    "firstFlight": {
+      "value": "1998-10-03",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r21",
+          "(первый полёт 3 октября 1998 года)"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "Hardpoints: 5 (4 underwing + 1 ventral, reserved for fuel droptanks)"
+        ],
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ],
+      "note": "MiG-21bis airframe stations."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-73, R-77 and R-27 missiles; Kh-31A; KAB-500Kr; rockets; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21",
+          "Guns: 1 × internal 23 mm Gryazev-Shipunov GSh-23L autocannon"
+        ],
+        [
+          "m21v",
+          "The MiG-21UPG upgrade also includes compatibility with new air-to-air weaponry, like the R-27, R-77 and R-73 missiles"
+        ],
+        [
+          "m21v",
+          "Other new weapons include the Kh-31A anti-ship missile and the KAB-500Kr guided bomb."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 125,
+      "status": "sourced",
+      "evidence": [
+        [
+          "r21",
+          "провели глубокую модернизацию 125 истребителей МиГ-21"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "MiG-21bis airframes converted",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-mig-21bison": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2001,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "The serial phase of the modernisation took place between 2001 and 2008."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "Indian Air Force – retired from operational service on 26 September 2025"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "The MiG-21UPG upgrade also includes compatibility with new air-to-air weaponry, like the R-27, R-77 and R-73 missiles"
+            ]
+          ],
+          "note": "Condensed from the upgrade description."
+        },
+        "operatorVariant": {
+          "value": "MiG-21bis airframes converted to Bison standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+            ]
+          ],
+          "note": "Wording condensed."
+        },
+        "displayName": {
+          "value": "MiG-21 Bison",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-008": {
+      "tree": "indian-air-force",
+      "from": "mig-21-smt-bis",
+      "to": "mig-21bison",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The MiG-21 Bison was an upgrade of Indian Air Force MiG-21bis aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21bis upgrade program for the Indian Air Force, developed from the MiG-21-93. Modernised aircraft are also known as \"MiG-21 Bison\"."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

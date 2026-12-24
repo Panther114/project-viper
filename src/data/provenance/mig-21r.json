@@ -1,0 +1,274 @@
+{
+  "id": "mig-21r",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "MiG-21R",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan-Gurevich",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Fishbed-H"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-21R",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ],
+        [
+          "m21v",
+          "Prototypes of the MiG-21R combat-capable reconnaissance aircraft derived from MiG-21PFS."
+        ]
+      ],
+      "note": "Design bureau and variant name combined."
+    },
+    "role": {
+      "value": "Tactical reconnaissance fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "Prototypes of the MiG-21R combat-capable reconnaissance aircraft derived from MiG-21PFS."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The MiG-21R was a combat-capable reconnaissance aircraft derived from the MiG-21PFS. It carried interchangeable daylight, night, electronic-intelligence or television reconnaissance pods while retaining air-to-air and strike weapons. Production ran from 1966 to 1971.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Prototypes of the MiG-21R combat-capable reconnaissance aircraft derived from MiG-21PFS."
+        ],
+        [
+          "m21v",
+          "For recce missions, the MiG-21R could carry a Type D daylight PHOTINT pod"
+        ],
+        [
+          "m21v",
+          "In the air-to-air role, the MiG-21R could carry two RS-2US or R-3S AAMs, and in the strike role"
+        ],
+        [
+          "m21v",
+          "The first production unit was rolled out in early 1966 and production continued until 1971."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "about Mach 2.05",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Family figure (MiG-21bis and PFM tables); MiG-21R performance was not separately documented."
+    },
+    "range": {
+      "value": "1,100-1,700 km",
+      "status": "estimated",
+      "note": "Based on PFM-era airframes with pod and drop tanks; no MiG-21R figure was verified."
+    },
+    "engine": {
+      "value": "1× Tumansky R-11F2S-300; later aircraft R-13-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Early-production units had the R11F2S-300 turbojet, which was replaced in later machines by the R13-300 powerplant."
+        ]
+      ],
+      "note": "Condensed from the variant description."
+    },
+    "firstFlight": {
+      "value": "1965",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21R (1965; Izdeliye 03/94R; NATO \"Fishbed-H\")"
+        ]
+      ],
+      "note": "Variant year; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "For recce missions, the MiG-21R could carry a Type D daylight PHOTINT pod"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21Р и все последующие модификации имели уже 4 пилона."
+        ],
+        [
+          "r21",
+          "на подфюзеляжный пилон уже нельзя было подвесить дополнительный топливный бак"
+        ]
+      ],
+      "note": "Four underwing pylons and a centreline station occupied by the reconnaissance pod."
+    },
+    "loadout": {
+      "value": "Reconnaissance pod; 2× RS-2US or R-3S missiles; rocket pods, S-24 rockets or bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "For recce missions, the MiG-21R could carry a Type D daylight PHOTINT pod"
+        ],
+        [
+          "r21",
+          "два подвесных топливных бака по 490 литров на подкрыльевых пилонах"
+        ],
+        [
+          "m21v",
+          "the MiG-21R could carry two RS-2US or R-3S AAMs, and in the strike role it could be loaded with two UB-16-57UM or UB-32 rocket pods"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related MiG-21S/SM; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 450,
+      "status": "estimated",
+      "note": "No production total was found in the cited pages; about 400-500 is assumed."
+    },
+    "builtScope": {
+      "value": "MiG-21R including export aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Egypt",
+        "Czechoslovakia",
+        "Iraq",
+        "Yugoslavia"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21v",
+          "Egyptian designation for MiG-21R aircraft"
+        ],
+        [
+          "r21",
+          "чехословацкие разведчики МиГ-21Р"
+        ],
+        [
+          "r21",
+          "4 разведывательных МиГ-21Р"
+        ],
+        [
+          "r21",
+          "МиГ-21Р выпускался на Горьковском авиазаводе № 21 в 1965—1971 годах."
+        ]
+      ],
+      "note": "Listed users have documentary mentions; the list may be incomplete."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-21r": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1966,
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "The first production unit was rolled out in early 1966 and production continued until 1971."
+            ]
+          ],
+          "note": "First production aircraft rolled out in early 1966."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "m21",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "No withdrawal date was found; all Soviet MiG-21 reconnaissance units are long disbanded."
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "Prototypes of the MiG-21R combat-capable reconnaissance aircraft derived from MiG-21PFS."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-mig-21r": {
+      "tree": "soviet-russian",
+      "from": "mig-21-pf-family",
+      "to": "mig-21r",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-21R reconnaissance aircraft was derived from the MiG-21PFS."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "Prototypes of the MiG-21R combat-capable reconnaissance aircraft derived from MiG-21PFS."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

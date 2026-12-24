@@ -1,0 +1,219 @@
+{
+  "id": "saab-s35e",
+  "create": true,
+  "sources": {
+    "s35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766"
+    },
+    "sv35": {
+      "url": "https://sv.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=59999283"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab S 35E Draken",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "Reconnaissance version of the Saab 35D designated S 35E (Erik)."
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "Reconnaissance version of the Saab 35D designated S 35E (Erik)."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The S 35E was the Swedish reconnaissance version of the J 35D Draken. It carried nine cameras in place of radar and armament, with a radar warning receiver. Sixty aircraft, including test aircraft, were built between 1963 and 1968.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "Reconnaissance version of the Saab 35D designated S 35E (Erik). 60 aircraft (35901–35960), including test aircraft, built between 1963 and 1968"
+        ],
+        [
+          "s35",
+          "it had no armament or radar, as to make space for 9 Vinten cameras"
+        ],
+        [
+          "s35",
+          "fitted with a radar warning receiver"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "The base aircraft of the Saab 35E was almost identical to the J 35D"
+        ]
+      ],
+      "note": "Single-seat J 35D airframe."
+    },
+    "speed": {
+      "value": "About Mach 2.0",
+      "status": "estimated",
+      "note": "J 35D-class figure; no S 35E-specific value was found."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "Family figure with external tanks."
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM6C afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "featured the same engine and afterburner, the RM6CS and EBK67"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1963",
+      "status": "estimated",
+      "evidence": [
+        [
+          "s35",
+          "built between 1963 and 1968 in 2 series"
+        ]
+      ],
+      "note": "Start of S 35E construction. Quote audit: 1963 is construction start, not first flight date."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "it had no armament or radar"
+        ]
+      ],
+      "note": "Unarmed; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Stations for drop tanks or pods; the exact count is not documented."
+    },
+    "loadout": {
+      "value": "Unarmed; nine Vinten cameras and a radar warning receiver",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "it had no armament or radar, as to make space for 9 Vinten cameras"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 60,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "60 aircraft (35901–35960), including test aircraft"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Swedish S 35E, including conversions from J 35D; Danish RF-35 excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "sv35",
+          "Samtliga flygplan av spaningsversionen flögs endast vid Södermanlands flygflottilj"
+        ]
+      ],
+      "note": "The S 35E served only in Swedish wings."
+    },
+    "name": {
+      "value": "S 35E Draken",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Saab",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-s35e": {
+      "tree": "swedish-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "derived",
+          "evidence": [
+            [
+              "sv35",
+              "Mellan åren 1965 och 1966 levererades 30 individer med serienummer 35902–35931."
+            ]
+          ],
+          "note": "Deliveries of the first series."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sv35",
+              "1965–1979"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s35",
+              "Reconnaissance version of the Saab 35D designated S 35E (Erik)."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-saab-s35e": {
+      "tree": "swedish-air-force",
+      "from": "saab-j35",
+      "to": "saab-s35e",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The S 35E was the reconnaissance version of the J 35D Draken."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "Reconnaissance version of the Saab 35D designated S 35E (Erik)."
+        ]
+      ]
+    }
+  }
+}

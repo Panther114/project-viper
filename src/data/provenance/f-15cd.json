@@ -1,0 +1,330 @@
+{
+  "id": "f-15cd",
+  "sources": {
+    "f15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395"
+    },
+    "af15e": {
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104499/f-15e-strike-eagle/"
+    },
+    "f15ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-15_Eagle_operators&oldid=1391931680"
+    },
+    "he15": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-15C/D Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "F-15 Eagle is an American twin-engine, all-weather fighter aircraft designed by McDonnell Douglas"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-15C (483) and F-15D (92); Japanese F-15J/DJ excluded",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Air-defence and air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Improved single-seat all-weather air-superiority fighter version, 483 built in 1979–1985."
+        ]
+      ],
+      "note": "Single-seat and two-seat roles combined."
+    },
+    "summary": {
+      "value": "The F-15C and two-seat F-15D are improved Eagles with about 2,000 lb of additional internal fuel, provision for conformal fuel tanks and a higher maximum takeoff weight. Israel and Saudi Arabia also operate the type. Active-duty USAF units had retired the F-15C by April 2025.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "which included 2,000 pounds (910 kg) of additional internal fuel, provisions for exterior conformal fuel tanks (CFT), and an increased maximum takeoff weight"
+        ],
+        [
+          "f15",
+          "Royal Saudi Air Force has 46 F-15C and 16 F-15D fighters in operation as of 2024."
+        ],
+        [
+          "f15",
+          "with all active duty units retiring the variant as of April 2025"
+        ],
+        [
+          "f15",
+          "16 F-15Cs and 11 F-15Ds in service as of 2022."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-15C) or 2 (F-15D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Improved single-seat all-weather air-superiority fighter version"
+        ],
+        [
+          "f15",
+          "Two-seat training version, 92 built in 1979–1985."
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.5 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Maximum speed: Mach 2.5, 1,650 mph (1,434 kn; 2,655 km/h) at altitude"
+        ]
+      ],
+      "note": "Specification table of the F-15A-D article (F100-PW-220 configuration)."
+    },
+    "range": {
+      "value": "3,971 km with three external tanks; 5,600 km ferry with conformal tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "Range: 2,144 nmi (2,467 mi, 3,971 km) with three external fuel tanks"
+        ],
+        [
+          "f15",
+          "Ferry range: 3,000 nmi (3,500 mi, 5,600 km) with conformal fuel tanks and three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney F100-PW-100 or -220",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Powerplant: 2 × Pratt & Whitney F100-PW-220 afterburning turbofans"
+        ],
+        [
+          "f15",
+          "The issues were addressed by the improved F100-PW-220 engines first delivered in 1986."
+        ]
+      ],
+      "note": "Original engine and later upgrade combined."
+    },
+    "firstFlight": {
+      "value": "1978-02",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "The single-seat F-15C and two-seat F-15D models entered production in 1978 and conducted their first flights in February and June of that year."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Hardpoints: Total 9: two under-wing (each with additional two missile launch rails), four under-fuselage (for semi-recessed carriage of AIM-7 or AIM-120) and a single centerline pylon station"
+        ]
+      ],
+      "note": "No internal weapon bay: the listed stations are all external or semi-recessed."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "Hardpoints: Total 9: two under-wing (each with additional two missile launch rails), four under-fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-7 Sparrow; AIM-9 Sidewinder; AIM-120 AMRAAM",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Guns: 1× 20 mm (0.787 in) M61A1 Vulcan 6-barrel rotary cannon, 940 rounds"
+        ],
+        [
+          "f15",
+          "4× AIM-7 Sparrow and 4× AIM-9 Sidewinder or"
+        ],
+        [
+          "f15",
+          "6× AIM-120 AMRAAM and 2× AIM-9 Sidewinder or"
+        ]
+      ],
+      "note": "AIM-120 reached F-15A/B through later upgrades."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 575,
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Improved single-seat all-weather air-superiority fighter version, 483 built in 1979–1985."
+        ],
+        [
+          "f15",
+          "Two-seat training version, 92 built in 1979–1985."
+        ]
+      ],
+      "note": "483 F-15C plus 92 F-15D."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Israel",
+        "Saudi Arabia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "United States Air Force formerly operated the F-15C"
+        ],
+        [
+          "f15",
+          "16 F-15Cs and 11 F-15Ds in service as of 2022."
+        ],
+        [
+          "f15",
+          "Royal Saudi Air Force has 46 F-15C and 16 F-15D fighters in operation as of 2024."
+        ]
+      ],
+      "note": "Operators of the C/D."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-15cd": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1979,
+          "status": "sourced",
+          "evidence": [
+            [
+              "af15e",
+              "The single-seat F-15C and two-seat F-15D models entered the Air Force inventory in 1979"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "with all active duty units retiring the variant as of April 2025 though up to eight F-15D are in service as of September 2024."
+            ]
+          ],
+          "note": "Active-duty units have retired the F-15C, but F-15D aircraft and Guard use continued after the last published figures."
+        },
+        "operatorRole": {
+          "value": "Air-defence and air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "Improved single-seat all-weather air-superiority fighter version"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-israeli-air-force-f-15cd": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "estimated",
+          "note": "No dated statement of the first Israeli F-15C/D delivery was found; a second batch (Peace Fox II) around 1981-1982 is the plausible window.",
+          "evidence": [
+            [
+              "f15ops",
+              "The second batch was temporarily embargoed as a result of the 1982 Lebanon War."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "16 F-15Cs and 11 F-15Ds in service as of 2022."
+            ]
+          ],
+          "note": "Latest dated fleet figure found is for 2022."
+        },
+        "operatorRole": {
+          "value": "Air-defence and air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "he15",
+              "חיל האוויר הישראלי מפעיל כיום שתי טייסות של מטוסי F-15 מדגמי A/B/C/D (\"בז\") לעליונות אווירית"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Later-model Baz air-superiority aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "he15",
+              "בדצמבר 1976, והוא קיבל בו את הכינוי \"בז\" (דגמים A/B/C/D)."
+            ]
+          ],
+          "note": "Baz covers the A-D models."
+        },
+        "displayName": {
+          "value": "F-15C/D Baz",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-002": {
+      "tree": "united-states",
+      "from": "f-15ab",
+      "to": "f-15cd",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F-15C/D is the improved production version of the F-15A/B, with more internal fuel, conformal tank provision and a higher takeoff weight."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "after the F-15C was first flown, the designations were changed to \"F-15A\" and \"F-15B\"."
+        ],
+        [
+          "f15",
+          "These models were fitted with the Production Eagle Package (PEP 2000), which included 2,000 pounds (910 kg) of additional internal fuel"
+        ]
+      ]
+    }
+  }
+}

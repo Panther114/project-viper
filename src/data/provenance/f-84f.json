@@ -1,0 +1,428 @@
+{
+  "id": "f-84f",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-84F_Thunderstreak&oldid=1386073520"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Republic F-84F Thunderstreak",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Republic F-84F Thunderstreak is a swept-wing turbojet-powered fighter-bomber"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Swept-wing fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Republic F-84F Thunderstreak is a swept-wing turbojet-powered fighter-bomber"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-84F Thunderstreak was a swept-wing fighter-bomber that shared the F-84 designation but was effectively a new design with a larger Wright J65 engine. It entered U.S. Air Force service in 1954 and was widely supplied to NATO members and other friendly nations.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the aircraft was effectively a new design."
+        ],
+        [
+          "w",
+          "upgraded to the much more powerful British Armstrong Siddeley Sapphire built in the United States as the Wright J65"
+        ],
+        [
+          "w",
+          "In November 1954, the F-84F finally entered service"
+        ],
+        [
+          "w",
+          "second hand F-84Fs were offered to NATO member countries as well as other friendly nations"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,119 km/h (695 mph) at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 695 mph (1,119 km/h, 604 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,304 km combat radius with two drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 810 mi (1,304 km, 704 nmi) combat radius with two droptanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Wright J65-W-3",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wright J65-W-3 turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1950-06-03",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "which was designated XF-96A, performed its maiden flight on 3 June 1950"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "specific armaments included its six .50 in"
+        ]
+      ],
+      "note": "No weapon bay; six machine guns and external stores."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Station count not stated in the consulted page. Plausible range 4-6."
+    },
+    "loadout": {
+      "value": "6× .50 in M3 machine guns; up to 6,000 lb of rockets and bombs including one Mark 7 nuclear bomb",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "specific armaments included its six .50 in"
+        ],
+        [
+          "w",
+          "Up to 6,000 pounds (2,700 kg) of rockets and bombs, including one Mark 7 nuclear bomb"
+        ]
+      ]
+    },
+    "built": {
+      "value": 2711,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "2,711 built, 1,301 aircraft went to NATO"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-84F only; RF-84F listed separately",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Belgium",
+        "France",
+        "Germany",
+        "Greece",
+        "Italy",
+        "Netherlands",
+        "Turkey",
+        "Israel"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Belgian Air Force - 197 x F-84F"
+        ],
+        [
+          "w",
+          "French Air Force - 328 F-84Fs"
+        ],
+        [
+          "w",
+          "West German Air Force - 450 F-84Fs"
+        ],
+        [
+          "w",
+          "Italian Air Force - operated 194 Republic F-84F"
+        ],
+        [
+          "w",
+          "Royal Netherlands Air Force (180× F-84F"
+        ],
+        [
+          "w",
+          "18 French F-84Fs along with their pilots were temporarily transferred to the IAF"
+        ],
+        [
+          "w",
+          "The final operator of the RF-84F was the Hellenic Air Force"
+        ],
+        [
+          "w",
+          "On 16 August 1962, a pair of Turkish Air Force F-84Fs"
+        ]
+      ],
+      "note": "Countries with F-84F fighter use; Denmark, Norway and Taiwan are documented only with the RF-84F."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-84f": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In November 1954, the F-84F finally entered service"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1972 (US ANG)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Swept-wing fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "swept-wing turbojet-powered fighter-bomber"
+            ]
+          ],
+          "note": "Role condensed."
+        }
+      }
+    },
+    "pl-french-air-force-f-84f": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The French Air Force took delivery of their first F-84Fs during 1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Replaced by later types; no dated source consulted."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "swept-wing turbojet-powered fighter-bomber"
+            ]
+          ],
+          "note": "Type role applied to French service."
+        },
+        "operatorVariant": {
+          "value": "328 F-84F received from 1955",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "French Air Force - 328 F-84Fs and 88 RF-84Fs received from 1955."
+            ]
+          ],
+          "note": "French section."
+        },
+        "displayName": {
+          "value": "F-84F Thunderstreak",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-german-air-force-f-84f": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In service from 1956 to 1966."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In service from 1956 to 1966."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "swept-wing turbojet-powered fighter-bomber"
+            ]
+          ],
+          "note": "Type role applied to German service."
+        },
+        "operatorVariant": {
+          "value": "450 F-84F received",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "West German Air Force - 450 F-84Fs"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-84F Thunderstreak",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-italian-air-force-f-84f": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "78 RF-84F Thunderflash from 1956 until 1974"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "from 1956 until 1974"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "swept-wing turbojet-powered fighter-bomber"
+            ]
+          ],
+          "note": "Type role applied to Italian service."
+        },
+        "operatorVariant": {
+          "value": "194 F-84F operated",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "operated 194 Republic F-84F Thunderstreak"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-84F Thunderstreak",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-014": {
+      "tree": "united-states",
+      "from": "f-84bcdeg",
+      "to": "f-84f",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-84F began as a swept-wing upgrade of the F-84 Thunderjet, although it emerged as effectively a new design."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The aircraft was originally intended to be a relatively straightforward upgrade to the Republic F-84 Thunderjet"
+        ]
+      ]
+    },
+    "rel-french-air-force-013": {
+      "tree": "french-air-force",
+      "from": "f-84bcdeg",
+      "to": "f-84f",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-84F was developed from the F-84 Thunderjet with a swept wing and tail."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The aircraft was originally intended to be a relatively straightforward upgrade to the Republic F-84 Thunderjet"
+        ]
+      ]
+    },
+    "rel-italian-air-force-002": {
+      "tree": "italian-air-force",
+      "from": "f-84bcdeg",
+      "to": "f-84f",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The swept-wing F-84F followed the straight-wing F-84G in Italian fighter-bomber service."
+      },
+      "status": "editorial"
+    }
+  }
+}

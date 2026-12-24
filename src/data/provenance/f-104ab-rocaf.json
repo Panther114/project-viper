@@ -1,0 +1,246 @@
+{
+  "id": "f-104ab-rocaf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed F-104A/B Starfighter (Republic of China Air Force)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A few were supplied to Jordan, Pakistan, and Taiwan."
+        ]
+      ],
+      "note": "Name composed from designation and operator."
+    },
+    "role": {
+      "value": "Interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "This aircraft was the initial production single-seat interceptor version"
+        ]
+      ],
+      "note": "F-104A interceptor role."
+    },
+    "summary": {
+      "value": "The F-104A was the initial single-seat interceptor version of the Starfighter and the F-104B its combat-capable two-seat trainer. A few aircraft of these versions were supplied to the Republic of China Air Force, which later also operated other Starfighter versions.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "This aircraft was the initial production single-seat interceptor version"
+        ],
+        [
+          "w",
+          "A few were supplied to Jordan, Pakistan, and Taiwan."
+        ],
+        [
+          "w",
+          "Republic of China (Taiwan) Air Force F-104J"
+        ]
+      ],
+      "note": "Condensed from the quoted statements; delivery dates are not restated because no consulted page gives them."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F-104B was a tandem two-seat, dual-control trainer version of the F-104A."
+        ]
+      ],
+      "note": "F-104A single-seat, F-104B two-seat."
+    },
+    "speed": {
+      "value": "Mach 2 (at altitude)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 2,620 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,630 mi (2,620 km, 1,420 nmi)"
+        ]
+      ],
+      "note": "Ferry range of the listed specification variant (F-104G); A/B figures were not found and are expected to be similar or lower."
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-3 series afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The aircraft were then fitted with the J79-GE-3B engine"
+        ]
+      ],
+      "note": "J79-GE-3B quoted for the F-104A."
+    },
+    "firstFlight": {
+      "value": "1954-03-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 4 March 1954, the Lockheed XF-104 took to the skies for the first time"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two AIM-9 Sidewinder air-to-air missiles could be carried on the wingtip stations"
+        ]
+      ],
+      "note": "No internal weapon bay."
+    },
+    "externalSlots": {
+      "value": "2 wingtip stations",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two AIM-9 Sidewinder air-to-air missiles could be carried on the wingtip stations"
+        ],
+        [
+          "w",
+          "The F-104C and later models added a centerline pylon and two underwing pylons"
+        ]
+      ],
+      "note": "Wingtip missile or tank stations of the early versions; further pylons arrived with the F-104C and later."
+    },
+    "loadout": {
+      "value": "20 mm M61 Vulcan (F-104A; the F-104B has no cannon); AIM-9 Sidewinder",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The basic armament of the F-104 was the 20 mm (0.79 in) M61 Vulcan autocannon."
+        ],
+        [
+          "w",
+          "The cannon was omitted in all the two-seat models"
+        ],
+        [
+          "w",
+          "Two AIM-9 Sidewinder air-to-air missiles could be carried"
+        ]
+      ],
+      "note": "Two-seaters omit the cannon."
+    },
+    "built": {
+      "value": 179,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 153 were built."
+        ],
+        [
+          "w",
+          "A total of 26 built, the F-104B"
+        ]
+      ],
+      "note": "153 F-104A plus 26 F-104B built in total; this counts production of the named variants, not the number delivered to Taiwan (only \"a few\")."
+    },
+    "builtScope": {
+      "value": "total production of F-104A and F-104B; Taiwan received a small share",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Taiwan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A few were supplied to Jordan, Pakistan, and Taiwan."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "Pending engineering estimate"
+    }
+  },
+  "placements": {
+    "pl-republic-of-china-air-force-f-104ac": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "estimated",
+          "note": "First delivery on 13 May 1960 as recorded in the earlier database entry from the ROCAF F-104 page; that page was not re-fetched. Plausible range 1960-1961."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "1997 (Taiwanese Air Force)"
+            ]
+          ],
+          "note": "Taiwanese Starfighter service ended in 1997; the A/B aircraft left earlier."
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "This aircraft was the initial production single-seat interceptor version"
+            ]
+          ],
+          "note": "Role of the F-104A."
+        },
+        "operatorVariant": {
+          "value": "ROCAF F-104A/B interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "A few were supplied to Jordan, Pakistan, and Taiwan."
+            ]
+          ],
+          "note": "A few A/B supplied."
+        },
+        "displayName": {
+          "value": "F-104A/B Starfighter",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-china-air-force-003": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-86aef",
+      "to": "f-104ab-rocaf",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-104 followed the F-86 as the Mach 2 interceptor generation in Republic of China Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

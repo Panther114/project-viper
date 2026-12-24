@@ -1,0 +1,265 @@
+{
+  "id": "su-57-e",
+  "sources": {
+    "e57": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-57&oldid=1391570793"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-57",
+      "status": "derived",
+      "evidence": [
+        [
+          "e57",
+          "The Sukhoi Su-57 (Russian: Сухой Су-57; NATO reporting name: Felon)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Stealth multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "is a twin-engine stealth multirole fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Su-57 is a twin-engine stealth multirole fighter and the first operational stealth aircraft of the Russian armed forces. It combines supermaneuverability with internal weapon bays and integrated avionics and is capable of air combat as well as ground and maritime strike. The first production aircraft was delivered to the Russian Aerospace Forces in December 2020.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e57",
+          "is a twin-engine stealth multirole fighter aircraft"
+        ],
+        [
+          "e57",
+          "the first operational stealth aircraft for the Russian armed forces"
+        ],
+        [
+          "e57",
+          "emphasizes supermaneuverability in all aircraft axes, capacious internal payload bays"
+        ],
+        [
+          "e57",
+          "A multirole fighter capable of aerial combat as well as ground and maritime strike"
+        ],
+        [
+          "e57",
+          "the first Su-57 entered service with the Russian Aerospace Forces (VKS) in December 2020"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.0 (2,135 km/h) at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Maximum speed: Mach 2.0, 2,135 km/h"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,800 km subsonic; combat radius 1,250 km; 4,000 km ferry with two tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Range: 2,800 km (1,700 mi, 1,500 nmi) subsonic"
+        ],
+        [
+          "e57",
+          "Combat range: 1,250 km"
+        ],
+        [
+          "e57",
+          "Ferry range: 4,000 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn AL-41F-1 thrust-vectoring afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Powerplant: 2 × Saturn AL-41F-1 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2010-01-29",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "First flight | 29 January 2010"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Hardpoints: 12 hardpoints (6 × internal, 6 × external)"
+        ]
+      ]
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "Hardpoints: 12 hardpoints (6 × internal, 6 × external)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-77M, R-74M2 and R-37 missiles; Kh-38M, Kh-69, Kh-35U and Kh-58UShK missiles; guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "e57",
+          "Guns: 1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "e57",
+          "R-77M"
+        ],
+        [
+          "e57",
+          "4 × Kh-69"
+        ],
+        [
+          "e57",
+          "4 × Kh-58UShK"
+        ],
+        [
+          "e57",
+          "KAB-250 or 500 kg (1,100 lb) KAB-500 precision guided bombs"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "0.1-1 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 34,
+      "status": "derived",
+      "evidence": [
+        [
+          "e57",
+          "44+ as of 2026 (including 10 test aircraft)"
+        ]
+      ],
+      "note": "At least 44 built as of 2026 including 10 test aircraft; production aircraft are the remainder. Lower bound."
+    },
+    "builtScope": {
+      "value": "production Su-57 (test aircraft excluded), lower bound",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "Algeria"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "e57",
+          "the first Su-57 entered service with the Russian Aerospace Forces (VKS)"
+        ],
+        [
+          "e57",
+          "Algerian Air Force – 2 delivered."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-57-e": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2020,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e57",
+              "the first Su-57 entered service with the Russian Aerospace Forces (VKS) in December 2020"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e57",
+              "In May 2026, the Su-57 returned to combat"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Stealth multirole and air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e57",
+              "is a twin-engine stealth multirole fighter aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian Su-57; export Su-57E excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e57",
+              "Production variant for the Russian Aerospace Forces."
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-57",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-060": {
+      "tree": "soviet-russian",
+      "from": "su-35s-sk",
+      "to": "su-57-e",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Su-35S to the fifth-generation Su-57; the two types serve alongside each other."
+      },
+      "status": "editorial"
+    }
+  }
+}

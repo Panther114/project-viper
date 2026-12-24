@@ -1,0 +1,244 @@
+{
+  "id": "yak-38m",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "The Yakovlev Yak-38"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Design Bureau Yak-38 and Yak-38M"
+    },
+    "role": {
+      "value": "Shipborne V/STOL strike aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y38",
+          "Soviet Naval Aviation's only operational VTOL strike aircraft in addition to being its first operational carrier-based fixed-wing aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Yak-38 was the only operational VTOL strike aircraft of Soviet Naval Aviation and its first operational carrier-based fixed-wing aircraft. It used a vectored-thrust main engine and two lift engines and operated almost exclusively from the Kiev-class carriers. The Yak-38M introduced more powerful engines and reinforced underwing pylons.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "Soviet Naval Aviation's only operational VTOL strike aircraft in addition to being its first operational carrier-based fixed-wing aircraft"
+        ],
+        [
+          "y38",
+          "Together with a vectorable thrust engine in the rear used during flight, two smaller, and less powerful, engines were housed in the front portion"
+        ],
+        [
+          "y38",
+          "served almost exclusively on, the Kiev-class aircraft carriers"
+        ],
+        [
+          "y38",
+          "The Yak-38M was an upgraded version of the Yak-38, the main difference being the new Tumansky R-28V-300 and Rybinsk RD-38 engines."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y38",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,050 km/h (Yak-38M)",
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "Maximum speed: 1,050 km/h (650 mph, 570 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,300 km (Yak-38M)",
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "Range: 1,300 km"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "Yak-38: 1× R-27V-300 lift/cruise plus 2× RD-36-35 lift engines; Yak-38M: 1× R-28V-300 plus 2× RD-38",
+      "status": "derived",
+      "evidence": [
+        [
+          "r38",
+          "одним подъёмно-маршевым двигателем Р-27В-300 и двумя подъёмными двигателями РД-36-35"
+        ],
+        [
+          "y38",
+          "The Yak-38M was an upgraded version of the Yak-38, the main difference being the new Tumansky R-28V-300 and Rybinsk RD-38 engines."
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "firstFlight": {
+      "value": "1971-01-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y38",
+          "it first flew on 15 January 1971"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "Hardpoints: 4 with a capacity of 2,000 kg"
+        ]
+      ],
+      "note": "No weapon bay is described; all stores are on pylons."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y38",
+          "Hardpoints: 4 with a capacity of 2,000 kg"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "R-60 and Kh-23 missiles; bombs; S-5, S-8 and S-24 rockets; UPK-23-250 gun pods; RN-28 nuclear bomb",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y38",
+          "Missiles: 2 × Kh-23"
+        ],
+        [
+          "y38",
+          "Guns: 2 × 23 mm GSh-23L guns carried in a pair of UPK-23-250 pods"
+        ],
+        [
+          "y38",
+          "40 × 80 mm S-8s"
+        ],
+        [
+          "y38",
+          "Bombs: 2 × FAB-500"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "3-7 m²"
+    },
+    "built": {
+      "value": 195,
+      "status": "derived",
+      "evidence": [
+        [
+          "y38",
+          "A total of 143 Yak-38s were produced."
+        ],
+        [
+          "r38",
+          "Як-38М — 52"
+        ]
+      ],
+      "note": "143 Yak-38 plus 52 Yak-38M; two-seat Yak-38U excluded."
+    },
+    "builtScope": {
+      "value": "Yak-38 and Yak-38M single-seaters",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "r38",
+          "После распада СССР большая часть самолётов отошла России"
+        ],
+        [
+          "y38",
+          "Ukrainian Naval Aviation (former operator"
+        ],
+        [
+          "y38",
+          "Soviet Naval Aviation's only operational VTOL strike aircraft in addition to being its first operational carrier-based fixed-wing aircraft"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-38m": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y38",
+              "entered service with the Soviet Naval Aviation on 11 August 1976"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y38",
+              "Retired | 1991 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Shipborne V/STOL strike aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y38",
+              "Soviet Naval Aviation's only operational VTOL strike aircraft in addition to being its first operational carrier-based fixed-wing aircraft"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Yak-38/Yak-38M",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "sources": {
+    "y38": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-38&oldid=1392311559"
+    },
+    "r38": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-38&oldid=154198985"
+    }
+  }
+}

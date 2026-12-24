@@ -1,0 +1,239 @@
+{
+  "id": "fiat-g91y",
+  "create": true,
+  "sources": {
+    "g91y": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Fiat_G.91Y&oldid=1374210917"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Fiat G.91Y",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91y",
+          "The Fiat (later Aeritalia) G.91Y is a ground attack and reconnaissance aircraft"
+        ]
+      ],
+      "note": "Designation and maker."
+    },
+    "role": {
+      "value": "Ground-attack and reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "is a ground attack and reconnaissance aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The G.91Y was an extensive twin-engine redesign of the Fiat G.91, derived from the G.91T and powered by two afterburning J85 turbojets. It entered Italian Air Force service in 1968 and was used for attack and reconnaissance until replaced by the AMX. The Italian Air Force was its only operator.",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91y",
+          "the G.91Y was an extensive redesign of its predecessor"
+        ],
+        [
+          "g91y",
+          "replaced by a pair of afterburning General Electric J85 turbojet engines"
+        ],
+        [
+          "g91y",
+          "to enter service with Italian Air Force in July 1968. The service procured multiple batches, it was the sole operator of the G.91Y"
+        ],
+        [
+          "g91y",
+          "using them as attack/reconnaissance machines, both over ground and sea, until the AMX replaced them"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.95 (1,110 km/h at sea level)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Maximum speed: 1,110 km/h (690 mph, 600 kn) at sea level"
+        ],
+        [
+          "g91y",
+          "Maximum speed: Mach 0.95 at 10,000 m (32,800 ft)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,400 km ferry with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Ferry range: 3,400 km (2,100 mi, 1,800 nmi) with drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J85-GE-13A afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Powerplant: 2 × General Electric J85-GE-13A afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1966-12-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "First flight | 27 December 1966 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91y",
+          "Hardpoints: four under-wing pylon stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Hardpoints: four under-wing pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; up to 1,814 kg of underwing stores",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Guns: 2 × 30 mm (1.18 in) DEFA cannons"
+        ],
+        [
+          "g91y",
+          "capacity of 1,814 kg (4,000 lb)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 65,
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "Number built | 2 prototypes + 65 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Pre-series and series G.91Y, excluding two prototypes",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Italy"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "it was the sole operator of the G.91Y"
+        ]
+      ]
+    },
+    "name": {
+      "value": "Fiat G.91Y",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Fiat Aviazione / Aeritalia",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-italian-air-force-fiat-g91y": {
+      "tree": "italian-air-force",
+      "column": "Strike",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "sourced",
+          "evidence": [
+            [
+              "g91y",
+              "to enter service with Italian Air Force in July 1968"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "g91y",
+              "Italian Air Force operated 65 Fiat G.91Ys until 1994"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "g91y",
+              "using them as attack/reconnaissance machines"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-fiat-g91y": {
+      "tree": "italian-air-force",
+      "from": "fiat-g91r",
+      "to": "fiat-g91y",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The G.91Y was a twin-engine derivative of the Fiat G.91."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91y",
+          "The G.91Y is a derivative of the Fiat G.91"
+        ]
+      ]
+    }
+  }
+}

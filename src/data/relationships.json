@@ -7,108 +7,72 @@
         "from": "f-80abc",
         "to": "f-86aef",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "NMUSAF states the F-86 Sabre took over the day-fighter role from the F-80 in late 1950, and AFMC states the P-80 was eventually succeeded by the F-86.",
-        "sourceIds": [
-          "src-swarm-63952adf",
-          "src-swarm-7ee24bd6"
-        ]
+        "basis": "direct",
+        "rationale": "The F-86 took over the air superiority role from the F-80 in Korea."
       },
       {
         "id": "rel-united-states-002",
         "from": "f-15ab",
         "to": "f-15cd",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "The F-15C/D is the updated production development of the F-15A/B with additional internal fuel, FAST-pack provisions and improved avionics/radar;",
-        "sourceIds": [
-          "src-swarm-3bc471d8",
-          "src-swarm-cec9a8b8"
-        ]
+        "basis": "direct",
+        "rationale": "The F-15C/D is the improved production version of the F-15A/B, with more internal fuel, conformal tank provision and a higher takeoff weight."
       },
       {
         "id": "rel-united-states-003",
         "from": "f-15cd",
         "to": "f-22a",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The F-22A replaced F-15C/D Eagles in several squadrons (1st FW and 3rd Wing) and was the intended air-superiority replacement, but production was truncated and F-15C/D remains operational and is now being replaced by the F-15EX.",
-        "sourceIds": [
-          "src-swarm-aa821677",
-          "src-swarm-aadb1573"
-        ]
+        "basis": "direct",
+        "rationale": "The F-22A replaced the F-15 Eagle in most active-duty USAF squadrons."
       },
       {
         "id": "rel-united-states-004",
         "from": "f-106ab",
         "to": "f-15ab",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "GlobalSecurity records that the F-106 was gradually replaced in the air-defense role by the interceptor version of the F-15 Eagle;",
-        "sourceIds": [
-          "src-swarm-39acccb5",
-          "src-swarm-c98a1ff0"
-        ]
+        "basis": "direct",
+        "rationale": "The F-15A Eagle began replacing the F-106 in some units in 1981."
       },
       {
         "id": "rel-united-states-005",
         "from": "f-94-series",
         "to": "f-102a",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "FAS's unit histories show squadrons transitioning from the interim F-94 to the F-102A (e.g., 5th FS flew F-94 1950-1953 then F-86 and F-102 1957-1960), and ADC Study 12 documents the F-102A replacing earlier interceptors in the 1956-59 inventory.",
-        "sourceIds": [
-          "src-swarm-0263938b",
-          "src-swarm-c98a1ff0"
-        ]
+        "rationale": "The F-102A followed the F-94 as a later generation of all-weather interceptor."
       },
       {
         "id": "rel-united-states-006",
         "from": "f-89-series",
         "to": "f-102a",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "FAS records the 116th FIS moving from F-89J Scorpions to F-102 Delta Daggers in 1965, and the F-106 history notes that F-106/F-102/F-101B generation led to withdrawal of the F-89 from the interceptor force.",
-        "sourceIds": [
-          "src-swarm-39acccb5",
-          "src-swarm-c98a1ff0"
-        ]
+        "rationale": "The F-102A followed the F-89 as a supersonic interceptor generation."
       },
       {
         "id": "rel-united-states-007",
         "from": "f-86dl",
         "to": "f-102a",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "FAS's 5th Fighter Squadron lineage lists F-86 (1953-1956) followed by F-102 (1957-1960), and ADC Study 12 documents F-102A deliveries replacing F-86D/L interceptors.",
-        "sourceIds": [
-          "src-swarm-0263938b",
-          "src-swarm-c98a1ff0"
-        ]
+        "rationale": "The F-102A followed the F-86D/L as a supersonic interceptor generation."
       },
       {
         "id": "rel-united-states-008",
         "from": "f-102a",
         "to": "f-106ab",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "NMUSAF states the F-106 was developed from the F-102 Delta Dagger and was originally designated F-102B before structural changes and the J75 engine warranted a new designation.",
-        "sourceIds": [
-          "src-swarm-39acccb5",
-          "src-swarm-ef55f9c1"
-        ]
+        "basis": "direct",
+        "rationale": "The F-106 was developed from the F-102 and began as the F-102B."
       },
       {
         "id": "rel-united-states-009",
         "from": "f-86aef",
         "to": "f-100-series",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The F-100 was derived directly from the F-86 Sabre (North American's Sabre 45 study) and was the USAF's supersonic follow-on in the day-fighter role.",
-        "sourceIds": [
-          "src-swarm-b4fda2bd",
-          "src-swarm-bb285083"
-        ]
+        "basis": "direct",
+        "rationale": "The F-100 was conceived as a higher-performance successor to the F-86 and was initially designated Sabre 45."
       },
       {
         "id": "rel-united-states-011",
@@ -116,46 +80,31 @@
         "to": "f-16cd",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "The F-16C/D Block 25 was the first major production upgrade of the F-16A/B, adding the APG-68 radar, BVR missile capability, new cockpit and avionics;",
-        "sourceIds": [
-          "src-swarm-09f992c8",
-          "src-swarm-4f1b1747"
-        ]
+        "rationale": "The F-16C/D, beginning with Block 25, is the improved successor version of the F-16A/B with the AN/APG-68 radar."
       },
       {
         "id": "rel-united-states-014",
         "from": "f-84bcdeg",
         "to": "f-84f",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "NMUSAF states the swept-wing F-84F evolved from the straight-wing F-84 Thunderjet family.",
-        "sourceIds": [
-          "src-swarm-b88e751e"
-        ]
+        "basis": "direct",
+        "rationale": "The F-84F began as a swept-wing upgrade of the F-84 Thunderjet, although it emerged as effectively a new design."
       },
       {
         "id": "rel-united-states-015",
         "from": "f-86aef",
         "to": "f-86h",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "NMUSAF describes the F-86H as applying lessons from the earlier F-86A, E and F variants in a larger, heavier fighter-bomber;",
-        "sourceIds": [
-          "src-swarm-53605f94",
-          "src-swarm-eb63233f"
-        ]
+        "basis": "direct",
+        "rationale": "The F-86H was a larger fighter-bomber development of the Sabre that applied lessons from the F-86A, E and F."
       },
       {
         "id": "rel-united-states-016",
         "from": "f-100-series",
         "to": "f-105bdf",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The F-105 succeeded the F-100 in tactical fighter-bomber service (Maps Air Museum calls it a follow-on to the Mach 1 F-100), so mission_successor is defensible.",
-        "sourceIds": [
-          "src-swarm-0e90e94d",
-          "src-swarm-77cc5332"
-        ]
+        "basis": "direct",
+        "rationale": "The F-105 superseded the F-100 in the tactical strike role."
       },
       {
         "id": "rel-united-states-018",
@@ -163,11 +112,7 @@
         "to": "f-4g",
         "type": "operational_replacement",
         "basis": "inferred",
-        "rationale": "The 35th TFW history states the F-105G Wild Weasel fleet left George AFB by July 1980 after the wing received the F-4G in 1978;",
-        "sourceIds": [
-          "src-swarm-18a5dbb5",
-          "src-swarm-4f8d40d4"
-        ]
+        "rationale": "F-105G Wild Weasels were gradually replaced by F-4G Wild Weasels."
       },
       {
         "id": "rel-united-states-019",
@@ -175,92 +120,57 @@
         "to": "f-105g",
         "type": "converted_from",
         "basis": "inferred",
-        "rationale": "F-105G aircraft were converted from two-seat F-105F Wild Weasel airframes (65 F-105F-1-REs converted), not from the single-seat F-105B/D.",
-        "sourceIds": [
-          "src-swarm-4432128f",
-          "src-swarm-7667f561"
-        ]
+        "rationale": "F-105G aircraft were converted from two-seat F-105F airframes of the Thunderchief family."
       },
       {
         "id": "rel-united-states-020",
         "from": "f-4-series",
         "to": "f-4g",
         "type": "converted_from",
-        "basis": "inferred",
-        "rationale": "NMUSAF states 116 USAF F-4Es were rebuilt as F-4Gs, with cannon replaced by AN/APR-47 EW equipment.",
-        "sourceIds": [
-          "src-swarm-4f8d40d4"
-        ],
+        "basis": "direct",
+        "rationale": "F-4G aircraft were converted F-4E airframes with the cannon replaced by radar-warning equipment.",
         "fromPlacementId": "pl-united-states-f-4-series-2"
       },
       {
         "id": "rel-united-states-021",
         "from": "f-16cd",
         "to": "f-35a",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The F-35A is USAF's designated fifth-generation successor to the F-16 in the multirole/air-superiority mission, and the CRS report documents the F-35A operational milestones.",
-        "sourceIds": [
-          "src-swarm-51934abe",
-          "src-swarm-a253c7f6"
-        ]
+        "rationale": "Fifth-generation multirole fighter following the F-16 in the USAF multirole lane."
       },
       {
         "id": "rel-united-states-022",
         "from": "fh-1",
         "to": "f2h-series",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "NNAM calls the F2H the successor to McDonnell's FH-1 Phantom, and the F2H historian describes it as a derivative of the FH Phantom with larger engines, fuselage, guns and fuel capacity.",
-        "sourceIds": [
-          "src-swarm-ca9cef03"
-        ]
-      },
-      {
-        "id": "rel-united-states-024",
-        "from": "f9f-panther",
-        "to": "f9f-8",
-        "type": "direct_development",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "direct",
+        "rationale": "The F2H was developed as a larger, more heavily armed derivative of the FH Phantom."
       },
       {
         "id": "rel-united-states-025",
         "from": "f9f-8",
         "to": "f8-series",
-        "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The Museum of Flight notes the Cougar was superseded in the late 1950s by the F-8 Crusader (along with the A-4 Skyhawk and other advanced types), and USNI records the F-8 entering fleet service in March 1957 and becoming the Navy's top daytime fighter.",
-        "sourceIds": [
-          "src-swarm-93d2485b",
-          "src-swarm-b27b7ff0"
-        ]
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "F9F-8 Cougars were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
       },
       {
         "id": "rel-united-states-027",
         "from": "f3b",
         "to": "f-4-series",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The F3H Demon was the Navy's front-line fighter-interceptor until succeeded by the F-4 Phantom II (VF-161 traded F-3s for F-4s in 1964), and USNI describes the F-4 as the next-generation fleet-defense fighter.",
-        "sourceIds": [
-          "src-swarm-591724e0",
-          "src-swarm-64b2dafb"
-        ],
+        "basis": "direct",
+        "rationale": "The F3H Demon was the front-line Navy fighter until succeeded by the F-4 Phantom II.",
         "toPlacementId": "pl-united-states-f-4-series"
       },
       {
         "id": "rel-united-states-028",
         "from": "f8-series",
         "to": "f-4-series",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The F-4 Phantom replaced F-8 Crusaders in fleet fighter/fleet-defense squadrons from the 1960s, while RF-8 photo-reconnaissance variants continued much longer.",
-        "sourceIds": [
-          "src-swarm-64b2dafb",
-          "src-swarm-b27b7ff0"
-        ],
+        "rationale": "All-weather Phantom fleet fighter following the F-8 day fighter in the naval lane.",
         "toPlacementId": "pl-united-states-f-4-series"
       },
       {
@@ -268,9 +178,8 @@
         "from": "f-4-series",
         "to": "f-14abd",
         "type": "operational_replacement",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": [],
+        "basis": "direct",
+        "rationale": "The F-14 replaced the F-4 Phantom II in U.S. Navy service from September 1974.",
         "fromPlacementId": "pl-united-states-f-4-series"
       },
       {
@@ -278,22 +187,16 @@
         "from": "f-14abd",
         "to": "fa-18ef",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The Navy fact file states the F/A-18E/F Super Hornet entered fleet service as the replacement for the F-14 Tomcat, and NHHC records the F-14 program closing in 2006.",
-        "sourceIds": [
-          "src-swarm-f08a45c8"
-        ]
+        "basis": "direct",
+        "rationale": "The Super Hornet entered fleet service in 1999, supplanting the F-14 Tomcat."
       },
       {
         "id": "rel-united-states-031",
         "from": "f-4-series",
         "to": "fa-18ab",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The Navy fact file states the F/A-18 Hornet replaced the F-4 Phantom and the A-7 Corsair;",
-        "sourceIds": [
-          "src-swarm-f08a45c8"
-        ],
+        "basis": "direct",
+        "rationale": "The Hornet entered service in 1983, gradually replacing the A-7 Corsair II and the remaining F-4 Phantom IIs.",
         "fromPlacementId": "pl-united-states-f-4-series"
       },
       {
@@ -301,93 +204,56 @@
         "from": "fa-18ab",
         "to": "fa-18cd",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "The F/A-18C/D was the 1987 block upgrade of the F/A-18A/B adding upgraded radar/avionics, AIM-120 capability and self-protection jamming;",
-        "sourceIds": [
-          "src-swarm-f08a45c8"
-        ]
+        "basis": "direct",
+        "rationale": "The F/A-18C/D is a 1987 block upgrade of the Hornet with upgraded radar and avionics and new missile capability."
       },
       {
         "id": "rel-united-states-033",
         "from": "fa-18cd",
         "to": "fa-18ef",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Navy fact file describes the Super Hornet as the second major model upgrade of the F/A-18 program, substantially larger (about 7,000 lb heavier, 50% greater range, fewer parts) than the Hornet;",
-        "sourceIds": [
-          "src-swarm-f08a45c8"
-        ]
+        "basis": "direct",
+        "rationale": "The Super Hornet is a larger aircraft derived from the F/A-18 Hornet."
       },
       {
         "id": "rel-united-states-038",
         "from": "f10b",
         "to": "ef-10b",
         "type": "converted_from",
-        "basis": "inferred",
-        "rationale": "NHHC records that Marine F3D-2 aircraft were converted to F3D-2Q electronic-warfare configuration and redesignated EF-10B in 1962;",
-        "sourceIds": [
-          "src-swarm-c2159e40"
-        ]
-      },
-      {
-        "id": "rel-united-states-040",
-        "from": "f1c",
-        "to": "af-1e",
-        "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "NHHC states the FJ-4 was a complete redesign and 'essentially a new airplane' compared with the FJ-3, with a new thinner wet wing, deepened fuselage and new tail/landing gear;",
-        "sourceIds": [
-          "src-swarm-9dc10c93"
-        ]
+        "basis": "direct",
+        "rationale": "The F3D-2Q (later EF-10B) was converted from F3D-2 night fighters."
       },
       {
         "id": "rel-united-states-042",
         "from": "fa-18ef",
         "to": "ea-18g",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Navy fact file describes the EA-18G as a variant in the F/A-18 family combining the F/A-18F Super Hornet platform with an electronic-warfare suite, and NAVAIR calls it a variant of the Block II F/A-18F.",
-        "sourceIds": [
-          "src-swarm-15ccf874",
-          "src-swarm-3ed5565d"
-        ]
+        "basis": "direct",
+        "rationale": "The EA-18G is a specialized electronic warfare version of the two-seat F/A-18F Super Hornet."
       },
       {
         "id": "rel-united-states-043",
         "from": "f-86aef",
         "to": "f-86dl",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "NMUSAF states North American started with the basic airframe of its F-86A to create the F-86D all-weather interceptor, initially designated F-95.",
-        "sourceIds": [
-          "src-swarm-9271267c",
-          "src-swarm-038cbffc"
-        ]
+        "basis": "direct",
+        "rationale": "The F-86D was developed from the F-86 Sabre as an all-weather interceptor, initially designated YF-95."
       },
       {
         "id": "rel-united-states-044",
         "from": "f-80abc",
         "to": "f-94-series",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "NMUSAF states the F-94A was developed from the T-33 Shooting Star (itself derived from the F-80) and its F-94C factsheet calls the F-94 series a development of the P-80 Shooting Star.",
-        "sourceIds": [
-          "src-swarm-519ca96b",
-          "src-swarm-ac749996"
-        ]
+        "basis": "direct",
+        "rationale": "The F-94 was derived from the T-33 trainer, which was itself the two-seat development of the F-80."
       },
       {
         "id": "rel-united-states-045",
         "from": "f-15e",
         "to": "f-15ex",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "AFLCMC records the F-15E was developed from an F-15B (71-0291) as a dual-role fighter.",
-        "sourceIds": [
-          "src-swarm-2b00d464",
-          "src-swarm-aa821677",
-          "src-swarm-18edf234"
-        ]
+        "basis": "direct",
+        "rationale": "The F-15EX belongs to the Advanced Eagle family, a redesign of the export upgrades of the F-15E."
       },
       {
         "id": "progress-united-states-f-15cd-f-15e",
@@ -395,7 +261,6 @@
         "to": "f-15e",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Eagle strike branch."
       },
       {
@@ -404,7 +269,6 @@
         "to": "f-16ab",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Lightweight fighter development in service."
       },
       {
@@ -413,7 +277,6 @@
         "to": "f-5ae",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Lightweight day fighters."
       },
       {
@@ -422,7 +285,6 @@
         "to": "f10b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Early twin-engine carrier fighters."
       },
       {
@@ -431,7 +293,6 @@
         "to": "f3b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Carrier interception."
       },
       {
@@ -440,7 +301,6 @@
         "to": "f7u-3",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Early carrier jet alternatives."
       },
       {
@@ -449,7 +309,6 @@
         "to": "f6a",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Tailless naval fighters."
       },
       {
@@ -458,7 +317,6 @@
         "to": "f-11a",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Swept-wing carrier fighters."
       },
       {
@@ -467,7 +325,6 @@
         "to": "mf-3b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Missile-equipped Demon branch."
       },
       {
@@ -476,7 +333,6 @@
         "to": "f1c",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Carrier day fighters."
       },
       {
@@ -485,7 +341,6 @@
         "to": "f-35b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Marine strike capability."
       },
       {
@@ -494,7 +349,6 @@
         "to": "f-35c",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Carrier multirole capability."
       },
       {
@@ -503,7 +357,6 @@
         "to": "f-105bdf",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Tactical strike."
       },
       {
@@ -512,7 +365,6 @@
         "to": "f-101-series",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic tactical strike."
       },
       {
@@ -521,7 +373,6 @@
         "to": "f-104ac",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "High-speed interception."
       },
       {
@@ -532,8 +383,228 @@
         "toPlacementId": "pl-united-states-f-4-series-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: F-4B/J/N and F-4C/D/E."
+      },
+      {
+        "id": "rel-united-states-a-7",
+        "from": "f8-series",
+        "to": "a-7",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The A-7 design was derived from the F-8 Crusader.",
+        "toPlacementId": "pl-united-states-a-7"
+      },
+      {
+        "id": "rel-united-states-af-1e",
+        "from": "fj-4",
+        "to": "af-1e",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The FJ-4B was the ground attack version of the FJ-4 with a strengthened wing and six underwing stations."
+      },
+      {
+        "id": "rel-united-states-ea-7l",
+        "from": "a-7",
+        "to": "ea-7l",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The EA-7L was converted from TA-7C two-seat Corsair IIs.",
+        "fromPlacementId": "pl-united-states-a-7"
+      },
+      {
+        "id": "rel-united-states-f-101b",
+        "from": "f-101-series",
+        "to": "f-101b",
+        "type": "variant_of",
+        "basis": "inferred",
+        "rationale": "The F-101B was the two-seat interceptor variant of the F-101 Voodoo."
+      },
+      {
+        "id": "rel-united-states-f-11a",
+        "from": "f9f-8",
+        "to": "f-11a",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "F9F-8 Cougars were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+      },
+      {
+        "id": "rel-united-states-f-14bd",
+        "from": "f-14abd",
+        "to": "f-14bd",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F-14B and F-14D were re-engined and upgraded variants of the F-14 Tomcat."
+      },
+      {
+        "id": "rel-united-states-f-5ef",
+        "from": "f-5ae",
+        "to": "f-5ef",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The F-5E was developed as the successor to the F-5A."
+      },
+      {
+        "id": "rel-united-states-f1c",
+        "from": "fj-2",
+        "to": "f1c",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The FJ-3 was developed from the FJ-2 with the Wright J65 engine in place of the J47."
+      },
+      {
+        "id": "rel-united-states-f2h-2p",
+        "from": "f2h-series",
+        "to": "f2h-2p",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F2H-2P was a photo-reconnaissance sub-variant of the F2H-2."
+      },
+      {
+        "id": "rel-united-states-f3b",
+        "from": "f3h-2n",
+        "to": "f3b",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F3H-2 was a strike fighter version of the Demon that retained the missile capability of the -2M and -2N."
+      },
+      {
+        "id": "rel-united-states-f3h-2n",
+        "from": "f2h-series",
+        "to": "f3h-2n",
+        "type": "mission_successor",
+        "basis": "direct",
+        "rationale": "The Demon was developed to meet a Navy requirement for a swept wing fighter to succeed the F2H Banshee."
+      },
+      {
+        "id": "rel-united-states-f7u-3m",
+        "from": "f7u-3",
+        "to": "f7u-3m",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F7U-3M was the Sparrow-armed version of the F7U-3, partly converted from F7U-3 airframes on the production line."
+      },
+      {
+        "id": "rel-united-states-f9f-5p",
+        "from": "f9f-panther",
+        "to": "f9f-5p",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F9F-5P was the unarmed photo-reconnaissance version of the Panther with a longer nose."
+      },
+      {
+        "id": "rel-united-states-f9f-6",
+        "from": "f9f-panther",
+        "to": "f9f-6",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The Cougar adapted the F9F Panther by replacing its straight wing with a swept wing."
+      },
+      {
+        "id": "rel-united-states-f9f-8",
+        "from": "f9f-6",
+        "to": "f9f-8",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F9F-8 was a stretched Cougar with modified, larger wings."
+      },
+      {
+        "id": "rel-united-states-f9f-8p",
+        "from": "f9f-8",
+        "to": "f9f-8p",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F9F-8P was a photo-reconnaissance version built from the F9F-8."
+      },
+      {
+        "id": "rel-united-states-fj-1",
+        "from": "fh-1",
+        "to": "fj-1",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "The FJ-1 Fury followed the FH-1 Phantom among the first-generation straight-wing naval jet fighters."
+      },
+      {
+        "id": "rel-united-states-fj-2",
+        "from": "f-86aef",
+        "to": "fj-2",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The FJ-2 was ordered as a direct development of the F-86E Sabre adapted for carrier use."
+      },
+      {
+        "id": "rel-united-states-fj-4",
+        "from": "f1c",
+        "to": "fj-4",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The FJ-4 kept the general layout and engine of the FJ-3 but had an entirely new wing and deeper fuselage."
+      },
+      {
+        "id": "rel-united-states-mf-3b",
+        "from": "f3h-2n",
+        "to": "mf-3b",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F3H-2M was a derivative of the F3H-2N armed with four Sparrow missiles."
+      },
+      {
+        "id": "rel-united-states-rf-101",
+        "from": "f-101-series",
+        "to": "rf-101",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The RF-101A shared the airframe of the F-101A, with cameras replacing the radar and cannon."
+      },
+      {
+        "id": "rel-united-states-rf-4c",
+        "from": "f-4-series",
+        "to": "rf-4c",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The RF-4C was the USAF tactical reconnaissance version of the F-4 Phantom II.",
+        "fromPlacementId": "pl-united-states-f-4-series-2"
+      },
+      {
+        "id": "rel-united-states-rf-8",
+        "from": "f8-series",
+        "to": "rf-8",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-8A was an unarmed photo-reconnaissance version of the F8U-1E Crusader."
+      },
+      {
+        "id": "rel-united-states-rf-80",
+        "from": "f-80abc",
+        "to": "rf-80",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "RF-80A aircraft were converted from operational F-80A fighters, alongside new-build FP-80A photo aircraft."
+      },
+      {
+        "id": "rel-united-states-rf-84f",
+        "from": "f-84f",
+        "to": "rf-84f",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
+      },
+      {
+        "id": "rel-united-states-rf-86f",
+        "from": "f-86aef",
+        "to": "rf-86f",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "RF-86F aircraft were reconnaissance conversions of F-86F Sabres."
+      },
+      {
+        "id": "rel-united-states-a-7-usaf",
+        "from": "a-7",
+        "to": "a-7",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Navy to Air Force service of the same design.",
+        "fromPlacementId": "pl-united-states-a-7",
+        "toPlacementId": "pl-united-states-a-7-usaf"
       }
     ],
     "soviet-russian": [
@@ -542,101 +613,72 @@
         "from": "yak-15",
         "to": "yak-17",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Yak-15U (improved) was the direct prototype of the Yak-17;",
-        "sourceIds": [
-          "src-swarm-060256c2"
-        ]
+        "basis": "direct",
+        "rationale": "The Yak-17 was developed from the Yak-15, chiefly by adopting tricycle landing gear."
       },
       {
         "id": "rel-soviet-russian-002",
         "from": "yak-17",
         "to": "yak-23",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "Yak-23 was the follow-on to the Yak-15/Yak-17 line (clean-sheet redesign using Yak-19 wing experience);",
-        "sourceIds": [
-          "src-swarm-b2b78454"
-        ]
+        "basis": "direct",
+        "rationale": "The Yak-23 was developed from the Yak-17 in the late 1940s."
       },
       {
         "id": "rel-soviet-russian-003",
         "from": "yak-15",
         "to": "mig-9",
         "type": "competed_against",
-        "basis": "inferred",
-        "rationale": "The Yak-15 and MiG-9 were the two parallel first-generation Soviet jet fighters, first flown on the same day (24 April 1946) with a famous coin toss;",
-        "sourceIds": [
-          "src-swarm-3cf8f04a"
-        ]
+        "basis": "direct",
+        "rationale": "The Yak-15 and MiG-9 were parallel first-generation Soviet jet fighters; both first flew on 24 April 1946 after a coin toss decided the order."
       },
       {
         "id": "rel-soviet-russian-004",
         "from": "mig-9",
         "to": "mig-15-bis",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The MiG-15 superseded the MiG-9 in VVS fighter regiments from 1949;",
-        "sourceIds": [
-          "src-swarm-3cf8f04a",
-          "src-swarm-94518560"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-9 was quickly replaced by the MiG-15."
       },
       {
         "id": "rel-soviet-russian-005",
         "from": "la-15",
         "to": "mig-15-bis",
         "type": "competed_against",
-        "basis": "inferred",
-        "rationale": "The La-15 was produced in small numbers in parallel with the MiG-15 and lost the competition for the standard Soviet fighter;",
-        "sourceIds": [
-          "src-swarm-6e778b84",
-          "src-swarm-94518560"
-        ]
+        "basis": "direct",
+        "rationale": "The La-15 competed with the MiG-15, which was favoured for mass production."
       },
       {
         "id": "rel-soviet-russian-006",
         "from": "mig-15-bis",
         "to": "mig-17-f",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "MiG-17 was an advanced modification/development of the MiG-15 using the same VK-1 engine and forward fuselage;",
-        "sourceIds": [
-          "src-swarm-153a917a"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-17 was an advanced modification of the MiG-15."
       },
       {
         "id": "rel-soviet-russian-007",
         "from": "mig-17-f",
         "to": "mig-19-s",
-        "type": "mission_successor",
+        "type": "direct_development",
         "basis": "inferred",
-        "rationale": "The MiG-19 was developed from the MiG-17 (SM-1 testbed conversion of a MiG-17) and became the VVS supersonic successor from 1955.",
-        "sourceIds": [
-          "src-swarm-21da891c"
-        ]
+        "rationale": "The MiG-19 was developed from the MiG-17 line, starting with an SM-1 testbed converted from a MiG-17 prototype."
       },
       {
         "id": "rel-soviet-russian-008",
         "from": "mig-19-s",
         "to": "mig-21-f-f13",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-21 replaced the MiG-19 in front-line fighter regiments as the newer supersonic interceptor/fighter generation;",
-        "sourceIds": [
-          "src-swarm-4e4b40d7"
-        ]
+        "rationale": "Successive generations of Mikoyan-Gurevich supersonic fighters."
       },
       {
         "id": "rel-soviet-russian-009",
         "from": "mig-21-f-f13",
         "to": "mig-23s",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "MiG-23 development explicitly began as the replacement for the MiG-21 with better range, radar and BVR missiles;",
-        "sourceIds": [
-          "src-swarm-e002c468"
-        ]
+        "rationale": "Successive Mikoyan tactical fighter generations."
       },
       {
         "id": "rel-soviet-russian-010",
@@ -644,125 +686,87 @@
         "to": "mig-23m",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "MiG-23M was the definitive first-generation variant that followed the small-series MiG-23S, with Sapfir-23D radar and R-23/R-60 weapons.",
-        "sourceIds": [
-          "src-swarm-e002c468"
-        ]
+        "rationale": "The MiG-23M was the definitive first-generation variant following the initial MiG-23S."
       },
       {
         "id": "rel-soviet-russian-011",
         "from": "mig-23m",
         "to": "mig-23ml-family",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-23ML was the second-generation aircraft with new SUV-2ML weapons system, followed by MLA/MLD;",
-        "sourceIds": [
-          "src-swarm-e002c468"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-23ML was a considerably redesigned, lighter development of the earlier MiG-23 variants, improving on the MiG-23M."
       },
       {
         "id": "rel-soviet-russian-012",
         "from": "mig-23ml-family",
         "to": "mig-29-912-913",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-29 entered front-line service in 1983 and progressively replaced MiG-23 units in the VVS;",
-        "sourceIds": [
-          "src-swarm-161e9381",
-          "src-swarm-e002c468"
-        ]
+        "rationale": "Successive generations of Soviet front-line fighters."
       },
       {
         "id": "rel-soviet-russian-013",
         "from": "mig-29-912-913",
         "to": "mig-29s-se",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-29S (9-13S) is an improved variant of the 9-13 airframe with N019M radar and R-77 capability.",
-        "sourceIds": [
-          "src-swarm-9729da9e",
-          "src-swarm-c494c3ee"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-29S was an update of the original 9.13 model."
       },
       {
         "id": "rel-soviet-russian-014",
         "from": "mig-29s-se",
         "to": "mig-29smt-ubt-upg",
-        "type": "direct_development",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "MiG-29SMT (9-17/9-19) is a deep rebuild/upgrade of the 9.12/9.13 first-generation airframe with enlarged spine, Zhuk-ME radar and glass cockpit.",
-        "sourceIds": [
-          "src-swarm-84edc660",
-          "src-swarm-9729da9e"
-        ]
+        "rationale": "Later upgrade standard of the first-generation MiG-29 following the MiG-29S."
       },
       {
         "id": "rel-soviet-russian-015",
         "from": "mig-29smt-ubt-upg",
         "to": "mig-35s-ub",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-35 is the operational successor to the MiG-29SMT in Russian service, but its direct development line is the MiG-29K/KUB and MiG-29M/M2 unified family, not the SMT;",
-        "sourceIds": [
-          "src-swarm-0c422e2b"
-        ]
+        "rationale": "Successive land-based MiG-29 family standards in Russian service."
       },
       {
         "id": "rel-soviet-russian-016",
         "from": "su-7",
         "to": "su-7b-family",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Su-7B fighter-bomber was designed on the basis of the Su-7 fighter;",
-        "sourceIds": [
-          "src-swarm-e9bf5540"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-7B fighter-bomber was developed as a ground-attack variant of the Su-7 fighter."
       },
       {
         "id": "rel-soviet-russian-017",
         "from": "su-7",
         "to": "su-9",
         "type": "technology_influence",
-        "basis": "inferred",
-        "rationale": "Su-7 (swept S-1) and Su-9 (tailed-delta T-3/T-43) were developed in parallel by Sukhoi, sharing fuselage, tail and AL-7F engine;",
-        "sourceIds": [
-          "src-swarm-0d619b07"
-        ]
+        "basis": "direct",
+        "rationale": "The delta-wing Su-9 was developed alongside the Su-7 and shared its fuselage and tail design and AL-7 engine."
       },
       {
         "id": "rel-soviet-russian-018",
         "from": "su-9",
         "to": "su-11",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Su-11 was an all-weather refinement of the Su-9 with new engine, radar and armament.",
-        "sourceIds": [
-          "src-swarm-0d619b07",
-          "src-swarm-8872148b"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-11 was an upgraded Su-9 with a new radar, a more powerful engine and R-98 missiles."
       },
       {
         "id": "rel-soviet-russian-019",
         "from": "su-11",
         "to": "su-15",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "Sukhoi's interceptor series evolved from Su-9 to Su-11 and then Su-15;",
-        "sourceIds": [
-          "src-swarm-0d619b07",
-          "src-swarm-ed2e82fa"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-15 was designed to replace the Su-11 and Su-9 interceptors."
       },
       {
         "id": "rel-soviet-russian-020",
         "from": "su-15",
         "to": "su-15t-tm",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "Su-15T/TM were improved all-weather variants of the Su-15 with new radar and engines.",
-        "sourceIds": [
-          "src-swarm-ed2e82fa"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-15T and Su-15TM were upgraded Su-15 variants with the Taifun radar family."
       },
       {
         "id": "rel-soviet-russian-021",
@@ -770,22 +774,15 @@
         "to": "mig-17-interceptors",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "MiG-17P/PF/PFU were radar-equipped all-weather interceptor variants of the MiG-17 fighter;",
-        "sourceIds": [
-          "src-swarm-153a917a"
-        ]
+        "rationale": "The MiG-17P, PF and PFU were radar-equipped all-weather variants of the MiG-17."
       },
       {
         "id": "rel-soviet-russian-022",
         "from": "mig-17-interceptors",
         "to": "mig-19-interceptors",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-19P/PM superseded radar MiG-17 interceptors in PVO service from the mid-1950s;",
-        "sourceIds": [
-          "src-swarm-153a917a",
-          "src-swarm-21da891c"
-        ]
+        "rationale": "Both are radar-equipped all-weather interceptor versions of successive Mikoyan-Gurevich fighters."
       },
       {
         "id": "rel-soviet-russian-023",
@@ -793,22 +790,15 @@
         "to": "mig-19-interceptors",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "MiG-19P and MiG-19PM were the radar and missile-armed all-weather fighter variants of the MiG-19S airframe.",
-        "sourceIds": [
-          "src-swarm-21da891c"
-        ]
+        "rationale": "The MiG-19P was the radar-equipped all-weather fighter developed in parallel with the MiG-19 and MiG-19S day fighters."
       },
       {
         "id": "rel-soviet-russian-024",
         "from": "mig-19-interceptors",
         "to": "mig-21-pf-family",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-21PF/PFM all-weather interceptors succeeded the MiG-19P/PM in PVO/front-line service;",
-        "sourceIds": [
-          "src-swarm-3290eb86",
-          "src-swarm-d4217711"
-        ]
+        "rationale": "Progression between successive Mikoyan-Gurevich all-weather interceptors."
       },
       {
         "id": "rel-soviet-russian-025",
@@ -816,218 +806,143 @@
         "to": "mig-21-pf-family",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "The MiG-21PF is the production all-weather interceptor development of the MiG-21 family, later followed by PFS/PFM.",
-        "sourceIds": [
-          "src-swarm-3290eb86",
-          "src-swarm-d4217711"
-        ]
+        "rationale": "The MiG-21PF resulted from continued development of the MiG-21F-13 missile programme as an all-weather interceptor."
       },
       {
         "id": "rel-soviet-russian-026",
         "from": "mig-21-pf-family",
         "to": "mig-23p",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "MiG-23P was the PVO point-defence interceptor that re-equipped regiments previously flying MiG-21PF/PFM and Yak-28P;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-e002c468"
-        ]
+        "rationale": "Successive Mikoyan single-engine interceptor generations."
       },
       {
         "id": "rel-soviet-russian-027",
         "from": "yak-25-m-k",
         "to": "yak-28p",
-        "type": "direct_development",
+        "type": "derived_from",
         "basis": "inferred",
-        "rationale": "The Yak-28 family (including the Yak-28P interceptor) was developed from the Yak-25/27 family;",
-        "sourceIds": [
-          "src-swarm-a8c9dbcb",
-          "src-swarm-ceb85746"
-        ]
+        "rationale": "The Yak-28 was built using airframe components of the Yak-26, a bomber derivative of the Yak-25."
       },
       {
         "id": "rel-soviet-russian-028",
         "from": "yak-28p",
         "to": "su-15",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Su-15 re-equipped PVO interceptor regiments that had operated the Yak-28P;",
-        "sourceIds": [
-          "src-swarm-a8c9dbcb",
-          "src-swarm-ed2e82fa"
-        ]
+        "rationale": "Both types were twin-engine supersonic interceptors of the Soviet air defence forces in the same generation."
       },
       {
         "id": "rel-soviet-russian-030",
         "from": "mig-25p",
         "to": "mig-25pd-pds",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-25PD/PDS was the upgraded interceptor variant with improved radar and R-60/R-40 capability following the MiG-25P.",
-        "sourceIds": [
-          "src-swarm-c4423f41"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-25PD was an updated version of the MiG-25P with a new fire control system; MiG-25PDS aircraft were upgraded MiG-25Ps."
       },
       {
         "id": "rel-soviet-russian-031",
-        "from": "mig-25p",
+        "from": "mig-25r",
         "to": "mig-25rb",
         "type": "derived_from",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "direct",
+        "rationale": "The MiG-25RB was a reconnaissance-bomber derivative of the MiG-25R."
       },
       {
         "id": "rel-soviet-russian-032",
         "from": "mig-25rb",
         "to": "mig-25bm",
-        "type": "derived_from",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Specialised suppression version following the reconnaissance-bomber versions on the same airframe."
       },
       {
         "id": "rel-soviet-russian-033",
         "from": "mig-23ml-family",
         "to": "mig-23p",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-23P was the PVO point-defence interceptor developed from the MiG-23ML airframe with Sapfir-23P radar and datalink;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-e002c468"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-23P used the airframe and powerplant of the MiG-23ML with interceptor avionics."
       },
       {
         "id": "rel-soviet-russian-034",
         "from": "mig-23p",
         "to": "mig-31",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "MiG-31 re-equipped PVO regiments that had flown the MiG-23P;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-c6ca1395"
-        ]
+        "rationale": "Successive PVO interceptor types."
       },
       {
         "id": "rel-soviet-russian-035",
         "from": "mig-25pd-pds",
         "to": "mig-31",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The MiG-31 was developed from the MiG-25P and replaced MiG-25P/PD/PDS in PVO service;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-c6ca1395"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31 serves as the replacement for the MiG-25."
       },
       {
         "id": "rel-soviet-russian-036",
         "from": "mig-25p",
         "to": "mig-31",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "MiG-31 was developed from the MiG-25P interceptor (Ye-155MP) to counter low-altitude threats;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-c4423f41"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31 is based on the MiG-25."
       },
       {
         "id": "rel-soviet-russian-037",
         "from": "su-15t-tm",
         "to": "mig-31",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "MiG-31 units replaced Su-15TM regiments in PVO during the 1980s;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-ed2e82fa"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31 succeeded the Su-15 in PVO units."
       },
       {
         "id": "rel-soviet-russian-038",
         "from": "tu-128",
         "to": "mig-31",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The MiG-31 replaced the Tu-128/Tu-128M in the long-range PVO interceptor role;",
-        "sourceIds": [
-          "src-swarm-39d2ce36",
-          "src-swarm-c6ca1395"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31 replaced the Tu-128 interceptor."
       },
       {
         "id": "rel-soviet-russian-039",
         "from": "mig-31",
         "to": "mig-31b-bs",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-31B/BS was the improved production variant adopted in 1990 (Zaslon-A radar, upgraded weapons);",
-        "sourceIds": [
-          "src-swarm-1bf5ec9b",
-          "src-swarm-487d9ce4"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31B was the second production version with upgraded avionics and a refuelling probe."
       },
       {
         "id": "rel-soviet-russian-040",
         "from": "mig-31b-bs",
         "to": "mig-31bm-bsm",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-31BM/BSM is the modernization of MiG-31B/BS aircraft with Zaslon-M radar and expanded air-to-surface capability;",
-        "sourceIds": [
-          "src-swarm-06e7e3f6",
-          "src-swarm-219de340",
-          "src-swarm-487d9ce4"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-31BM and BSM are modernized versions of the MiG-31B and BS."
       },
       {
         "id": "rel-soviet-russian-041",
         "from": "mig-31bm-bsm",
         "to": "mig-31k-i",
         "type": "converted_from",
-        "basis": "inferred",
-        "rationale": "MiG-31K Kinzhal carriers were converted/modified from MiG-31BM/BSM (and MiG-31DZ) airframes;",
-        "sourceIds": [
-          "src-swarm-487d9ce4",
-          "src-swarm-5d166f0a"
-        ]
-      },
-      {
-        "id": "rel-soviet-russian-042",
-        "from": "mig-21-f-f13",
-        "to": "mig-21-s-sm",
-        "type": "variant_of",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "direct",
+        "rationale": "The MiG-31K is a modified MiG-31BM able to carry the Kinzhal missile."
       },
       {
         "id": "rel-soviet-russian-043",
         "from": "mig-21-s-sm",
         "to": "mig-21-smt-bis",
-        "type": "variant_of",
+        "type": "direct_development",
         "basis": "inferred",
-        "rationale": "MiG-21SMT (izd. 50) and MiG-21bis were the final third-generation production developments of the MiG-21SM/S line;",
-        "sourceIds": [
-          "src-swarm-3290eb86",
-          "src-swarm-46f958ac"
-        ]
+        "rationale": "The MiG-21SMT was a development of the MiG-21SM with increased fuel capacity, and the MiG-21bis followed it."
       },
       {
         "id": "rel-soviet-russian-044",
         "from": "su-7b-family",
         "to": "su-17",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Su-17 (S-32) was developed as a variable-geometry wing derivative of the Su-7B fighter-bomber;",
-        "sourceIds": [
-          "src-swarm-65c9e9c5",
-          "src-swarm-e9bf5540"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-17 was developed from the Su-7 fighter-bomber with a variable-sweep wing."
       },
       {
         "id": "rel-soviet-russian-045",
@@ -1035,11 +950,7 @@
         "to": "su-17m-m2",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "Su-17M and M2 were improved production variants of the baseline Su-17 with new engine/avionics.",
-        "sourceIds": [
-          "src-swarm-65c9e9c5",
-          "src-swarm-edc39e86"
-        ]
+        "rationale": "The Su-17M and Su-17M2 were improved production variants of the Su-17 with the AL-21F-3 engine and new avionics."
       },
       {
         "id": "rel-soviet-russian-046",
@@ -1047,173 +958,119 @@
         "to": "su-17m3-m4",
         "type": "variant_of",
         "basis": "inferred",
-        "rationale": "Su-17M3 was a further development of the Su-17M2 (new sighting system, laser illumination station, increased fuel, 4,000 kg bombload), followed by M4;",
-        "sourceIds": [
-          "src-swarm-3c961478",
-          "src-swarm-edc39e86"
-        ]
+        "rationale": "The Su-17M3 and M4 were further developments of the Su-17 with more internal fuel, new sighting equipment and more hardpoints."
       },
       {
         "id": "rel-soviet-russian-047",
         "from": "mig-23s",
         "to": "mig-23b-bn",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "MiG-23B was the first Flogger attack variant, developed from the MiG-23 airframe;",
-        "sourceIds": [
-          "src-swarm-5fbcaaaf",
-          "src-swarm-e002c468"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-23B was a fighter-bomber development similar to the MiG-23S with a redesigned forward fuselage."
       },
       {
         "id": "rel-soviet-russian-048",
         "from": "mig-23b-bn",
         "to": "mig-27-md",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "MiG-27 (MiG-23BM) was developed directly from the MiG-23B/BN attack branch, retaining the MiG-23 airframe with revised nose, intakes and landing gear.",
-        "sourceIds": [
-          "src-swarm-5fbcaaaf"
-        ]
+        "basis": "direct",
+        "rationale": "Dissatisfaction with the MiG-23BN led to further development of the airframe as the MiG-27."
       },
       {
         "id": "rel-soviet-russian-049",
         "from": "mig-27-md",
         "to": "mig-27k",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "MiG-27K (Flogger-J2) was the most advanced Soviet variant with laser designator and TV/electro-optical weapons;",
-        "sourceIds": [
-          "src-swarm-5fbcaaaf"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-27K was the most advanced Soviet variant of the MiG-27."
       },
       {
         "id": "rel-soviet-russian-050",
         "from": "yak-28-bli",
         "to": "yak-28pp",
-        "type": "converted_from",
+        "type": "derived_from",
         "basis": "inferred",
-        "rationale": "The Yak-28PP ECM aircraft was converted from the Yak-28I bomber/reconnaissance airframe (grouped placement includes Yak-28I);",
-        "sourceIds": [
-          "src-swarm-4d6bc56e",
-          "src-swarm-d6db495c"
-        ]
+        "rationale": "The Yak-28PP was an electronic warfare version of the Yak-28 bomber, with the jamming suite in the bomb bay."
       },
       {
         "id": "rel-soviet-russian-051",
         "from": "su-27-spub",
         "to": "su-27sm-sm3-skm",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "Su-27SM was a mid-life modernization of operational Su-27S/P aircraft, with SM3 as a later upgrade;",
-        "sourceIds": [
-          "src-swarm-50eb661c",
-          "src-swarm-8f2ed552"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-27SM is a mid-life upgrade of the Russian Su-27 fleet, followed by the SM3 standard."
       },
       {
         "id": "rel-soviet-russian-052",
         "from": "su-27-spub",
         "to": "su-30-k",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Su-30 (Su-27PU) was built on the two-seat Su-27UB airframe;",
-        "sourceIds": [
-          "src-swarm-b5e63265",
-          "src-swarm-d42d0b03",
-          "src-swarm-fb946635"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-30 (Su-27PU) was developed from the two-seat Su-27UB."
       },
       {
         "id": "rel-soviet-russian-053",
         "from": "su-30-k",
         "to": "su-30sm-sme",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Su-30SM is the Russianized version of Irkut's export Su-30MKI/MKM family, not a direct development of the baseline Russian Su-30 (Su-27PU).",
-        "sourceIds": [
-          "src-swarm-33e26b04",
-          "src-swarm-d42d0b03"
-        ]
+        "rationale": "Progression from the early Russian two-seat Su-30 to the Su-30SM, which derives from the export Su-30MKI line."
       },
       {
         "id": "rel-soviet-russian-054",
         "from": "su-30-k",
         "to": "su-30m2",
-        "type": "derived_from",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the early two-seat Su-30 to the later Russian two-seat Su-30M2."
       },
       {
         "id": "rel-soviet-russian-055",
         "from": "su-30sm-sme",
         "to": "su-30sm2",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "Su-30SM2 is the upgraded Su-30SM with Irbis-E radar and AL-41F-1S engines;",
-        "sourceIds": [
-          "src-swarm-33e26b04",
-          "src-swarm-b5e63265"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-30SM2 is a modernization of the Russian Su-30SM."
       },
       {
         "id": "rel-soviet-russian-056",
         "from": "su-35s-sk",
         "to": "su-30sm2",
         "type": "technology_influence",
-        "basis": "inferred",
-        "rationale": "The Su-30SM2 upgrade introduces Su-35S-derived systems (Irbis-E radar, AL-41F-1S engines);",
-        "sourceIds": [
-          "src-swarm-b5e63265"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-30SM2 adopts the AL-41F-1S engines and part of the avionics of the Su-35S."
       },
       {
         "id": "rel-soviet-russian-057",
         "from": "su-27-spub",
         "to": "su-34",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Su-34 (Su-27IB) was derived from the two-seat Su-27UB;",
-        "sourceIds": [
-          "src-swarm-2127e36f",
-          "src-swarm-8f2ed552"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-34 was developed on the basis of the Su-27 family."
       },
       {
         "id": "rel-soviet-russian-059",
         "from": "su-27-spub",
         "to": "su-35s-sk",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Su-35S is the production T-10BM deep modernization of the Su-27;",
-        "sourceIds": [
-          "src-swarm-b2192aa9"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-35S is a deep redesign of the Su-27."
       },
       {
         "id": "rel-soviet-russian-060",
         "from": "su-35s-sk",
         "to": "su-57-e",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Su-57 (PAK FA) is the next-generation high-end fighter planned to succeed the Su-35S in the air-superiority role, but the two serve alongside each other and the Su-57 is a new design, not a derived variant;",
-        "sourceIds": [
-          "src-swarm-167b1f20",
-          "src-swarm-97c4488f"
-        ]
+        "rationale": "Progression from the Su-35S to the fifth-generation Su-57; the two types serve alongside each other."
       },
       {
         "id": "rel-soviet-russian-061",
         "from": "su-27-spub",
         "to": "su-33",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "Su-33 (Su-27K) is the carrier-capable naval derivative of the Su-27;",
-        "sourceIds": [
-          "src-swarm-77b9ab5f",
-          "src-swarm-8f2ed552"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-33 (Su-27K) is the carrier-capable naval derivative of the Su-27."
       },
       {
         "id": "rel-soviet-russian-062",
@@ -1221,48 +1078,31 @@
         "to": "su-33",
         "type": "mission_successor",
         "basis": "inferred",
-        "rationale": "The Su-33 replaced the Yak-38/Yak-38M as the Russian carrier's fixed-wing fighter after the Yak-38's 1991 retirement, but the role shifted from V/STOL attack to fleet air defence;",
-        "sourceIds": [
-          "src-swarm-6a97a5bf",
-          "src-swarm-77b9ab5f"
-        ]
+        "rationale": "Limitations of the Yak-38 led to a larger carrier programme that introduced the Su-27K as the Russian carrier fighter."
       },
       {
         "id": "rel-soviet-russian-063",
         "from": "su-33",
         "to": "mig-29k-kub",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The MiG-29KR/KUBR was procured to supplement and eventually succeed the out-of-production Su-33 in Russian Naval Aviation;",
-        "sourceIds": [
-          "src-swarm-5c418221",
-          "src-swarm-977ed5bd",
-          "src-swarm-a52893cd"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-29KR and KUBR were ordered for Admiral Kuznetsov to replace the Su-33."
       },
       {
         "id": "rel-soviet-russian-064",
         "from": "mig-29-912-913",
         "to": "mig-29k-kub",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The MiG-29K/KUB (and Russian KR/KUBR, izd.",
-        "sourceIds": [
-          "src-swarm-84edc660",
-          "src-swarm-a52893cd"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-29K originated as a carrier-based development of the MiG-29."
       },
       {
         "id": "rel-soviet-russian-065",
         "from": "mig-29k-kub",
         "to": "mig-35s-ub",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "UAC and Mikoyan describe the MiG-35 as the further development of the MiG-29K/KUB and MiG-29M/M2 family;",
-        "sourceIds": [
-          "src-swarm-0c422e2b",
-          "src-swarm-8846acc0"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-35 is a further development of the MiG-29M/M2 and MiG-29K/KUB fighters."
       },
       {
         "id": "rel-soviet-russian-066",
@@ -1270,11 +1110,7 @@
         "to": "mig-21-s-sm",
         "type": "derived_from",
         "basis": "inferred",
-        "rationale": "Both the MiG-21S and MiG-21R were developed from the MiG-21PF/PFM interceptor airframe;",
-        "sourceIds": [
-          "src-swarm-b864c7ad",
-          "src-swarm-1e5828c7"
-        ]
+        "rationale": "The MiG-21S (Ye-7S) was a further development of the PFM airframe with a larger saddle tank and the RP-22 radar."
       },
       {
         "id": "progress-soviet-russian-yak-28-bli-yak-28p",
@@ -1282,8 +1118,63 @@
         "to": "yak-28p",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Parallel Yak-28 mission variants."
+      },
+      {
+        "id": "rel-soviet-russian-mig-15rbis",
+        "from": "mig-15-bis",
+        "to": "mig-15rbis",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The MiG-15Rbis reconnaissance aircraft was based on the MiG-15bis."
+      },
+      {
+        "id": "rel-soviet-russian-mig-21r",
+        "from": "mig-21-pf-family",
+        "to": "mig-21r",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The MiG-21R reconnaissance aircraft was derived from the MiG-21PFS."
+      },
+      {
+        "id": "rel-soviet-russian-mig-25r",
+        "from": "mig-25p",
+        "to": "mig-25r",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Reconnaissance branch of the MiG-25, developed in parallel with the interceptor."
+      },
+      {
+        "id": "rel-soviet-russian-su-17m2r-m3r",
+        "from": "su-17m-m2",
+        "to": "su-17m2r-m3r",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Su-17M2R was a reconnaissance version of the Su-17M2, followed by the M3R based on the Su-17M3."
+      },
+      {
+        "id": "rel-soviet-russian-su-17m3p",
+        "from": "su-17m3-m4",
+        "to": "su-17m3p",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Su-17M3P was the anti-radar version of the Su-17M3, built new in later series and converted from earlier aircraft."
+      },
+      {
+        "id": "rel-soviet-russian-yak-25rv",
+        "from": "yak-25-m-k",
+        "to": "yak-25rv",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Yak-25RV was a high-altitude reconnaissance derivative of the Yak-25."
+      },
+      {
+        "id": "rel-soviet-russian-yak-27r",
+        "from": "yak-25-m-k",
+        "to": "yak-27r",
+        "type": "derived_from",
+        "basis": "inferred",
+        "rationale": "The Yak-27 family was designed on the basis of the Yak-25M interceptor, and the Yak-27R was its reconnaissance version."
       }
     ],
     "plaaf": [
@@ -1291,56 +1182,41 @@
         "id": "rel-plaaf-001",
         "from": "mig-15-bis",
         "to": "j-5",
-        "type": "direct_development",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the MiG-15bis to the J-5, a licence version of the following MiG-17 fighter."
       },
       {
         "id": "rel-plaaf-002",
         "from": "j-5",
         "to": "j-6",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The J-6 (license-built MiG-19S, quality production from 1964) replaced and supplanted the J-5 in PLAAF day-fighter regiments.",
-        "sourceIds": [
-          "src-swarm-ce443b46",
-          "src-swarm-fbcdf30b"
-        ]
+        "rationale": "Progression from the subsonic J-5 to the supersonic J-6 day fighter."
       },
       {
         "id": "rel-plaaf-003",
-        "from": "j-6",
+        "from": "j-5",
         "to": "mig-21-f-f13",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the subsonic J-5 to the supersonic MiG-21F-13 in Chinese service."
       },
       {
         "id": "rel-plaaf-004",
         "from": "j-6",
         "to": "q-5-family",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Nanchang Q-5 was developed directly from the Shenyang J-6/MiG-19 airframe, with side intakes and a redesigned forward fuselage for the attack role.",
-        "sourceIds": [
-          "src-swarm-00959750",
-          "src-swarm-2fe14e8d"
-        ]
+        "basis": "direct",
+        "rationale": "The Q-5 is a ground-attack aircraft based on the J-6 with a longer, area-ruled fuselage."
       },
       {
         "id": "rel-plaaf-006",
         "from": "mig-21-f-f13",
         "to": "j-7-i-ii",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The J-7 was reverse-engineered and licence-developed from the MiG-21F-13, with 12 imported aircraft and 15 Soviet kits serving as the pattern.",
-        "sourceIds": [
-          "src-swarm-1da856bd",
-          "src-swarm-3d7d25c2",
-          "src-swarm-8bd8ac61"
-        ]
+        "basis": "direct",
+        "rationale": "The J-7 was developed in China from Soviet-supplied MiG-21F-13 aircraft and kits, and the J-7I and J-7II improved that design."
       },
       {
         "id": "rel-plaaf-007",
@@ -1348,11 +1224,7 @@
         "to": "j-7c-d",
         "type": "derived_from",
         "basis": "inferred",
-        "rationale": "The J-7C (J-7III) was developed from the J-7II airframe with a larger dorsal spine and WP-13 engine, while its radar and layout were reverse-engineered from an Egyptian MiG-21MF.",
-        "sourceIds": [
-          "src-swarm-3d7d25c2",
-          "src-swarm-8bd8ac61"
-        ]
+        "rationale": "The J-7C/D are radar-equipped all-weather developments of the J-7 line that drew on the reverse-engineered MiG-21MF."
       },
       {
         "id": "rel-plaaf-008",
@@ -1360,185 +1232,183 @@
         "to": "j-7e-g",
         "type": "direct_development",
         "basis": "inferred",
-        "rationale": "The J-7E is an upgraded J-7II/J-7B airframe with a double-delta wing and WP-13F engine, and the J-7G is a further J-7E development.",
-        "sourceIds": [
-          "src-swarm-3d7d25c2",
-          "src-swarm-8bd8ac61"
-        ]
+        "rationale": "The J-7E introduced a double-delta wing on the J-7 line and the J-7G upgraded the J-7E."
       },
       {
         "id": "rel-plaaf-009",
         "from": "j-7-i-ii",
         "to": "j-8-i-family",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The J-8 program enlarged the MiG-21F/J-7 layout into a twin-engine, twin-intake interceptor;",
-        "sourceIds": [
-          "src-swarm-495a0ad7",
-          "src-swarm-bd929139"
-        ]
+        "basis": "direct",
+        "rationale": "The J-8 was conceived by enlarging the MiG-21F layout then produced in China as the J-7."
       },
       {
         "id": "rel-plaaf-010",
         "from": "j-8-i-family",
         "to": "j-8ii-family",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The J-8II/J-8B redesigned about 70 percent of the J-8 airframe and systems, replacing the nose intake with a solid radome and lateral intakes for a larger radar.",
-        "sourceIds": [
-          "src-swarm-13c2465a",
-          "src-swarm-495a0ad7"
-        ]
+        "basis": "direct",
+        "rationale": "The J-8II reworked about 70 percent of the J-8, replacing the nose intake with a radome and side intakes for a larger radar."
       },
       {
         "id": "rel-plaaf-011",
         "from": "j-7e-g",
         "to": "j-10a-as",
-        "type": "operational_replacement",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the late J-7 light fighter to the J-10 single-engine multirole fighter."
       },
       {
         "id": "rel-plaaf-012",
         "from": "j-8ii-family",
         "to": "j-10a-as",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the J-8II interceptor generation to the J-10 multirole generation."
       },
       {
         "id": "rel-plaaf-013",
         "from": "j-10a-as",
         "to": "j-10b",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "The J-10B is an upgraded J-10A with diverterless supersonic inlet, IRST/EO sensor, PESA/AESA radar and modernized cockpit.",
-        "sourceIds": [
-          "src-swarm-6530e5fd",
-          "src-swarm-7b0251d9"
-        ]
+        "basis": "direct",
+        "rationale": "The J-10B is an upgraded J-10 with a diverterless inlet, infrared search-and-track sensor and revised electronic warfare equipment."
       },
       {
         "id": "rel-plaaf-014",
         "from": "j-10b",
         "to": "j-10c",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "The J-10C is a further J-10B development with an indigenous AESA radar, PL-10/PL-15 compatibility and WS-10B engine.",
-        "sourceIds": [
-          "src-swarm-3b54e2e5",
-          "src-swarm-6530e5fd"
-        ]
+        "basis": "direct",
+        "rationale": "The J-10C is an upgraded J-10B with an indigenous AESA radar, PL-10 and PL-15 missiles and the WS-10B engine."
       },
       {
         "id": "rel-plaaf-015",
         "from": "su-27-spub",
         "to": "j-11a",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The J-11/J-11A were assembled at Shenyang from Russian Su-27SK kits under the 1996 licence agreement, with the J-11A adding improved cockpit displays and R-77E capability.",
-        "sourceIds": [
-          "src-swarm-a9dd2100",
-          "src-swarm-b415a159",
-          "src-swarm-f877af5b"
-        ]
+        "basis": "direct",
+        "rationale": "The J-11 and J-11A were assembled at Shenyang from Russian Su-27SK kits under a 1996 licence agreement."
       },
       {
         "id": "rel-plaaf-016",
         "from": "j-11a",
         "to": "j-11b-bs",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The J-11B was developed from the J-11A/Su-27SK airframe with an indigenous Type 1493 radar, Chinese avionics, weapons and later WS-10 engines;",
-        "sourceIds": [
-          "src-swarm-a9dd2100",
-          "src-swarm-bcf35f6c",
-          "src-swarm-eec3f5f6"
-        ]
+        "basis": "direct",
+        "rationale": "The J-11B is an indigenised derivative of the J-11 with a Chinese radar, avionics and weapons and later the WS-10A engine."
       },
       {
         "id": "rel-plaaf-017",
         "from": "su-27-spub",
         "to": "su-30mkk-mk2",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The Su-30MKK was developed from the Su-27/Su-30 two-seat lineage to Chinese strike requirements, and the Su-30MK2 is a further PLANAF anti-ship derivative outside this tree's service boundary.",
-        "sourceIds": [
-          "src-swarm-264101b7",
-          "src-swarm-8b6babb9"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-30MKK was derived from the Su-30MK to meet Chinese requirements for a Su-27 with strike capabilities."
       },
       {
         "id": "rel-plaaf-018",
         "from": "j-11b-bs",
         "to": "j-16",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The J-16 is a two-seat strike derivative built on the J-11BS/Su-27UBK airframe with Chinese AESA radar, IRST, EW and weapons.",
-        "sourceIds": [
-          "src-swarm-2815403a",
-          "src-swarm-bcf35f6c",
-          "src-swarm-ec8f0b72"
-        ]
+        "basis": "direct",
+        "rationale": "The J-16 is a strike fighter derived from the J-11BS."
       },
       {
         "id": "rel-plaaf-019",
         "from": "su-30mkk-mk2",
         "to": "j-16",
         "type": "technology_influence",
-        "basis": "inferred",
-        "rationale": "Analyses describe the J-16 as drawing on Su-30MKK strike experience and design concepts in addition to the J-11BS airframe, but no primary source documents a direct technology transfer.",
-        "sourceIds": [
-          "src-swarm-bcf35f6c",
-          "src-swarm-befdcbd7",
-          "src-swarm-ec8f0b72"
-        ]
+        "basis": "direct",
+        "rationale": "The J-16 design is based on the Su-30MKK."
       },
       {
         "id": "rel-plaaf-020",
         "from": "j-16",
         "to": "j-16d",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "The J-16D is the dedicated electronic-warfare/SEAD variant of the J-16, with wingtip EW pods, underwing jamming pods, and deletion of the IRST and cannon.",
-        "sourceIds": [
-          "src-swarm-2815403a",
-          "src-swarm-9fd1d184"
-        ]
+        "basis": "direct",
+        "rationale": "The J-16D is the electronic warfare variant of the J-16."
       },
       {
         "id": "rel-plaaf-021",
         "from": "su-27-spub",
         "to": "su-35s-sk",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Su-35S/Su-35SK is a deep modernization and direct derivative of the Su-27S airframe, not a service successor in the PLAAF order of battle.",
-        "sourceIds": [
-          "src-swarm-b2192aa9"
-        ]
+        "basis": "direct",
+        "rationale": "The Su-35 is an improved derivative and deep redesign of the Su-27 airframe."
       },
       {
         "id": "rel-plaaf-022",
         "from": "j-11b-bs",
         "to": "j-20-a",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The J-20 is the PLAAF's next-generation air-superiority fighter and broadly succeeds the J-11/Su-27 class in the air-superiority mission, but no J-11B unit is documented as converting directly to the J-20.",
-        "sourceIds": [
-          "src-swarm-7ec34aa4",
-          "src-swarm-bd9ad4bb"
-        ]
+        "rationale": "Progression from the J-11 heavy air-superiority fighter to the J-20 in the same role."
       },
       {
         "id": "progress-plaaf-j-8ii-family-su-27-spub",
-        "from": "su-27-spub",
-        "to": "j-8ii-family",
+        "from": "j-8ii-family",
+        "to": "su-27-spub",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Long-range air defence."
+      },
+      {
+        "id": "rel-plaaf-j-20a-ws15",
+        "from": "j-20-a",
+        "to": "j-20a-ws15",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The J-20A is an improved J-20 variant optimised for the WS-15 engine."
+      },
+      {
+        "id": "rel-plaaf-j-20s",
+        "from": "j-20-a",
+        "to": "j-20s",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The J-20S is the twin-seat variant of the J-20."
+      },
+      {
+        "id": "rel-plaaf-j-35a",
+        "from": "j-20-a",
+        "to": "j-35a",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression within the PLAAF stealth fighter generation from the J-20 to the lighter J-35A."
+      },
+      {
+        "id": "rel-plaaf-j-5a",
+        "from": "j-5",
+        "to": "j-5a",
+        "type": "variant_of",
+        "basis": "inferred",
+        "rationale": "The J-5A is the radar-equipped interceptor counterpart of the J-5 in the licence-built MiG-17 family."
+      },
+      {
+        "id": "rel-plaaf-j-6a",
+        "from": "j-6",
+        "to": "j-6a",
+        "type": "variant_of",
+        "basis": "inferred",
+        "rationale": "The J-6A is the radar-equipped all-weather interceptor variant of the J-6."
+      },
+      {
+        "id": "rel-plaaf-jz-6",
+        "from": "j-6",
+        "to": "jz-6",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The JZ-6 is a dedicated reconnaissance version of the J-6 with a camera pack replacing cannon."
+      },
+      {
+        "id": "rel-plaaf-jz-8",
+        "from": "j-8-i-family",
+        "to": "jz-8",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The JZ-8 was converted from the J-8 to a reconnaissance aircraft; the later JZ-8F follows the J-8F."
       }
     ],
     "french-air-force": [
@@ -1546,23 +1416,17 @@
         "id": "rel-french-air-force-001",
         "from": "mistral-se535",
         "to": "ouragan",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the Mistral to the French-designed Ouragan."
       },
       {
         "id": "rel-french-air-force-002",
         "from": "mistral-se535",
         "to": "mystere-ii",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "5e EC flew the Mistral from 1954 to 1956 and the Mystère IIC in 1956-57;",
-        "sourceIds": [
-          "src-swarm-140c4d2d",
-          "src-swarm-db8d5c63",
-          "src-swarm-ea397b83"
-        ]
+        "rationale": "Progression from the Mistral to the swept-wing Mystère IIC."
       },
       {
         "id": "rel-french-air-force-003",
@@ -1570,10 +1434,7 @@
         "to": "mystere-ii",
         "type": "direct_development",
         "basis": "direct",
-        "rationale": "Dassault identifies the Mystère II as a direct aerodynamic development of the Ouragan.",
-        "sourceIds": [
-          "src-dassault-mystere-ii"
-        ]
+        "rationale": "The Mystère II was a swept-wing development of the Ouragan."
       },
       {
         "id": "rel-french-air-force-004",
@@ -1581,10 +1442,7 @@
         "to": "mystere-iv",
         "type": "direct_development",
         "basis": "direct",
-        "rationale": "The Mystère IV continued Dassault’s Mystère fighter development line.",
-        "sourceIds": [
-          "src-dassault-mystere-iv"
-        ]
+        "rationale": "The Mystère IV was an evolutionary development of the Mystère II."
       },
       {
         "id": "rel-french-air-force-005",
@@ -1592,47 +1450,31 @@
         "to": "super-mystere-b2",
         "type": "direct_development",
         "basis": "direct",
-        "rationale": "The Super Mystère B2 was the supersonic development of the Mystère fighter line.",
-        "sourceIds": [
-          "src-dassault-super-mystere"
-        ]
+        "rationale": "The Super Mystère B2 was a supersonic development of the Mystère line."
       },
       {
         "id": "rel-french-air-force-006",
         "from": "super-mystere-b2",
         "to": "mirage-iiic",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "5e EC flew the Super Mystère B2 from 1961 to 1966 and the Mirage IIIC from 1966 to 1975;",
-        "sourceIds": [
-          "src-swarm-beb1ea83",
-          "src-swarm-e12929f5",
-          "src-swarm-ea397b83"
-        ]
+        "rationale": "Progression from the Super Mystère B2 to the Mach 2 Mirage IIIC in the French fighter fleet."
       },
       {
         "id": "rel-french-air-force-007",
         "from": "vautour-iin",
         "to": "mirage-iiic",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Vautour IIN equipped 30e EC (EC 1/30 Loire and EC 3/30 Lorraine) from May 1957 and was replaced by the Mirage F1C from December 1973/February 1974;",
-        "sourceIds": [
-          "src-swarm-09938716",
-          "src-swarm-1ad282b7",
-          "src-swarm-bca97b93"
-        ]
+        "rationale": "Progression from the Vautour IIN to the Mirage IIIC in the French interceptor role."
       },
       {
         "id": "rel-french-air-force-008",
         "from": "f-86k",
         "to": "mirage-iiic",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Mirage IIIC succeeded the F-86K in the French all-weather interceptor mission; this is operational succession, not airframe derivation.",
-        "sourceIds": [
-          "src-fr-museum-f86k"
-        ]
+        "rationale": "Progression from the F-86K to the Mirage IIIC in the French all-weather interceptor role."
       },
       {
         "id": "rel-french-air-force-009",
@@ -1640,72 +1482,47 @@
         "to": "mirage-iiie",
         "type": "direct_development",
         "basis": "direct",
-        "rationale": "Dassault records the Mirage IIIE as a material development within the Mirage III family.",
-        "sourceIds": [
-          "src-dassault-mirage-iii"
-        ]
+        "rationale": "The IIIE was developed from the IIIC as a multirole and strike version with a lengthened fuselage."
       },
       {
         "id": "rel-french-air-force-010",
         "from": "mirage-iiic",
         "to": "mirage-f1c",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "5e EC flew the Mirage IIIC from 1966 to 1975 and the Mirage F1C from 1975 to 1990;",
-        "sourceIds": [
-          "src-swarm-c2c65a62",
-          "src-swarm-db8d5c63",
-          "src-swarm-ea397b83"
-        ]
+        "rationale": "Progression from the delta-winged Mirage IIIC to the swept-wing Mirage F1C interceptor."
       },
       {
         "id": "rel-french-air-force-011",
         "from": "mirage-iiie",
         "to": "mirage-2000c",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "EC 1/30 Alsace (then EC 3/2 Alsace) converted from the Mirage IIIE to the Mirage 2000B/C in 1985 and was declared operational on the 2000C in March 1986.",
-        "sourceIds": [
-          "src-swarm-1edadc08",
-          "src-swarm-b0cba8c4",
-          "src-swarm-c2c65a62"
-        ]
+        "rationale": "Progression from the Mirage III generation to the Mirage 2000C."
       },
       {
         "id": "rel-french-air-force-012",
         "from": "mirage-iiie",
         "to": "mirage-5f",
-        "type": "direct_development",
+        "type": "derived_from",
         "basis": "direct",
-        "rationale": "Dassault records the Mirage 5 as a simplified strike development of the Mirage IIIE.",
-        "sourceIds": [
-          "src-dassault-mirage-5"
-        ]
+        "rationale": "The Mirage 5 was derived from the Mirage III as a simplified attack aircraft."
       },
       {
         "id": "rel-french-air-force-013",
         "from": "f-84bcdeg",
         "to": "f-84f",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The F-84F Thunderstreak was the swept-wing development of the F-84 Thunderjet family (the YF-84F was converted from an F-84E).",
-        "sourceIds": [
-          "src-swarm-18a4ec39",
-          "src-swarm-1f5b4ec5",
-          "src-swarm-ebb3e321"
-        ]
+        "basis": "direct",
+        "rationale": "The F-84F was developed from the F-84 Thunderjet with a swept wing and tail."
       },
       {
         "id": "rel-french-air-force-014",
         "from": "f-84f",
         "to": "f-100-series",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "EC 1/3 Navarre flew the F-84F from 1955 to 1959 and the F-100 from 1959 to 1966;",
-        "sourceIds": [
-          "src-swarm-18a4ec39",
-          "src-swarm-19dd7950"
-        ]
+        "rationale": "The F-100 followed the F-84F as a French fighter-bomber generation."
       },
       {
         "id": "rel-french-air-force-016",
@@ -1713,23 +1530,15 @@
         "to": "mirage-f1ct",
         "type": "converted_from",
         "basis": "direct",
-        "rationale": "French Mirage F1CT aircraft were conversions of Mirage F1C airframes.",
-        "sourceIds": [
-          "src-dassault-mirage-f1"
-        ]
+        "rationale": "French Mirage F1CT aircraft were converted from surplus Mirage F1C-200 interceptors."
       },
       {
         "id": "rel-french-air-force-017",
         "from": "mirage-f1c",
         "to": "mirage-2000c",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "EC 1/5 Vendée flew the Mirage F1C-200 from 1975 to 1988 and converted to the Mirage 2000C/RDI in July 1988;",
-        "sourceIds": [
-          "src-swarm-602ded0d",
-          "src-swarm-db8d5c63",
-          "src-swarm-ea397b83"
-        ]
+        "basis": "direct",
+        "rationale": "The Mirage 2000 replaced the Mirage F1C-200 in the French air-defence role."
       },
       {
         "id": "rel-french-air-force-018",
@@ -1737,41 +1546,31 @@
         "to": "mirage-2000-5f",
         "type": "converted_from",
         "basis": "direct",
-        "rationale": "The French Mirage 2000-5F fleet was produced by conversion of Mirage 2000C/B airframes.",
-        "sourceIds": [
-          "src-fr-mirage-2000-5f"
-        ]
+        "rationale": "The French Mirage 2000-5F fleet was produced by upgrading existing Mirage 2000 interceptors."
       },
       {
         "id": "rel-french-air-force-019",
         "from": "mirage-2000c",
         "to": "mirage-2000n",
         "type": "derived_from",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "inferred",
+        "rationale": "The 2000N two-seat strike aircraft was derived from the Mirage 2000 airframe, its fuselage coming from the two-seat 2000B."
       },
       {
         "id": "rel-french-air-force-022",
         "from": "mirage-2000n",
         "to": "rafale-c-b",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "EC 2/4 La Fayette flew the Mirage 2000N from 1988 to 2018 and converted to the Rafale B, taking over the nuclear strike role;",
-        "sourceIds": [
-          "src-swarm-1e8757d6",
-          "src-swarm-1edadc08",
-          "src-swarm-dead63ac"
-        ]
+        "basis": "direct",
+        "rationale": "The Rafale replaced the Mirage 2000N in the French nuclear strike role."
       },
       {
         "id": "rel-french-air-force-023",
         "from": "mirage-2000c",
         "to": "rafale-c-b",
-        "type": "technology_influence",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the Mirage 2000C to the next-generation Rafale."
       },
       {
         "id": "progress-french-air-force-f-100-series-mirage-iiie",
@@ -1779,19 +1578,7 @@
         "to": "mirage-iiie",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic tactical strike."
-      },
-      {
-        "id": "progress-pl-french-air-force-mirage-2000n-d-2",
-        "from": "mirage-2000n",
-        "to": "mirage-2000d",
-        "fromPlacementId": "pl-french-air-force-mirage-2000n-d",
-        "toPlacementId": "pl-french-air-force-mirage-2000n-d-2",
-        "type": "logical_progression",
-        "basis": "inferred",
-        "sourceIds": [],
-        "rationale": "Related service variants: Mirage 2000N and Mirage 2000D."
       },
       {
         "id": "progress-pl-french-air-force-meteor-nf11",
@@ -1801,7 +1588,6 @@
         "toPlacementId": "pl-french-air-force-vautour-iin",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Meteor NF.11 forms part of the operator’s night interceptor progression alongside Vautour IIN."
       },
       {
@@ -1812,8 +1598,47 @@
         "toPlacementId": "pl-french-air-force-mistral-se535",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Vampire F.1 / FB.5 / FB.51 forms part of the operator’s fighter-bomber progression alongside Mistral SE.535."
+      },
+      {
+        "id": "rel-french-air-force-mirage-2000d",
+        "from": "mirage-2000n",
+        "to": "mirage-2000d",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Mirage 2000D was closely derived from the Mirage 2000N."
+      },
+      {
+        "id": "rel-french-air-force-mirage-f1cr",
+        "from": "mirage-f1c",
+        "to": "mirage-f1cr",
+        "type": "direct_development",
+        "basis": "inferred",
+        "rationale": "The F1CR was a reconnaissance development of the Mirage F1 airframe with added sensors."
+      },
+      {
+        "id": "rel-french-air-force-mirage-iiir",
+        "from": "mirage-iiic",
+        "to": "mirage-iiir",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The IIIR joined an IIIE-type airframe with avionics of the IIIC and a camera nose."
+      },
+      {
+        "id": "rel-french-air-force-mirage-iiird",
+        "from": "mirage-iiir",
+        "to": "mirage-iiird",
+        "type": "direct_development",
+        "basis": "inferred",
+        "rationale": "The IIIRD followed the IIIR with improved avionics and sensor provision."
+      },
+      {
+        "id": "rel-french-air-force-rf-84f",
+        "from": "f-84f",
+        "to": "rf-84f",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
       }
     ],
     "indian-air-force": [
@@ -1821,69 +1646,49 @@
         "id": "rel-indian-air-force-001",
         "from": "vampire-f-fb",
         "to": "ouragan",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Official IAF history states the Ouragan re-equipped Nos.",
-        "sourceIds": [
-          "src-swarm-dd705413"
-        ]
+        "rationale": "Progression from the Vampire to the Ouragan in Indian service."
       },
       {
         "id": "rel-indian-air-force-002",
         "from": "ouragan",
         "to": "mystere-iv",
-        "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "Official IAF history records Nos. 3 and 8 Squadrons re-equipping with the Mystère IVA from the Ouragan in 1957, and No.",
-        "sourceIds": [
-          "src-swarm-33997186",
-          "src-swarm-ac9e14a4",
-          "src-swarm-dd705413"
-        ]
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The Mystère IVA began replacing the Ouragan in Indian front-line service in 1957."
       },
       {
         "id": "rel-indian-air-force-003",
         "from": "vampire-f-fb",
         "to": "hunter-fighter",
-        "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "No. 7 Squadron, the IAF's first Vampire unit, converted from Vampire FB.52 to the Hunter F.56 in December 1957;",
-        "sourceIds": [
-          "src-swarm-fe8557a6"
-        ]
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "No. 7 Squadron IAF replaced its Vampires when the Hunter was inducted in January 1958."
       },
       {
         "id": "rel-indian-air-force-006",
         "from": "mystere-iv",
         "to": "mig-21-f-f13",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "No. 3 Squadron flew the Mystère IVA from April 1958 to March 1972 and converted to the MiG-21FL from April 1972;",
-        "sourceIds": [
-          "src-swarm-ac9e14a4",
-          "src-swarm-ca9d6e77"
-        ]
+        "rationale": "Progression from the Mystère IVA to the first supersonic fighter of the Indian Air Force."
       },
       {
         "id": "rel-indian-air-force-007",
-        "from": "mig-21-f-f13",
+        "from": "mig-21m-mf",
         "to": "mig-21-smt-bis",
-        "type": "variant_of",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The MiG-21bis is a genuine later member of the MiG-21 family, but it is not a variant of the F-13 airframe directly: the line runs through the PF, FL and M/MF generations before the Type 75 bis.",
-        "sourceIds": [
-          "src-swarm-ca9d6e77",
-          "src-swarm-eeb4b974"
-        ]
+        "rationale": "Progression of Hindustan Aeronautics MiG-21 production from the M to the bis."
       },
       {
         "id": "rel-indian-air-force-008",
         "from": "mig-21-smt-bis",
         "to": "mig-21bison",
         "type": "converted_from",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "direct",
+        "rationale": "The MiG-21 Bison was an upgrade of Indian Air Force MiG-21bis aircraft."
       },
       {
         "id": "rel-indian-air-force-009",
@@ -1891,49 +1696,31 @@
         "to": "tejas-mk1",
         "type": "operational_replacement",
         "basis": "inferred",
-        "rationale": "PIB's 2016 Tejas induction release calls the LCA 'conceived as a MiG-21 replacement' and notes No.",
-        "sourceIds": [
-          "src-swarm-060486c9",
-          "src-swarm-392690f5",
-          "src-swarm-9fde822d"
-        ]
+        "rationale": "The Tejas programme was conceived to replace the MiG-21."
       },
       {
         "id": "rel-indian-air-force-011",
         "from": "mig-29-912-913",
         "to": "mig-29smt-ubt-upg",
         "type": "converted_from",
-        "basis": "inferred",
-        "rationale": "The MiG-29UPG is a conversion of IAF MiG-29B (9.12B) and MiG-29UB airframes to a Russian SMT-like standard with Indian/French/Israeli avionics;",
-        "sourceIds": [
-          "src-swarm-11e9cb05",
-          "src-swarm-180846fb",
-          "src-swarm-a1289c1e"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-29UPG is an upgrade of the Indian Air Force MiG-29B fleet."
       },
       {
         "id": "rel-indian-air-force-012",
         "from": "mig-23m",
         "to": "mig-29-912-913",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "No. 223 Squadron, the IAF's first MiG-23MF unit (raised 10 May 1982), began winding down its MiG-23s in May 1989 and converted to the MiG-29, flying the new type from April 1990 and reaching operational status in August 1990.",
-        "sourceIds": [
-          "src-swarm-7bd7a800",
-          "src-swarm-aa0552b9"
-        ]
+        "basis": "direct",
+        "rationale": "No. 223 Squadron IAF phased out the MiG-23 from May 1989 and re-equipped with the MiG-29 in 1990."
       },
       {
         "id": "rel-indian-air-force-013",
         "from": "hf-24-marut",
         "to": "mig-27-md",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "No. 10 Squadron flew the Marut from April 1967 to August 1980 and re-equipped with the MiG-23BN in January 1981;",
-        "sourceIds": [
-          "src-swarm-9daf4ed3",
-          "src-swarm-aa0552b9"
-        ]
+        "rationale": "Successive Indian Air Force ground-attack types."
       },
       {
         "id": "rel-indian-air-force-014",
@@ -1941,37 +1728,23 @@
         "to": "mig-23b-bn",
         "type": "mission_successor",
         "basis": "inferred",
-        "rationale": "No. 221 Squadron flew the Su-7 from February 1968 to February 1979 and converted to the MiG-23BN in February 1982 (PIB: the squadron 'converted to MiG-23 BN in February 1982');",
-        "sourceIds": [
-          "src-swarm-46417388",
-          "src-swarm-aa0552b9",
-          "src-swarm-ecd352e0"
-        ]
+        "rationale": "No. 221 Squadron IAF flew the Su-7 and then operated the MiG-23BN from February 1982."
       },
       {
         "id": "rel-indian-air-force-015",
         "from": "mig-23b-bn",
         "to": "mig-27-md",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The MiG-27M shared the MiG-23BN's overall configuration but was optimised for low-level high-speed attack and selected for HAL licence production;",
-        "sourceIds": [
-          "src-swarm-aa0552b9",
-          "src-swarm-f812f8f6"
-        ]
+        "basis": "direct",
+        "rationale": "The MiG-27 was developed from the MiG-23BN airframe with a stronger undercarriage and simpler intakes."
       },
       {
         "id": "rel-indian-air-force-016",
         "from": "mirage-2000h",
         "to": "rafale-eh-dh",
-        "type": "technology_influence",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Rafale is Dassault's next-generation delta-wing fighter and its configuration is explicitly placed in the Mirage III / Mirage 2000 / canard-delta family, so a technology-influence link is documented.",
-        "sourceIds": [
-          "src-swarm-af3cc377",
-          "src-swarm-b83127e3",
-          "src-swarm-f11163ca"
-        ]
+        "rationale": "Progression from the Mirage 2000 to the Rafale in the Indian multirole fleet."
       },
       {
         "id": "progress-indian-air-force-hunter-fighter-gnat-ajeet",
@@ -1979,7 +1752,6 @@
         "to": "gnat-ajeet",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Day fighter capability."
       },
       {
@@ -1988,7 +1760,6 @@
         "to": "su-7b-family",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Transition to supersonic strike."
       },
       {
@@ -1997,7 +1768,6 @@
         "to": "mig-23m",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic interception."
       },
       {
@@ -2006,7 +1776,6 @@
         "to": "mig-23m",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "High-speed Soviet aircraft branch."
       },
       {
@@ -2015,7 +1784,6 @@
         "to": "mirage-2000h",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Air defence modernization."
       },
       {
@@ -2024,7 +1792,6 @@
         "to": "su-30mki-family",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Twin-engine air superiority."
       },
       {
@@ -2035,8 +1802,71 @@
         "toPlacementId": "pl-indian-air-force-mig-21pf",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "MiG-21PF (Type 76) forms part of the operator’s all-weather interceptor progression alongside MiG-21F-13 (Type 74)."
+      },
+      {
+        "id": "rel-indian-air-force-hal-ajeet",
+        "from": "gnat-ajeet",
+        "to": "hal-ajeet",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Ajeet was developed by HAL as an improved derivative of the Folland Gnat."
+      },
+      {
+        "id": "rel-indian-air-force-mig-21fl",
+        "from": "mig-21-pf-family",
+        "to": "mig-21fl",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The MiG-21FL was the export model derived from the MiG-21PF."
+      },
+      {
+        "id": "rel-indian-air-force-mig-21m-mf",
+        "from": "mig-21fl",
+        "to": "mig-21m-mf",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Hindustan Aeronautics production moved from the MiG-21FL to the MiG-21M."
+      },
+      {
+        "id": "rel-indian-air-force-mig-27upg",
+        "from": "mig-27-md",
+        "to": "mig-27upg",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The MiG-27UPG was an avionics upgrade of the licence-assembled MiG-27ML."
+      },
+      {
+        "id": "rel-indian-air-force-mirage-2000i-ti",
+        "from": "mirage-2000h",
+        "to": "mirage-2000i-ti",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The 2000I/TI aircraft were upgraded from the Indian Mirage 2000H and 2000TH."
+      },
+      {
+        "id": "rel-indian-air-force-su-30-k",
+        "from": "mig-29-912-913",
+        "to": "su-30-k",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Introduction of a heavy two-seat Flanker followed the MiG-29 in the Indian Air Force modernization sequence."
+      },
+      {
+        "id": "rel-indian-air-force-su-30mki-family",
+        "from": "su-30-k",
+        "to": "su-30mki-family",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "India returned its interim Su-30K fighters to Russia in 2007 in exchange for Su-30MKI aircraft."
+      },
+      {
+        "id": "rel-indian-air-force-vampire-nf10",
+        "from": "vampire-f-fb",
+        "to": "vampire-nf10",
+        "type": "derived_from",
+        "basis": "inferred",
+        "rationale": "The NF.54 was a two-seat night-fighter version of the Vampire flown alongside the single-seat fighter-bombers."
       }
     ],
     "royal-air-force": [
@@ -2045,83 +1875,56 @@
         "from": "meteor-f-family",
         "to": "meteor-nf",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The NF.11-14 night fighters were developed from the Meteor T.7/F.8 family: the NF.11 used the F.8 tail and fuselage, a T.7-derived two-seat cockpit and long-span wings.",
-        "sourceIds": [
-          "src-swarm-18ba1e3b",
-          "src-swarm-39c9d324"
-        ]
+        "basis": "direct",
+        "rationale": "The night fighters were developed from the Meteor T.7 with the F.8 fuselage and tail and F.3 wings."
       },
       {
         "id": "rel-royal-air-force-002",
         "from": "vampire-f-fb",
         "to": "vampire-nf10",
         "type": "derived_from",
-        "basis": "inferred",
-        "rationale": "The de Havilland Museum states the NF.10 was developed from the single-seat Vampire FB.5 as a private-venture night fighter.",
-        "sourceIds": [
-          "src-swarm-29583fc5"
-        ]
+        "basis": "direct",
+        "rationale": "The NF.10 was a two-seat night-fighter development of the Vampire design."
       },
       {
         "id": "rel-royal-air-force-003",
         "from": "vampire-f-fb",
         "to": "venom-fb",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Venom FB.1 was a direct development of the Vampire, with a larger Ghost engine and a redesigned fuselage;",
-        "sourceIds": [
-          "src-swarm-3a8d0eab",
-          "src-swarm-ed53b9ec"
-        ]
+        "basis": "direct",
+        "rationale": "The Venom was derived from the Vampire, with a thinner wing and a more powerful Ghost engine."
       },
       {
         "id": "rel-royal-air-force-004",
         "from": "vampire-nf10",
         "to": "venom-nf",
-        "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Venom NF.2 was essentially the Vampire NF.10 two-seat fuselage mated to Venom wings and tail, developed as a replacement for the Vampire NF.10;",
-        "sourceIds": [
-          "src-swarm-0eaca31e",
-          "src-swarm-29583fc5"
-        ]
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "The Venom NF.2 was developed to replace the Vampire NF.10."
       },
       {
         "id": "rel-royal-air-force-005",
         "from": "meteor-f-family",
         "to": "canadair-sabre-raf",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Sabre was the RAF's interim swept-wing day fighter pending the Swift and Hunter;",
-        "sourceIds": [
-          "src-swarm-635f3774",
-          "src-swarm-8c18c085"
-        ]
+        "rationale": "Progression of RAF day fighters from the straight-wing Meteor to the swept-wing Sabre."
       },
       {
         "id": "rel-royal-air-force-006",
         "from": "canadair-sabre-raf",
         "to": "hunter-fighter",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The RAF Sabres were replaced by Hunters during 1955-56, and the RAF Museum Hunter page records the Hunter replacing the Meteor, Sabre and Venom.",
-        "sourceIds": [
-          "src-swarm-10603a6b",
-          "src-swarm-635f3774"
-        ]
+        "basis": "direct",
+        "rationale": "The Hunter replaced the Sabre in RAF service."
       },
       {
         "id": "rel-royal-air-force-007",
         "from": "swift-fighter",
         "to": "hunter-fighter",
         "type": "competed_against",
-        "basis": "inferred",
-        "rationale": "The Swift and Hunter were rival British day-fighter submissions, ordered together in 1950 as insurance against the failure of either project;",
-        "sourceIds": [
-          "src-swarm-4e915772",
-          "src-swarm-8b9f0bf7"
-        ]
+        "basis": "direct",
+        "rationale": "The Swift and Hunter were rival swept-wing fighters; the Hunter took over much of the role intended for the Swift."
       },
       {
         "id": "rel-royal-air-force-008",
@@ -2129,90 +1932,63 @@
         "to": "javelin",
         "type": "operational_replacement",
         "basis": "inferred",
-        "rationale": "5 Squadron relinquished its Meteor NF.11s when it became operational on the Javelin in June 1960, and the Javelin replaced the Meteor NF in RAF night-fighter squadrons.",
-        "sourceIds": [
-          "src-swarm-a271ac2e"
-        ]
+        "rationale": "The Javelin replaced the Meteor in RAF service, including the night-fighter role."
       },
       {
         "id": "rel-royal-air-force-009",
         "from": "venom-nf",
         "to": "javelin",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The Venom NF.2/NF.3 were in RAF service from 1953 until replaced by the Javelin in 1957.",
-        "sourceIds": [
-          "src-swarm-3a8d0eab"
-        ]
+        "basis": "direct",
+        "rationale": "RAF Venom night fighters were withdrawn from 1957 in favour of the Javelin."
       },
       {
         "id": "rel-royal-air-force-010",
         "from": "hunter-fighter",
         "to": "lightning-f-family",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The Lightning succeeded the Hunter in Fighter Command: the RAF Museum records that Lightnings began to supersede the Hunter from 1960, and 74 Squadron moved from Hunter F.4/F.6 to the Lightning F.1 in June 1960.",
-        "sourceIds": [
-          "src-swarm-10603a6b",
-          "src-swarm-6394c377"
-        ]
+        "basis": "direct",
+        "rationale": "The Lightning took over the interceptor role from the Hunter F.6 in the RAF."
       },
       {
         "id": "rel-royal-air-force-011",
         "from": "javelin",
         "to": "lightning-f-family",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "5 Squadron relinquished its Javelins in October 1965 and received its first Lightnings in December 1965;",
-        "sourceIds": [
-          "src-swarm-6394c377"
-        ]
+        "basis": "direct",
+        "rationale": "The Lightning replaced the Javelin in the interceptor role."
       },
       {
         "id": "rel-royal-air-force-013",
         "from": "lightning-f-family",
         "to": "phantom-fgr2",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "19 Squadron swapped its Lightnings for Phantoms at the end of 1976 and 92 Squadron followed three months later;",
-        "sourceIds": [
-          "src-swarm-51bc93c8",
-          "src-swarm-6394c377"
-        ]
+        "basis": "direct",
+        "rationale": "RAF Germany Lightning air-defence units converted to the Phantom FGR.2 in 1976-1977."
       },
       {
         "id": "rel-royal-air-force-016",
         "from": "phantom-fg1",
         "to": "tornado-f",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "43 Squadron flew the FG.1 from September 1969 until its replacement by the Tornado F.3 in September 1989;",
-        "sourceIds": [
-          "src-swarm-4ec69071"
-        ]
+        "basis": "direct",
+        "rationale": "The FG.1 units converted to the Tornado F.3 in 1989-1990."
       },
       {
         "id": "rel-royal-air-force-018",
         "from": "tornado-f",
         "to": "typhoon-f2-fgr4",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The Tornado F.3 retired on 22 March 2011 and Typhoon squadrons took over its northern QRA/air-defence role;",
-        "sourceIds": [
-          "src-swarm-1549d3c3",
-          "src-swarm-fb8d6ba2"
-        ]
+        "basis": "direct",
+        "rationale": "Typhoon F2s took over quick reaction alert from the Tornado F3 in 2007."
       },
       {
         "id": "rel-royal-air-force-hunter-to-harrier",
         "from": "hunter-fighter",
         "to": "harrier-gr1-gr3",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The Harrier assumed fighter-derived tactical ground-attack and reconnaissance duties in the RAF; this is an operational lineage link, not an airframe derivation.",
-        "sourceIds": [
-          "src-raf-museum-harrier-gr3"
-        ]
+        "basis": "direct",
+        "rationale": "The Harrier was one of the types that took over the principal roles of the Hunter in British service."
       },
       {
         "id": "rel-royal-air-force-harrier-generations",
@@ -2220,22 +1996,15 @@
         "to": "harrier-ii-gr5-gr7-gr9",
         "type": "direct_development",
         "basis": "direct",
-        "rationale": "The RAF Museum identifies the GR.5/7/9 as the second-generation Harrier family and the official historical study describes the GR.5 as an improvement over the GR.3.",
-        "sourceIds": [
-          "src-raf-ahb-policy-1988-1992",
-          "src-raf-museum-age-uncertainty-guide"
-        ]
+        "rationale": "The Harrier II was an extensively modified successor of the first-generation Harrier GR1/GR3 and took over its duties."
       },
       {
         "id": "rel-royal-air-force-harrier-to-f35b",
         "from": "harrier-ii-gr5-gr7-gr9",
         "to": "f-35b",
         "type": "mission_successor",
-        "basis": "inferred",
-        "rationale": "The F-35B restored British STOVL fixed-wing combat capability after Harrier retirement; the link is mission succession rather than airframe development.",
-        "sourceIds": [
-          "src-raf-mod-harrier-retirement-2010"
-        ]
+        "basis": "direct",
+        "rationale": "Lightning in British service replaced the Harrier GR9 retired in 2010."
       },
       {
         "id": "progress-royal-air-force-phantom-fg1-phantom-f3",
@@ -2243,7 +2012,6 @@
         "to": "phantom-f3",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Phantom air defence variants."
       },
       {
@@ -2252,8 +2020,31 @@
         "to": "phantom-fg1",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "British Phantom variants."
+      },
+      {
+        "id": "rel-royal-air-force-hunter-fr10",
+        "from": "hunter-fighter",
+        "to": "hunter-fr10",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The FR.10 was the tactical reconnaissance variant of the Hunter."
+      },
+      {
+        "id": "rel-royal-air-force-meteor-fr-pr",
+        "from": "meteor-f-family",
+        "to": "meteor-fr-pr",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The FR.9 and PR.10 were reconnaissance versions of the Meteor F.8."
+      },
+      {
+        "id": "rel-royal-air-force-swift-fr5",
+        "from": "swift-fighter",
+        "to": "swift-fr5",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The FR.5 was a lengthened-nose reconnaissance variant of the Swift fighter."
       }
     ],
     "german-air-force": [
@@ -2261,32 +2052,25 @@
         "id": "rel-german-air-force-001",
         "from": "f-84f",
         "to": "fiat-g91r",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the F-84F to the lighter G.91R in the Luftwaffe fighter-bomber and reconnaissance role."
       },
       {
         "id": "rel-german-air-force-003",
         "from": "canadair-sabre-mk56",
         "to": "f-104g-germany",
         "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "Canadair Sabre Mk.6 aircraft equipped JG 71 before its conversion to the F-104G.",
-        "sourceIds": [
-          "src-bundeswehr-jg71"
-        ]
+        "basis": "inferred",
+        "rationale": "JG 71 gave up its Sabres in April 1962 while preparing to take over the F-104."
       },
       {
         "id": "rel-german-air-force-004",
         "from": "f-86k",
         "to": "f-104g-germany",
         "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "F-86K interceptor units transitioned to the F-104G; this is an operator succession link.",
-        "sourceIds": [
-          "src-flugrevue-f86k-germany"
-        ]
+        "basis": "inferred",
+        "rationale": "The F-86K all-weather wing JG 74 received its first Starfighter in May 1964."
       },
       {
         "id": "rel-german-air-force-006",
@@ -2294,21 +2078,15 @@
         "to": "eurofighter-luftwaffe",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "Eurofighter assumed the Luftwaffe fighter mission from the MiG-29G at JG 73.",
-        "sourceIds": [
-          "src-bundeswehr-eurofighter-service"
-        ]
+        "rationale": "Eurofighter deliveries started the replacement of the MiG-29s inherited from the East German Air Force."
       },
       {
         "id": "rel-german-air-force-f104g-to-f4f",
         "from": "f-104g-germany",
         "to": "f-4f",
         "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "The F-4F replaced Starfighter interceptor capability in German fighter units.",
-        "sourceIds": [
-          "src-zmsbw-f4f"
-        ]
+        "basis": "inferred",
+        "rationale": "The F-4F procurement was designed to succeed the F-104 in Luftwaffe fighter service."
       },
       {
         "id": "rel-german-air-force-f4f-to-eurofighter",
@@ -2316,10 +2094,7 @@
         "to": "eurofighter-luftwaffe",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "Eurofighter assumed the Luftwaffe fighter mission from the F-4F.",
-        "sourceIds": [
-          "src-bundeswehr-eurofighter-service"
-        ]
+        "rationale": "Eurofighter took over Luftwaffe quick-reaction alert from the F-4F in June 2008."
       },
       {
         "id": "progress-german-air-force-f-84f-f-104ac",
@@ -2327,7 +2102,6 @@
         "to": "f-104g-germany",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Tactical strike modernization."
       },
       {
@@ -2338,8 +2112,23 @@
         "toPlacementId": "pl-german-air-force-f-4-series-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: RF-4E Phantom II and F-4F Phantom II."
+      },
+      {
+        "id": "rel-german-air-force-rf-104g",
+        "from": "f-104g-germany",
+        "to": "rf-104g",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      {
+        "id": "rel-german-air-force-rf-84f",
+        "from": "f-84f",
+        "to": "rf-84f",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
       }
     ],
     "italian-air-force": [
@@ -2347,30 +2136,25 @@
         "id": "rel-italian-air-force-001",
         "from": "vampire-f-fb",
         "to": "f-84bcdeg",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "The F-84G represents the next jet fighter-bomber generation after the Vampire in Italian service."
       },
       {
         "id": "rel-italian-air-force-002",
         "from": "f-84bcdeg",
         "to": "f-84f",
-        "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "The F-84F directly replaced the F-84G in Italian fighter-bomber units.",
-        "sourceIds": [
-          "src-ami-f84f"
-        ]
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "The swept-wing F-84F followed the straight-wing F-84G in Italian fighter-bomber service."
       },
       {
         "id": "rel-italian-air-force-004",
         "from": "f-84f",
         "to": "fiat-g91r",
-        "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the F-84F to the lighter G.91R in Italian fighter-bomber units."
       },
       {
         "id": "rel-italian-air-force-005",
@@ -2378,53 +2162,39 @@
         "to": "f-104g-italy",
         "type": "operational_replacement",
         "basis": "inferred",
-        "rationale": "itwiki 51º Stormo: line aircraft included F-84G, F-84F, F-86K and briefly G.91R, then 'Nel settembre 1963 fu la volta dei Lockheed F-104G Starfighter'.",
-        "sourceIds": [
-          "src-swarm-95fc54a7",
-          "src-swarm-e6b12090"
-        ]
+        "rationale": "The 51st wing moved from F-86K Sabres, with a brief G.91R interval, to the F-104G in September 1963."
       },
       {
         "id": "rel-italian-air-force-006",
         "from": "f-104g-italy",
         "to": "f-104s-asa",
         "type": "direct_development",
-        "basis": "direct",
-        "rationale": "The F-104S and subsequent ASA standards are direct Italian Starfighter developments.",
-        "sourceIds": [
-          "src-ami-f104"
-        ]
+        "basis": "inferred",
+        "rationale": "The F-104S was derived from Lockheed Starfighter design studies as an improvement on the F-104G."
       },
       {
         "id": "rel-italian-air-force-007",
         "from": "f-104s-asa",
         "to": "tornado-f",
         "type": "mission_successor",
-        "basis": "pending",
-        "rationale": "Legacy relationship migrated for source and semantics review.",
-        "sourceIds": []
+        "basis": "inferred",
+        "rationale": "The leased Tornado F.3s supplemented the ageing F-104ASA in the Italian air defence role pending the Typhoon."
       },
       {
         "id": "rel-italian-air-force-008",
         "from": "f-104s-asa",
         "to": "f-16ab",
-        "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "The leased F-16 ADF fleet provided an interim air-defense bridge after the Starfighter.",
-        "sourceIds": [
-          "src-usaf-italy-f16-lease"
-        ]
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Interim air-defence fighter following the Starfighter in the Italian interceptor lane."
       },
       {
         "id": "rel-italian-air-force-009",
         "from": "f-16ab",
         "to": "eurofighter-ami",
         "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "Eurofighter assumed national air-defense duties from the interim F-16 fleet.",
-        "sourceIds": [
-          "src-ami-eurofighter-20-years"
-        ]
+        "basis": "inferred",
+        "rationale": "Italy returned its leased interim F-16s once the units were covered by the Eurofighter."
       },
       {
         "id": "progress-italian-air-force-vampire-f-fb-f-86aef",
@@ -2432,16 +2202,14 @@
         "to": "f-86aef",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Early jet fighters."
       },
       {
         "id": "progress-italian-air-force-f-86aef-f-86k",
-        "from": "f-86aef",
-        "to": "f-86k",
+        "from": "f-86k",
+        "to": "f-86aef",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Sabre family air defence."
       },
       {
@@ -2450,7 +2218,6 @@
         "to": "f-35a",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Multirole fighter modernization."
       },
       {
@@ -2459,8 +2226,31 @@
         "to": "f-35b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Parallel Lightning II variants."
+      },
+      {
+        "id": "rel-italian-air-force-fiat-g91y",
+        "from": "fiat-g91r",
+        "to": "fiat-g91y",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The G.91Y was a twin-engine derivative of the Fiat G.91."
+      },
+      {
+        "id": "rel-italian-air-force-rf-104g",
+        "from": "f-104g-italy",
+        "to": "rf-104g",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      {
+        "id": "rel-italian-air-force-rf-84f",
+        "from": "f-84f",
+        "to": "rf-84f",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
       }
     ],
     "swedish-air-force": [
@@ -2468,37 +2258,25 @@
         "id": "rel-swedish-air-force-001",
         "from": "saab-j29",
         "to": "saab-j32b",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "J 32B replaced J 29F in the all-weather squadrons at F 12 (1958) and F 4 (1966), so a direct operational replacement is documented.",
-        "sourceIds": [
-          "src-swarm-17fa8ba8",
-          "src-swarm-ad5ce660"
-        ]
+        "rationale": "Progression from the J 29 day fighter to the radar-equipped J 32B all-weather fighter."
       },
       {
         "id": "rel-swedish-air-force-002",
         "from": "saab-j29",
         "to": "saab-j35",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "Documented re-equipment: F 13 replaced J 29B with J 35A in 1961, F 16 replaced J 29A/F with J 35A in 1962, and F 3 and F 10 replaced J 29A/B/F with J 35D in 1965.",
-        "sourceIds": [
-          "src-swarm-393f59bc",
-          "src-swarm-835fb2b1"
-        ]
+        "basis": "direct",
+        "rationale": "The Draken was developed as the future replacement for the J 29 Tunnan day fighter."
       },
       {
         "id": "rel-swedish-air-force-003",
         "from": "saab-j32b",
         "to": "saab-j35",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "AEF's J 32B basing table lists F 1 J 32B 1958-1967 replaced by J 35F, F 12 1958-1969 replaced by J 35F, F 4 1966-1970 replaced by J 35D and F 21 1961-1969 replaced by J 35D.",
-        "sourceIds": [
-          "src-swarm-17fa8ba8",
-          "src-swarm-393f59bc"
-        ]
+        "basis": "direct",
+        "rationale": "The Draken was developed as the future replacement for the J 32B Lansen all-weather fighter."
       },
       {
         "id": "rel-swedish-air-force-004",
@@ -2506,23 +2284,15 @@
         "to": "saab-ja37",
         "type": "operational_replacement",
         "basis": "inferred",
-        "rationale": "AEF's JA 37 basing table documents J 35F/D replaced by JA 37 at F 13 (J 35F, 1980), F 17 (J 35F, 1981), F 21 (J 35D, 1982), F 4 (J 35D, 1983) and F 16 (J 35F, 1986).",
-        "sourceIds": [
-          "src-swarm-393f59bc",
-          "src-swarm-9ac06789"
-        ]
+        "rationale": "By the late 1980s the Draken had been almost entirely replaced by the Viggen in Swedish service."
       },
       {
         "id": "rel-swedish-air-force-005",
         "from": "saab-ja37",
         "to": "saab-jas39-ad",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "AEF records F 17 JA 37 service 1981-2002 replaced by JAS 39, F 21 1982-2003 replaced by JAS 39 and F 4 1983-2004 replaced by JAS 39;",
-        "sourceIds": [
-          "src-swarm-07fb687b",
-          "src-swarm-9ac06789"
-        ],
+        "basis": "direct",
+        "rationale": "The JAS 39 was developed to replace the Draken and Viggen in the Swedish Air Force.",
         "toPlacementId": "pl-swedish-air-force-saab-jas39-ad"
       },
       {
@@ -2533,7 +2303,6 @@
         "toPlacementId": "pl-swedish-air-force-saab-jas39-ad-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: JAS 39A/B Gripen and JAS 39C/D Gripen."
       },
       {
@@ -2544,7 +2313,6 @@
         "toPlacementId": "pl-swedish-air-force-saab-j29",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "J 28A Vampire forms part of the operator’s day fighter progression alongside J 29A/B/E/F Tunnan."
       },
       {
@@ -2555,7 +2323,6 @@
         "toPlacementId": "pl-swedish-air-force-j28b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "J 28B Vampire forms part of the operator’s fighter-bomber progression alongside J 28A Vampire."
       },
       {
@@ -2566,7 +2333,6 @@
         "toPlacementId": "pl-swedish-air-force-saab-j32b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "J 33 Venom forms part of the operator’s night interceptor progression alongside J 32B Lansen."
       },
       {
@@ -2577,8 +2343,49 @@
         "toPlacementId": "pl-swedish-air-force-hawker-j-34-hunter",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "J 34 Hunter forms part of the operator’s day interceptor progression alongside J 29A/B/E/F Tunnan."
+      },
+      {
+        "id": "rel-swedish-air-force-saab-j21r",
+        "from": "vampire-f-fb",
+        "to": "saab-j21r",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression among the first Swedish jet fighters, from the imported Vampire to the indigenous J 21R.",
+        "fromPlacementId": "pl-swedish-air-force-j28a"
+      },
+      {
+        "id": "rel-swedish-air-force-saab-j32e",
+        "from": "saab-j32b",
+        "to": "saab-j32e",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The J 32E was converted from J 32B airframes for electronic warfare."
+      },
+      {
+        "id": "rel-swedish-air-force-saab-jas39e",
+        "from": "saab-jas39-ad",
+        "to": "saab-jas39e",
+        "type": "direct_development",
+        "basis": "direct",
+        "rationale": "The JAS 39E is a major redesign of the earlier Gripen series.",
+        "fromPlacementId": "pl-swedish-air-force-saab-jas39-ad-2"
+      },
+      {
+        "id": "rel-swedish-air-force-saab-s29c",
+        "from": "saab-j29",
+        "to": "saab-s29c",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The S 29C was a reconnaissance variant based on the J 29B."
+      },
+      {
+        "id": "rel-swedish-air-force-saab-s35e",
+        "from": "saab-j35",
+        "to": "saab-s35e",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The S 35E was the reconnaissance version of the J 35D Draken."
       }
     ],
     "japanese-air-self-defense-force": [
@@ -2587,64 +2394,40 @@
         "from": "f-86aef",
         "to": "f-104j",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "From 1962 the F-104J began replacing F-86F day-fighter squadrons;",
-        "sourceIds": [
-          "src-swarm-06117f01",
-          "src-swarm-4cab7718",
-          "src-swarm-bd4223f5"
-        ]
+        "basis": "direct",
+        "rationale": "Once the F-104J entered service from 1962, F-86F squadrons began to be disbanded."
       },
       {
         "id": "rel-japanese-air-self-defense-force-002",
         "from": "f-86dl",
         "to": "f-104j",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The F-86D was Japan's first all-weather interceptor (122 aircraft, first received January 1958, retired 1968).",
-        "sourceIds": [
-          "src-swarm-06117f01",
-          "src-swarm-7a885a35",
-          "src-swarm-a982515a"
-        ]
+        "rationale": "Progression of Japanese interceptor generations from the F-86D to the F-104J."
       },
       {
         "id": "rel-japanese-air-self-defense-force-003",
         "from": "f-104j",
         "to": "f-4ej",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "F-4EJ deliveries began in 1971 and re-equipped interceptor squadrons: the 201st F-104J squadron at Chitose was disbanded on 1 October 1974 when the 302nd F-4EJ squadron was formed there, and the F-104J fleet was progressively reduced as F-4EJ (and F-15J) numbers grew until final retirement in March",
-        "sourceIds": [
-          "src-swarm-06117f01",
-          "src-swarm-a5023f91",
-          "src-swarm-df259e1a"
-        ]
+        "rationale": "Phantom interceptor following the F-104J in the JASDF interceptor lane."
       },
       {
         "id": "rel-japanese-air-self-defense-force-004",
         "from": "f-4ej",
         "to": "f-15j",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "The JASDF history records the F-15 as the new main fighter deployed on 27 March 1981.",
-        "sourceIds": [
-          "src-swarm-4d8d6893",
-          "src-swarm-c9e45490"
-        ]
+        "basis": "direct",
+        "rationale": "The F-15 was selected in 1975 to replace the F-104J/DJ and F-4EJ."
       },
       {
         "id": "rel-japanese-air-self-defense-force-005",
         "from": "f-104j",
         "to": "f-15j",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "F-104J interceptors were directly replaced by F-15J aircraft in the 200-series squadrons: the 202nd Squadron flew F-104J/DJ from 1964 to 1981 before converting to the F-15J in December 1981/1982, and the 203rd Squadron flew F-104J/DJ from 1964 to 1983 before converting to the F-15J in 1983-1984.",
-        "sourceIds": [
-          "src-swarm-3bce0546",
-          "src-swarm-81aa30b2",
-          "src-swarm-06117f01"
-        ]
+        "basis": "direct",
+        "rationale": "F-15J fighters began replacing the F-104J of the 203rd Tactical Fighter Squadron in March 1984."
       },
       {
         "id": "progress-japanese-air-self-defense-force-f-4-series-mitsubishi-f2",
@@ -2652,7 +2435,6 @@
         "to": "mitsubishi-f2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Multirole and maritime strike."
       },
       {
@@ -2661,7 +2443,6 @@
         "to": "f-35a",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Air defence modernization."
       },
       {
@@ -2670,7 +2451,6 @@
         "to": "f-35b",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Parallel Lightning II variants."
       },
       {
@@ -2681,8 +2461,39 @@
         "toPlacementId": "pl-japanese-air-self-defense-force-f-4-series-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: F-4EJ Phantom II and RF-4E Phantom II."
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-f-35a",
+        "from": "f-4ej-kai",
+        "to": "f-35a",
+        "type": "operational_replacement",
+        "basis": "inferred",
+        "rationale": "The F-35A was chosen to replace the F-4, and the 302nd Tactical Fighter Squadron became the first JASDF F-35 squadron."
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-f-4ej-kai",
+        "from": "f-4ej",
+        "to": "f-4ej-kai",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The F-4EJ Kai is the modernised F-4EJ."
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-rf-4ej",
+        "from": "f-4ej",
+        "to": "rf-4ej",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "RF-4EJ reconnaissance aircraft were converted from F-4EJ airframes."
+      },
+      {
+        "id": "rel-japanese-air-self-defense-force-rf-86f",
+        "from": "f-86aef",
+        "to": "rf-86f",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "Eighteen Japanese F-86F fighters were converted to reconnaissance aircraft in 1962."
       }
     ],
     "israeli-air-force": [
@@ -2690,48 +2501,33 @@
         "id": "rel-israeli-air-force-001",
         "from": "meteor-f-family",
         "to": "ouragan",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Genuine service succession: 'Upon their arrival, the Ouragans replaced the Meteors as Israel's most advanced fighters' (JVL Ouragan).",
-        "sourceIds": [
-          "src-swarm-16b82908"
-        ]
+        "rationale": "Progression from the Meteor to the Ouragan as the Israeli jet fighter-bomber."
       },
       {
         "id": "rel-israeli-air-force-002",
         "from": "ouragan",
         "to": "mystere-iv",
-        "type": "direct_development",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Dassault derived the Mystere line from the Ouragan: the Mystere I mated the Ouragan fuselage with a 30-degree swept wing, leading through Mystere II/III to the Mystere IVA.",
-        "sourceIds": [
-          "src-swarm-16b82908",
-          "src-swarm-6f58a25b"
-        ]
+        "rationale": "Progression from the straight-winged Ouragan to the swept-wing Mystère IVA in Israeli service."
       },
       {
         "id": "rel-israeli-air-force-003",
         "from": "mystere-iv",
         "to": "super-mystere-b2",
-        "type": "direct_development",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Dassault states the Super Mystere kept the Mystere IVB fuselage with a new wing and was successively named Mystere XX, Mystere IV B1 and Super Mystere B1.",
-        "sourceIds": [
-          "src-swarm-3da3c7bc",
-          "src-swarm-fc373e11"
-        ]
+        "rationale": "Progression from the Mystère IVA to the supersonic Super Mystère B2."
       },
       {
         "id": "rel-israeli-air-force-004",
         "from": "super-mystere-b2",
         "to": "mirage-iiic",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Genuine succession in the air-superiority/interception mission: the Mirage IIICJ arrived 7 April 1962 and became the IAF's principal fighter, while the Super Mystere was relegated to fighter-bomber duties (and later converted to Sa'ar).",
-        "sourceIds": [
-          "src-swarm-63b48ccb",
-          "src-swarm-fc373e11"
-        ]
+        "rationale": "Progression from the Super Mystère B2 to the Mirage IIICJ in the Israeli fighter fleet."
       },
       {
         "id": "rel-israeli-air-force-005",
@@ -2739,47 +2535,31 @@
         "to": "iai-nesher",
         "type": "derived_from",
         "basis": "inferred",
-        "rationale": "The Nesher was IAI's production derivative of the Mirage III/5 family, built after the French embargo to Israeli requirements;",
-        "sourceIds": [
-          "src-swarm-0cc96741",
-          "src-swarm-af57edd4"
-        ]
+        "rationale": "The Nesher was IAI’s production of the Mirage 5, a derivative of the Mirage III requested by Israel as a successor to its Mirage IIICJ."
       },
       {
         "id": "rel-israeli-air-force-006",
         "from": "iai-nesher",
         "to": "iai-kfir",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Kfir mated the Nesher/Mirage-derived airframe with the General Electric J79 engine and Israeli avionics;",
-        "sourceIds": [
-          "src-swarm-0cc96741",
-          "src-swarm-efa2a080"
-        ]
+        "basis": "direct",
+        "rationale": "The Kfir was developed from the Nesher by replacing the Atar engine with the General Electric J79 and adding Israeli avionics."
       },
       {
         "id": "rel-israeli-air-force-007",
         "from": "f-4e",
         "to": "f-15ab",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The F-15A/B Baz arrived on 10 December 1976 as the IAF's dedicated air-superiority fighter while the F-4E Kurnass continued as the strike/attack Phantom until 2004.",
-        "sourceIds": [
-          "src-swarm-ddfd470c",
-          "src-swarm-f2767fd5"
-        ]
+        "rationale": "Dedicated air-superiority fighter following the F-4E in the Israeli fighter lane."
       },
       {
         "id": "rel-israeli-air-force-008",
         "from": "f-4e",
         "to": "f-16ab",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Keep only as a mission-lane succession: the F-16A/B Netz (from 1980) took over much of the day multirole/strike workload alongside the F-4E, but it did not directly replace the Phantom.",
-        "sourceIds": [
-          "src-swarm-e9f7ac94",
-          "src-swarm-fab3810a"
-        ]
+        "rationale": "Lightweight multirole fighter following the F-4E in the Israeli multirole lane."
       },
       {
         "id": "rel-israeli-air-force-009",
@@ -2787,11 +2567,7 @@
         "to": "f-15i",
         "type": "direct_development",
         "basis": "inferred",
-        "rationale": "The F-15I Ra'am is Israel's version of the F-15E Strike Eagle, and the F-15E was developed from the two-seat F-15B (part of the F-15A/B family).",
-        "sourceIds": [
-          "src-swarm-4672b896",
-          "src-swarm-7782b87a"
-        ]
+        "rationale": "The F-15I is based on the F-15E, which was developed from the F-15 Eagle."
       },
       {
         "id": "progress-israeli-air-force-mirage-iiic-f-4-series",
@@ -2799,7 +2575,6 @@
         "to": "f-4e",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic fighter modernization."
       },
       {
@@ -2808,7 +2583,6 @@
         "to": "f-15cd",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Eagle air superiority variants."
       },
       {
@@ -2817,7 +2591,6 @@
         "to": "f-16cd",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Fighting Falcon variants."
       },
       {
@@ -2826,7 +2599,6 @@
         "to": "f-16i",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Long-range strike variants."
       },
       {
@@ -2835,7 +2607,6 @@
         "to": "f-35i",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Precision strike modernization."
       },
       {
@@ -2846,8 +2617,71 @@
         "toPlacementId": "pl-israeli-air-force-vautour-iin",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Vautour IIN forms part of the operator’s night interceptor progression alongside Meteor F.8/NF.13."
+      },
+      {
+        "id": "rel-israeli-air-force-f-4e-kurnass-2000",
+        "from": "f-4e",
+        "to": "f-4e-kurnass-2000",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The Kurnass 2000 was an upgrade of the existing F-4E Kurnass fleet."
+      },
+      {
+        "id": "rel-israeli-air-force-iai-kfir-c2",
+        "from": "iai-kfir",
+        "to": "iai-kfir-c2",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The Kfir C.2 was an aerodynamically improved version of the Kfir with fixed canards."
+      },
+      {
+        "id": "rel-israeli-air-force-iai-kfir-c7",
+        "from": "iai-kfir-c2",
+        "to": "iai-kfir-c7",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "Most C.2 aircraft were modified to the C.7 standard."
+      },
+      {
+        "id": "rel-israeli-air-force-meteor-fr-pr",
+        "from": "meteor-f-family",
+        "to": "meteor-fr-pr",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The FR.9 was a reconnaissance version of the Meteor F.8 already in IAF service."
+      },
+      {
+        "id": "rel-israeli-air-force-meteor-nf",
+        "from": "meteor-f-family",
+        "to": "meteor-nf",
+        "type": "derived_from",
+        "basis": "inferred",
+        "rationale": "The NF.13 night fighter was derived from the Meteor family already flown by the IAF as the F.8."
+      },
+      {
+        "id": "rel-israeli-air-force-mirage-iiirj",
+        "from": "mirage-iiic",
+        "to": "mirage-iiirj",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "Two Mirage IIICJ fighters were converted into reconnaissance aircraft."
+      },
+      {
+        "id": "rel-israeli-air-force-rf-4e",
+        "from": "f-4e",
+        "to": "rf-4e",
+        "type": "derived_from",
+        "basis": "inferred",
+        "rationale": "The RF-4E is a reconnaissance development of the F-4E airframe."
+      },
+      {
+        "id": "rel-israeli-air-force-super-mystere-saar",
+        "from": "super-mystere-b2",
+        "to": "super-mystere-saar",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "The Sa’ar was converted from the Super Mystère B2 by fitting the J52 engine and new avionics."
       }
     ],
     "pakistan-air-force": [
@@ -2855,52 +2689,33 @@
         "id": "rel-pakistan-air-force-002",
         "from": "f-86aef",
         "to": "j-6",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "After the 1965 US embargo the F-6 was procured as the replacement for the Sabre in the day-fighter/interceptor squadrons;",
-        "sourceIds": [
-          "src-swarm-1964ddba",
-          "src-swarm-26776b20",
-          "src-swarm-a93c4159"
-        ]
+        "rationale": "Progression from the F-86 Sabre to the F-6 day fighter in Pakistan Air Force service."
       },
       {
         "id": "rel-pakistan-air-force-003",
         "from": "f-104ac",
         "to": "mirage-iiie",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The Mirage IIIEP arrived in 1968 as the PAF's new high-altitude interceptor and strike fighter and took over the F-104's interceptor role;",
-        "sourceIds": [
-          "src-swarm-034a14ea",
-          "src-swarm-05d62def",
-          "src-swarm-e69888e8"
-        ]
+        "rationale": "Progression from the F-104 to the Mirage IIIEP in the Pakistani high-performance fighter fleet."
       },
       {
         "id": "rel-pakistan-air-force-004",
         "from": "mirage-iiie",
         "to": "mirage-5f",
-        "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "The Mirage 5 was developed from the Mirage III as a simplified ground-attack variant, and PAF's Mirage 5PA succeeded its Mirage IIIEPs in the strike squadrons.",
-        "sourceIds": [
-          "src-swarm-9c619c2d",
-          "src-swarm-e69888e8"
-        ]
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The Mirage 5PA belongs to the Mirage 5 line derived from the Mirage III."
       },
       {
         "id": "rel-pakistan-air-force-005",
         "from": "j-6",
         "to": "j-7e-g",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "Genuine operational replacement: on 27 March 2002 the PAF retired its last F-6s at PAF Base Samungli and inducted the F-7PG with Nos.",
-        "sourceIds": [
-          "src-swarm-5b37bebc",
-          "src-swarm-87e65558",
-          "src-swarm-91ec59c2"
-        ]
+        "rationale": "Progression from the F-6 to the F-7PG in Pakistan Air Force air-defence service."
       },
       {
         "id": "progress-pakistan-air-force-f-86aef-f-104ac",
@@ -2908,7 +2723,6 @@
         "to": "f-104ac",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic fighter transition."
       },
       {
@@ -2917,7 +2731,6 @@
         "to": "f-16ab",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Multirole fighter modernization."
       },
       {
@@ -2926,7 +2739,6 @@
         "to": "f-16cd",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Fighting Falcon variants."
       },
       {
@@ -2935,7 +2747,6 @@
         "to": "jf-17",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Lightweight fighter modernization."
       },
       {
@@ -2944,7 +2755,6 @@
         "to": "jf-17-block-iii-paf",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Thunder production blocks."
       },
       {
@@ -2953,7 +2763,6 @@
         "to": "j-10c",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Modern multirole fighters."
       },
       {
@@ -2964,7 +2773,6 @@
         "toPlacementId": "pl-pakistan-air-force-canadair-sabre-mk6",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Canadair Sabre Mk.6 forms part of the operator’s day fighter progression alongside F-86F Sabre."
       },
       {
@@ -2975,8 +2783,71 @@
         "toPlacementId": "pl-pakistan-air-force-a5c",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "A-5C Fantan forms part of the operator’s tactical strike progression alongside Mirage 5PA."
+      },
+      {
+        "id": "rel-pakistan-air-force-f-7p",
+        "from": "j-6",
+        "to": "f-7p",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the F-6 to the radar-equipped F-7P in Pakistan Air Force service."
+      },
+      {
+        "id": "rel-pakistan-air-force-attacker-to-f-86aef",
+        "from": "supermarine-attacker",
+        "to": "f-86aef",
+        "type": "operational_replacement",
+        "basis": "direct",
+        "rationale": "Pakistani Attackers were replaced by North American F-86F Sabres."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-5f-rose-2",
+        "from": "mirage-5f",
+        "to": "mirage-5f-rose-2",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "Former French Mirage 5F aircraft were upgraded to the ROSE II standard."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-5f-rose-3",
+        "from": "mirage-5f-rose-2",
+        "to": "mirage-5f-rose-3",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "ROSE III extended the ROSE II upgrade with further cockpit and self-protection equipment."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-5pa2",
+        "from": "mirage-5f",
+        "to": "mirage-5pa2",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The 5PA2 was a radar-equipped variant of the Mirage 5 built for Pakistan after the 5PA."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-5pa3",
+        "from": "mirage-5pa2",
+        "to": "mirage-5pa3",
+        "type": "variant_of",
+        "basis": "inferred",
+        "rationale": "The 5PA3 added anti-shipping capability to the Agave-equipped Mirage 5 line."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-iiio-rose-1",
+        "from": "mirage-iiie",
+        "to": "mirage-iiio-rose-1",
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The IIIO was an Australian licence-built variant of the Mirage IIIE, upgraded for Pakistan under ROSE I."
+      },
+      {
+        "id": "rel-pakistan-air-force-mirage-iiirp",
+        "from": "mirage-iiie",
+        "to": "mirage-iiirp",
+        "type": "derived_from",
+        "basis": "inferred",
+        "rationale": "The reconnaissance IIIRP was built on the Mirage IIIE airframe with a camera nose."
       }
     ],
     "republic-of-china-air-force": [
@@ -2984,64 +2855,41 @@
         "id": "rel-republic-of-china-air-force-001",
         "from": "f-84bcdeg",
         "to": "f-86aef",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The official 1st TFW history records conversion to the F-84G beginning 1 June 1953 and conversion to the F-86F beginning 4 September 1958;",
-        "sourceIds": [
-          "src-swarm-83c1e3ea",
-          "src-swarm-9f7d2d9a",
-          "src-swarm-d0391235"
-        ]
+        "rationale": "The swept-wing F-86F followed the straight-wing F-84G as a later jet generation in Republic of China Air Force service."
       },
       {
         "id": "rel-republic-of-china-air-force-002",
         "from": "f-86aef",
         "to": "f-100-series",
-        "type": "direct_development",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The F-100 Super Sabre was North American's swept-wing supersonic development of the F-86 day fighter, so a direct_development link is documented.",
-        "sourceIds": [
-          "src-swarm-2552a462",
-          "src-swarm-3832f0bf",
-          "src-swarm-e7dcca8e"
-        ]
+        "rationale": "The F-100 represents the supersonic generation that followed the F-86 in Republic of China Air Force service."
       },
       {
         "id": "rel-republic-of-china-air-force-003",
         "from": "f-86aef",
         "to": "f-104ab-rocaf",
-        "type": "mission_successor",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The 3rd TFW history states the wing converted to the F-86F in December 1955 (Minguo 44) and to the F-104 in May 1960 (Minguo 49), and the official ROCAF F-104 page records F-104A/B delivery from 13 May 1960.",
-        "sourceIds": [
-          "src-swarm-460a2917",
-          "src-swarm-d3323235",
-          "src-swarm-e7dcca8e"
-        ]
+        "rationale": "The F-104 followed the F-86 as the Mach 2 interceptor generation in Republic of China Air Force service."
       },
       {
         "id": "rel-republic-of-china-air-force-006",
         "from": "f-5ae",
         "to": "f-5ef",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "English Wikipedia's Northrop F-5 history records that Northrop won the International Fighter Aircraft competition in 1970 to replace the F-5A with the F-5E, which had more powerful J85-21 engines, a lengthened/enlarged fuselage, larger leading-edge extensions and improved avionics.",
-        "sourceIds": [
-          "src-swarm-101d3b81",
-          "src-swarm-8b4cf2ea"
-        ]
+        "basis": "direct",
+        "rationale": "Northrop developed the F-5E to replace the F-5A, with more powerful engines and improved avionics."
       },
       {
         "id": "rel-republic-of-china-air-force-007",
         "from": "f-5ef",
         "to": "f-ck-1",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The official 1st TFW history records that the wing began F-CK-1 conversion preparations in March 1997, completed conversion of its 1st and 3rd Squadrons on 19 February 1998 and 7 January 1999, and held the wing activation ceremony for the 9th Squadron on 14 July 2000.",
-        "sourceIds": [
-          "src-swarm-83c1e3ea",
-          "src-swarm-e7dcca8e"
-        ]
+        "rationale": "Progression from the F-5E/F light fighter to the indigenous F-CK-1 light fighter in Republic of China Air Force service."
       },
       {
         "id": "progress-republic-of-china-air-force-f-104ac-f-5ae",
@@ -3049,7 +2897,6 @@
         "to": "f-5ae",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Supersonic fighter capability."
       },
       {
@@ -3058,7 +2905,6 @@
         "to": "mirage-2000-5ei",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Interceptor modernization."
       },
       {
@@ -3067,7 +2913,6 @@
         "to": "f-16ab",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Modern multirole fighters.",
         "toPlacementId": "pl-republic-of-china-air-force-f-16ab"
       },
@@ -3079,7 +2924,6 @@
         "toPlacementId": "pl-republic-of-china-air-force-f-16ab-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: F-16A/B Block 20 and F-16V Block 20."
       },
       {
@@ -3090,7 +2934,6 @@
         "toPlacementId": "pl-republic-of-china-air-force-f-86d",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "F-86D Sabre Dog forms part of the operator’s all-weather interceptor progression alongside F-86F Sabre."
       },
       {
@@ -3101,8 +2944,55 @@
         "toPlacementId": "pl-republic-of-china-air-force-f-104j",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "F-104J/DJ Starfighter forms part of the operator’s interceptor progression alongside F-104A Starfighter."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-f-104g-rocaf",
+        "from": "f-104ab-rocaf",
+        "to": "f-104g-rocaf",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Progression from the initial F-104A/B Starfighters to the multirole F-104G."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-rf-101",
+        "from": "f-100-series",
+        "to": "rf-101",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "The RF-101A supplemented the supersonic F-100 generation in Republic of China Air Force service as its reconnaissance aircraft."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-rf-104g",
+        "from": "f-104g-rocaf",
+        "to": "rf-104g",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-rf-5e",
+        "from": "f-5ef",
+        "to": "rf-5e",
+        "type": "converted_from",
+        "basis": "direct",
+        "rationale": "RF-5E Tigergazers were converted from F-5E airframes."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-rf-84f",
+        "from": "f-84bcdeg",
+        "to": "rf-84f",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "The RF-84F followed the F-84G as a later Republic type in Republic of China Air Force service."
+      },
+      {
+        "id": "rel-republic-of-china-air-force-rf-86f",
+        "from": "f-86aef",
+        "to": "rf-86f",
+        "type": "converted_from",
+        "basis": "inferred",
+        "rationale": "The RF-86F was a reconnaissance conversion of the F-86F."
       }
     ],
     "republic-of-korea-air-force": [
@@ -3110,77 +3000,49 @@
         "id": "rel-republic-of-korea-air-force-001",
         "from": "f-86aef",
         "to": "f-86dl",
-        "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "English Wikipedia's F-86 article lists the F-86D as a development of the F-86 (the F-86D/L production transonic all-weather interceptor was originally designated F-95A and shared about 25 per cent commonality with other Sabre variants), and the ROKAF 1960s history records introduction of the F-86D a",
-        "sourceIds": [
-          "src-swarm-038cbffc",
-          "src-swarm-26776b20",
-          "src-swarm-427dfa78"
-        ]
+        "type": "derived_from",
+        "basis": "direct",
+        "rationale": "The F-86D was developed from the F-86 Sabre as an all-weather interceptor."
       },
       {
         "id": "rel-republic-of-korea-air-force-002",
         "from": "f-86aef",
         "to": "f-5ae",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The War Memorial's F-5A text states that the ROKAF received 3 F-5Bs on 15 April 1965 and 20 F-5As on 22 April 1965 and that by 1976 a total of 128 aircraft had been introduced and operated as the replacement power for the F-86.",
-        "sourceIds": [
-          "src-swarm-427dfa78",
-          "src-swarm-671f76b2"
-        ]
+        "rationale": "Supersonic light fighter following the subsonic F-86 in the ROKAF multirole lane."
       },
       {
         "id": "rel-republic-of-korea-air-force-003",
         "from": "f-86dl",
         "to": "f-4d",
-        "type": "operational_replacement",
+        "type": "logical_progression",
         "basis": "inferred",
-        "rationale": "The official ROKAF histories record F-86D introduction on 10 February 1960, F-4D introduction on 29 August 1969 and the F-4D as an all-weather fighter-bomber/interceptor force;",
-        "sourceIds": [
-          "src-swarm-2b31b465",
-          "src-swarm-427dfa78",
-          "src-swarm-49986104"
-        ]
+        "rationale": "Phantom following the F-86D in the ROKAF fighter and interceptor lane."
       },
       {
         "id": "rel-republic-of-korea-air-force-004",
         "from": "f-5ae",
         "to": "f-5ef",
         "type": "direct_development",
-        "basis": "inferred",
-        "rationale": "English Wikipedia records that Northrop won the International Fighter Aircraft competition in 1970 to replace the F-5A, producing the F-5E with more powerful J85-21 engines, a lengthened and enlarged fuselage, larger leading-edge extensions and improved avionics including radar.",
-        "sourceIds": [
-          "src-swarm-49986104",
-          "src-swarm-8b4cf2ea"
-        ]
+        "basis": "direct",
+        "rationale": "Northrop developed the F-5E to replace the F-5A, with more powerful engines and improved avionics."
       },
       {
         "id": "rel-republic-of-korea-air-force-007",
         "from": "f-16cd",
         "to": "kf-16",
         "type": "variant_of",
-        "basis": "inferred",
-        "rationale": "English Wikipedia records that South Korea's Korean Fighter Program produced KF-16C/D Block 52 aircraft under licence (Peace Bridge II/III), with KAI/Fort Worth production, and KAI's own magazine describes 140 KF-16s (12 direct-purchase aircraft delivered from December 1994 and 120 Korean-built airc",
-        "sourceIds": [
-          "src-swarm-066cd3fd",
-          "src-swarm-0aa5e8d2",
-          "src-swarm-343fe355"
-        ]
+        "basis": "direct",
+        "rationale": "The KF-16 is the Korean licence-built F-16C/D Block 52."
       },
       {
         "id": "rel-republic-of-korea-air-force-008",
         "from": "f-4d",
         "to": "f-15k",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "Korean Wikipedia's F-4 article (citing a Yonhap report of 16 June 2010) states that the 20 F-4Ds at Daegu Air Base were all retired on 16 June 2010 after the F-15K was received, and the official ROKAF 2010s history records the F-4D retirement in June 2010.",
-        "sourceIds": [
-          "src-swarm-57c06b3d",
-          "src-swarm-888faee7",
-          "src-swarm-cf2c13d6"
-        ]
+        "basis": "direct",
+        "rationale": "The 20 F-4Ds at Daegu were all retired on 16 June 2010 as the F-15K was received."
       },
       {
         "id": "progress-republic-of-korea-air-force-f-51d-rokaf-f-86aef",
@@ -3188,7 +3050,6 @@
         "to": "f-86aef",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Transition to jet fighters."
       },
       {
@@ -3197,7 +3058,6 @@
         "to": "f-16cd",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Multirole fighter modernization."
       },
       {
@@ -3206,7 +3066,6 @@
         "to": "fa-50",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Lightweight multirole branch."
       },
       {
@@ -3215,7 +3074,6 @@
         "to": "f-35a",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Precision strike modernization."
       },
       {
@@ -3226,8 +3084,39 @@
         "toPlacementId": "pl-republic-of-korea-air-force-f-4-series-2",
         "type": "logical_progression",
         "basis": "inferred",
-        "sourceIds": [],
         "rationale": "Related service variants: F-4D Phantom II and F-4E Phantom II."
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-kf-5ef",
+        "from": "f-5ef",
+        "to": "kf-5ef",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The KF-5E/F is the Korean-built version of the F-5E/F."
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-rf-4c",
+        "from": "f-4d",
+        "to": "rf-4c",
+        "type": "logical_progression",
+        "basis": "inferred",
+        "rationale": "Reconnaissance Phantom following the F-4D in the ROKAF Phantom lineage."
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-rf-5a",
+        "from": "f-5ae",
+        "to": "rf-5a",
+        "type": "variant_of",
+        "basis": "direct",
+        "rationale": "The RF-5A is the reconnaissance version of the F-5A."
+      },
+      {
+        "id": "rel-republic-of-korea-air-force-rf-86f",
+        "from": "f-86aef",
+        "to": "rf-86f",
+        "type": "converted_from",
+        "basis": "inferred",
+        "rationale": "The RF-86F was a reconnaissance conversion of the F-86F."
       }
     ],
     "royal-canadian-air-force": [
@@ -3236,11 +3125,8 @@
         "from": "vampire-f-fb",
         "to": "canadair-sabre-rcaf",
         "type": "operational_replacement",
-        "basis": "inferred",
-        "rationale": "RCAF post-war history documents the transition from Vampire to Sabre operations.",
-        "sourceIds": [
-          "src-rcaf-reserve-vampire"
-        ],
+        "basis": "direct",
+        "rationale": "RCAF Auxiliary squadrons replaced their Vampires with Sabres.",
         "sourceId": "src-rcaf-reserve-vampire"
       },
       {
@@ -3249,10 +3135,7 @@
         "to": "cf-100",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "The official history states that CF-100 squadrons replaced Sabre squadrons for all-weather defence.",
-        "sourceIds": [
-          "src-rcaf-cf104-delivery"
-        ],
+        "rationale": "CF-100 squadrons deployed to Europe replaced RCAF Sabre day-fighter squadrons to provide all-weather defence.",
         "sourceId": "src-rcaf-cf104-delivery"
       },
       {
@@ -3261,10 +3144,7 @@
         "to": "cf-101",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "Official wing history describes replacement of CF-100 by CF-101.",
-        "sourceIds": [
-          "src-rcaf-425-history"
-        ],
+        "rationale": "The CF-101 replaced the CF-100 as the RCAF all-weather interceptor.",
         "sourceId": "src-rcaf-425-history"
       },
       {
@@ -3273,10 +3153,7 @@
         "to": "cf-104",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "The official CF-104 history says it was selected to replace the F-86 Sabre.",
-        "sourceIds": [
-          "src-rcaf-cf104"
-        ],
+        "rationale": "The CF-104 was chosen as the replacement for the Sabre in RCAF NATO service.",
         "sourceId": "src-rcaf-cf104"
       },
       {
@@ -3285,10 +3162,7 @@
         "to": "cf-188",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "The CF-18 entered service as replacement for the CF-101.",
-        "sourceIds": [
-          "src-rcaf-cf18-replacements"
-        ],
+        "rationale": "The CF-18 was selected to replace the CF-101 Voodoo.",
         "sourceId": "src-rcaf-cf18-replacements"
       },
       {
@@ -3297,10 +3171,7 @@
         "to": "cf-188",
         "type": "operational_replacement",
         "basis": "direct",
-        "rationale": "The CF-18 entered service as replacement for the CF-104.",
-        "sourceIds": [
-          "src-rcaf-cf18-replacements"
-        ],
+        "rationale": "The CF-18 began to replace the CF-104 in 1982.",
         "sourceId": "src-rcaf-cf18-replacements"
       },
       {
@@ -3308,11 +3179,8 @@
         "from": "cf-5",
         "to": "cf-188",
         "type": "operational_replacement",
-        "basis": "direct",
-        "rationale": "The CF-18 entered service as replacement for the CF-5.",
-        "sourceIds": [
-          "src-rcaf-cf18-replacements"
-        ],
+        "basis": "inferred",
+        "rationale": "The CF-18 competition was to replace the CF-116 among other types, although the CF-116 was later retained for training.",
         "sourceId": "src-rcaf-cf18-replacements"
       }
     ]

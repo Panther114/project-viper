@@ -1,0 +1,6046 @@
+{
+  "aircraft": {
+    "a-7": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=LTV_A-7_Corsair_II&oldid=1385336622"
+      ]
+    },
+    "af-1e": {
+      "flags": {
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_FJ-4_Fury&oldid=1388202225"
+      ]
+    },
+    "canadair-sabre-mk56": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+      ]
+    },
+    "canadair-sabre-raf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727",
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+      ]
+    },
+    "canadair-sabre-rcaf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+      ]
+    },
+    "cf-100": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Avro_Canada_CF-100_Canuck&oldid=1392587203"
+      ]
+    },
+    "cf-101": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_CF-101_Voodoo&oldid=1391970424",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+      ]
+    },
+    "cf-104": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Canadair_CF-104_Starfighter&oldid=1389925636"
+      ]
+    },
+    "cf-188": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_CF-18_Hornet&oldid=1386965140",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+      ]
+    },
+    "cf-5": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Canadair_CF-5&oldid=1392823017"
+      ]
+    },
+    "ea-18g": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Boeing_EA-18G_Growler&oldid=1392387203"
+      ]
+    },
+    "ea-7l": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=LTV_A-7_Corsair_II&oldid=1385336622",
+        "https://en.wikipedia.org/w/index.php?title=VAQ-34&oldid=1285977631"
+      ]
+    },
+    "ef-10b": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Douglas_F3D_Skyknight&oldid=1361112210"
+      ]
+    },
+    "eurofighter-ami": {
+      "flags": {
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "summary": "derived",
+        "loadout": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340",
+        "https://it.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=153492911",
+        "https://it.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=153756805"
+      ]
+    },
+    "eurofighter-luftwaffe": {
+      "flags": {
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "loadout": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340",
+        "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon_variants&oldid=1391017726"
+      ]
+    },
+    "f-100-series": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-100_Super_Sabre&oldid=1392518657"
+      ]
+    },
+    "f-101-series": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_CF-101_Voodoo&oldid=1391970424"
+      ]
+    },
+    "f-101b": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+      ]
+    },
+    "f-102a": {
+      "flags": {
+        "summary": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Convair_F-102_Delta_Dagger&oldid=1384159473"
+      ]
+    },
+    "f-104ab-rocaf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+      ]
+    },
+    "f-104ac": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+      ]
+    },
+    "f-104g-germany": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "summary": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929",
+        "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910",
+        "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002",
+        "https://de.wikipedia.org/w/index.php?title=Taktisches_Luftwaffengeschwader_71_%E2%80%9ERichthofen%E2%80%9C&oldid=272704876",
+        "https://de.wikipedia.org/w/index.php?title=North_American_F-86&oldid=273319791"
+      ]
+    },
+    "f-104g-italy": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "summary": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929",
+        "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002",
+        "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944",
+        "https://it.wikipedia.org/w/index.php?title=51%C2%BA_Stormo&oldid=150930522"
+      ]
+    },
+    "f-104g-rocaf": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929",
+        "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910",
+        "https://www.916-starfighter.de/F-104_RoCAF_serials.htm",
+        "https://it.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=153054553",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002",
+        "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207"
+      ]
+    },
+    "f-104j": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207",
+        "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002",
+        "https://www.916-starfighter.de/F-104_RoCAF_serials.htm",
+        "https://ja.wikipedia.org/w/index.php?title=F-86_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111682632"
+      ]
+    },
+    "f-104s-asa": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Aeritalia_F-104S_Starfighter&oldid=1388992120",
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929",
+        "https://it.wikipedia.org/w/index.php?title=51%C2%BA_Stormo&oldid=150930522"
+      ]
+    },
+    "f-105bdf": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995",
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-100_Super_Sabre&oldid=1392518657"
+      ]
+    },
+    "f-105g": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995",
+        "https://en.wikipedia.org/w/index.php?title=Wild_Weasel&oldid=1382409679",
+        "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196044/republic-f-105g-thunderchief"
+      ]
+    },
+    "f-106ab": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Convair_F-106_Delta_Dart&oldid=1384161635"
+      ]
+    },
+    "f-11a": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-11_Tiger&oldid=1390625174",
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+      ]
+    },
+    "f-14abd": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-14_Tomcat&oldid=1390074211"
+      ]
+    },
+    "f-14bd": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-14_Tomcat&oldid=1390074211"
+      ]
+    },
+    "f-15ab": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395",
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-15_Eagle_operators&oldid=1391931680",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695",
+        "https://en.wikipedia.org/w/index.php?title=Convair_F-106_Delta_Dart&oldid=1384161635"
+      ]
+    },
+    "f-15cd": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395",
+        "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104499/f-15e-strike-eagle/",
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-15_Eagle_operators&oldid=1391931680",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695"
+      ]
+    },
+    "f-15e": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107",
+        "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104499/f-15e-strike-eagle/"
+      ]
+    },
+    "f-15ex": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Boeing_F-15EX_Eagle_II&oldid=1392293746"
+      ]
+    },
+    "f-15i": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695"
+      ]
+    },
+    "f-15j": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mitsubishi_F-15J&oldid=1390400985",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395"
+      ]
+    },
+    "f-15k": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107",
+        "https://ko.wikipedia.org/w/index.php?title=F-15K_%EC%8A%AC%EB%9E%A8_%EC%9D%B4%EA%B8%80&oldid=42492056",
+        "https://ko.wikipedia.org/w/index.php?title=%EB%A7%A5%EB%8F%84%EB%84%90_%EB%8D%94%EA%B8%80%EB%9F%AC%EC%8A%A4_F-4_%ED%8C%AC%ED%85%80&oldid=41783043"
+      ]
+    },
+    "f-16ab": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_operators&oldid=1391552072",
+        "https://zh.wikipedia.org/w/index.php?title=F-16%E6%88%B0%E9%9A%BC%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=96186308",
+        "https://he.wikipedia.org/w/index.php?title=%D7%92'%D7%A0%D7%A8%D7%9C_%D7%93%D7%99%D7%99%D7%A0%D7%9E%D7%99%D7%A7%D7%A1_F-16_%D7%A4%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92_%D7%A4%D7%9C%D7%A7%D7%95%D7%9F&oldid=44338090"
+      ]
+    },
+    "f-16cd": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_operators&oldid=1391552072",
+        "https://zh.wikipedia.org/w/index.php?title=F-16%E6%88%B0%E9%9A%BC%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=96186308",
+        "https://he.wikipedia.org/w/index.php?title=%D7%92'%D7%A0%D7%A8%D7%9C_%D7%93%D7%99%D7%99%D7%A0%D7%9E%D7%99%D7%A7%D7%A1_F-16_%D7%A4%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92_%D7%A4%D7%9C%D7%A7%D7%95%D7%9F&oldid=44338090",
+        "https://ko.wikipedia.org/w/index.php?title=KF-16&oldid=41852795"
+      ]
+    },
+    "f-16i": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_operators&oldid=1391552072",
+        "https://he.wikipedia.org/w/index.php?title=%D7%92'%D7%A0%D7%A8%D7%9C_%D7%93%D7%99%D7%99%D7%A0%D7%9E%D7%99%D7%A7%D7%A1_F-16_%D7%A4%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92_%D7%A4%D7%9C%D7%A7%D7%95%D7%9F&oldid=44338090",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208"
+      ]
+    },
+    "f-22a": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-22_Raptor&oldid=1392515831"
+      ]
+    },
+    "f-35a": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561",
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II_procurement&oldid=1391455024",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+      ]
+    },
+    "f-35b": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+      ]
+    },
+    "f-35c": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+      ]
+    },
+    "f-35i": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561",
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II_Israeli_procurement&oldid=1387344209"
+      ]
+    },
+    "f-4-series": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+      ]
+    },
+    "f-4d": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+      ]
+    },
+    "f-4e": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+      ]
+    },
+    "f-4e-kurnass-2000": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+      ]
+    },
+    "f-4ej": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+      ]
+    },
+    "f-4ej-kai": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163",
+        "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706"
+      ]
+    },
+    "f-4f": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+      ]
+    },
+    "f-4g": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706",
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995"
+      ]
+    },
+    "f-51d-rokaf": {
+      "flags": {
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_P-51_Mustang&oldid=1392940400",
+        "https://en.wikipedia.org/w/index.php?title=North_American_P-51_Mustang_variants&oldid=1388629367"
+      ]
+    },
+    "f-5ae": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+      ]
+    },
+    "f-5ef": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576",
+        "https://ko.wikipedia.org/w/index.php?title=%EC%A0%9C%EA%B3%B5%ED%98%B8&oldid=39038181"
+      ]
+    },
+    "f-7p": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+      ]
+    },
+    "f-80abc": {
+      "flags": {
+        "role": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903"
+      ]
+    },
+    "f-84bcdeg": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-84_Thunderjet&oldid=1391094994"
+      ]
+    },
+    "f-84f": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-84F_Thunderstreak&oldid=1386073520"
+      ]
+    },
+    "f-86aef": {
+      "flags": {
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230",
+        "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727",
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903",
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Attacker&oldid=1374371553"
+      ]
+    },
+    "f-86dl": {
+      "flags": {
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86D_Sabre&oldid=1376943621",
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+      ]
+    },
+    "f-86h": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198071/north-american-f-86h-sabre/",
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+      ]
+    },
+    "f-86k": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86D_Sabre&oldid=1376943621",
+        "https://de.wikipedia.org/w/index.php?title=North_American_F-86&oldid=273319791"
+      ]
+    },
+    "f-89-series": {
+      "flags": {
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-89_Scorpion&oldid=1376043156"
+      ]
+    },
+    "f-94-series": {
+      "flags": {
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-94_Starfire&oldid=1377001919"
+      ]
+    },
+    "f-ck-1": {
+      "flags": {
+        "crew": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=AIDC_F-CK-1_Ching-kuo&oldid=1386344488"
+      ]
+    },
+    "f10b": {
+      "flags": {
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Douglas_F3D_Skyknight&oldid=1361112210"
+      ]
+    },
+    "f1c": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_FJ-2%2F-3_Fury&oldid=1353363611"
+      ]
+    },
+    "f2h-2p": {
+      "flags": {
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F2H_Banshee&oldid=1374799728"
+      ]
+    },
+    "f2h-series": {
+      "flags": {
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F2H_Banshee&oldid=1374799728"
+      ]
+    },
+    "f3b": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "operatorCountries": "derived",
+        "firstFlight": "estimated",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+      ]
+    },
+    "f3h-2n": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "operatorCountries": "derived",
+        "firstFlight": "estimated",
+        "externalSlots": "estimated",
+        "built": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+      ]
+    },
+    "f6a": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Douglas_F4D_Skyray&oldid=1337716429"
+      ]
+    },
+    "f7u-3": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "operatorCountries": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Vought_F7U_Cutlass&oldid=1392581274"
+      ]
+    },
+    "f7u-3m": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "operatorCountries": "derived",
+        "firstFlight": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Vought_F7U_Cutlass&oldid=1392581274"
+      ]
+    },
+    "f8-series": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Vought_F-8_Crusader&oldid=1389558781",
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+      ]
+    },
+    "f9f-5p": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "operatorCountries": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F9F_Panther&oldid=1387520298"
+      ]
+    },
+    "f9f-6": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+      ]
+    },
+    "f9f-8": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+      ]
+    },
+    "f9f-8p": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+      ]
+    },
+    "f9f-panther": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Grumman_F9F_Panther&oldid=1387520298"
+      ]
+    },
+    "fa-18ab": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "engine": "derived",
+        "built": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+      ]
+    },
+    "fa-18cd": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "built": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+      ]
+    },
+    "fa-18ef": {
+      "flags": {
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Boeing_F%2FA-18E%2FF_Super_Hornet&oldid=1391775188"
+      ]
+    },
+    "fa-50": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=KAI_T-50_Golden_Eagle&oldid=1391432197"
+      ]
+    },
+    "fh-1": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_FH_Phantom&oldid=1371951888"
+      ]
+    },
+    "fiat-g91r": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Fiat_G.91&oldid=1384816318",
+        "https://de.wikipedia.org/w/index.php?title=Fiat_G.91&oldid=273231513"
+      ]
+    },
+    "fiat-g91y": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Fiat_G.91Y&oldid=1374210917"
+      ]
+    },
+    "fj-1": {
+      "flags": {
+        "summary": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_FJ-1_Fury&oldid=1381050781"
+      ]
+    },
+    "fj-2": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_FJ-2%2F-3_Fury&oldid=1353363611"
+      ]
+    },
+    "fj-4": {
+      "flags": {
+        "summary": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_FJ-4_Fury&oldid=1388202225"
+      ]
+    },
+    "gnat-ajeet": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Folland_Gnat&oldid=1359681216",
+        "https://en.wikipedia.org/w/index.php?title=HAL_Ajeet&oldid=1384333136"
+      ]
+    },
+    "hal-ajeet": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=HAL_Ajeet&oldid=1384333136"
+      ]
+    },
+    "harrier-gr1-gr3": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Siddeley_Harrier&oldid=1389216782",
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172",
+        "https://en.wikipedia.org/w/index.php?title=British_Aerospace_Harrier_II&oldid=1387874951"
+      ]
+    },
+    "harrier-ii-gr5-gr7-gr9": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=British_Aerospace_Harrier_II&oldid=1387874951"
+      ]
+    },
+    "hf-24-marut": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=HAL_HF-24_Marut&oldid=1392514780"
+      ]
+    },
+    "hunter-fighter": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172",
+        "https://en.wikipedia.org/w/index.php?title=No._7_Squadron_IAF&oldid=1389286429",
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+      ]
+    },
+    "hunter-fr10": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172",
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+      ]
+    },
+    "iai-kfir": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566",
+        "https://fr.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=240415943",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146",
+        "https://en.wikipedia.org/w/index.php?title=IAI_Nesher&oldid=1375876382"
+      ]
+    },
+    "iai-kfir-c2": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146"
+      ]
+    },
+    "iai-kfir-c7": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566",
+        "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146"
+      ]
+    },
+    "iai-nesher": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=IAI_Nesher&oldid=1375876382",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "j-10a-as": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+      ]
+    },
+    "j-10b": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+      ]
+    },
+    "j-10c": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+      ]
+    },
+    "j-11a": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-11&oldid=1390158575"
+      ]
+    },
+    "j-11b-bs": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-11&oldid=1390158575"
+      ]
+    },
+    "j-16": {
+      "flags": {
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-16&oldid=1389302649"
+      ]
+    },
+    "j-16d": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-16&oldid=1389302649"
+      ]
+    },
+    "j-20-a": {
+      "flags": {
+        "fullName": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+      ]
+    },
+    "j-20a-ws15": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+      ]
+    },
+    "j-20s": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+      ]
+    },
+    "j-35a": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-35&oldid=1392945871"
+      ]
+    },
+    "j-5": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-5&oldid=1380443128"
+      ]
+    },
+    "j-5a": {
+      "flags": {
+        "fullName": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-5&oldid=1380443128"
+      ]
+    },
+    "j-6": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "speed": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+      ]
+    },
+    "j-6a": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+      ]
+    },
+    "j-7-i-ii": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+      ]
+    },
+    "j-7c-d": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+      ]
+    },
+    "j-7e-g": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342",
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+      ]
+    },
+    "j-8-i-family": {
+      "flags": {
+        "fullName": "derived",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229",
+        "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+      ]
+    },
+    "j-8ii-family": {
+      "flags": {
+        "fullName": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229",
+        "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+      ]
+    },
+    "javelin": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Javelin&oldid=1381610158",
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782",
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+      ]
+    },
+    "jf-17": {
+      "flags": {
+        "fullName": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=CAC%2FPAC_JF-17_Thunder&oldid=1392213561"
+      ]
+    },
+    "jf-17-block-iii-paf": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=CAC%2FPAC_JF-17_Thunder&oldid=1392213561"
+      ]
+    },
+    "jz-6": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+      ]
+    },
+    "jz-8": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229",
+        "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+      ]
+    },
+    "kf-16": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://ko.wikipedia.org/w/index.php?title=KF-16&oldid=41852795",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012",
+        "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208"
+      ]
+    },
+    "kf-5ef": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://ko.wikipedia.org/w/index.php?title=%EC%A0%9C%EA%B3%B5%ED%98%B8&oldid=39038181",
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+      ]
+    },
+    "la-15": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lavochkin_La-15&oldid=1373635950",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9B%D0%B0-15&oldid=156406925"
+      ]
+    },
+    "lightning-f-family": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157",
+        "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172",
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Javelin&oldid=1381610158"
+      ]
+    },
+    "meteor-f-family": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+      ]
+    },
+    "meteor-fr-pr": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+      ]
+    },
+    "meteor-nf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+      ]
+    },
+    "mf-3b": {
+      "flags": {
+        "summary": "derived",
+        "internalSlots": "derived",
+        "operatorCountries": "derived",
+        "firstFlight": "estimated",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+      ]
+    },
+    "mig-15-bis": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-15&oldid=1391019961",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-15&oldid=156415339",
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-9&oldid=1385468173",
+        "https://en.wikipedia.org/w/index.php?title=Lavochkin_La-15&oldid=1373635950"
+      ]
+    },
+    "mig-15rbis": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-15&oldid=156415339",
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-15&oldid=1391019961"
+      ]
+    },
+    "mig-17-f": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-17&oldid=1391019974",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-17&oldid=156742243"
+      ]
+    },
+    "mig-17-interceptors": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-17&oldid=1391019974",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-17&oldid=156742243"
+      ]
+    },
+    "mig-19-interceptors": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-19&oldid=1388868342",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-19&oldid=156403858"
+      ]
+    },
+    "mig-19-s": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-19&oldid=1388868342",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-19&oldid=156403858"
+      ]
+    },
+    "mig-21-f-f13": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21-pf-family": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21-s-sm": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21-smt-bis": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21bison": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21fl": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21m-mf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-21r": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+      ]
+    },
+    "mig-23b-bn": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698",
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185",
+        "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377",
+        "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882",
+        "https://en.wikipedia.org/w/index.php?title=No._221_Squadron_IAF&oldid=1389287214"
+      ]
+    },
+    "mig-23m": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698",
+        "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377",
+        "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882",
+        "https://en.wikipedia.org/w/index.php?title=No._223_Squadron_IAF&oldid=1389287284"
+      ]
+    },
+    "mig-23ml-family": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-23&oldid=156814104",
+        "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882",
+        "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377"
+      ]
+    },
+    "mig-23p": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-23&oldid=156814104",
+        "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882"
+      ]
+    },
+    "mig-23s": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+      ]
+    },
+    "mig-25bm": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+      ]
+    },
+    "mig-25p": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+      ]
+    },
+    "mig-25pd-pds": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+      ]
+    },
+    "mig-25r": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+      ]
+    },
+    "mig-25rb": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+      ]
+    },
+    "mig-27-md": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-27&oldid=156815212"
+      ]
+    },
+    "mig-27k": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-27&oldid=156815212"
+      ]
+    },
+    "mig-27upg": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185",
+        "https://www.livefistdefence.com/dare-completes-iaf-mig-27-upgrade/"
+      ]
+    },
+    "mig-29-912-913": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29&oldid=156244136",
+        "https://en.wikipedia.org/w/index.php?title=No._223_Squadron_IAF&oldid=1389287284"
+      ]
+    },
+    "mig-29k-kub": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29K&oldid=1388197205",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29%D0%9A&oldid=155845184"
+      ]
+    },
+    "mig-29m-m2": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29M&oldid=1390622752"
+      ]
+    },
+    "mig-29s-se": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450"
+      ]
+    },
+    "mig-29smt-ubt-upg": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29&oldid=156244136",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450"
+      ]
+    },
+    "mig-31": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+      ]
+    },
+    "mig-31b-bs": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+      ]
+    },
+    "mig-31bm-bsm": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+      ]
+    },
+    "mig-31k-i": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+      ]
+    },
+    "mig-35s-ub": {
+      "flags": {
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-35&oldid=1392472536"
+      ]
+    },
+    "mig-9": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-9&oldid=1385468173",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-9&oldid=156796831"
+      ]
+    },
+    "mirage-2000-5ei": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+      ]
+    },
+    "mirage-2000-5f": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+      ]
+    },
+    "mirage-2000c": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+      ]
+    },
+    "mirage-2000d": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000N%2F2000D&oldid=1390389275"
+      ]
+    },
+    "mirage-2000h": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+      ]
+    },
+    "mirage-2000i-ti": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+      ]
+    },
+    "mirage-2000n": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000N%2F2000D&oldid=1390389275",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+      ]
+    },
+    "mirage-5f": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=239913627"
+      ]
+    },
+    "mirage-5f-rose-2": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Project_ROSE&oldid=1351802155",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-5f-rose-3": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Project_ROSE&oldid=1351802155",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-5pa2": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-5pa3": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-f1c": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+      ]
+    },
+    "mirage-f1cr": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=241258027"
+      ]
+    },
+    "mirage-f1ct": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=241258027"
+      ]
+    },
+    "mirage-iii-family": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+      ]
+    },
+    "mirage-iiic": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+      ]
+    },
+    "mirage-iiie": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-iiio-rose-1": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://en.wikipedia.org/w/index.php?title=Project_ROSE&oldid=1351802155",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mirage-iiir": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+      ]
+    },
+    "mirage-iiird": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "firstFlight": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+      ]
+    },
+    "mirage-iiirj": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+      ]
+    },
+    "mirage-iiirp": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "firstFlight": "estimated",
+        "loadout": "derived",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+      ]
+    },
+    "mistral-se535": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "estimated",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://fr.wikipedia.org/w/index.php?title=De_Havilland_DH.100_Vampire&oldid=242310188",
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232"
+      ]
+    },
+    "mitsubishi-f2": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Mitsubishi_F-2&oldid=1386540889"
+      ]
+    },
+    "mystere-ii": {
+      "flags": {
+        "fullName": "derived",
+        "speed": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re&oldid=1368362544"
+      ]
+    },
+    "mystere-iv": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re_IV&oldid=1387110182",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re_IV&oldid=239953364",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=1387097693"
+      ]
+    },
+    "ouragan": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=1387097693",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re&oldid=1368362544",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=240342634"
+      ]
+    },
+    "p-59": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Bell_P-59_Airacomet&oldid=1380767539"
+      ]
+    },
+    "phantom-f3": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "loadout": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+      ]
+    },
+    "phantom-fg1": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "loadout": "derived",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+      ]
+    },
+    "phantom-fgr2": {
+      "flags": {
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "loadout": "derived",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+      ]
+    },
+    "q-5-family": {
+      "flags": {
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Nanchang_Q-5&oldid=1386068511"
+      ]
+    },
+    "rafale-c-b": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=1392817817",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=242309585",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+      ]
+    },
+    "rafale-eh-dh": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "firstFlight": "estimated",
+        "loadout": "derived"
+      },
+      "sources": [
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=242309585",
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=1392817817"
+      ]
+    },
+    "rf-101": {
+      "flags": {
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "built": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+      ]
+    },
+    "rf-104g": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929",
+        "https://it.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=153054553",
+        "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910",
+        "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002",
+        "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944",
+        "https://it.wikipedia.org/w/index.php?title=3%C2%BA_Stormo&oldid=151258330",
+        "https://www.916-starfighter.de/F-104_RoCAF_serials.htm",
+        "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207"
+      ]
+    },
+    "rf-4c": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706",
+        "https://ko.wikipedia.org/w/index.php?title=%EB%A7%A5%EB%8F%84%EB%84%90_%EB%8D%94%EA%B8%80%EB%9F%AC%EC%8A%A4_F-4_%ED%8C%AC%ED%85%80&oldid=41783043"
+      ]
+    },
+    "rf-4e": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+      ]
+    },
+    "rf-4ej": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126",
+        "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+      ]
+    },
+    "rf-5a": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+      ]
+    },
+    "rf-5e": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+      ]
+    },
+    "rf-8": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Vought_F-8_Crusader&oldid=1389558781"
+      ]
+    },
+    "rf-80": {
+      "flags": {
+        "fullName": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903"
+      ]
+    },
+    "rf-84f": {
+      "flags": {
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "operatorCountries": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Republic_F-84F_Thunderstreak&oldid=1386073520"
+      ]
+    },
+    "rf-86f": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "built": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230",
+        "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196410/north-american-rf-86f-haymaker-sabre/"
+      ]
+    },
+    "saab-j21r": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_21R&oldid=1378823465"
+      ]
+    },
+    "saab-j29": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=1384849473"
+      ]
+    },
+    "saab-j32b": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=1390179316"
+      ]
+    },
+    "saab-j32e": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=1390179316",
+        "https://sv.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=59502189"
+      ]
+    },
+    "saab-j35": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766",
+        "https://sv.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=59999283"
+      ]
+    },
+    "saab-ja37": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_37_Viggen&oldid=1389538336",
+        "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766"
+      ]
+    },
+    "saab-jas39-ad": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_JAS_39_Gripen&oldid=1392419744",
+        "https://sv.wikipedia.org/w/index.php?title=Saab_39_Gripen&oldid=59999285"
+      ]
+    },
+    "saab-jas39e": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_JAS_39_Gripen&oldid=1392419744"
+      ]
+    },
+    "saab-s29c": {
+      "flags": {
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=1384849473",
+        "https://sv.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=59830423"
+      ]
+    },
+    "saab-s35e": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766",
+        "https://sv.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=59999283"
+      ]
+    },
+    "su-11": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-11&oldid=1338776365",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-11&oldid=146373966"
+      ]
+    },
+    "su-15": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-15&oldid=1384725034",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-15&oldid=152258961"
+      ]
+    },
+    "su-15t-tm": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-15&oldid=1384725034",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-15&oldid=152258961"
+      ]
+    },
+    "su-17": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+      ]
+    },
+    "su-17m-m2": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+      ]
+    },
+    "su-17m2r-m3r": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+      ]
+    },
+    "su-17m3-m4": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+      ]
+    },
+    "su-17m3p": {
+      "flags": {
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "externalSlots": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+      ]
+    },
+    "su-27-spub": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-27&oldid=1392134025",
+        "https://zh.wikipedia.org/w/index.php?title=%E8%8B%8F-27%E6%88%98%E6%96%97%E6%9C%BA&oldid=95587161"
+      ]
+    },
+    "su-27sm-sm3-skm": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-27&oldid=1392134025",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-27&oldid=156404406"
+      ]
+    },
+    "su-30-k": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+      ]
+    },
+    "su-30m2": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662",
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKK&oldid=1386955040",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+      ]
+    },
+    "su-30mki-family": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKI&oldid=1391506653",
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+      ]
+    },
+    "su-30mkk-mk2": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKK&oldid=1386955040"
+      ]
+    },
+    "su-30sm-sme": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+      ]
+    },
+    "su-30sm2": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+      ]
+    },
+    "su-33": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-33&oldid=1386829653"
+      ]
+    },
+    "su-34": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-34&oldid=1392946060"
+      ]
+    },
+    "su-35s-sk": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-35&oldid=1390685126"
+      ]
+    },
+    "su-57-e": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-57&oldid=1391570793"
+      ]
+    },
+    "su-7": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-7&oldid=1384724939",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-7&oldid=156288707"
+      ]
+    },
+    "su-7b-family": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-7&oldid=1384724939",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-7&oldid=156288707"
+      ]
+    },
+    "su-9": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-9&oldid=1387106653",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-9&oldid=154482493"
+      ]
+    },
+    "super-mystere-b2": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re&oldid=1393067187",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re_B2&oldid=242051734"
+      ]
+    },
+    "super-mystere-saar": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re&oldid=1393067187",
+        "https://fr.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re_B2&oldid=242051734"
+      ]
+    },
+    "supermarine-attacker": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Attacker&oldid=1374371553"
+      ]
+    },
+    "swift-fighter": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+      ]
+    },
+    "swift-fr5": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+      ]
+    },
+    "tejas-mk1": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=HAL_Tejas&oldid=1392803573"
+      ]
+    },
+    "tornado-f": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Panavia_Tornado_ADV&oldid=1387384347",
+        "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674"
+      ]
+    },
+    "tu-128": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Tupolev_Tu-28&oldid=1381081749",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%A2%D1%83-128&oldid=156381828"
+      ]
+    },
+    "typhoon-f2-fgr4": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340",
+        "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon_variants&oldid=1391017726"
+      ]
+    },
+    "vampire-f-fb": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232",
+        "https://en.wikipedia.org/w/index.php?title=No._7_Squadron_IAF&oldid=1389286429"
+      ]
+    },
+    "vampire-nf10": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "estimated",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232"
+      ]
+    },
+    "vautour-iin": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "range": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Sud_Aviation_Vautour&oldid=1388016142"
+      ]
+    },
+    "venom-fb": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+      ]
+    },
+    "venom-nf": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "estimated",
+        "rcsEstimate": "estimated",
+        "built": "derived",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+      ]
+    },
+    "yak-15": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-15&oldid=1385519879",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-15&oldid=156689262"
+      ]
+    },
+    "yak-17": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-17&oldid=1383220245",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-17&oldid=156414454"
+      ]
+    },
+    "yak-23": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-23&oldid=1371049643"
+      ]
+    },
+    "yak-25-m-k": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-25&oldid=156411289"
+      ]
+    },
+    "yak-25rv": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "crew": "estimated",
+        "speed": "estimated",
+        "range": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-25&oldid=156411289"
+      ]
+    },
+    "yak-27r": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-27&oldid=1391785831",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-27&oldid=154712876"
+      ]
+    },
+    "yak-28-bli": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "firstFlight": "derived",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "loadout": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated",
+        "operatorCountries": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690"
+      ]
+    },
+    "yak-28p": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "estimated",
+        "rcsEstimate": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690",
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463"
+      ]
+    },
+    "yak-28pp": {
+      "flags": {
+        "fullName": "derived",
+        "role": "derived",
+        "summary": "derived",
+        "crew": "derived",
+        "speed": "estimated",
+        "range": "estimated",
+        "engine": "estimated",
+        "firstFlight": "estimated",
+        "internalSlots": "derived",
+        "externalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "estimated"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690"
+      ]
+    },
+    "yak-38m": {
+      "flags": {
+        "fullName": "derived",
+        "summary": "derived",
+        "speed": "derived",
+        "range": "derived",
+        "engine": "derived",
+        "internalSlots": "derived",
+        "rcsEstimate": "estimated",
+        "built": "derived"
+      },
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-38&oldid=1392311559",
+        "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-38&oldid=154198985"
+      ]
+    }
+  },
+  "placements": {
+    "pl-united-states-a-7-usaf": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-af-1e": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-german-air-force-canadair-sabre-mk56": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-pakistan-air-force-canadair-sabre-mk6": {
+      "operatorStatus": "derived"
+    },
+    "pl-royal-air-force-canadair-sabre-raf": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-canadian-air-force-canadair-sabre-rcaf": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-canadian-air-force-cf-100": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-canadian-air-force-cf-101": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-canadian-air-force-cf-104": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-rcaf-cf-188": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-canadian-air-force-cf-5": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-ea-7l": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-ef-10b": {
+      "entryYear": "estimated"
+    },
+    "pl-italian-air-force-eurofighter-ami": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-eurofighter-luftwaffe": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-100-series": {
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-f-100-series": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-republic-of-china-air-force-f-100-series": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-101-series": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-101b": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-102a": {
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-china-air-force-f-104ac": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-104ac": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-f-104ac": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-f-104ac": {
+      "entryYear": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-f-104g-italy": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-104g": {
+      "entryYear": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-104j": {
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-104j": {
+      "operatorStatus": "derived",
+      "operatorRole": "estimated",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-f-104s-asa": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-105bdf": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-105g": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-f-14abd": {
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-14bd": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-15ab": {
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-f-15ab": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-15cd": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-15cd": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-15e": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-15ex": {
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-15i": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-15j": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-15k": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-16ab": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "estimated"
+    },
+    "pl-italian-air-force-f-16ab": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-f-16ab": {
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-f-16ab": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-16ab": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-16ab-2": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-16cd": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-16cd": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-f-16cd": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "estimated",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-16cd": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-f-16i": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-22a": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-35a": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-italian-air-force-f-35a": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-35a": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-35a": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-35b": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-f-35b": {
+      "operatorRole": "derived"
+    },
+    "pl-italian-air-force-f-35b": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-35b": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-35c": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-35i": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-4-series": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-4-series-2": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-4-series": {
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-4-series": {
+      "operatorRole": "estimated"
+    },
+    "pl-republic-of-korea-air-force-f-4-series-2": {
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-f-4e-kurnass-2000": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-4-series": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-4ej-kai": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-f-4-series-2": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-f-4g": {
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-51d-rokaf": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-5ae": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-5ae": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-5ae": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-5ef": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-5ef": {
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-5ef": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-pakistan-air-force-f-7p": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-80abc": {
+      "entryYear": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-84bcdeg": {
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-f-84bcdeg": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-italian-air-force-f-84bcdeg": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-84f": {
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-f-84f": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-f-84f": {
+      "operatorRole": "derived"
+    },
+    "pl-italian-air-force-f-84f": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-86aef": {
+      "operatorStatus": "estimated"
+    },
+    "pl-italian-air-force-f-86aef": {
+      "operatorRole": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-86aef": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-f-86aef": {
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-china-air-force-f-86aef": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-86aef": {
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-86dl": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated"
+    },
+    "pl-japanese-air-self-defense-force-f-86dl": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-china-air-force-f-86d": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-korea-air-force-f-86dl": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-f-86h": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-f-86dl": {
+      "entryYear": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-f-86k": {
+      "entryYear": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-f-86k": {
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-f-ck-1": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-f2h-2p": {
+      "entryYear": "estimated"
+    },
+    "pl-united-states-f2h-series": {
+      "entryYear": "estimated"
+    },
+    "pl-united-states-f3h-2n": {
+      "entryYear": "derived"
+    },
+    "pl-united-states-f7u-3m": {
+      "entryYear": "estimated"
+    },
+    "pl-united-states-f9f-5p": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-f9f-6": {
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-f9f-8": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-f9f-8p": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-fa-18ab": {
+      "operatorStatus": "derived"
+    },
+    "pl-republic-of-korea-air-force-fa-50": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-fiat-g91r": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-fiat-g91r": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-fj-2": {
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-fj-4": {
+      "operatorStatus": "derived"
+    },
+    "pl-royal-air-force-harrier-gr1-gr3": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-harrier-ii-gr5-gr7-gr9": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-hunter-fighter": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-hunter-fighter": {
+      "entryYear": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "estimated"
+    },
+    "pl-swedish-air-force-hawker-j-34-hunter": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-hunter-fr10": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-iai-kfir": {
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-iai-kfir-c2": {
+      "entryYear": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-iai-kfir-c7": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-10a-as": {
+      "operatorStatus": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-plaaf-j-10b": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-10c": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-pakistan-air-force-j-10c": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-11a": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-11b-bs": {
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-16": {
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-16d": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-20-a": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-20a-ws15": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-20s": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-j-35a": {
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-5": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-plaaf-j-5a": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-6": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-plaaf-j-6a": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-7-i-ii": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-7c-d": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-7e-g": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-pakistan-air-force-j-7e-g": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-j-8-i-family": {
+      "operatorStatus": "estimated"
+    },
+    "pl-plaaf-j-8ii-family": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-royal-air-force-javelin": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-jf-17": {
+      "operatorStatus": "derived"
+    },
+    "pl-pakistan-air-force-jf-17-block-iii-paf": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-jz-6": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-plaaf-jz-8": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-republic-of-korea-air-force-kf-16": {
+      "operatorRole": "derived"
+    },
+    "pl-republic-of-korea-air-force-kf-5ef": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-la-15": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-lightning-f-family": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-meteor-f-family": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-meteor-f-family": {
+      "entryYear": "derived",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-meteor-fr-pr": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-meteor-fr9": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-meteor-nf": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-meteor-nf11": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-meteor-nf13": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-united-states-mf-3b": {
+      "entryYear": "derived"
+    },
+    "pl-soviet-russian-mig-15-bis": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-mig-15-bis": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-15rbis": {
+      "entryYear": "derived",
+      "operatorStatus": "estimated"
+    },
+    "pl-soviet-russian-mig-17-f": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-17-interceptors": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-soviet-russian-mig-19-interceptors": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-19-s": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-21-f-f13": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-mig-21-f-f13": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-21-f-f13": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-21-pf-family": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-indian-air-force-mig-21pf": {
+      "entryYear": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-21-s-sm": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-21-smt-bis": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-21-smt-bis": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-21bison": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-mig-21fl": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-21m-mf": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-21r": {
+      "entryYear": "derived",
+      "operatorStatus": "estimated"
+    },
+    "pl-soviet-russian-mig-23b-bn": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-mig-23b-bn": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-23m": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-23m": {
+      "entryYear": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-23ml-family": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-23p": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-23s": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-25bm": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-25p": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-25pd-pds": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-25r": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-25rb": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-25rb": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-27-md": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-27-md": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-27k": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-27upg": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-29-912-913": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mig-29-912-913": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-mig-29-912-913": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-29k-kub": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-29s-se": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-29smt-ubt-upg": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-mig-29smt-ubt-upg": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-31": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-31b-bs": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-31bm-bsm": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-31k-i": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-mig-35s-ub": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-mig-9": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mirage-2000h": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-mirage-2000i-ti": {
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-mirage-5f": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-mirage-5f-rose-2": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-pakistan-air-force-mirage-5f-rose-3": {
+      "operatorStatus": "derived"
+    },
+    "pl-pakistan-air-force-mirage-5pa2": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-mirage-5pa3": {
+      "operatorStatus": "derived"
+    },
+    "pl-french-air-force-mirage-f1ct": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-israeli-air-force-mirage-iiic": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-mirage-iiie": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-pakistan-air-force-mirage-iiie": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-mirage-iiio-rose-1": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-mirage-iiir": {
+      "entryYear": "derived",
+      "operatorStatus": "estimated"
+    },
+    "pl-french-air-force-mirage-iiird": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated"
+    },
+    "pl-israeli-air-force-mirage-iiirj": {
+      "operatorStatus": "derived"
+    },
+    "pl-pakistan-air-force-mirage-iiirp": {
+      "entryYear": "derived",
+      "operatorStatus": "estimated"
+    },
+    "pl-french-air-force-mistral-se535": {
+      "operatorRole": "derived"
+    },
+    "pl-japanese-air-self-defense-force-mitsubishi-f2": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-french-air-force-mystere-ii": {
+      "operatorRole": "estimated"
+    },
+    "pl-israeli-air-force-ouragan": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-phantom-f3": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-phantom-fg1": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-phantom-fgr2": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-q-5-family": {
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-a5c": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-rafale-c-b": {
+      "operatorStatus": "derived"
+    },
+    "pl-united-states-rf-101": {
+      "operatorStatus": "derived"
+    },
+    "pl-republic-of-china-air-force-rf-101": {
+      "operatorRole": "derived"
+    },
+    "pl-german-air-force-rf-104g": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-rf-104g": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-rf-104g": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-rf-4c": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-german-air-force-f-4-series": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-f-4-series-2": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-rf-4e": {
+      "entryYear": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-japanese-air-self-defense-force-rf-4ej": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-korea-air-force-rf-5a": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-republic-of-china-air-force-rf-5e": {
+      "entryYear": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-united-states-rf-8": {
+      "entryYear": "estimated"
+    },
+    "pl-united-states-rf-80": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived"
+    },
+    "pl-french-air-force-rf-84f": {
+      "operatorStatus": "estimated"
+    },
+    "pl-italian-air-force-rf-84f": {
+      "entryYear": "derived"
+    },
+    "pl-republic-of-china-air-force-rf-84f": {
+      "operatorStatus": "estimated"
+    },
+    "pl-united-states-rf-86f": {
+      "operatorStatus": "estimated"
+    },
+    "pl-japanese-air-self-defense-force-rf-86f": {
+      "operatorStatus": "estimated"
+    },
+    "pl-republic-of-china-air-force-rf-86f": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated"
+    },
+    "pl-republic-of-korea-air-force-rf-86f": {
+      "entryYear": "derived",
+      "operatorStatus": "derived"
+    },
+    "pl-swedish-air-force-saab-j29": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-j32b": {
+      "entryYear": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-j32e": {
+      "entryYear": "derived"
+    },
+    "pl-swedish-air-force-saab-j35": {
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-ja37": {
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-jas39-ad": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-jas39-ad-2": {
+      "entryYear": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-saab-jas39e": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-swedish-air-force-saab-s35e": {
+      "entryYear": "derived"
+    },
+    "pl-soviet-russian-su-11": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-15": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-15t-tm": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-17": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-17m-m2": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-17m2r-m3r": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-17m3-m4": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-17m3p": {
+      "entryYear": "estimated",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-27-spub": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-plaaf-su-27-spub": {
+      "entryYear": "derived",
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-27sm-sm3-skm": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-30-k": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-su-30-k": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-30m2": {
+      "entryYear": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-su-30mki-family": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-plaaf-su-30mkk-mk2": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-30sm-sme": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-30sm2": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-33": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-34": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-35s-sk": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-plaaf-su-35s-sk": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-57-e": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-7": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-su-7b-family": {
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-su-7b-family": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-su-9": {
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-super-mystere-b2": {
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-super-mystere-b2": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-israeli-air-force-super-mystere-saar": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-pakistan-air-force-supermarine-attacker": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-swift-fighter": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-swift-fr5": {
+      "entryYear": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-tejas-mk1": {
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-tornado-f": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-italian-air-force-tornado-f": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-tu-128": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-typhoon-f2-fgr4": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-vampire-f-fb": {
+      "operatorRole": "derived"
+    },
+    "pl-french-air-force-vampire": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-indian-air-force-vampire-f-fb": {
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-italian-air-force-vampire-f-fb": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-swedish-air-force-j28a": {
+      "operatorRole": "derived"
+    },
+    "pl-swedish-air-force-j28b": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-canadian-air-force-vampire-f-fb": {
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-royal-air-force-vampire-nf10": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-indian-air-force-vampire-nf54": {
+      "entryYear": "estimated",
+      "operatorStatus": "estimated",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-israeli-air-force-vautour-iin": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-venom-fb": {
+      "operatorRole": "derived"
+    },
+    "pl-royal-air-force-venom-nf": {
+      "operatorRole": "derived"
+    },
+    "pl-swedish-air-force-de-havilland-j-33-venom": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived",
+      "operatorVariant": "derived"
+    },
+    "pl-soviet-russian-yak-15": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-17": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-23": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-25-m-k": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-25rv": {
+      "entryYear": "estimated"
+    },
+    "pl-soviet-russian-yak-27r": {
+      "entryYear": "derived"
+    },
+    "pl-soviet-russian-yak-28-bli": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-28p": {
+      "operatorRole": "derived"
+    },
+    "pl-soviet-russian-yak-28pp": {
+      "operatorStatus": "derived",
+      "operatorRole": "derived"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "mistral-se535",
+  "sources": {
+    "fvp": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=De_Havilland_DH.100_Vampire&oldid=242310188"
+    },
+    "vp": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "fvp",
+          "150 exemplaires du SE.535 avec un réacteur Nene 104"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "SNCASE SE.535 Mistral"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "fvp",
+          "Ils sont notamment utilisés par les forces françaises de 1954 à 1961 durant la Guerre d'Algérie pour l'attaque au sol."
+        ]
+      ],
+      "note": "Fighter use and ground attack in Algeria."
+    },
+    "summary": {
+      "value": "The SE.535 Mistral was a French development of the licence-built de Havilland Vampire, produced by SNCASE at Marignane with a Hispano-Suiza-built Rolls-Royce Nene engine and an ejection seat. The Mistral first flew in April 1951, 150 SE.535s were built, and the type served the French Air Force until 1961, including ground-attack work in Algeria.",
+      "status": "derived",
+      "evidence": [
+        [
+          "fvp",
+          "la SNCASE développe une version spécifique désignée « Mistral », propulsée par un réacteur Rolls-Royce Nene (fabriqué sous licence par Hispano-Suiza)"
+        ],
+        [
+          "fvp",
+          "Deux versions sont produites à Marignane entre fin 1951 et 1954 : 94 exemplaires du SE.532 avec un réacteur Nene 102B, et 150 exemplaires du SE.535 avec un réacteur Nene 104 et un siège éjectable"
+        ],
+        [
+          "fvp",
+          "Le premier vol du SE.530 Mistral (désignation des quatre prototypes) a lieu le 1er avril 1951."
+        ],
+        [
+          "fvp",
+          "7e Escadre de Chasse, sur Vampire de novembre 1951 à 1952 puis sur Mistral de 1952 à 1961"
+        ],
+        [
+          "fvp",
+          "Ils sont notamment utilisés par les forces françaises de 1954 à 1961 durant la Guerre d'Algérie pour l'attaque au sol."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "estimated",
+      "note": "Single-seat fighter; no explicit crew line found for the Mistral."
+    },
+    "speed": {
+      "value": "Mach 0.75",
+      "status": "estimated",
+      "note": "No Mistral specification table found; maximum speed near 900 km/h, plausible range Mach 0.73-0.78.",
+      "evidence": [
+        [
+          "vp",
+          "The Nene engine was alleged to be responsible for the Mistral having greater rate of climb and a higher top speed than the standard Vampire."
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,400 km ferry",
+      "status": "estimated",
+      "note": "No Mistral-specific range found; plausible range 1,100-1,800 km."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Nene 104 centrifugal turbojet (Hispano-Suiza licence)",
+      "status": "derived",
+      "evidence": [
+        [
+          "fvp",
+          "Deux versions sont produites à Marignane entre fin 1951 et 1954 : 94 exemplaires du SE.532 avec un réacteur Nene 102B, et 150 exemplaires du SE.535 avec un réacteur Nene 104 et un siège éjectable"
+        ],
+        [
+          "fvp",
+          "propulsée par un réacteur Rolls-Royce Nene (fabriqué sous licence par Hispano-Suiza)"
+        ]
+      ],
+      "note": "Combined."
+    },
+    "firstFlight": {
+      "value": "1951-04-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "fvp",
+          "Le premier vol du SE.530 Mistral (désignation des quatre prototypes) a lieu le 1er avril 1951."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "vp",
+          "Guns: 4 × 20 mm (0.79 in) Hispano Mk.V cannon"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Underwing stores stations of the Vampire family; Mistral station count not documented. Range 2-4."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "vp",
+          "Guns: 4 × 20 mm (0.79 in) Hispano Mk.V cannon"
+        ],
+        [
+          "fvp",
+          "pour l'attaque au sol"
+        ]
+      ],
+      "note": "Cannon fit from the Vampire family; underwing stores estimated from ground-attack use."
+    },
+    "rcsEstimate": {
+      "value": "3-6 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "builtScope": {
+      "value": "SE.535 production",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 150,
+      "status": "sourced",
+      "evidence": [
+        [
+          "fvp",
+          "Deux versions sont produites à Marignane entre fin 1951 et 1954 : 94 exemplaires du SE.532 avec un réacteur Nene 102B, et 150 exemplaires du SE.535 avec un réacteur Nene 104 et un siège éjectable"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "fvp",
+          "Dans l'Armée de l'Air, le Vampire et le Mistral équipent les unités suivantes"
+        ]
+      ],
+      "note": "French Air Force use."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mistral-se535": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "sourced",
+          "evidence": [
+            [
+              "fvp",
+              "6e Escadre de Chasse, sur Mistral d'octobre 1952 à juillet 1960"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fvp",
+              "7e Escadre de Chasse, sur Vampire de novembre 1951 à 1952 puis sur Mistral de 1952 à 1961"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "fvp",
+              "6e Escadre de Chasse, sur Mistral"
+            ]
+          ],
+          "note": "Fighter wings (escadres de chasse) flew the type."
+        },
+        "operatorVariant": {
+          "value": "French SE.535 production fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fvp",
+              "Deux versions sont produites à Marignane entre fin 1951 et 1954 : 94 exemplaires du SE.532 avec un réacteur Nene 102B, et 150 exemplaires du SE.535 avec un réacteur Nene 104 et un siège éjectable"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

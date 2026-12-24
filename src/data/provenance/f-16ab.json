@@ -1,0 +1,638 @@
+{
+  "id": "f-16ab",
+  "sources": {
+    "f16": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208"
+    },
+    "f16v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012"
+    },
+    "f16ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_operators&oldid=1391552072"
+    },
+    "zh16": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=F-16%E6%88%B0%E9%9A%BC%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=96186308"
+    },
+    "he16": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%92'%D7%A0%D7%A8%D7%9C_%D7%93%D7%99%D7%99%D7%A0%D7%9E%D7%99%D7%A7%D7%A1_F-16_%D7%A4%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92_%D7%A4%D7%9C%D7%A7%D7%95%D7%9F&oldid=44338090"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "General Dynamics F-16A/B Fighting Falcon",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "The F-16A (single seat) and F-16B (two seat) were initial production variants."
+        ],
+        [
+          "f16",
+          "The F-16 was given its name of \"Fighting Falcon\" on 21 July 1980."
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-16A/B Blocks 1 to 20",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Light multirole fighter and trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "The F-16A (single seat) and F-16B (two seat) were initial production variants."
+        ],
+        [
+          "f16",
+          "it is the world's most common fixed-wing aircraft in military service"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-16A and two-seat F-16B are the initial production versions of the Fighting Falcon, built as Blocks 1 to 20 with the AN/APG-66 radar and F100 engine. Block 15, with larger horizontal stabilisers and added hardpoints, was the most numerous variant.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "The F-16A (single seat) and F-16B (two seat) were initial production variants. These variants include the Block 1, 5, 10, 15, and 20 versions."
+        ],
+        [
+          "f16v",
+          "were initially equipped with the Westinghouse AN/APG-66 pulse-doppler radar, Pratt & Whitney F100-PW-200 turbofan"
+        ],
+        [
+          "f16",
+          "Block 15 was the first major change to the F-16 with larger horizontal stabilizers."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-16A) or 2 (F-16B)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "The F-16A (single seat) and F-16B (two seat)"
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "About Mach 2.0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Maximum speed: Mach 2.05, 1,176 kn (1,353 mph; 2,178 km/h) at 40,000 feet, clean"
+        ]
+      ],
+      "note": "Figure is from the Block 50 specification table of the F-16 article."
+    },
+    "range": {
+      "value": "About 3,900 km ferry",
+      "status": "estimated",
+      "note": "No A/B-specific ferry figure found. The Block 50 figure is 4,217 km with three tanks; A/B values of 3,200-4,200 km are plausible.",
+      "evidence": [
+        [
+          "f16",
+          "Ferry range: 2,277 nmi (2,620 mi, 4,217 km) with three drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F100-PW-200",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f16v",
+          "Pratt & Whitney F100-PW-200 turbofan, rated at 14,670 lbf"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1976-12-08",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f16v",
+          "The first FSD F-16A flew on 8 December 1976 and the first FSD F-16B on 8 August 1977."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "No internal weapon bay."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "2 wingtip, 6 underwing and 3 fuselage stations."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-65, AGM-88, AGM-84; Paveway, JDAM and unguided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Guns: 1 × 20 mm (0.787 in) M61A1 Vulcan 6-barrel rotary cannon"
+        ],
+        [
+          "f16",
+          "6 × AIM-120 AMRAAM"
+        ],
+        [
+          "f16",
+          "6 × AGM-65 Maverick"
+        ],
+        [
+          "f16",
+          "2 × AGM-88 HARM"
+        ],
+        [
+          "f16",
+          "4 × GBU-10 Paveway II"
+        ]
+      ],
+      "note": "Integration varies by block and upgrade standard."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 1736,
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "There were 94 Block 1, 197 Block 5, and 312 Block 10 aircraft produced."
+        ],
+        [
+          "f16v",
+          "The Block 15 is the most numerous variant of the F-16, with 983 produced."
+        ],
+        [
+          "f16ops",
+          "In 1992, 150 F-16A/B Block 20s were ordered"
+        ]
+      ],
+      "note": "Block 1/5/10 (603), Block 15 (983) and Taiwanese Block 20 (150) summed."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Argentina",
+        "Belgium",
+        "Chile",
+        "Denmark",
+        "Egypt",
+        "Indonesia",
+        "Israel",
+        "Italy",
+        "Jordan",
+        "Netherlands",
+        "Norway",
+        "Pakistan",
+        "Portugal",
+        "Romania",
+        "Singapore",
+        "Taiwan",
+        "Thailand",
+        "Ukraine",
+        "Venezuela"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f16ops",
+          "the Royal Danish Air Force accepting 58 F-16A/B aircraft"
+        ],
+        [
+          "f16ops",
+          "The Netherlands, like Belgium, made substantial orders for the F-16"
+        ],
+        [
+          "f16ops",
+          "Norway placed an order for 74 F-16A/B aircraft"
+        ],
+        [
+          "f16ops",
+          "No fewer than 42 F-16A/B Block 15"
+        ],
+        [
+          "f16ops",
+          "These F-16A/Bs received the Hebrew nickname \"Netz\""
+        ],
+        [
+          "f16",
+          "Argentine Air Force operate 12 F-16 A/B Block 15 MLU"
+        ],
+        [
+          "f16",
+          "Italian Air Force used up to 30 F-16As"
+        ],
+        [
+          "f16ops",
+          "Jordan with 16 F-16A/B ADF fighters"
+        ],
+        [
+          "f16ops",
+          "71 more F-16A/B Block 15 OCU aircraft"
+        ],
+        [
+          "f16ops",
+          "Venezuela ordered a total of 24 F-16A/B Block 15 aircraft"
+        ],
+        [
+          "f16ops",
+          "Thailand's first order was for 12 F-16A/B Block 15 OCU fighters"
+        ],
+        [
+          "f16ops",
+          "The Indonesian Air Force operates a mix of F-16A/B Block 15 OCUs"
+        ],
+        [
+          "f16ops",
+          "Singapore revised its order to four F-16A and four F-16B Block 15 OCU"
+        ],
+        [
+          "f16ops",
+          "the first six F-16 MLUs entered service with the Romanian Air force"
+        ],
+        [
+          "f16ops",
+          "In August 1990 the government of then-Prime Minister"
+        ],
+        [
+          "f16",
+          "Denmark is sending 19 F-16s in total."
+        ],
+        [
+          "zh16",
+          "美國自1997年開始陸續交付中華民國空軍的F-16A/B Block 20"
+        ]
+      ],
+      "note": "Operators of A/B airframes, new or second-hand; Chile received second-hand MLU aircraft."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-16ab": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1979,
+          "status": "estimated",
+          "note": "First operational USAF F-16A delivery is widely dated January 1979; the fetched pages do not state it.",
+          "evidence": [
+            [
+              "f16",
+              "Introduction date"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "USAF frontline use of the A/B ended in the 1990s-2000s; only isolated test airframes remained.",
+          "evidence": [
+            [
+              "f16ops",
+              "These were broken down to 1 F-16A Block 15"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Light multirole fighter and trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "The F-16A (single seat) and F-16B (two seat) were initial production variants."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "First-generation USAF F-16A/B; adversary-service configurations excluded",
+          "status": "estimated",
+          "note": "Scope wording; delivery date of the first operational aircraft not quoted."
+        }
+      }
+    },
+    "pl-italian-air-force-f-16ab": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2003,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f16",
+              "leased from the U.S. Air Force, from 2003 to 2012."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f16ops",
+              "which was completed on 23 May 2012, when all the Italian F-16s were returned to the US."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-defense interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "Italian Air Force used up to 30 F-16As and 4 F-16Bs of the Block 15 ADF variant"
+            ],
+            [
+              "f16ops",
+              "Italy decided on the Eurofighter Typhoon as its next generation of air-defense fighter"
+            ]
+          ],
+          "note": "Role inferred from the ADF variant and its purpose."
+        },
+        "operatorVariant": {
+          "value": "Peace Caesar interim air-defense lease fleet",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "PEACE CAESAR"
+            ]
+          ],
+          "note": "Programme name and purpose combined."
+        },
+        "displayName": {
+          "value": "F-16A ADF / F-16B",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-israeli-air-force-f-16ab": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1980,
+          "status": "sourced",
+          "evidence": [
+            [
+              "he16",
+              "מטוסי F-16 הראשונים הגיעו לישראל ביולי 1980"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "he16",
+              "נץ (F-16A/B) – שירת בשנים 1980–2016."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "he16",
+              "הנצים השתתפו באופן מרכזי בהשמדת הכור העיראקי ומלחמת לבנון הראשונה."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-16A/B Netz, in service 1980-2016",
+          "status": "sourced",
+          "evidence": [
+            [
+              "he16",
+              "נץ (F-16A/B) – שירת בשנים 1980–2016."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-16A/B Netz",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-f-16ab": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f16ops",
+              "Peace Gate I\n|\nPakistan\n|\n1983"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "a Pakistani F-16AM (Serial No. 92730) of the No. 9 Squadron"
+            ]
+          ],
+          "note": "PAF F-16AM aircraft remain in use."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "Pakistan was an early customer of the F-16"
+            ],
+            [
+              "f16",
+              "More than 80% of the dropped munitions were laser-guided bombs."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-16A/B Block 15, later partly upgraded to MLU standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "led to a further order for 71 more F-16A/B Block 15 OCU aircraft"
+            ],
+            [
+              "f16ops",
+              "60 Mid-Life-Update M3 Tape modules/kits"
+            ]
+          ],
+          "note": "Block and upgrade combined."
+        },
+        "displayName": {
+          "value": "F-16A/B Block 15",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-16ab": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1997,
+          "status": "sourced",
+          "evidence": [
+            [
+              "zh16",
+              "1997年4月14日於嘉義基地接收首架F-16戰機。"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "f16ops",
+              "aims to upgrade rest of the 141 aircraft to the latest standard by 2023"
+            ]
+          ],
+          "note": "The original Block 20 configuration ended with conversion to F-16V; the airframes remain in service as F-16V. Quote audit: ROC Block 20 marked Retired; quote says upgrade, not retirement."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "Republic of China Air Force (ROCAF) is a major F-16 customer."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Original 150-aircraft Block 20 configuration, superseded by conversion to F-16V",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "In 1992, 150 F-16A/B Block 20s were ordered"
+            ],
+            [
+              "f16ops",
+              "aims to upgrade rest of the 141 aircraft to the latest standard by 2023"
+            ]
+          ],
+          "note": "Condensed from two statements."
+        },
+        "displayName": {
+          "value": "F-16A/B Block 20",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-16ab-2": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2021,
+          "status": "estimated",
+          "note": "The first F-16V wing was commissioned in November 2021 according to a cited news headline; upgraded aircraft arrived from 2018.",
+          "evidence": [
+            [
+              "f16ops",
+              "In 2019, Taiwan received its first F-16V."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "Republic of China Air Force operates 139 F-16V converted from its F-16 Block 20s."
+            ]
+          ],
+          "note": "Current fleet figure."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "Taiwanese F-16Vs are being upgraded with the AN/APG-83 AESA radar"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-16V converted from Block 20",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "Republic of China Air Force operates 139 F-16V converted from its F-16 Block 20s."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-16V Block 20",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-008": {
+      "tree": "italian-air-force",
+      "from": "f-104s-asa",
+      "to": "f-16ab",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Interim air-defence fighter following the Starfighter in the Italian interceptor lane."
+      },
+      "status": "editorial"
+    },
+    "rel-israeli-air-force-008": {
+      "tree": "israeli-air-force",
+      "from": "f-4e",
+      "to": "f-16ab",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Lightweight multirole fighter following the F-4E in the Israeli multirole lane."
+      },
+      "status": "editorial"
+    }
+  }
+}

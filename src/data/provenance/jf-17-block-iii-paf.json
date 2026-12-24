@@ -1,0 +1,240 @@
+{
+  "id": "jf-17-block-iii-paf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=CAC%2FPAC_JF-17_Thunder&oldid=1392213561"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "JF-17 Block 3 — Advanced single-seat variant of the JF-17."
+        ]
+      ],
+      "note": "Block designation from the variant list.",
+      "value": "Pakistan Aeronautical Complex / Chengdu JF-17 Thunder Block III"
+    },
+    "role": {
+      "value": "Light multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-engine lightweight supersonic multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "JF-17 Block III is the advanced single-seat version of the JF-17 with AESA radar and a helmet-mounted display planned in its design. It first flew on 15 December 2019, entered serial production at Kamra in December 2020 and was inducted into the Pakistan Air Force in March 2023.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "JF-17 Block 3 — Advanced single-seat variant of the JF-17. First flight in Chengdu, China on 15 December 2019."
+        ],
+        [
+          "w",
+          "confirmed that JF-17 Block III will have an AESA radar, a helmet-mounted display (HMD)"
+        ],
+        [
+          "w",
+          "Went into serial production at PAC Kamra on 30 December 2020."
+        ],
+        [
+          "w",
+          "In March 2023, the first batch of JF-17 Block 3 aircraft were inducted into the PAF."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Advanced single-seat variant of the JF-17"
+        ]
+      ],
+      "note": "Single-seat variant."
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,482 km ferry with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "3,482 km (2,163 mi, 1,880 nmi) with drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Klimov RD-93MA afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Klimov RD-93MA afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2019-12-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight in Chengdu, China on 15 December 2019."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "1 × 23 mm GSh-23 twin-barrel cannon"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 8 (2 × wingtip, 4 × under-wing, 1 × under-fuselage, 1 × chin)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "23 mm twin-barrel cannon; PL-10 and PL-15 air-to-air missiles; anti-ship and standoff weapons; guided bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "23-mm GSh-23-2 twin-barrel autocannon"
+        ],
+        [
+          "w",
+          "PL-10E"
+        ],
+        [
+          "w",
+          "equipped with PL-15E long-range beyond-visual-range air-to-air missiles"
+        ],
+        [
+          "w",
+          "CM-400AKG"
+        ],
+        [
+          "w",
+          "anti-ship missiles; guided and unguided bombs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 30,
+      "status": "estimated",
+      "note": "No Block III production figure is published; plausible range 20-60."
+    },
+    "builtScope": {
+      "value": "Pakistan Air Force Block III",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "In March 2023, the first batch of JF-17 Block 3 aircraft were inducted into the PAF."
+        ]
+      ],
+      "note": "This record covers the Pakistan Air Force standard."
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-jf-17-block-iii-paf": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2023,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In March 2023, the first batch of JF-17 Block 3 aircraft were inducted into the PAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In March 2023, the first batch of JF-17 Block 3 aircraft were inducted into the PAF."
+            ],
+            [
+              "w",
+              "the PAF publicly showcased, for the first time, a JF-17 Block 3"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Light multirole / air-defence fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "multirole combat aircraft"
+            ],
+            [
+              "w",
+              "equipped with PL-15E long-range beyond-visual-range air-to-air missiles"
+            ]
+          ],
+          "note": "Multirole type carrying long-range air-to-air missiles."
+        },
+        "operatorVariant": {
+          "value": "JF-17 Block III inducted from March 2023",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In March 2023, the first batch of JF-17 Block 3 aircraft were inducted into the PAF."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JF-17 Block III",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

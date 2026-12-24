@@ -1,0 +1,271 @@
+{
+  "id": "harrier-ii-gr5-gr7-gr9",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=British_Aerospace_Harrier_II&oldid=1387874951"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The British Aerospace Harrier II is a second-generation vertical/short takeoff and landing (V/STOL) jet aircraft"
+        ]
+      ],
+      "note": "GR5, GR7 and GR9 marks.",
+      "value": "British Aerospace Harrier II GR.5, GR.7, and GR.9"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The type's main function was as a platform for air interdiction and close air su"
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "V/STOL ground-attack and close-air-support aircraft"
+    },
+    "summary": {
+      "value": "The British Aerospace Harrier II was a second-generation V/STOL aircraft derived from the McDonnell Douglas AV-8B and built in an Anglicised form in the UK. A new composite fuselage and larger one-piece wing increased payload and range. It entered RAF service in 1987 as the GR5, was developed into the night-capable GR7 and the upgraded GR9, and was retired early in 2011.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "and was derived from the McDonnell Douglas AV-8B Harrier II."
+        ],
+        [
+          "w",
+          "The original aluminium alloy fuselage was replaced with one made extensively of composites"
+        ],
+        [
+          "w",
+          "A new one-piece wing provides around 14 per cent more area"
+        ],
+        [
+          "w",
+          "the aircraft entered service in July 1987."
+        ],
+        [
+          "w",
+          "the Harrier GR7, was developed primarily to add a night-time operational capability"
+        ],
+        [
+          "w",
+          "In December 2010, budgetary pressures led to the early retirement of all Harrier IIs from service"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,065 km/h (GR7)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 575 kn (662 mph, 1,065 km/h)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "560 km combat; 3,256 km ferry (GR7)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 300 nmi (350 mi, 560 km)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,758 nmi (2,023 mi, 3,256 km) with 4× drop tanks"
+        ]
+      ],
+      "note": "GR7 figures."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Pegasus Mk.105 (GR7/9); Mk.107 (GR7A/9A)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Rolls-Royce Pegasus Mk. 105 turbofan engine"
+        ],
+        [
+          "w",
+          "The Mk 107 engine provides around 3,000 lbf"
+        ]
+      ],
+      "note": "GR7A/GR9A aircraft carried the Pegasus 107."
+    },
+    "firstFlight": {
+      "value": "1985-04-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "first BAe-built development GR5 flew for the first time on 30 April 1985"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 8 (under-wing pylon stations 1A & 7A are intended for air-to-air missiles only.)"
+        ]
+      ],
+      "note": "No weapon bay listed."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 8 (under-wing pylon stations 1A & 7A are intended for air-to-air missiles only.)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-9 Sidewinder; AGM-65 Maverick; CRV7; Paveway II/III/IV; 540/1,000 lb bombs; reconnaissance and targeting pods",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Rockets: LAU-5003 rocket pods (19× CRV7 70 mm rockets each)"
+        ],
+        [
+          "w",
+          "4× AIM-9 Sidewinders or 6x AIM-9 Sidewinders (with an adaptor on the intermediate pylon) 4× AGM-65 Maverick"
+        ],
+        [
+          "w",
+          "Paveway II/III/IV, Enhanced Paveway II/II+ series of laser-guided bombs"
+        ],
+        [
+          "w",
+          "or reconnaissance pod (such as the Joint Reconnaissance Pod)"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "Engineering estimate pending v1 method review"
+    },
+    "built": {
+      "value": 96,
+      "status": "estimated",
+      "note": "GR5 (41) and GR5A (21) builds are stated by the source; the 34 new-build GR7 figure is not quoted. Source infobox gives 143 for all UK Harrier II airframes including trainers."
+    },
+    "builtScope": {
+      "value": "new-build single-seat GR5/GR5A/GR7 (GR9s were upgrades)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "used previously by the Royal Air Force (RAF) and, between 2006 and 2010, the Royal Navy (RN)."
+        ]
+      ],
+      "note": "United Kingdom only."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-harrier-ii-gr5-gr7-gr9": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the aircraft entered service in July 1987."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In December 2010, budgetary pressures led to the early retirement of all Harrier IIs from service"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Ground attack / close air support",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The type's main function was as a platform for air interdiction and close air su"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "operatorVariant": {
+          "value": "GR.5, GR.7/7A, and GR.9/9A",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The GR9 is an upgrade of the GR7"
+            ],
+            [
+              "w",
+              "The GR7 is an upgraded model of the GR5."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-harrier-generations": {
+      "tree": "royal-air-force",
+      "from": "harrier-gr1-gr3",
+      "to": "harrier-ii-gr5-gr7-gr9",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Harrier II was an extensively modified successor of the first-generation Harrier GR1/GR3 and took over its duties."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Harrier II is an extensively modified version of the first generation Harrier GR1/GR3 series."
+        ],
+        [
+          "w",
+          "the Harrier II having taken over its duties."
+        ]
+      ]
+    }
+  }
+}

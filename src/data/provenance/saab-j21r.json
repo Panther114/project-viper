@@ -1,0 +1,244 @@
+{
+  "id": "saab-j21r",
+  "create": true,
+  "sources": {
+    "j21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_21R&oldid=1378823465"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab J 21R / A 21R",
+      "status": "derived",
+      "evidence": [
+        [
+          "j21",
+          "The Saab 21R was a Swedish fighter/attack aircraft developed and produced by Svenska Aeroplan AB (SAAB)."
+        ]
+      ],
+      "note": "Fighter and later attack designations combined."
+    },
+    "role": {
+      "value": "Jet fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "they were instead mainly used as fighter-bombers"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Saab 21R was a jet-powered development of the piston-engined Saab 21 and the first jet aircraft produced by Saab. Production was limited to 64 aircraft, which were used mainly as fighter-bombers until replaced by newer fighters.",
+      "status": "derived",
+      "evidence": [
+        [
+          "j21",
+          "It was a jet-powered development of the piston-engined SAAB 21 and was the first jet aircraft to be produced by Saab."
+        ],
+        [
+          "j21",
+          "One hundred twenty-four aircraft were planned, however this number was reduced to 64 and they were instead mainly used as fighter-bombers."
+        ],
+        [
+          "j21",
+          "before it was replaced by a new generation of fighters"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "800 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "Maximum speed: 800 km/h (500 mph, 430 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "450 km internal; 900 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "Range: 450 km (280 mi, 240 nmi) internal tanks only"
+        ],
+        [
+          "j21",
+          "Ferry range: 900 km (560 mi, 490 nmi) with drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× de Havilland Goblin (RM1 / RM1A) turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "Powerplant: 1 × de Havilland Goblin II (Svenska Flygmotor RM1)"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1947-03-10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "The first prototype Saab 21R first flew on 10 March 1947"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "j21",
+          "1 × 20 mm automatkanon m/45 [sv]"
+        ]
+      ],
+      "note": "No weapon bay; the guns are in the nose and wings."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "estimated",
+      "note": "Belly station and two wingtip tanks."
+    },
+    "loadout": {
+      "value": "1× 20 mm cannon; 4× 13.2 mm guns; rockets; belly gun pod; wingtip tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "1 × 20 mm automatkanon m/45 [sv]"
+        ],
+        [
+          "j21",
+          "4 × 13,2 mm automatkanon m/45A"
+        ],
+        [
+          "j21",
+          "1 × rocket mount for 10 ×"
+        ],
+        [
+          "j21",
+          "2 × vingspetstank (drop tanks)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-6 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 64,
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "Number built | 64 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All J 21RA/RB and their A 21R redesignations",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "j21",
+          "The Saab 21R was a Swedish fighter/attack aircraft"
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "A 21R",
+        "Saab 21R"
+      ],
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J 21R",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Saab",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-j21r": {
+      "tree": "swedish-air-force",
+      "column": "Fighters & interceptors",
+      "fields": {
+        "entryYear": {
+          "value": 1950,
+          "status": "sourced",
+          "evidence": [
+            [
+              "j21",
+              "The aircraft first entered service with F 10 in August 1950."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J 21R / A 21R",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "j21",
+              "modified to carry external attack ordnance, retired in 1956"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "j21",
+              "they were instead mainly used as fighter-bombers"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-saab-j21r": {
+      "tree": "swedish-air-force",
+      "from": "vampire-f-fb",
+      "to": "saab-j21r",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression among the first Swedish jet fighters, from the imported Vampire to the indigenous J 21R."
+      },
+      "status": "editorial",
+      "fromPlacementId": "pl-swedish-air-force-j28a"
+    }
+  }
+}

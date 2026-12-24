@@ -1,0 +1,251 @@
+{
+  "id": "f-14bd",
+  "create": true,
+  "sources": {
+    "f14": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-14_Tomcat&oldid=1390074211"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Grumman F-14B and F-14D Tomcat",
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "later redesignated F-14B, and F-14D were equipped with the General Electric F110-GE-400"
+        ]
+      ],
+      "note": "Both F110-engined variants combined."
+    },
+    "role": {
+      "value": "Carrier-based fleet defence and multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "primary maritime air superiority fighter, fleet defense interceptor, and tactical aerial reconnaissance platform"
+        ]
+      ],
+      "note": "Family role."
+    },
+    "summary": {
+      "value": "The F-14B and F-14D were the F110-engined Tomcats. The F-14B, first called F-14A+, kept most of the F-14A avionics, while the F-14D added digital avionics and the APG-71 radar. The U.S. Navy retired the Tomcat in 2006.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "These aircraft were designated F-14A+, which was changed to F-14B in May 1991."
+        ],
+        [
+          "f14",
+          "replaced the AWG-9 with the newer AN/APG-71 radar"
+        ],
+        [
+          "f14",
+          "22 September 2006"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, RIO)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Crew: 2 (pilot and radar intercept officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.34 at 12,190 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Maximum speed: Mach 2.34, 1,544 mph (1,342 kn; 2,485 km/h) at 40,000 ft (12,190 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Range: 1,600 nmi (1,800 mi, 3,000 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F110-GE-400 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Powerplant: 2 × General Electric F110-GE-400 afterburning turbofans"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1986",
+      "status": "estimated",
+      "note": "Within 1986-1987; the F-14A+ was introduced in March 1987."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "Hardpoints: 10 total"
+        ]
+      ],
+      "note": "No weapon bay; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Hardpoints: 10 total: 6× under-fuselage, 2× under nacelles and 2× on wing gloves"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 cannon; AIM-54 Phoenix, AIM-7 Sparrow and AIM-9 Sidewinder missiles; guided bombs including JDAM",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "Guns: 1× 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon"
+        ],
+        [
+          "f14",
+          "Missiles: AIM-54 Phoenix, AIM-7 Sparrow, AIM-9 Sidewinder air-to-air missiles"
+        ],
+        [
+          "f14",
+          "the Joint Direct Attack Munition (JDAM) was added to the Tomcat's arsenal"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "10-15 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 136,
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "38 F-14Bs were newly built, with a further 43 converted from F-14As."
+        ],
+        [
+          "f14",
+          "37 F-14Ds were new builds while another 18 were converted from F-14As."
+        ]
+      ],
+      "note": "38 new and 43 converted F-14B plus 37 new and 18 converted F-14D."
+    },
+    "builtScope": {
+      "value": "F-14B and F-14D, new-built and converted; also counted in the combined F-14 entry",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f14",
+          "replacing the McDonnell Douglas F-4 Phantom II"
+        ],
+        [
+          "f14",
+          "the Imperial Iranian Air Force (IIAF) would ultimately be the sole foreign customer"
+        ],
+        [
+          "f14",
+          "fitted with the TF30-414 engines"
+        ]
+      ],
+      "note": "Iran, the only export customer, received F-14A aircraft."
+    },
+    "name": {
+      "value": "F-14B/D Tomcat",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Grumman",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-14bd": {
+      "tree": "united-states",
+      "column": "Naval fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "derived",
+          "evidence": [
+            [
+              "f14",
+              "The F-14 received its first of many major upgrades in March 1987 with the F-14A Plus"
+            ]
+          ],
+          "note": "Introduction of the F-14A Plus, later F-14B."
+        },
+        "displayName": {
+          "value": "F-14B / F-14D Tomcat",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f14",
+              "22 September 2006"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fleet air-defense / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f14",
+              "fleet defense interceptor"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f-14bd": {
+      "tree": "united-states",
+      "from": "f-14abd",
+      "to": "f-14bd",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F-14B and F-14D were re-engined and upgraded variants of the F-14 Tomcat."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f14",
+          "The upgraded F-14A+, later redesignated F-14B, and F-14D were equipped with the General Electric F110-GE-400."
+        ]
+      ]
+    }
+  }
+}

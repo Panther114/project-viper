@@ -1,0 +1,352 @@
+{
+  "id": "mystere-iv",
+  "sources": {
+    "my4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re_IV&oldid=1387110182"
+    },
+    "fmy4": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re_IV&oldid=239953364"
+    },
+    "ou": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Ouragan&oldid=1387097693"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "my4",
+          "The Dassault MD.454 Mystère IV is a 1950s French fighter-bomber aircraft"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault M.D.454 Mystère IVA"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "The Dassault MD.454 Mystère IV is a 1950s French fighter-bomber aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mystère IV was an evolutionary development of the Mystère II and the first transonic aircraft in French Air Force service. The Mystère IVA was built in 411 examples and also equipped the Indian and Israeli air forces, which used it in combat.",
+      "status": "derived",
+      "evidence": [
+        [
+          "my4",
+          "The Mystère IV was an evolutionary development of the Mystère II aircraft."
+        ],
+        [
+          "my4",
+          "the first transonic aircraft to enter service with the French Air Force"
+        ],
+        [
+          "fmy4",
+          "Au total, 411 appareils sont fabriqués et livrés, de 1954 à 1958."
+        ],
+        [
+          "my4",
+          "It was used in large-scale combat in the Israeli Air Force during the 1967 Six Day War."
+        ],
+        [
+          "my4",
+          "Mystères carried out"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,110 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "Maximum speed: 1,110 km/h (690 mph, 600 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "915 km without external tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "Range: 915 km (569 mi, 494 nmi) without external tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Hispano-Suiza Verdon 350 turbojet (Rolls-Royce Tay on 114 aircraft)",
+      "status": "derived",
+      "evidence": [
+        [
+          "fmy4",
+          "114 sont équipés du Rolls Royce RB.44 Tay, et tous les autres (dont les modèles d'exportation) de l'Hispano-Suiza Verdon 350"
+        ]
+      ],
+      "note": "Combined."
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "fmy4",
+          "Le prototype effectue son premier vol le 28 septembre 1952"
+        ]
+      ],
+      "value": "1952-09-28"
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "my4",
+          "Bombs: 1,000 kg (2,200 lb) of payload on four external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "Bombs: 1,000 kg (2,200 lb) of payload on four external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; 55-rocket retractable pack; bombs or rockets; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "Guns: 2× 30 mm (1.18 in) DEFA cannons"
+        ],
+        [
+          "my4",
+          "Rockets: 55 air-to-air rockets in retractable pack"
+        ],
+        [
+          "my4",
+          "Bombs: 1,000 kg (2,200 lb) of payload on four external hardpoints"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "built": {
+      "value": 411,
+      "status": "sourced",
+      "evidence": [
+        [
+          "fmy4",
+          "Au total, 411 appareils sont fabriqués et livrés, de 1954 à 1958."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "India",
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "French Air Force, 241 delivered"
+        ],
+        [
+          "my4",
+          "Indian Air Force, 110 delivered"
+        ],
+        [
+          "my4",
+          "Israeli Air Force, 61 delivered."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mystere-iv": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "fmy4",
+              "Le premier Mystère IV A est réceptionné par la 12e escadre de Cambrai le 25 mai 1955."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fmy4",
+              "qui connut une longue carrière en France, où il resta en service jusqu'en 1982"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fmy4",
+              "est un chasseur de jour français des années 1950"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French Mystère IVA",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my4",
+              "French Air Force, 241 delivered"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-indian-air-force-mystere-iv": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ou",
+              "the Ouragan started to be replaced in frontline service by the Mystère IVA in 1957"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fmy4",
+              "Il a été complètement retiré de l'armée de l'air indienne en 1973."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my4",
+              "Mystère IVs were employed as a ground attack aircraft during the 1965 war"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-israeli-air-force-mystere-iv": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "my4",
+              "which were delivered from April to June 1956, equipping 101 Squadron"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my4",
+              "The Mystère was finally retired from Israeli service on 18 March 1971."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my4",
+              "were deployed on both air-to-air and ground attack missions"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-004": {
+      "tree": "french-air-force",
+      "from": "mystere-ii",
+      "to": "mystere-iv",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Mystère IV was an evolutionary development of the Mystère II."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "my4",
+          "The Mystère IV was an evolutionary development of the Mystère II aircraft."
+        ]
+      ]
+    },
+    "rel-indian-air-force-002": {
+      "tree": "indian-air-force",
+      "from": "ouragan",
+      "to": "mystere-iv",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Mystère IVA began replacing the Ouragan in Indian front-line service in 1957."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ou",
+          "the Ouragan started to be replaced in frontline service by the Mystère IVA in 1957"
+        ]
+      ]
+    },
+    "rel-israeli-air-force-002": {
+      "tree": "israeli-air-force",
+      "from": "ouragan",
+      "to": "mystere-iv",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the straight-winged Ouragan to the swept-wing Mystère IVA in Israeli service."
+      },
+      "status": "editorial"
+    }
+  }
+}

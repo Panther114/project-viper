@@ -1,0 +1,337 @@
+{
+  "id": "rf-4c",
+  "create": true,
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "jf4": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706"
+    },
+    "kf4": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=%EB%A7%A5%EB%8F%84%EB%84%90_%EB%8D%94%EA%B8%80%EB%9F%AC%EC%8A%A4_F-4_%ED%8C%AC%ED%85%80&oldid=41783043"
+    },
+    "f4us": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "f4vus": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas RF-4C Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "All-weather tactical reconnaissance version for the U.S. Air Force"
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All RF-4C aircraft (ROKAF aircraft were transferred from USAF)",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "All-weather tactical reconnaissance version for the U.S. Air Force"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The RF-4C was the all-weather tactical reconnaissance version of the Phantom developed for the US Air Force. The Republic of Korea Air Force operated it from 1989 to 2014.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "All-weather tactical reconnaissance version for the U.S. Air Force"
+        ],
+        [
+          "f4",
+          "RF-4C 1989 to 2014"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-15",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-15 engines with provision for cartridge start"
+        ],
+        [
+          "f4v",
+          "Equipped similar to RF-4B"
+        ]
+      ],
+      "note": "F-4C-family engines."
+    },
+    "firstFlight": {
+      "value": "1964",
+      "status": "estimated",
+      "note": "The reconnaissance prototype programme flew in 1963-1964; no dated statement was found.",
+      "evidence": [
+        [
+          "f4v",
+          "Two prototypes were used in the development of the RF-4C reconnaissance version."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "Cameras and reconnaissance radar; unarmed",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Equipped similar to RF-4B but with a wider choice of camera fits"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 505,
+      "status": "sourced",
+      "evidence": [
+        [
+          "jf4",
+          "505機が生産された"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "South Korea",
+        "Spain"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "RF-4C 1964 to 1995"
+        ],
+        [
+          "f4",
+          "RF-4C 1989 to 2014"
+        ],
+        [
+          "f4",
+          "RF-4C 1978 to 2002"
+        ]
+      ],
+      "note": "Operators of the RF-4C."
+    },
+    "name": {
+      "value": "RF-4C",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell Douglas",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-rf-4c": {
+      "tree": "republic-of-korea-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1989,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4C 1989 to 2014"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4C 1989 to 2014"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4v",
+              "All-weather tactical reconnaissance version"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "ROKAF RF-4C",
+          "status": "derived",
+          "evidence": [
+            [
+              "kf4",
+              "F-4D 92대, F-4E 103대, RF-4C 27대를 도입하였다."
+            ]
+          ],
+          "note": "Designation combined with operator."
+        },
+        "displayName": {
+          "value": "RF-4C Phantom II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-united-states-rf-4c": {
+      "tree": "united-states",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4us",
+              "Reconnaissance RF-4Cs made their debut in Vietnam on 30 October 1965"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-4C Phantom II",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4us",
+              "RF-4C 1964 to 1995"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4vus",
+              "All-weather tactical reconnaissance version for the U.S. Air Force"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "USAF all-weather tactical reconnaissance version",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4vus",
+              "All-weather tactical reconnaissance version for the U.S. Air Force"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-rf-4c": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-4d",
+      "to": "rf-4c",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Reconnaissance Phantom following the F-4D in the ROKAF Phantom lineage."
+      },
+      "status": "editorial"
+    },
+    "rel-united-states-rf-4c": {
+      "tree": "united-states",
+      "from": "f-4-series",
+      "to": "rf-4c",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The RF-4C was the USAF tactical reconnaissance version of the F-4 Phantom II."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4vus",
+          "All-weather tactical reconnaissance version for the U.S. Air Force"
+        ]
+      ],
+      "fromPlacementId": "pl-united-states-f-4-series-2"
+    }
+  }
+}

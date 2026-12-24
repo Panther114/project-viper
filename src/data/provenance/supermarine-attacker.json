@@ -1,0 +1,226 @@
+{
+  "id": "supermarine-attacker",
+  "create": true,
+  "sources": {
+    "att": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Attacker&oldid=1374371553"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Supermarine Attacker FB.50",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Type 538 Attacker FB.50"
+        ]
+      ],
+      "note": "Maker and export designation combined."
+    },
+    "role": {
+      "value": "Fighter-bomber / interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Land based fighter-bomber variant powered by the Rolls-Royce Nene 4"
+        ],
+        [
+          "att",
+          "an interceptor unit, the No. 11 Squadron"
+        ]
+      ],
+      "note": "Design role and Pakistani use."
+    },
+    "summary": {
+      "value": "The Attacker FB.50 was a land-based export version of the Royal Navy Attacker and the first jet aircraft of the Pakistan Air Force. Pakistan received 36 aircraft, all flown by No. 11 Squadron, until F-86F Sabres replaced them.",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Land based fighter-bomber variant powered by the Rolls-Royce Nene 4, made specifically for export to the Royal Pakistan Air Force"
+        ],
+        [
+          "att",
+          "sought to acquire its first-ever jet-powered aircraft"
+        ],
+        [
+          "att",
+          "with deliveries eventually reaching 36 units. Only a single squadron was ever equipped with these aircraft"
+        ],
+        [
+          "att",
+          "when they were replaced with the North American F-86F Sabres"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "att",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "950 km/h",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Maximum speed: 590 mph (950 km/h, 512 kn)"
+        ]
+      ],
+      "note": "F.1 data table figure."
+    },
+    "range": {
+      "value": "950 km",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Range: 590 mi (950 km, 510 nmi)"
+        ]
+      ],
+      "note": "F.1 data table figure."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Nene 4 turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "att",
+          "powered by the Rolls-Royce Nene 4"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951",
+      "status": "estimated",
+      "note": "Within 1950-1953; the naval production F.1 flew on 4 April 1950 and no FB.50 date is given."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Guns: 4 × Hispano No. 3 Mark 5 20mm Cannon"
+        ]
+      ],
+      "note": "No weapon bay; the cannon are in the wings."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Underwing stations for two bombs or four rockets."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; two 1,000 lb bombs or four 300 lb rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "att",
+          "Guns: 4 × Hispano No. 3 Mark 5 20mm Cannon"
+        ],
+        [
+          "att",
+          "External stores included two 1,000 lb bombs or four 300 lb rockets."
+        ]
+      ],
+      "note": "Attacker external-store fit."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 36,
+      "status": "sourced",
+      "evidence": [
+        [
+          "att",
+          "36 built with the first delivered in 1953."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All Attacker FB.50 for Pakistan",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "att",
+          "made specifically for export to the Royal Pakistan Air Force"
+        ]
+      ]
+    },
+    "name": {
+      "value": "Attacker FB.50",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Supermarine",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-supermarine-attacker": {
+      "tree": "pakistan-air-force",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "derived",
+          "evidence": [
+            [
+              "att",
+              "Pakistan received its first Attackers in 1951"
+            ]
+          ],
+          "note": "The operator summary gives 1951; the variant list states that the first FB.50 was delivered in 1953."
+        },
+        "displayName": {
+          "value": "Attacker FB.50",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "att",
+              "the Attacker remained in Pakistani service until 1958"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "att",
+              "an interceptor unit, the No. 11 Squadron"
+            ],
+            [
+              "att",
+              "Land based fighter-bomber variant"
+            ]
+          ],
+          "note": "Squadron role and design role."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

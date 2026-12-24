@@ -1747,3 +1747,8 @@ body:has(.record-page) {
     scroll-behavior: auto !important;
   }
 }
+
+.record-sources { margin: 0 0 2rem; font-size: 0.8rem; }
+.record-sources h2 { font-size: 0.85rem; }
+.record-sources ul { padding-left: 1.1rem; overflow-wrap: anywhere; }
+.record-sources a { color: inherit; }

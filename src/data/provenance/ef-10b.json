@@ -1,0 +1,226 @@
+{
+  "id": "ef-10b",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Douglas_F3D_Skyknight&oldid=1361112210"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Douglas EF-10B Skyknight",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesignated F3D-2Q (later EF-10B)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Electronic warfare / radar jamming aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "a number of Marine F3D-2s were re-configured as electronic warfare aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The EF-10B was the electronic warfare conversion of the Douglas F3D-2 Skyknight night fighter; 35 aircraft were converted as F3D-2Q and redesignated EF-10B in 1962. Marine composite reconnaissance squadron VMCJ-1 began operating the type over Vietnam in April 1965, including missions against SA-2 radar systems. EF-10Bs served in the electronic warfare role until 1969, and the last were retired in May 1970.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "35 F3D-2s were converted into electronic warfare aircraft."
+        ],
+        [
+          "w",
+          "1962 re-designation of the F3D-2Q."
+        ],
+        [
+          "w",
+          "began operating the EF-10B on 17 April 1965"
+        ],
+        [
+          "w",
+          "The electronic attack on the associated radar systems was known as \"Fogbound\" missions."
+        ],
+        [
+          "w",
+          "EF-10Bs served in the Electronic warfare role during the Vietnam War until 1969."
+        ],
+        [
+          "w",
+          "During May 1970, the U.S. Marine Corps retired the last of its EF-10Bs."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "roomy fuselage that accommodated its two-man crew"
+        ]
+      ],
+      "note": "Conversion of the two-seat airframe."
+    },
+    "speed": {
+      "value": "850 km/h (F3D-2 airframe)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 460 kn (530 mph, 850 km/h) at 10,000 ft (3,000 m)"
+        ]
+      ],
+      "note": "Airframe figure of the F3D-2; no separate EF-10B figure."
+    },
+    "range": {
+      "value": "2,213 km ferry (F3D-2 airframe)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,195 nmi (1,375 mi, 2,213 km) with 2"
+        ]
+      ],
+      "note": "F3D-2 airframe figure; no separate EF-10B figure."
+    },
+    "engine": {
+      "value": "2× Westinghouse J34-WE-36 or J34-WE-38",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "powered by two 3,400 lbf (15 kN) Westinghouse J34-WE-36 and later by two 3,600 lbf (16 kN) Westinghouse J34-WE-38 turbojet engines"
+        ]
+      ],
+      "note": "Engines of the converted F3D-2 airframe."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "note": "No first-flight date for an F3D-2Q conversion was found; conversions date from the mid to late 1950s. Plausible range 1955-1958."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay; inferred from the airframe."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Underwing stations used for jammer pods and chaff dispensers; count not published in the sources consulted (2-4)."
+    },
+    "loadout": {
+      "value": "Electronic jammers; chaff",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F3D also dropped chaff over the radar sites."
+        ],
+        [
+          "w",
+          "The large interior provided ample room for electronic equipment."
+        ]
+      ],
+      "note": "Offensive armament of the conversion is not documented."
+    },
+    "built": {
+      "value": 35,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "35 F3D-2s were converted into electronic warfare aircraft."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F3D-2Q conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "U.S. Marine Marine Composite Reconnaissance Squadron One (VMCJ-1) Golden Hawks began operating the EF-10B"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "10-20 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-ef-10b": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "In the late 1950s, a number of Marine F3D-2s were re-configured as electronic warfare aircraft"
+            ]
+          ],
+          "note": "Conversion entry to Marine service is not dated in the sources consulted: the EF-10B designation dates from 1962 and the source places the conversions in the late 1950s. The placement covers the F3D-2Q; plausible range 1955-1958."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During May 1970, the U.S. Marine Corps retired the last of its EF-10Bs."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Electronic warfare / radar jamming aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "EF-10Bs served in the Electronic warfare role during the Vietnam War until 1969."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F3D-2Q / EF-10B Skyknight",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-038": {
+      "tree": "united-states",
+      "from": "f10b",
+      "to": "ef-10b",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The F3D-2Q (later EF-10B) was converted from F3D-2 night fighters."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "35 F3D-2s were converted into electronic warfare aircraft."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "id": "su-27sm-sm3-skm",
+  "sources": {
+    "e27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-27&oldid=1392134025"
+    },
+    "r27": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-27&oldid=156404406"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-27SM, Su-27SM3, and Su-27SKM",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "The Su-27SM3 is an upgrade package for existing Su-27SM fighters"
+        ],
+        [
+          "e27",
+          "Single-seat multi-role fighter for export. It is a derivative of the Su-27SK"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Modernized multirole Flanker fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Single-seat multi-role fighter for export"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-27SM was a mid-life upgrade of the Russian Su-27 fleet with new cockpit displays, improved navigation and fire control, and the ability to use guided air-to-ground weapons and the R-77 missile. The Su-27SM3 added two underwing stations, a stronger airframe and AL-31F-M1 engines. The export Su-27SKM is a single-seat multirole derivative of the Su-27SK.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Mid-life upgrade for the Russian Su-27 fleet."
+        ],
+        [
+          "e27",
+          "the Su-27SM can use guided air-to-ground ordnance"
+        ],
+        [
+          "e27",
+          "Su-27SM3 has two additional stations under the wing and a much stronger airframe."
+        ],
+        [
+          "e27",
+          "AL-31F-M1 engines"
+        ],
+        [
+          "e27",
+          "It is a derivative of the Su-27SK"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Single-seat multi-role fighter for export"
+        ]
+      ],
+      "note": "Single-seat upgrade."
+    },
+    "speed": {
+      "value": "Mach 2.35 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "Maximum speed: Mach 2.35"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 3,500-3,900 km practical range at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r27",
+          "1400 / 3900"
+        ],
+        [
+          "r27",
+          "1370 / 3680"
+        ]
+      ],
+      "note": "Columns of the Russian performance table give 3,680-3,900 km for the upgraded and export Flankers."
+    },
+    "engine": {
+      "value": "2× AL-31F; uprated AL-31F-M1 on Su-27SM3",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "AL-31F-M1 engines"
+        ],
+        [
+          "e27",
+          "2 × Saturn AL-31F afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2002-12-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r27",
+          "Первый полёт 27 декабря 2002 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "two additional stations under the wing"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "10 (12 on Su-27SM3)",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Hardpoints: 10 external pylons"
+        ],
+        [
+          "e27",
+          "Su-27SM3 has two additional stations under the wing"
+        ]
+      ],
+      "note": "Baseline ten pylons plus two additional stations on the SM3."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77 missiles; Kh-29 and Kh-31 missiles; KAB-500KR/KAB-1500KR guided bombs; bombs; rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "the addition of the Kh-29T/TE/L and Kh-31P/Kh-31A ASM and KAB-500KR/KAB-1500KR smart bombs"
+        ],
+        [
+          "e27",
+          "R-77 missile with an active radar homing head"
+        ],
+        [
+          "e27",
+          "single 30 mm (1.18 in) Gryazev-Shipunov GSh-30-1 cannon"
+        ]
+      ],
+      "note": "Condensed from the modernization description."
+    },
+    "rcsEstimate": {
+      "value": "8-15 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 72,
+      "status": "derived",
+      "evidence": [
+        [
+          "r27",
+          "До 2009 года поступило в войска 45 машин, к 2011 году ещё 12"
+        ],
+        [
+          "r27",
+          "Выпущено всего 12 штук"
+        ],
+        [
+          "e27",
+          "followed by three Su-27SKMs in 2010"
+        ]
+      ],
+      "note": "57 Su-27SM (45 by 2009 plus 12 more) + 12 Su-27SM3 + 3 Indonesian Su-27SKM."
+    },
+    "builtScope": {
+      "value": "Su-27SM upgrades, SM3 and SKM for Indonesia",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "Indonesia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r27",
+          "47 Су-27СМ и 24 Су-27СМ3"
+        ],
+        [
+          "e27",
+          "Indonesia's two Su-27SKs were upgraded to Su-27SKM"
+        ]
+      ],
+      "note": "Operators of the SM/SM3 and SKM."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-27sm-sm3-skm": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2004,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e27",
+              "Starting in 2004, the Russian Air Force began a major update"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r27",
+              "47 Су-27СМ и 24 Су-27СМ3 по состоянию на 2024 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Modernized multirole Flanker fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "The strike capability was enhanced"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian SM modernization and SM3; export SKM excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "Starting in 2004, the Russian Air Force began a major update of the original Soviet Su-27"
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-27SM/SM3",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-051": {
+      "tree": "soviet-russian",
+      "from": "su-27-spub",
+      "to": "su-27sm-sm3-skm",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Su-27SM is a mid-life upgrade of the Russian Su-27 fleet, followed by the SM3 standard."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "Mid-life upgrade for the Russian Su-27 fleet."
+        ]
+      ]
+    }
+  }
+}

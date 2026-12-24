@@ -1,0 +1,296 @@
+{
+  "id": "j-7-i-ii",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "J-7I: Improved J-7 with an additional gun added"
+        ],
+        [
+          "v",
+          "J-7II: Improved J-7IG"
+        ]
+      ],
+      "note": "Designations from the variant list.",
+      "value": "Chengdu J-7I and J-7II"
+    },
+    "role": {
+      "value": "Light day fighter / interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "is mainly designed for short range air-to-air combat"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-7I and J-7II are improved versions of the first Chinese-built J-7, a licence-built derivative of the MiG-21. The J-7I added a second gun and a variable intake nosecone, and the J-7II received a WP-7II engine with more thrust. About 147 J-7I and 375 J-7II aircraft were built.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It is a license-built derivative of the Soviet Mikoyan-Gurevich MiG-21"
+        ],
+        [
+          "v",
+          "J-7I: Improved J-7 with an additional gun added on the portside"
+        ],
+        [
+          "v",
+          "A variable intake nosecone replaced the three-stage fixed unit"
+        ],
+        [
+          "v",
+          "the installation of a new WP-7II batch 02 engine. Thrust is increased"
+        ],
+        [
+          "v",
+          "a total of 147 were delivered"
+        ],
+        [
+          "v",
+          "a total of 375 J-7IIs were built"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "about Mach 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Figure given for the later J-7MG of the same family."
+    },
+    "range": {
+      "value": "about 1,500 km, up to 2,000 km with tanks",
+      "status": "estimated",
+      "note": "No value is published for the J-7I/II in the cited pages; range 1,450-2,000 km."
+    },
+    "engine": {
+      "value": "1× WP-7 series afterburning turbojet (WP-7II on J-7II)",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "the installation of a new WP-7II batch 02 engine"
+        ]
+      ],
+      "note": "J-7II engine quoted; J-7I used the earlier WP-7."
+    },
+    "firstFlight": {
+      "value": "1966-01-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "First flight | January 17, 1966"
+        ]
+      ],
+      "note": "First flight of the Chinese-built J-7, which preceded the J-7I."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "with an additional gun added on the portside"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "3-5",
+      "status": "estimated",
+      "note": "Two underwing stations on early J-7I and a belly tank on J-7II; exact count varies by batch."
+    },
+    "loadout": {
+      "value": "2× 30 mm cannon; PL-2/PL-5 air-to-air missiles; unguided bombs and rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "with an additional gun added on the portside"
+        ],
+        [
+          "w",
+          "Air-to-air missiles: PL-2, PL-5"
+        ]
+      ],
+      "note": "Second gun from the J-7I entry; stores are the family standard."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 522,
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "a total of 147 were delivered"
+        ],
+        [
+          "v",
+          "a total of 375 J-7IIs were built"
+        ]
+      ],
+      "note": "147 J-7I plus 375 J-7II; excludes export versions and the J-7IIH/J-7H."
+    },
+    "builtScope": {
+      "value": "J-7I and J-7II",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Bangladesh",
+        "Egypt",
+        "Iran",
+        "Iraq",
+        "Jordan",
+        "Myanmar",
+        "North Korea",
+        "Sri Lanka",
+        "Sudan",
+        "Tanzania",
+        "Zimbabwe"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Significant sum in service from 1966 through 2023"
+        ],
+        [
+          "w",
+          "Bangladesh Air Force: 20 aircraft delivered"
+        ],
+        [
+          "w",
+          "Myanmar Air Force: 64 aircraft were received"
+        ],
+        [
+          "w",
+          "Iraqi Air Force: 100 F-7B and 60 F-7M"
+        ],
+        [
+          "v",
+          "40 late production version of J-7I were provided to North Korea"
+        ],
+        [
+          "v",
+          "Export version of J-7I for Egypt"
+        ],
+        [
+          "v",
+          "Eight were delivered to the Air Force of Zimbabwe"
+        ],
+        [
+          "v",
+          "Four were delivered to Sri Lanka"
+        ],
+        [
+          "v",
+          "delivered to the Islamic Republic of Iran Air Force"
+        ],
+        [
+          "v",
+          "Sixty were delivered to the Royal Jordanian Air Force"
+        ],
+        [
+          "w",
+          "Sudan procured a number of F-7s"
+        ],
+        [
+          "w",
+          "The Tanzanian Air Force deployed its F-7As"
+        ]
+      ],
+      "note": "Operators of J-7I/J-7II and their export derivatives (F-7A, F-7B, F-7M series)."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-7-i-ii": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "with production commencing in March 1969"
+            ]
+          ],
+          "note": "J-7I production commenced in March 1969."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "with the PLAAF retiring the fleet in 2023"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Light day fighter / interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is mainly designed for short range air-to-air combat"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-006": {
+      "tree": "plaaf",
+      "from": "mig-21-f-f13",
+      "to": "j-7-i-ii",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The J-7 was developed in China from Soviet-supplied MiG-21F-13 aircraft and kits, and the J-7I and J-7II improved that design."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "These were reverse-engineered from the MiG-21F-13 kits supplied by the USSR"
+        ]
+      ]
+    }
+  }
+}

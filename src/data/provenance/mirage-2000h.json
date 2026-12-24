@@ -1,0 +1,261 @@
+{
+  "id": "mirage-2000h",
+  "sources": {
+    "m2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Mirage 2000H/TH",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Dassault Mirage 2000H and 2000TH",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "for the procurement of 36 single-seat Mirage 2000Hs and four twin-seat Mirage 2000THs"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "aliases": {
+      "value": [
+        "Vajra",
+        "Mirage 2000H",
+        "Mirage 2000TH"
+      ],
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "the Mirage 2000 was adapted into a multirole aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "India ordered 36 single-seat Mirage 2000H and four two-seat 2000TH aircraft in 1982, with deliveries from June 1985, and named the type Vajra. Further orders followed in 1986 and 2004. The fleet was later upgraded to the 2000I/TI standard.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "for the procurement of 36 single-seat Mirage 2000Hs and four twin-seat Mirage 2000THs"
+        ],
+        [
+          "m2",
+          "The first seven Mirage 2000 aircraft were delivered to India on 29 June 1985"
+        ],
+        [
+          "m2",
+          "They were renamed as Vajra (thunderbolt in Sanskrit)"
+        ],
+        [
+          "m2",
+          "The Indian government signed a follow-on order for nine aircraft in 1986."
+        ],
+        [
+          "m2",
+          "In 2004, the Indian government approved the purchase of 10 additional Mirage 2000Hs"
+        ],
+        [
+          "m2",
+          "India upgraded its entire fleet of the Mirage aircraft between the late 2010s and early 2020s"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (TH: 2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "36 single-seat Mirage 2000Hs and four twin-seat Mirage 2000THs"
+        ]
+      ],
+      "note": "Single-seat H and two-seat TH."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Maximum speed: 2,336 km/h (1,452 mph, 1,261 kn) / Mach 2.2 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,550 km; 3,335 km ferry with auxiliary fuel",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Range: 1,550 km (960 mi, 840 nmi)"
+        ],
+        [
+          "m2",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi) with auxiliary fuel"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA M53-P2 afterburning turbofan (first batch delivered with M53-5 and re-engined)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "The initial batch of the aircraft were equipped with Snecma M53-5 engines"
+        ],
+        [
+          "m2",
+          "Subsequently, the earlier aircraft were also equipped with the upgraded engines."
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "firstFlight": {
+      "value": "1984-09-21",
+      "status": "estimated",
+      "note": "Date previously recorded for the first Indian aircraft; not found in the sources consulted. Range 1984-1985."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 554 cannon; Super 530D, Magic II and R-73 AAMs; laser-guided and conventional bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Guns: 2× 30 mm (1.2 in) DEFA 554 revolver cannon, 125 rounds per gun"
+        ],
+        [
+          "m2",
+          "2× Matra Super 530D (Mirage 2000 C, Mirage 2000 H)"
+        ],
+        [
+          "m2",
+          "The Mirage 2000 fleet was also equipped with the R-73 around 2005."
+        ],
+        [
+          "m2",
+          "drop laser-guided bombs as well as conventional unguided bombs"
+        ]
+      ],
+      "note": "Combined from the quoted statements."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and the composite content and intake treatment of a fourth-generation fighter."
+    },
+    "builtScope": {
+      "value": "H and TH aircraft delivered new to India",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 59,
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Within 12 months of the first delivery, the IAF had received the first batch of 40 aircraft."
+        ],
+        [
+          "m2",
+          "The Indian government signed a follow-on order for nine aircraft in 1986."
+        ],
+        [
+          "m2",
+          "In 2004, the Indian government approved the purchase of 10 additional Mirage 2000Hs"
+        ]
+      ],
+      "note": "40 (first order) + 9 (1986 order) + 10 (2004 approval); delivery of the last batch is assumed."
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "the IAF became the first foreign user of the type"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-mirage-2000h": {
+      "tree": "indian-air-force",
+      "fields": {
+        "displayName": {
+          "value": "Mirage 2000H/TH",
+          "status": "editorial"
+        },
+        "entryYear": {
+          "value": 1985,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "The first seven Mirage 2000 aircraft were delivered to India on 29 June 1985"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "m2",
+              "India upgraded its entire fleet of the Mirage aircraft between the late 2010s and early 2020s"
+            ]
+          ],
+          "note": "Superseded as a configuration: the whole fleet was upgraded to 2000I/TI standard. Quote audit: Retired status unsupported; quotes say fleet upgraded and still operational."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m2",
+              "the Mirage 2000 was adapted into a multirole aircraft"
+            ],
+            [
+              "m2",
+              "the IAF was tasked with supporting the ground troops on 25 May. The Mirage aircraft were modified in a short time frame to drop laser-guided bombs"
+            ]
+          ],
+          "note": "The IAF used the type for air defence and ground attack."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

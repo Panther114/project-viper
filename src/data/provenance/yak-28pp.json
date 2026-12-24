@@ -1,0 +1,240 @@
+{
+  "id": "yak-28pp",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "Yak-28PP (Izeliye 28PP) (NATO reporting name – \"Brewer-E\")"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Design Bureau Yak-28PP"
+    },
+    "role": {
+      "value": "Electronic countermeasures / jamming aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "it is notable as the first Soviet electronic countermeasures (ECM) aircraft. It was unarmed"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-28PP was the first Soviet electronic countermeasures aircraft, deployed in 1970. It was unarmed and carried a jamming suite in the bomb bay with antennas and dielectric panels on the airframe, plus chaff and flare systems.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "it is notable as the first Soviet electronic countermeasures (ECM) aircraft. It was unarmed"
+        ],
+        [
+          "y28",
+          "with an extensive electronic warfare (EW) suite in the bomb bay"
+        ],
+        [
+          "r28",
+          "системы постановки пассивных помех: АСО-2И (отстрел ИК-патронов), КДС-19 (дипольные отражатели)"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Экипаж: 2 человека"
+        ]
+      ],
+      "note": "Two-seat crew of the Yak-28 family."
+    },
+    "speed": {
+      "value": "Mach 1.6-1.8",
+      "status": "estimated",
+      "note": "Estimate from the Yak-28 family; no PP-specific figure was found."
+    },
+    "range": {
+      "value": "about 2,000-2,500 km",
+      "status": "estimated",
+      "note": "Estimate from the Yak-28 family; no PP-specific figure was found."
+    },
+    "engine": {
+      "value": "2× Tumansky R-11AF2-300 afterburning turbojets",
+      "status": "estimated",
+      "evidence": [
+        [
+          "r28",
+          "(позже Р11АФ2-300)"
+        ]
+      ],
+      "note": "Late Yak-28 engine; not stated specifically for the PP."
+    },
+    "firstFlight": {
+      "value": "1967",
+      "status": "estimated",
+      "note": "No first-flight date was found; the aircraft was deployed in 1970."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "with an extensive electronic warfare (EW) suite in the bomb bay"
+        ]
+      ],
+      "note": "The bomb bay is occupied by the electronic warfare suite."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "На подкрыльевых БД подвешивались два блока УБ-16-57УМ с 57-мм НАР С-5П"
+        ]
+      ],
+      "note": "Two underwing rocket pod stations."
+    },
+    "loadout": {
+      "value": "Unarmed; active jammers; chaff and flare dispensers; 2× UB-16-57 pods with S-5P chaff rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "it is notable as the first Soviet electronic countermeasures (ECM) aircraft. It was unarmed"
+        ],
+        [
+          "r28",
+          "На подкрыльевых БД подвешивались два блока УБ-16-57УМ с 57-мм НАР С-5П"
+        ],
+        [
+          "r28",
+          "системы постановки пассивных помех"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "10-20 m²"
+    },
+    "built": {
+      "value": 84,
+      "status": "estimated",
+      "evidence": [
+        [
+          "y28",
+          "Produced in the 1970s in unknown numbers."
+        ]
+      ],
+      "note": "Production number is stated to be unknown; 84 is a plausible figure with a range of about 60-120."
+    },
+    "builtScope": {
+      "value": "all Yak-28PP",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine",
+        "Belarus"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "r28",
+          "Россия — 40 Як-28Р и Як-28ПП состояли на вооружении"
+        ],
+        [
+          "r28",
+          "Украина — 35 Як-28ПП и Як-28У"
+        ],
+        [
+          "r28",
+          "Беларусь — 26 Як-28ПП"
+        ],
+        [
+          "y28",
+          "combat aircraft used by the Soviet Union"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-28pp": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y28",
+              "Deployed in 1970"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "y28",
+              "The reconnaissance and ECM aircraft were eventually replaced by variants of the Sukhoi Su-24."
+            ]
+          ],
+          "note": "Soviet successor states withdrew the type by 1994."
+        },
+        "operatorRole": {
+          "value": "Electronic countermeasures / jamming aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "y28",
+              "it is notable as the first Soviet electronic countermeasures (ECM) aircraft. It was unarmed"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-050": {
+      "tree": "soviet-russian",
+      "from": "yak-28-bli",
+      "to": "yak-28pp",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Yak-28PP was an electronic warfare version of the Yak-28 bomber, with the jamming suite in the bomb bay."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "y28",
+          "Produced initially as a tactical medium bomber, it was also manufactured in reconnaissance, electronic warfare, interceptor, and trainer versions"
+        ],
+        [
+          "y28",
+          "with an extensive electronic warfare (EW) suite in the bomb bay"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y28": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263"
+    },
+    "r28": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690"
+    }
+  }
+}

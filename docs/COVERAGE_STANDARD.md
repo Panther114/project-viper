@@ -31,14 +31,9 @@ eligible. Dedicated bomber, transport, trainer, and attack-aircraft lineages do 
 
 ## Accuracy states
 
-- **Verified:** identity and placement claims have direct source coverage.
-- **Cross-checked:** supported by two credible secondary references while a primary
-  reference remains unavailable.
-- **Estimated:** an explicitly labelled engineering estimate, currently used only for
-  public RCS ranges.
-- **Pending:** credible service placements and family specifications may appear
-  before every source passage has been reviewed. Provisional specifications
-  remain labelled. A missing quantity never implies zero production.
+Every displayed value is recorded as sourced, derived, estimated or editorial.
+[VERIFICATION.md](VERIFICATION.md) defines the statuses, the record format and
+the commands.
 
 ## Operational scope exceptions
 
@@ -48,12 +43,10 @@ interceptor and electronic warfare variants. The US F-5 placement represents
 the 1965 combat evaluation in Vietnam. These four cases preserve the existing
 tree scope without extending eligibility to all bombers, trainers or trials.
 
-The validator enforces structural facts that can be proven mechanically: production
-count, operational status, service year not predating first flight, valid provenance
-references, unique placements and claims, referenced image-file existence,
-relationship integrity, and timeline-era consistency. `npm run audit` separately
-tracks missing image pairs, missing placement provenance, unclaimed identities,
-service-year review candidates, and missing major-nation trees.
+The validators enforce record coverage, quote and note requirements, agreement
+between records and database, operational status, unique placements, image-file
+existence, graph connectivity and timeline consistency. `npm run sources:verify`
+confirms that quotes occur in the cited pages.
 
 ## Major-nation coverage
 

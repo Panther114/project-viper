@@ -1,0 +1,246 @@
+{
+  "id": "rf-5e",
+  "create": true,
+  "sources": {
+    "f5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "RF-5E Tigergazer",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Northrop / ST Aerospace",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "RF-5E Tigergazer",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "RF-5E Tigergazer standard"
+        ]
+      ],
+      "note": "Designation and name combined."
+    },
+    "builtScope": {
+      "value": "Taiwanese RF-5E Tigergazer conversions",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "to fulfill a reconnaissance role"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The RF-5E Tigergazer is a reconnaissance conversion of Taiwanese F-5E aircraft made by ST Aerospace to replace the RF-104G. Seven aircraft were converted, and the last were retired in July 2025.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Seven low airframe hours F-5Es were sent to ST Aerospace to convert them to RF-5E Tigergazer standard"
+        ],
+        [
+          "f5",
+          "previously undertaken by the retiring Lockheed RF-104G in ROCAF service."
+        ],
+        [
+          "f5",
+          "retired in July 2025."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Single-seat reconnaissance version of the F-5E fighter."
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.63",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Maximum speed: Mach 1.63"
+        ]
+      ],
+      "note": "F-5E figure."
+    },
+    "range": {
+      "value": "About 3,700 km ferry",
+      "status": "estimated",
+      "note": "F-5E figure; no RF-5E value was found.",
+      "evidence": [
+        [
+          "f5",
+          "Ferry range: 2,010 nmi (2,310 mi, 3,720 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J85-GE-21",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Powerplant: 2 × General Electric J85-GE-21 afterburning turbojet engines"
+        ]
+      ],
+      "note": "F-5E engine."
+    },
+    "firstFlight": {
+      "value": "1997",
+      "status": "estimated",
+      "note": "Conversion dates are not stated; the late 1990s is plausible."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "The F-5 carries all stores externally."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "Station layout taken from the F-5E specification."
+    },
+    "loadout": {
+      "value": "Nose reconnaissance sensors; one 20 mm cannon; AIM-9",
+      "status": "estimated",
+      "note": "The Tigereye description is used by analogy.",
+      "evidence": [
+        [
+          "f5",
+          "with a sensor package in the nose displacing the radar and one cannon"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 7,
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Seven upgraded single-seat reconnaissance version of the F-5E for Taiwan by ST Aerospace."
+        ]
+      ],
+      "note": "Number written in words."
+    },
+    "operatorCountries": {
+      "value": [
+        "Taiwan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "for Taiwan by ST Aerospace."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-republic-of-china-air-force-rf-5e": {
+      "tree": "republic-of-china-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1997,
+          "status": "estimated",
+          "note": "Conversion followed the mid-to-late-1990s withdrawal of the RF-104G; the exact year is not stated.",
+          "evidence": [
+            [
+              "f5",
+              "previously undertaken by the retiring Lockheed RF-104G in ROCAF service."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "RF-5E Tigergazers retired in July 2025."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "to fulfill a reconnaissance role"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-5E airframes converted by ST Aerospace",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "Seven low airframe hours F-5Es were sent to ST Aerospace"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "RF-5E Tigergazer",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-china-air-force-rf-5e": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-5ef",
+      "to": "rf-5e",
+      "value": {
+        "type": "converted_from",
+        "rationale": "RF-5E Tigergazers were converted from F-5E airframes."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Seven low airframe hours F-5Es were sent to ST Aerospace to convert them to RF-5E Tigergazer standard"
+        ]
+      ]
+    }
+  }
+}

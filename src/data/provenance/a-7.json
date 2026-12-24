@@ -1,0 +1,355 @@
+{
+  "id": "a-7",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=LTV_A-7_Corsair_II&oldid=1385336622"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "A-7 Corsair II",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "LTV",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "LTV A-7A/B/C/D/E/K Corsair II",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The LTV A-7 Corsair II was a carrier-capable subsonic attack fighter."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-capable subsonic strike aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The LTV A-7 Corsair II was a carrier-capable subsonic attack fighter."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The A-7 Corsair II was a subsonic strike aircraft derived from the F-8 Crusader, smaller, simpler and cheaper than its parent and developed to replace the A-4 Skyhawk. The first operational Navy squadron, VA-147, began in 1967, and the Air Force A-7D entered service in 1970. The U.S. Navy and Air Force retired the type in 1991 and the Air National Guard in 1993; Greece, Portugal and Thailand also received it.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Its design was derived from the Vought F-8 Crusader"
+        ],
+        [
+          "w",
+          "the A-7 is both smaller and restricted to subsonic speeds"
+        ],
+        [
+          "w",
+          "as replacement for the Douglas A-4 Skyhawk"
+        ],
+        [
+          "w",
+          "VA-147 was the first operational U.S. Navy A-7 squadron, beginning in 1967."
+        ],
+        [
+          "w",
+          "The A-7D first entered service in 1970"
+        ],
+        [
+          "w",
+          "The USAF and USN opted to retire their remaining examples of the type in 1991, followed by the ANG in 1993"
+        ],
+        [
+          "w",
+          "Some of these surplus aircraft were passed to Greece, Thailand and Portugal."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,100 km/h at sea level (A-7E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 600 kn (690 mph, 1,100 km/h) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,981 km; 2,485 km ferry (A-7E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,070 nmi (1,231 mi, 1,981 km) maximum internal fuel"
+        ],
+        [
+          "w",
+          "Ferry range: 1,342 nmi (1,544 mi, 2,485 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney TF30 (A-7A/B/C) or Allison TF41 (A-7D/E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "initial versions of the A-7 were powered by a single Pratt & Whitney TF30-P-6 turbofan engine"
+        ],
+        [
+          "w",
+          "Powerplant: 1 × Allison TF41-A-2 non-afterburning turbofan engine"
+        ]
+      ],
+      "note": "Engines by variant."
+    },
+    "firstFlight": {
+      "value": "1965-09-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 26 September 1965"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6× under-wing and 2× fuselage pylon stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6× under-wing and 2× fuselage pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan (early Navy marks: 2× Mk 12); AIM-9; AGM-45; AGM-62; AGM-65; AGM-88; bombs; rockets; nuclear bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "1× M61A1 Vulcan 20 mm (0.79 in) rotary cannon"
+        ],
+        [
+          "w",
+          "two 20 mm Colt Mk 12 cannons"
+        ],
+        [
+          "w",
+          "2× AGM-45 Shrike anti-radiation missile"
+        ],
+        [
+          "w",
+          "2× AGM-62 Walleye TV-guided glide bomb"
+        ],
+        [
+          "w",
+          "2× AGM-65 Maverick air-to-ground missile"
+        ],
+        [
+          "w",
+          "2× AGM-88 HARM anti-radiation missile"
+        ],
+        [
+          "w",
+          "Up to 4× B28, B43, B57, B61 or B83 nuclear bombs"
+        ],
+        [
+          "w",
+          "2× AIM-9 Sidewinder air-to-air missile"
+        ]
+      ]
+    },
+    "built": {
+      "value": 1480,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 1,545 |"
+        ],
+        [
+          "w",
+          "Modified A-7E for Greece without air-refueling capability. 60 built."
+        ],
+        [
+          "w",
+          "ordered sixty new A-7H aircraft and five TA-7Hs"
+        ]
+      ],
+      "note": "1,545 built in all less 60 A-7H and 5 TA-7H for Greece; the remainder may include development aircraft (range about 1,465-1,480)."
+    },
+    "builtScope": {
+      "value": "new-build US variants; Greek A-7H/TA-7H excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Greece",
+        "Portugal",
+        "Thailand"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Some of these surplus aircraft were passed to Greece, Thailand and Portugal."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-8A/B/C/D/E/H/J/K/L; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-a-7": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1967,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "VA-147 was the first operational U.S. Navy A-7 squadron, beginning in 1967."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The USAF and USN opted to retire their remaining examples of the type in 1991"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based light strike aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The LTV A-7 Corsair II was a carrier-capable subsonic attack fighter."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "A-7A/B/C/E Corsair II",
+          "status": "editorial"
+        }
+      },
+      "column": "Naval strike"
+    },
+    "pl-united-states-a-7-usaf": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The A-7D first entered service in 1970"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The USAF and USN opted to retire their remaining examples of the type in 1991, followed by the ANG in 1993"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical strike and search-and-rescue escort aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "providing air cover for Combat Search and Rescue missions"
+            ],
+            [
+              "w",
+              "The USAF A-7D flew a total of 12,928 combat sorties"
+            ]
+          ],
+          "note": "Role taken from the combat use described."
+        },
+        "displayName": {
+          "value": "A-7D/K Corsair II",
+          "status": "editorial"
+        }
+      },
+      "column": "Strike"
+    }
+  },
+  "relationships": {
+    "rel-united-states-a-7": {
+      "tree": "united-states",
+      "from": "f8-series",
+      "to": "a-7",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The A-7 design was derived from the F-8 Crusader."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Its design was derived from the Vought F-8 Crusader"
+        ]
+      ],
+      "toPlacementId": "pl-united-states-a-7"
+    },
+    "rel-united-states-a-7-usaf": {
+      "tree": "united-states",
+      "from": "a-7",
+      "to": "a-7",
+      "fromPlacementId": "pl-united-states-a-7",
+      "toPlacementId": "pl-united-states-a-7-usaf",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Navy to Air Force service of the same design."
+      },
+      "status": "editorial"
+    }
+  }
+}

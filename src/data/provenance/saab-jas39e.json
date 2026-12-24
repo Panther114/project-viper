@@ -1,0 +1,209 @@
+{
+  "id": "saab-jas39e",
+  "create": true,
+  "sources": {
+    "s39": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_JAS_39_Gripen&oldid=1392419744"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab JAS 39E Gripen",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "now designated JAS 39E/F Gripen"
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "A major redesign of the Gripen series"
+        ]
+      ],
+      "note": "Successor standard of the multirole Gripen."
+    },
+    "summary": {
+      "value": "The JAS 39E is a major redesign of the Gripen with a larger fuselage, the more powerful F414 engine, greater weapons payload and new avionics and electronic warfare systems. The first Gripen E was officially delivered to the Swedish Air Force on 20 October 2025.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "Changes from the JAS C to JAS E include a larger fuselage, a more powerful engine, increased weapons payload capability, and new cockpit, avionics architecture, electronic warfare system"
+        ],
+        [
+          "s39",
+          "The first Gripen E was officially delivered to the Swedish Air force on 20 October 2025."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Crew: 1 JAS 39E / 2 JAS 39F"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 (2,100 km/h) at 15,240 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "Maximum speed: 2,100 km/h (1,300 mph, 1,100 kn) at 15240 m (50,000ft)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "4,000 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Ferry range: 4,000 km (2,500 mi, 2,200 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric F414-GE-39E (RM16) afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Powerplant: 1 × General Electric F414-GE-39E (RM16) afterburning turbofan engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2017-06-15",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "Hoyle, Craig (15 June 2017). \"Saab's Gripen E makes flight debut\""
+        ]
+      ],
+      "note": "Date of the report announcing the Gripen E flight debut."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay is part of the design."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "estimated",
+      "note": "Published Gripen E figures give 10 stations; not confirmed on the pages consulted."
+    },
+    "loadout": {
+      "value": "27 mm BK-27 cannon; IRIS-T; Meteor; AMRAAM; RBS 15; guided bombs; jammer pod",
+      "status": "estimated",
+      "note": "Assumed carry-over of Gripen C/D weapons plus the listed jammer pod."
+    },
+    "rcsEstimate": {
+      "value": "0.5-1.5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 25,
+      "status": "estimated",
+      "note": "Plausible range 15-35 series aircraft by the end of 2026 across Sweden and Brazil."
+    },
+    "builtScope": {
+      "value": "Series JAS 39E and Brazilian F-39E single-seat aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden",
+        "Brazil"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "began deliveries to the Swedish Air Force and Brazilian Air Force in 2019"
+        ]
+      ]
+    },
+    "name": {
+      "value": "JAS 39E Gripen",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Saab",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-jas39e": {
+      "tree": "swedish-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 2025,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s39",
+              "The first Gripen E was officially delivered to the Swedish Air force on 20 October 2025."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Fielding / training",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "The first Gripen E was officially delivered to the Swedish Air force on 20 October 2025."
+            ]
+          ],
+          "note": "Only initial deliveries to the Swedish Air Force are documented."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "A major redesign of the Gripen series"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-saab-jas39e": {
+      "tree": "swedish-air-force",
+      "from": "saab-jas39-ad",
+      "to": "saab-jas39e",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The JAS 39E is a major redesign of the earlier Gripen series."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "A major redesign of the Gripen series"
+        ]
+      ],
+      "fromPlacementId": "pl-swedish-air-force-saab-jas39-ad-2"
+    }
+  }
+}

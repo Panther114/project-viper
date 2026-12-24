@@ -1,93 +1,13 @@
 import aircraftLibraryJson from './data/aircraft-library.json'
 import techTreesJson from './data/tech-trees.json'
+import provenanceJson from './data/provenance-index.json'
 import type { TechTreeId } from './relationships'
 
 /** A vertical lineage lane. Each sheet defines its own column names. */
 export type Category = string
 
-export type VerificationState =
-  | 'verified'
-  | 'supported'
-  | 'estimated'
-  | 'pending-verification'
-
-export type NumberRange = { min: number; max: number }
-
-export type AircraftFacts = {
-  crew: {
-    min: number
-    max: number
-    roles: string[]
-    configurationIds: string[]
-    verification: VerificationState
-  }
-  engines: Array<{
-    count: number
-    manufacturer?: string
-    model: string
-    type: string
-    dryThrustKn?: number
-    afterburningThrustKn?: number
-    configurationIds: string[]
-    verification: VerificationState
-  }>
-  speeds: Array<{
-    kind: 'maximum' | 'cruise' | 'supercruise'
-    values: NumberRange
-    unit: 'mach' | 'km/h' | 'kn'
-    conditions: string
-    configurationIds: string[]
-    verification: VerificationState
-  }>
-  ranges: Array<{
-    kind: 'ferry' | 'combat-radius' | 'mission-radius' | 'maximum' | 'unspecified'
-    values: NumberRange
-    unit: 'km' | 'nm'
-    conditions: string
-    configurationIds: string[]
-    verification: VerificationState
-  }>
-  stations: Array<{
-    location: 'internal' | 'external'
-    kind: 'hardpoint' | 'weapon-station' | 'bay'
-    counts: NumberRange
-    notes: string
-    configurationIds: string[]
-    verification: VerificationState
-  }>
-  weapons: Array<{
-    designation: string
-    category: string
-    integration: 'operational' | 'historical' | 'tested' | 'planned' | 'reported-compatible'
-    from?: string
-    to?: string
-    configurationIds: string[]
-    verification: VerificationState
-  }>
-  quantities: Array<{
-    type: 'production' | 'acquired' | 'delivered' | 'converted' | 'ordered' | 'planned'
-    count: number
-    scope: string
-    operator?: string
-    exactness: 'exact' | 'minimum' | 'approximate' | 'reported'
-    includesPrototypes: boolean
-    asOf?: string
-    notes?: string
-    verification: VerificationState
-  }>
-  rcs: {
-    valuesM2: NumberRange
-    aspect: string
-    band: string
-    polarization: string
-    configuration: string
-    method: 'reported-public' | 'engineering-estimate'
-    methodVersion: string
-    confidence: 'low' | 'medium' | 'high'
-    limitations: string
-    verification: VerificationState
-  }
-}
+/** How a displayed value is supported; absent means a source states it directly. */
+export type ValueFlag = 'estimated' | 'derived'
 
 /** Canonical aircraft identity and facts, independent of any tech tree. */
 export type AircraftIdentity = {
@@ -110,6 +30,7 @@ export type AircraftIdentity = {
   loadout: string
   rcsEstimate: string
   built: number
+  builtScope: string
   operatorCountries: string[]
   images: {
     status: 'available' | 'pending'
@@ -117,7 +38,6 @@ export type AircraftIdentity = {
     threeQuarter: string | null
   }
   configurations: Array<{ id: string; label: string; notes?: string }>
-  facts: AircraftFacts
 }
 
 /** One aircraft's position in one tech tree, with service-specific overrides. */
@@ -139,8 +59,6 @@ export type AircraftPlacement = {
   operatorVariant?: string
   /** Canonical identity configurations represented by this operator placement. */
   configurationIds: string[]
-  /** Provenance source IDs from aircraft-research.json for this placement's service-specific claims. */
-  sourceIds?: string[]
 }
 
 /** UI-ready aircraft: canonical identity joined with one tree placement. */
@@ -154,14 +72,16 @@ export type Aircraft = AircraftIdentity & {
   statusAsOf?: string
   /** Exact subvariant used by the named service, when a placement override is set. */
   operatorVariant?: string
-  /** Research source IDs backing this placement's service-specific claims. */
-  sourceIds: string[]
+  /** Fields that are estimated or derived rather than stated by a source. */
+  flags: Partial<Record<string, ValueFlag>>
+  /** Pages quoted by the evidence record. */
+  sourceUrls: string[]
   /** Unique key per placement (not per identity). Disambiguates duplicate IDs. */
   placementKey: string
 }
 
 export type AircraftLibrary = {
-  schemaVersion: 4
+  schemaVersion: 5
   aircraft: AircraftIdentity[]
 }
 
@@ -177,7 +97,6 @@ export type TechTreeDefinition = {
     includedServices: string[]
     includedRoles: string[]
     excludedRoles: string[]
-    rosterSourceIds: string[]
   }
 }
 
@@ -187,6 +106,10 @@ type TechTreeCatalog = {
 }
 
 const library = aircraftLibraryJson as AircraftLibrary
+const provenance = provenanceJson as {
+  aircraft: Record<string, { flags: Aircraft['flags']; sources: string[] }>
+  placements: Record<string, Aircraft['flags']>
+}
 const techTreeCatalog = techTreesJson as TechTreeCatalog
 const aircraftById = new Map(library.aircraft.map((item) => [item.id, item]))
 
@@ -195,7 +118,7 @@ export const techTreeDefinitions = techTreeCatalog.trees
 
 /** Join tree-specific placement to the shared identity without duplicating database records.
  *  Placement overrides (displayName, operatorStatus, operatorRole, operatorVariant, statusAsOf,
- *  sourceIds) replace the shared identity's name/status/role so a service tree shows
+ *  flags) replace or annotate the shared identity's name/status/role so a service tree shows
  *  service-accurate labels and state. `service` mirrors the resolved status because the shared
  *  library keeps `service` as a status-compatible legacy field.
  *  When displayName is set, fullName is rewritten to `${maker} ${displayName}` so the UI
@@ -225,7 +148,8 @@ export function resolveTechTreeAircraft(tree: TechTreeDefinition): Aircraft[] {
       category: placement.column,
       entryYear: placement.entryYear,
       operatorVariant: placement.operatorVariant,
-      sourceIds: placement.sourceIds ?? [],
+      flags: { ...provenance.aircraft[identity.id]?.flags, ...provenance.placements[placement.id] },
+      sourceUrls: provenance.aircraft[identity.id]?.sources ?? [],
       placementKey: placement.id,
     }
   })

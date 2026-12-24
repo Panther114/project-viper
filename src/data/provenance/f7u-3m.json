@@ -1,0 +1,227 @@
+{
+  "id": "f7u-3m",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Vought_F7U_Cutlass&oldid=1392581274"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F7U-3M Cutlass",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Vought",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Vought F7U-3M Cutlass",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "This missile capable version was armed with four AAM-N-2 Sparrow I"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Missile-armed carrier fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "This missile capable version was armed with four AAM-N-2 Sparrow I air-to-air beam-riding missiles."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F7U-3M was the missile-armed version of the F7U-3 Cutlass, carrying four beam-riding AAM-N-2 Sparrow I missiles. A total of 98 were built, including 48 airframes upgraded while under construction as F7U-3s, and an order for 202 more was cancelled. The Cutlass was retired in 1959.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "This missile capable version was armed with four AAM-N-2 Sparrow I air-to-air beam-riding missiles. 98 built of which 48 F7U-3 airframes under construction were upgraded"
+        ],
+        [
+          "w",
+          "An order for 202 additional aircraft was cancelled."
+        ],
+        [
+          "w",
+          "Retired | 2 March 1959 |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Westinghouse J46-WE-8B",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powered by two Westinghouse J46-WE-8B turbojets"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,122 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 606 kn (697 mph, 1,122 km/h) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,500 km combat",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 800 nmi (920 mi, 1,500 km)"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 with a capacity of 5,500 lb"
+        ]
+      ],
+      "note": "No weapon bay; stores are external."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 with a capacity of 5,500 lb"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "US Navy carrier-based fighter-bomber aircraft in service 1951"
+        ]
+      ],
+      "note": "Only U.S. Navy and Marine squadrons are recorded; no export is listed."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "note": "No page consulted dates the first F7U-3M flight; it followed the F7U-3 of December 1951 and reached squadrons in the mid-1950s. Plausible range 1953-1955."
+    },
+    "loadout": {
+      "value": "4× 20 mm M3 cannon; 4× AAM-N-2 Sparrow I",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4x 20mm M3 cannon, 180 rpg"
+        ],
+        [
+          "w",
+          "Missiles: 4 AAM-N-2 Sparrow I air-to-air missiles"
+        ]
+      ]
+    },
+    "built": {
+      "value": 98,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "98 built of which 48 F7U-3 airframes under construction were upgraded"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F7U-3M, including 48 airframes upgraded on the production line",
+      "status": "editorial"
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F7U-3; no public measurement.",
+      "value": "5-11 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f7u-3m": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "This missile capable version was armed with four AAM-N-2 Sparrow I"
+            ]
+          ],
+          "note": "Squadron entry of the F7U-3M is not dated in the sources consulted. Plausible range 1955-1956."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 2 March 1959 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Missile-armed carrier fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "This missile capable version was armed with four AAM-N-2 Sparrow I"
+            ]
+          ]
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f7u-3m": {
+      "tree": "united-states",
+      "from": "f7u-3",
+      "to": "f7u-3m",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F7U-3M was the Sparrow-armed version of the F7U-3, partly converted from F7U-3 airframes on the production line."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "48 F7U-3 airframes under construction were upgraded to F7U-3M standard"
+        ]
+      ]
+    }
+  }
+}

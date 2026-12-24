@@ -1,0 +1,274 @@
+{
+  "id": "saab-ja37",
+  "sources": {
+    "s37": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_37_Viggen&oldid=1389538336"
+    },
+    "s35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab JA 37 Viggen",
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "JA 37 Viggen at the Royal International Air Tattoo 1993"
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "All-weather fighter / interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Primarily a single-seat all-weather interceptor fighter, with a secondary attack role."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The JA 37 was the fighter-interceptor version of the Viggen, with the more powerful RM8B engine, the PS 46 radar and a revised armament including a 30 mm Oerlikon KCA cannon. It was introduced in 1980 and became the primary Swedish air-defence platform. Some aircraft were later upgraded to the JA 37D standard with AMRAAM capability.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "including revisions to the design of the airframe, the use of the more powerful RM8B powerplant"
+        ],
+        [
+          "s37",
+          "an Oerlikon KCA 30mm cannon was selected for the JA 37"
+        ],
+        [
+          "s37",
+          "By September 1980, the JA 37 fighter-interceptor model of the Viggen was introduced"
+        ],
+        [
+          "s37",
+          "Rb99 air-to-air missile (AIM-120 in Swedish service) integrated."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Primarily a single-seat all-weather interceptor fighter"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.1 (2,231 km/h) at 11,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "Maximum speed: 2,231 km/h (1,386 mph, 1,205 kn) at 36,100 ft (11,003 m)"
+        ],
+        [
+          "s37",
+          "Maximum speed: Mach 2.1"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,820 km ferry on internal fuel",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Ferry range: 1,820 km (1,130 mi, 980 nmi) internal fuel only"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Volvo RM8B afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Powerplant: 1 × Volvo RM8B afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1974-09-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Its first flight was on 27 September 1974"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "in a conformal pod under the fuselage"
+        ]
+      ],
+      "note": "No weapon bay; the cannon is carried in an external conformal pod."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Hardpoints: 9 (three hardpoints under fuselage and three under each wing)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "30 mm Oerlikon KCA cannon; Rb 71 Skyflash, Rb 99 AMRAAM and Sidewinder missiles; rocket pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s37",
+          "Guns: 1 × 30 mm Oerlikon KCA cannon with 125 rounds"
+        ],
+        [
+          "s37",
+          "2 x RB71 Skyflash (only JA37)"
+        ],
+        [
+          "s37",
+          "4 x RB99 AMRAAM (JA 37D)"
+        ],
+        [
+          "s37",
+          "6 x AIM-9 Sidewinder"
+        ],
+        [
+          "s37",
+          "the only pylon plumbed for carrying an external fuel tank"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 149,
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "with the first deliveries starting in 1979, serial numbers 37301–449"
+        ]
+      ],
+      "note": "Serial range 37301-449."
+    },
+    "builtScope": {
+      "value": "All JA 37; JA 37C/D/DI are upgrades",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "s37",
+          "the all-weather interceptor/strike fighter JA 37 variant"
+        ]
+      ],
+      "note": "Only Swedish wings operated the JA 37."
+    },
+    "aliases": {
+      "value": [
+        "Jaktviggen",
+        "JA 37D"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-ja37": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1980,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s37",
+              "By September 1980, the JA 37 fighter-interceptor model of the Viggen was introduced"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JA 37 / JA 37D Viggen",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s37",
+              "On 25 November 2005, the last front line Viggen was formally retired by the Swedish Air Force."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s37",
+              "Primarily a single-seat all-weather interceptor fighter"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "JA 37 interceptor; JA 37D/DI were 1993-1998 upgrades of some aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "s37",
+              "Upgrade of older JA 37 between 1993 and 1998"
+            ],
+            [
+              "s37",
+              "35 airframes modified."
+            ]
+          ],
+          "note": "Upgrade summary."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-004": {
+      "tree": "swedish-air-force",
+      "from": "saab-j35",
+      "to": "saab-ja37",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "By the late 1980s the Draken had been almost entirely replaced by the Viggen in Swedish service."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "by this point, the Draken had been almost entirely replaced by the Saab 37 Viggen in SAF service"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

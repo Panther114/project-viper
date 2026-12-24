@@ -1,0 +1,248 @@
+{
+  "id": "su-33",
+  "sources": {
+    "e33": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-33&oldid=1386829653"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-33",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "The Sukhoi Su-33 (Russian: Сухой Су-33; NATO reporting name: Flanker-D)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Carrier-based air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "carrier-based twin-engine air superiority-focused multirole fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-33, initially known as the Su-27K, is a carrier-based fighter derived from the Su-27. It has a strengthened undercarriage and airframe, folding wings and stabilators, canards and upgraded engines, and serves aboard the Admiral Kuznetsov. It officially entered service in August 1998 and only 24 aircraft were produced.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "Derived from the Su-27 and initially known as the Su-27K"
+        ],
+        [
+          "e33",
+          "These include a strengthened undercarriage and airframe, larger, folding wings and stabilators, new canards, upgraded engines"
+        ],
+        [
+          "e33",
+          "aboard the aircraft carrier Admiral Kuznetsov, the fighter officially entered service in August 1998"
+        ],
+        [
+          "e33",
+          "only 24 aircraft were produced"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.17 (2,300 km/h at 10,000 m)",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "Maximum speed: Mach 2.17"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,000 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "Range: 3,000 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn AL-31F3 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "Powerplant: 2 × Saturn AL-31F3 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1987-08-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "made its maiden flight on 17 August 1987"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "Hardpoints: 12 × external hardpoints"
+        ]
+      ],
+      "note": "Stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "Hardpoints: 12 × external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27 and R-73 missiles; unguided rockets, bombs and cluster bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "The Su-33 carries guided missiles such as the R-73 (four) and R-27E (six) on twelve hardpoints"
+        ],
+        [
+          "e33",
+          "It can carry an assortment of unguided rockets, bombs and cluster bombs"
+        ]
+      ],
+      "note": "Condensed from the armament description."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 24,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "only 24 aircraft were produced"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production Su-33 (Su-27K)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "Attempted sales to China and India were unsuccessful."
+        ]
+      ],
+      "note": "Sales to China and India did not succeed."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-33": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1998,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e33",
+              "The aircraft officially entered service on 31 August 1998"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "e33",
+              "resumed the production of upgraded AL-31F series 3 engines for all remaining 18 Su-33 fighters"
+            ]
+          ],
+          "note": "Engine support for the remaining fleet was reported; no retirement is recorded."
+        },
+        "operatorRole": {
+          "value": "Carrier-based air-defense fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e33",
+              "instructed Sukhoi to develop an air defence fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-061": {
+      "tree": "soviet-russian",
+      "from": "su-27-spub",
+      "to": "su-33",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-33 (Su-27K) is the carrier-capable naval derivative of the Su-27."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e33",
+          "Derived from the Su-27 and initially known as the Su-27K"
+        ]
+      ]
+    },
+    "rel-soviet-russian-062": {
+      "tree": "soviet-russian",
+      "from": "yak-38m",
+      "to": "su-33",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "Limitations of the Yak-38 led to a larger carrier programme that introduced the Su-27K as the Russian carrier fighter."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "e33",
+          "the Yakovlev Yak-38, then the Soviet Navy's only operational carrier-based fixed-wing combat aircraft, was found to be unable to undertake its role"
+        ]
+      ],
+      "note": "The source links the Yak-38 shortcomings to the decision to build a larger carrier able to operate the Su-27K."
+    }
+  }
+}

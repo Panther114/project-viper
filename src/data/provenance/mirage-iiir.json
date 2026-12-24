@@ -1,0 +1,246 @@
+{
+  "id": "mirage-iiir",
+  "create": true,
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "fm3": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+    },
+    "f1": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Dassault Mirage IIIR",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "grouped under the general designation of Mirage IIIR"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Mirage IIIR",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "French IIIR production",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical photo-reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather reconnaissance aircraft, with radar replaced by camera nose carrying up to five cameras."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIR was a dedicated reconnaissance version of the Mirage III combining the IIIE airframe with IIIC-type avionics. The radar was replaced by a camera nose for up to five cameras, and the cannon and external stores capability were retained. The French Air Force received 50 production aircraft.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ],
+        [
+          "m3",
+          "the aircraft retained the twin DEFA cannons and all compatibility with its external stores"
+        ],
+        [
+          "m3",
+          "Two prototypes and 50 production aircraft built for the French Air Force."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather reconnaissance aircraft, with radar replaced by camera nose"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "estimated",
+      "note": "No variant-specific figure published; estimated slightly below the Mach 2.2 of the IIIE airframe."
+    },
+    "range": {
+      "value": "1,200 km combat; 3,000 km ferry",
+      "status": "estimated",
+      "note": "No variant-specific figure published; based on IIIE figures (1,200 km combat, 3,335 km ferry)."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "estimated",
+      "note": "Assumed from the IIIE airframe on which the variant is based.",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ],
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "Same airframe stations as the IIIE."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "firstFlight": {
+      "value": "1961-10-31",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "On 31 October 1961, the first of these prototypes conducted its maiden flight"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; up to five OMERA cameras; external stores and drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "accommodated up to five OMERA cameras"
+        ],
+        [
+          "m3",
+          "the aircraft retained the twin DEFA cannons and all compatibility with its external stores"
+        ]
+      ],
+      "note": "Combined from the quoted statements."
+    },
+    "built": {
+      "value": 50,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Two prototypes and 50 production aircraft built for the French Air Force."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "50 production aircraft built for the French Air Force"
+        ]
+      ],
+      "note": "French-built IIIR; export reconnaissance variants are separate records or excluded."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-iiir": {
+      "tree": "french-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "on 1 February 1963, it was followed by the first production-standard aircraft of the model"
+            ],
+            [
+              "m3",
+              "The Mirage IIIR preceded the Mirage IIIE in operational introduction."
+            ]
+          ],
+          "note": "First production aircraft flew on 1 February 1963; the IIIR entered service before the IIIE."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "French Mirage III retirement is dated 1994 and the F1CR replaced the IIIR from 1983.",
+          "evidence": [
+            [
+              "fm3",
+              "France, Armée de l'air française : retiré en 1994"
+            ],
+            [
+              "f1",
+              "bought to replace the Mirage IIIR"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo-reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "Single-seat all-weather reconnaissance aircraft, with radar replaced by camera nose carrying up to five cameras."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-mirage-iiir": {
+      "tree": "french-air-force",
+      "from": "mirage-iiic",
+      "to": "mirage-iiir",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The IIIR joined an IIIE-type airframe with avionics of the IIIC and a camera nose."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "id": "canadair-sabre-raf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+    },
+    "h": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Sabre F.2/F.4",
+      "status": "editorial"
+    },
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Acquired three Canadair CL-13 Mark 2s and 428 Mark 4s"
+        ]
+      ],
+      "note": "RAF designations F.2 and F.4.",
+      "value": "Canadair Sabre F.2 and F.4"
+    },
+    "role": {
+      "value": "Day fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Canadair Sabre F.4 of 92 Squadron RAF Fighter Command in 1955"
+        ]
+      ],
+      "note": "Fighter Command day fighter."
+    },
+    "summary": {
+      "value": "The RAF acquired three Canadair-built Sabre Mk.2 and 428 Mk.4 aircraft between December 1952 and December 1953 under the Mutual Defense Aid Program. They equipped squadrons in Germany and the United Kingdom until 1956, when the Hunter took over. Many were later overhauled and returned to the United States for transfer to other air forces.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Acquired three Canadair CL-13 Mark 2s and 428 Mark 4s, 8 December 1952 – 19 December 1953."
+        ],
+        [
+          "w",
+          "3 Squadron 1953–1956 at RAF Wildenrath then RAF Geilenkirchen"
+        ],
+        [
+          "w",
+          "302 RAF Sabres were overhauled/modified in the UK and returned to the US Government"
+        ],
+        [
+          "h",
+          "The Hunter replaced the Gloster Meteor, the Canadair Sabre, and the de Havilland Venom jet fighters in service."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The sole Sabre Mk.1 was essentially the same as the North American Sabre F-86A"
+        ]
+      ],
+      "note": "Single-seat fighter, as for the F-86 family."
+    },
+    "speed": {
+      "value": "about 1,090 km/h",
+      "status": "estimated",
+      "note": "No Mk.4 specification in the source; the Mk.4 matched the F-86E, whose published maximum is about 1,080-1,100 km/h."
+    },
+    "range": {
+      "value": "about 1,850 km",
+      "status": "estimated",
+      "note": "No Mk.4 specification in the source; F-86E-class figures with drop tanks range from about 1,700 to 2,100 km ferry."
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-13 turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It had a General Electric J47-GE-13 turbojet of 5,200 lbf (23 kN) thrust. The Sabre Mk.2 had the same engine"
+        ],
+        [
+          "w",
+          "the Mk 2 and the Mk 4 were identical."
+        ]
+      ],
+      "note": "Combined from the two statements."
+    },
+    "firstFlight": {
+      "value": "1952-08-28",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "In mid-1952, the Sabre Mk.4 went into production with the first one flown on 28 August 1952."
+        ]
+      ],
+      "note": "Mk.4, the principal RAF mark."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Mk 2 and the Mk 4 were identical."
+        ]
+      ],
+      "note": "No weapon bay on the F-86 airframe."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Early Sabre marks carried two underwing drop-tank/bomb stations."
+    },
+    "loadout": {
+      "value": "6× .50 cal M3 machine guns; bombs or drop tanks",
+      "status": "estimated",
+      "note": "Standard F-86E armament; not separately documented for the RAF in the source."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 431,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Acquired three Canadair CL-13 Mark 2s and 428 Mark 4s"
+        ]
+      ],
+      "note": "3 + 428 = 431 airframes acquired by the RAF (of 438 Mk.4s built)."
+    },
+    "builtScope": {
+      "value": "RAF F.2 and F.4 airframes",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Acquired three Canadair CL-13 Mark 2s and 428 Mark 4s"
+        ]
+      ],
+      "note": "Record covers RAF service only."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-canadair-sabre-raf": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "3 Squadron 1953–1956 at RAF Wildenrath then RAF Geilenkirchen"
+            ]
+          ],
+          "note": "First squadron service 1953."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "During 1956–1958, 302 RAF Sabres were overhauled/modified in the UK and returned to the US Government"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Canadair Sabre F.4 of 92 Squadron RAF Fighter Command in 1955"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "F.2 (3 aircraft) and F.4 (428 aircraft)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Acquired three Canadair CL-13 Mark 2s and 428 Mark 4s"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-005": {
+      "tree": "royal-air-force",
+      "from": "meteor-f-family",
+      "to": "canadair-sabre-raf",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression of RAF day fighters from the straight-wing Meteor to the swept-wing Sabre."
+      },
+      "status": "editorial"
+    }
+  }
+}

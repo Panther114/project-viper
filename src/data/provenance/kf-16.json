@@ -1,0 +1,238 @@
+{
+  "id": "kf-16",
+  "sources": {
+    "kkf16": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=KF-16&oldid=41852795"
+    },
+    "f16v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012"
+    },
+    "f16": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "KF-16C/D Fighting Falcon",
+      "status": "derived",
+      "evidence": [
+        [
+          "kkf16",
+          "국내 면허 생산한 F-16 C/D 블록 52 기체에 KF-16이란 제식 명칭을 사용하였다."
+        ]
+      ],
+      "note": "Korean designation of the licence-built F-16C/D."
+    },
+    "builtScope": {
+      "value": "All 140 KF-16s including the 12 US-built aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "kkf16",
+          "KF-16은 대한민국 공군의 주력 F-16 전투기이다."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The KF-16 is the Korean licence-built F-16C/D Block 52 acquired under the Korea Fighter Program. The first 12 aircraft were delivered in December 1994, and 140 were procured in two programmes of 120 and 20.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "the first 12 aircraft were delivered to Republic of Korea Air Force (ROKAF) in December 1994."
+        ],
+        [
+          "kkf16",
+          "1차 사업으로 120대, 2차 사업으로 20대 등 총 140대가 도입되었다."
+        ],
+        [
+          "f16v",
+          "Korean Aerospace Industries (KAI) produced 140 KF-16C/D Block 52 fighters under license"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (KF-16C) or 2 (KF-16D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "kkf16",
+          "승무원 : 1명(단좌), 2명(복좌)"
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.05 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf16",
+          "최대 속도 : 마하 2.02 ~ 2.05"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 3,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf16",
+          "항속 거리 : 3,200 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F100-PW-229",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "F100-PW-229 on the Block 52."
+        ],
+        [
+          "f16v",
+          "140 KF-16C/D Block 52 fighters"
+        ]
+      ],
+      "note": "Block 52 engine standard."
+    },
+    "firstFlight": {
+      "value": "1994",
+      "status": "estimated",
+      "note": "The first Lockheed-built aircraft was delivered in December 1994; its first flight date was not found.",
+      "evidence": [
+        [
+          "f16v",
+          "in December 1994"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "No internal weapon bay."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "Standard F-16 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-65, AGM-88; JDAM and guided bombs; external tanks and pods",
+      "status": "estimated",
+      "note": "Based on F-16 Block 52 armament; Korean-specific integration was not itemised in the fetched pages.",
+      "evidence": [
+        [
+          "f16",
+          "6 × AIM-120 AMRAAM"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 140,
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf16",
+          "생산 대수 | 140대 |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "South Korea"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf16",
+          "KF-16은 대한민국 공군의 주력 F-16 전투기이다."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-kf-16": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1994,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f16v",
+              "the first 12 aircraft were delivered to Republic of Korea Air Force (ROKAF) in December 1994."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "kkf16",
+              "KF-16은 대한민국 공군의 주력 F-16 전투기이다."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf16",
+              "KF-16은 대한민국 공군의 주력 F-16 전투기이다."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "KF-16C/D Block 52",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-007": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-16cd",
+      "to": "kf-16",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The KF-16 is the Korean licence-built F-16C/D Block 52."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f16v",
+          "Korean Aerospace Industries (KAI) produced 140 KF-16C/D Block 52 fighters under license from Lockheed Martin"
+        ]
+      ]
+    }
+  }
+}

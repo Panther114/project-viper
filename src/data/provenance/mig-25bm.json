@@ -1,0 +1,226 @@
+{
+  "id": "mig-25bm",
+  "sources": {
+    "m25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640"
+    },
+    "ru25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-25BM",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "MiG-25BM (Izdeliye 02M)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Suppression of enemy air defenses / anti-radiation strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat air defence-suppression aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-25BM was a single-seat air-defence suppression version of the MiG-25 armed with Kh-58 anti-radiation missiles. It carried four Kh-58 missiles and an emitter detection system, and fewer than 40 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat air defence-suppression aircraft, armed with Kh-58 or Kh-31 air-to-surface missiles"
+        ],
+        [
+          "ru25",
+          "Основное вооружение — 4 ракеты Х-58"
+        ],
+        [
+          "ru25",
+          "станция обнаружения целей «Сыч-М»"
+        ],
+        [
+          "ru25",
+          "Всего было выпущено менее 40 единиц"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.83 (3,000 km/h) at altitude, operational limit",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "The maximum speed of Mach 2.83 (3,000 km/h) is allowed for no more than 5 minutes"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,635 km supersonic / 1,865 km subsonic; 2,130 km / 2,400 km with drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "1635 / 2130 (с ПТБ) (М > 1)"
+        ],
+        [
+          "ru25",
+          "1865 / 2400 (с ПТБ) (М < 1)"
+        ]
+      ],
+      "note": "Figures of the reconnaissance-bomber airframe from which the 02M version derives; not BM-specific."
+    },
+    "engine": {
+      "value": "2× Tumansky R-15BD-300 afterburning turbojets",
+      "status": "estimated",
+      "note": "Assumed from the later reconnaissance-bomber versions; no BM-specific statement was found. R-15B-300 is the alternative."
+    },
+    "firstFlight": {
+      "value": "1977",
+      "status": "estimated",
+      "note": "No dated first flight was found; range 1976-1978."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески"
+        ]
+      ],
+      "note": "Weapons and stores are carried on external pylons; no weapon bay exists."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru25",
+          "4 ракеты Х-58"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× Kh-58 anti-radiation missiles (Kh-31 also listed); emitter detection system; no gun",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "armed with Kh-58 or Kh-31 air-to-surface missiles"
+        ],
+        [
+          "ru25",
+          "станция обнаружения целей «Сыч-М»"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 40,
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Всего было выпущено менее 40 единиц"
+        ]
+      ],
+      "note": "The source states fewer than 40; 40 is the upper bound."
+    },
+    "builtScope": {
+      "value": "MiG-25BM (upper bound)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Russian MiG-25BM"
+        ],
+        [
+          "ru25",
+          "После распада СССР были уничтожены на авиабазе «Барановичи» в Беларуси"
+        ]
+      ],
+      "note": "Soviet and Russian service. Iraq was removed: no source for Iraqi MiG-25BM."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-25bm": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1988,
+          "status": "estimated",
+          "note": "No service-entry statement was found. Production is dated to the early 1980s and formal adoption is commonly given as 1988; range 1982-1988."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru25",
+              "разведчик на вооружении России более 40 лет — до 2013 года"
+            ],
+            [
+              "ru25",
+              "Перехватчик на вооружении ПВО СССР более 20 лет — с 1970 и до середины 1990-х годов"
+            ]
+          ],
+          "note": "All Russian MiG-25 versions had left service by 2013."
+        },
+        "operatorRole": {
+          "value": "Suppression of enemy air defenses / anti-radiation strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "air defence-suppression aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-032": {
+      "tree": "soviet-russian",
+      "from": "mig-25rb",
+      "to": "mig-25bm",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Specialised suppression version following the reconnaissance-bomber versions on the same airframe."
+      },
+      "status": "editorial"
+    }
+  }
+}

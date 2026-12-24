@@ -1,0 +1,307 @@
+{
+  "id": "canadair-sabre-mk56",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The second run, the Mk. 5s and Mk. 6s of similar numbers"
+        ]
+      ],
+      "note": "Designation as used by Canadair (CL-13A/CL-13B).",
+      "value": "Canadair CL-13A/CL-13B Sabre Mk.5 and Mk.6"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "quickly transferred to Pakistan and became the main day fighter of the Pakistan Air Force."
+        ],
+        [
+          "w",
+          "Bombs: 5,300 lb (2,400 kg) of payload on four external hardpoints"
+        ]
+      ],
+      "note": "Day fighter with fighter-bomber capability.",
+      "value": "Day fighter / fighter-bomber"
+    },
+    "summary": {
+      "value": "The Canadair Sabre Mk.5 and Mk.6 were Canadian-built versions of the North American F-86 Sabre powered by Canadian Orenda engines. The Mk.6 used the Orenda 14 with a wing leading-edge slat and is regarded as the best production Sabre. West Germany operated 75 Mk.5 and 225 Mk.6 aircraft, and Mk.6 aircraft were also exported to Colombia and South Africa and later passed to Pakistan.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Canadair Sabre Mk.6 was the final variant and was considered to be the best production Sabre ever built."
+        ],
+        [
+          "w",
+          "German Air Force - operated 75 Canadair Sabre Mk 5 and 225 Canadair Sabre Mk 6"
+        ],
+        [
+          "w",
+          "225 Canadair Mk.6 Sabres were exported to the West German Luftwaffe, six were delivered to the Colombian Air Force, and 34 went to the South African Air Force."
+        ],
+        [
+          "w",
+          "the reinstatement of the wing leading edge slat"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The sole Sabre Mk.1 was essentially the same as the North American Sabre F-86A"
+        ]
+      ],
+      "note": "Single-seat fighter, as for the F-86 family."
+    },
+    "speed": {
+      "value": "1,122 km/h at sea level (Mk.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 697 mph (1,122 km/h, 606 kn) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,384 km ferry (Mk.6, 2× drop tanks)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,481 mi (2,384 km, 1,287 nmi) ferry range with 2 x 200 gal drop tanks"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Avro Canada Orenda 10 (Mk.5) or Orenda 14 (Mk.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "370 built with more powerful 6,355 lbf (28,270 N) (static thrust) Orenda 10 engine"
+        ],
+        [
+          "w",
+          "655 built with 7,275 lbf (32,360 N) Orenda 14 (static thrust)."
+        ]
+      ],
+      "note": "Mk.5 and Mk.6 engines combined."
+    },
+    "firstFlight": {
+      "value": "1953-07-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 30 July 1953, the first Sabre Mk.5 flew"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 , with provisions to carry combinations of:"
+        ]
+      ],
+      "note": "Specification lists only external stations; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 , with provisions to carry combinations of:"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "6× .50 cal M3 machine guns; 2× AIM-9B (Mk.6); bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 x 0.50 in (12.7 mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Missiles: 2 x infrared AIM-9B Sidewinders (Mk.6 only)"
+        ],
+        [
+          "w",
+          "Bombs: 5,300 lb (2,400 kg) of payload on four external hardpoints"
+        ]
+      ],
+      "note": "Rockets and tanks follow the standard Sabre fit."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 1025,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "370 built with more powerful"
+        ],
+        [
+          "w",
+          "655 built with 7,275 lbf"
+        ]
+      ],
+      "note": "370 Mk.5 + 655 Mk.6 = 1,025."
+    },
+    "builtScope": {
+      "value": "Mk.5 and Mk.6 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Canada",
+        "Germany",
+        "Pakistan",
+        "South Africa",
+        "Colombia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "370 built for RCAF, from which 75 were later passed on to the German Air Force."
+        ],
+        [
+          "w",
+          "six were delivered to the Colombian Air Force, and 34 went to the South African Air Force."
+        ],
+        [
+          "w",
+          "Germany sold 90 of its Canadian Mk 6 Sabres to Iran. These aircraft were quickly transferred to Pakistan"
+        ]
+      ],
+      "note": "Iran was only an intermediary in the transfer to Pakistan and is not counted."
+    }
+  },
+  "placements": {
+    "pl-german-air-force-canadair-sabre-mk56": {
+      "tree": "german-air-force",
+      "fields": {
+        "displayName": {
+          "value": "Canadair Sabre Mk.5/6",
+          "status": "editorial"
+        },
+        "entryYear": {
+          "value": 1957,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "225 Canadair Sabre Mk 6, 1957–1964, flown by JG 71, JG 72, and JG 73."
+            ]
+          ],
+          "note": "Service span starts in 1957."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The last Mk 6 used for training was retired in 1983."
+            ]
+          ],
+          "note": "Retired from all use by 1983."
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "flown by JG 71, JG 72, and JG 73."
+            ]
+          ],
+          "note": "JG units are fighter wings."
+        },
+        "operatorVariant": {
+          "value": "75 Mk.5 and 225 Mk.6 (JG 71, JG 72, JG 73)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "operated 75 Canadair Sabre Mk 5 and 225 Canadair Sabre Mk 6"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    },
+    "pl-pakistan-air-force-canadair-sabre-mk6": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1966,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Operated 90 Ex-Luftwaffe CL-13B Mk.6s from 1966 to 1980"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "from 1966 to 1980 which were obtained via Iran"
+            ]
+          ],
+          "note": "Service ended 1980."
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "became the main day fighter of the Pakistan Air Force."
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Canadair Sabre Mk.6",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Operated 90 Ex-Luftwaffe CL-13B Mk.6s"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

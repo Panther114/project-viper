@@ -1,0 +1,398 @@
+{
+  "id": "f-86dl",
+  "sources": {
+    "d": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86D_Sabre&oldid=1376943621"
+    },
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American F-86D/L Sabre",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "The North American F-86D/K/L Sabre (initially known as the YF-95 and widely known informally as the \"Sabre Dog\") is an American transonic jet interceptor."
+        ]
+      ]
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "the F-86D was specifically developed as an all-weather interceptor"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-86D was developed from the F-86 Sabre as a single-seat all-weather interceptor with a nose radome and an afterburning engine. Guns were replaced by 24 Mighty Mouse rockets carried in a retractable tray. The F-86L was an upgrade of the F-86D.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "The YF-95 was a development of the F-86 Sabre"
+        ],
+        [
+          "d",
+          "Gun armament was eliminated in favor of a retractable under-fuselage tray carrying 24 unguided Mk. 4 rockets"
+        ],
+        [
+          "w",
+          "with a larger fuselage, larger afterburning engine, and a distinctive nose radome"
+        ],
+        [
+          "w",
+          "F-86Ls were upgraded F-86Ds."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "Crew: one"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.93 (1,151 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "d",
+          "Maximum speed: Mach .93"
+        ],
+        [
+          "d",
+          "Maximum speed: 715 mph (1,151 km/h, 621 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "531 km (330 mi)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "Range: 330 mi (531 km, 290 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-17B (F-86D)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "Powerplant: 1 × General Electric J47-GE-17B"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1949-12-22",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "first flew on 22 December 1949"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "24",
+      "status": "derived",
+      "evidence": [
+        [
+          "d",
+          "24 × 2.75 in (70 mm) Mighty Mouse FFAR rockets in ventral tray"
+        ]
+      ],
+      "note": "Rocket rounds in the retractable ventral tray."
+    },
+    "externalSlots": {
+      "value": "2 (drop tanks)",
+      "status": "estimated",
+      "note": "External stations for tanks assumed; not documented in the consulted page."
+    },
+    "loadout": {
+      "value": "24× 70 mm Mighty Mouse rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "24 × 2.75 in (70 mm) Mighty Mouse FFAR rockets in ventral tray"
+        ]
+      ]
+    },
+    "built": {
+      "value": 2506,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "originally designated F-95A, 2,506 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-86D production; F-86L aircraft are upgraded F-86Ds within it",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Denmark",
+        "Greece",
+        "Japan",
+        "Philippines",
+        "South Korea",
+        "Taiwan",
+        "Thailand",
+        "Yugoslavia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "d",
+          "Received 59 ex-USAF F-86Ds"
+        ],
+        [
+          "d",
+          "Acquired 35 F-86Ds from the US."
+        ],
+        [
+          "d",
+          "Acquired 122 US F-86Ds"
+        ],
+        [
+          "d",
+          "Acquired 20 F-86Ds"
+        ],
+        [
+          "d",
+          "Acquired 40 F-86Ds"
+        ],
+        [
+          "d",
+          "Acquired 20 F-86Ls."
+        ],
+        [
+          "d",
+          "Acquired 130 U.S.-made F-86Ds"
+        ],
+        [
+          "w",
+          "18 F-86Ds, The 18 F-86Ds back to U.S. military"
+        ]
+      ],
+      "note": "From the operator sections; Italy operated the F-86K, not the D/L."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-86dl": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "estimated",
+          "evidence": [
+            [
+              "d",
+              "first flew on 22 December 1949"
+            ]
+          ],
+          "note": "Introduction year from the infobox entry. Quote audit: Entry 1951 not in quotes; quote gives 1949 first flight."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "The type left U.S. service around 1960; no dated source quoted."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "d",
+              "the F-86D was specifically developed as an all-weather interceptor"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-japanese-air-self-defense-force-f-86dl": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "d",
+              "Acquired 122 US F-86Ds, 1958–1961"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No dated retirement source consulted."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "d",
+              "assigned to four all-weather interceptor Hikōtai"
+            ]
+          ],
+          "note": "Assigned to all-weather interceptor squadrons."
+        },
+        "operatorVariant": {
+          "value": "122 US-supplied F-86D",
+          "status": "sourced",
+          "evidence": [
+            [
+              "d",
+              "Acquired 122 US F-86Ds"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-86D Sabre",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-86d": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "estimated",
+          "note": "No dated delivery source consulted; retained from the database. Plausible range 1959-1961."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The 18 F-86Ds back to U.S. military"
+            ]
+          ],
+          "note": "The aircraft were returned to the United States in 1966."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "d",
+              "the F-86D was specifically developed as an all-weather interceptor"
+            ]
+          ],
+          "note": "Type role."
+        },
+        "operatorVariant": {
+          "value": "18 F-86D",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "18 F-86Ds"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-86D Sabre Dog",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-86dl": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "estimated",
+          "evidence": [
+            [
+              "d",
+              "Acquired 40 F-86Ds, beginning 20 June 1955."
+            ]
+          ],
+          "note": "The operator list states acquisition from 20 June 1955, which duplicates the F-86F date and predates common ROKAF histories citing 1960. Plausible range 1955-1960."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No dated retirement source consulted."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "d",
+              "the F-86D was specifically developed as an all-weather interceptor"
+            ]
+          ],
+          "note": "Type role."
+        },
+        "displayName": {
+          "value": "F-86D Sabre Dog",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-043": {
+      "tree": "united-states",
+      "from": "f-86aef",
+      "to": "f-86dl",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The F-86D was developed from the F-86 Sabre as an all-weather interceptor, initially designated YF-95."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "The YF-95 was a development of the F-86 Sabre"
+        ]
+      ]
+    },
+    "rel-republic-of-korea-air-force-001": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-86aef",
+      "to": "f-86dl",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The F-86D was developed from the F-86 Sabre as an all-weather interceptor."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "d",
+          "The YF-95 was a development of the F-86 Sabre"
+        ]
+      ]
+    }
+  }
+}

@@ -13,10 +13,6 @@ const library = JSON.parse(
 const treeCatalog = JSON.parse(
   await readFile(new URL('../src/data/tech-trees.json', import.meta.url), 'utf8'),
 )
-const research = JSON.parse(
-  await readFile(new URL('../src/data/aircraft-research.json', import.meta.url), 'utf8'),
-)
-const sourceIds = new Set(research.sources.map((source) => source.id))
 const libraryIds = new Set(library.aircraft.map((record) => record.id))
 const allowed = new Set([
   'direct_development',
@@ -30,10 +26,6 @@ const allowed = new Set([
   'redesignated_as',
   'converted_from',
 ])
-
-const reviewed = new Set(research.claims
-  .filter((claim) => claim.subject.kind === 'relationship' && claim.reviewStatus === 'accepted' && ['type', 'rationale'].includes(claim.path))
-  .map((claim) => claim.subject.id))
 
 let relationshipCount = 0
 const relationshipIds = new Set()
@@ -57,14 +49,6 @@ for (const tree of treeCatalog.trees) {
     if (typeof relationship.rationale !== 'string' || !relationship.rationale) {
       throw new Error(`${relationship.id} is missing a rationale`)
     }
-    if (!Array.isArray(relationship.sourceIds)) {
-      throw new Error(`${relationship.id}.sourceIds must be an array`)
-    }
-    for (const sourceId of relationship.sourceIds) {
-      if (!sourceIds.has(sourceId)) {
-        throw new Error(`${relationship.id} references unknown source: ${sourceId}`)
-      }
-    }
     if (!allowed.has(relationship.type)) {
       throw new Error(`${tree.id} has invalid relationship type: ${relationship.type}`)
     }
@@ -75,9 +59,6 @@ for (const tree of treeCatalog.trees) {
       if (!placedIds.has(endpoint)) {
         throw new Error(`${tree.id} relationship references aircraft outside its tree: ${endpoint}`)
       }
-    }
-    if (relationship.basis === 'direct' && (!reviewed.has(relationship.id) || !relationship.sourceIds.length)) {
-      throw new Error(`${relationship.id} needs an accepted relationship claim for direct presentation`)
     }
     if (relationship.type === 'logical_progression' && relationship.basis !== 'inferred') {
       throw new Error(`${relationship.id} must remain an editorial inference`)

@@ -1,0 +1,241 @@
+{
+  "id": "su-17m3p",
+  "sources": {
+    "e17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210"
+    },
+    "r17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+    }
+  },
+  "create": true,
+  "fields": {
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat version."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Скорость максимальная на высоте, число Маха | 2,1 | 2,1 | 2,1 | 2,1 | 1,7"
+        ]
+      ],
+      "note": "Read from the Russian comparison table, which uses a decimal comma."
+    },
+    "range": {
+      "value": "2,500 km ferry range with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Перегоночная дальность полёта с ПТБ, км | 1930 | 2500 | 2500 | 2500 | 2550"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Lyulka AL-21F-3 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Модификация с новым двигателем АЛ-21Ф-3."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "centre-line hardpoint"
+        ]
+      ],
+      "note": "Stores are carried externally."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-17M3P",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Су-17М3П"
+        ]
+      ],
+      "note": "Design bureau name combined with the variant designation."
+    },
+    "role": {
+      "value": "Anti-radar (SEAD) fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Противорадиолокационный вариант Су-17М3."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-17M3P was the anti-radar version of the Su-17M3, intended to suppress enemy air defences. It carried the Vyuga-17 target designation pod and Kh-27PS and Kh-58 anti-radiation missiles. Aircraft from the 54th production series were built to this standard, and earlier Su-17M3 aircraft were also converted.",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "подавления систем противовоздушной обороны"
+        ],
+        [
+          "r17",
+          "Самолёт мог применять противорадиолокационные ракеты Х-27ПС и Х-58."
+        ],
+        [
+          "r17",
+          "Начиная с 54-й производственной серии самолёты выпускались в соответствующем исполнении"
+        ],
+        [
+          "r17",
+          "более ранние Су-17М3 также дорабатывались до этого стандарта"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "firstFlight": {
+      "value": "1976",
+      "status": "estimated",
+      "note": "Based on the Su-17M3, which first flew on 30 June 1976; no separate date for the M3P was found."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "estimated",
+      "note": "Taken from the family figure of ten hardpoints."
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; Kh-27PS and Kh-58 anti-radiation missiles; Vyuga-17 pod; conventional stores; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "противорадиолокационные ракеты Х-27ПС и Х-58"
+        ],
+        [
+          "r17",
+          "аппаратурой целеуказания «Вьюга-17»"
+        ],
+        [
+          "r17",
+          "2 авиапушки НР-30 (по 80 патронов на пушку)"
+        ]
+      ]
+    },
+    "built": {
+      "value": 100,
+      "status": "estimated",
+      "note": "No production total was found for the M3P standard, which combined new-build and converted aircraft. Plausible range 50-200."
+    },
+    "builtScope": {
+      "value": "Su-17M3P new-build and converted aircraft (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Россия — сняты с вооружения в 1998 году"
+        ],
+        [
+          "e17",
+          "the first variable-sweep wing aircraft to enter Soviet service"
+        ]
+      ],
+      "note": "Soviet service and successor inheritance; no separate M3P operator list was found."
+    },
+    "name": {
+      "value": "Su-17M3P",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Sukhoi",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-17m3p": {
+      "tree": "soviet-russian",
+      "column": "Electronic warfare",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "estimated",
+          "note": "No first-delivery date was found; the variant appeared during the later Su-17M3 production series. Plausible range 1979-1981."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "Россия — сняты с вооружения в 1998 году"
+            ]
+          ],
+          "note": "All Russian Su-17 aircraft were withdrawn by 1998."
+        },
+        "operatorRole": {
+          "value": "Anti-radar suppression (SEAD) fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "подавления систем противовоздушной обороны"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "Su-17M3P",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-su-17m3p": {
+      "tree": "soviet-russian",
+      "from": "su-17m3-m4",
+      "to": "su-17m3p",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-17M3P was the anti-radar version of the Su-17M3, built new in later series and converted from earlier aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Противорадиолокационный вариант Су-17М3."
+        ],
+        [
+          "r17",
+          "более ранние Су-17М3 также дорабатывались до этого стандарта"
+        ]
+      ]
+    }
+  }
+}

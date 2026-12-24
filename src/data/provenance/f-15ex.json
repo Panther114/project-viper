@@ -1,0 +1,241 @@
+{
+  "id": "f-15ex",
+  "sources": {
+    "ex": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Boeing_F-15EX_Eagle_II&oldid=1392293746"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Boeing F-15EX Eagle II",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "On 7 April 2021, its official name Eagle II was announced."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-15EX delivered to the USAF",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole air-superiority and strike fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "In a typical air superiority or escort configuration, the Advanced Eagle can carry twelve air-to-air missiles"
+        ]
+      ],
+      "note": "Role inferred from the described loadout."
+    },
+    "summary": {
+      "value": "The F-15EX Eagle II is the US Air Force version of the F-15 Advanced Eagle family that grew out of export upgrades of the F-15E. It first flew in 2021 and initial operational capability was declared in July 2024. It can carry twelve air-to-air missiles in an air-superiority configuration.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "substantial update to the air vehicle design resulted in the F-15 Advanced Eagle"
+        ],
+        [
+          "ex",
+          "The F-15EX had its maiden flight in 2021"
+        ],
+        [
+          "ex",
+          "Initial operational capability was declared in July 2024."
+        ],
+        [
+          "ex",
+          "the Advanced Eagle can carry twelve air-to-air missiles"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 or 2 (pilot, optional WSO)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Crew: 1 or 2 (pilot and weapon systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.5 at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Maximum speed: Mach 2.5, 1,650 mph (2,655 km/h) at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,900 km ferry; 1,272 km combat range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Ferry range: 2,100 nmi (2,400 mi, 3,900 km) with conformal fuel tanks and three external fuel tanks"
+        ],
+        [
+          "ex",
+          "Combat range: 687 nmi (791 mi, 1,272 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F110-GE-129",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Powerplant: 2 × General Electric F110-GE-129 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2021-02-02",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "2 February 2021 (F-15EX) |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "Hardpoints: up to 25 in total (3+2 under each wing, 3 on each CFT, 9 on fuselage)"
+        ]
+      ],
+      "note": "No internal weapon bay; stations are under the wings, on the conformal tanks and fuselage."
+    },
+    "externalSlots": {
+      "value": "25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Hardpoints: up to 25 in total (3+2 under each wing, 3 on each CFT, 9 on fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-88, AGM-154, AGM-158; guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "Guns: 1× 20 mm (0.787 in) M61A1 Vulcan"
+        ],
+        [
+          "ex",
+          "AIM-120 AMRAAM"
+        ],
+        [
+          "ex",
+          "The AGM-88 HARM can also be carried."
+        ],
+        [
+          "ex",
+          "AGM-158 JASSM"
+        ]
+      ],
+      "note": "Condensed from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 22,
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "United States Air Force – 22 delivered out of 268 planned"
+        ]
+      ],
+      "note": "Deliveries to the USAF as listed; a footnote elsewhere in the article gives 17, and the figure is rising."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "ex",
+          "United States Air Force – 22 delivered out of 268 planned"
+        ]
+      ],
+      "note": "Only the USAF operates the EX; Israel has ordered the related F-15IA."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-15ex": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2024,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ex",
+              "Initial operational capability was declared in July 2024."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ex",
+              "It entered operational service in July 2024."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole air-superiority and strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "ex",
+              "In a typical air superiority or escort configuration, the Advanced Eagle can carry twelve air-to-air missiles"
+            ]
+          ],
+          "note": "Role inferred from the described loadout."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-045": {
+      "tree": "united-states",
+      "from": "f-15e",
+      "to": "f-15ex",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The F-15EX belongs to the Advanced Eagle family, a redesign of the export upgrades of the F-15E."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ex",
+          "Boeing had been developing upgrades for the F-15E for export customers and a substantial update to the air vehicle design resulted in the F-15 Advanced Eagle"
+        ]
+      ]
+    }
+  }
+}

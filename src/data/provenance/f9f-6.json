@@ -1,0 +1,262 @@
+{
+  "id": "f9f-6",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F9F-6/7 Cougar",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Grumman",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Grumman F9F-6/7 Cougar",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The initial production model was the F9F-6"
+        ],
+        [
+          "w",
+          "the next batch of Cougars that were given the Allison J33"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based swept-wing fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "keen to quickly introduce a naval fighter equipped with a swept wing"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F9F-6 was the first Cougar, a swept-wing development of the F9F Panther that entered service with VF-32 in December 1952, too late for combat in Korea. The F9F-7 was a parallel batch with the Allison J33, mostly re-engined with the J48. A total of 646 F9F-6 and 168 F9F-7 airframes were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "replacing the straight wing of the Panther with a new swept wing"
+        ],
+        [
+          "w",
+          "During December 1952, the F9F-6 was introduced to service, VF-32 being the first squadron"
+        ],
+        [
+          "w",
+          "too late for it to engage in active combat during the Korean War"
+        ],
+        [
+          "w",
+          "a total of 646 airframes were delivered between mid-1952 and July 1954"
+        ],
+        [
+          "w",
+          "A total of 168 were built, but the J33 proved both less powerful and less reliable than the J48. Almost all were retrofitted with the J48 engine"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,053 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 654 mph (1,053 km/h, 568 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "472 km combat",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 293 mi (472 km, 255 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J48-P-8 (F9F-7: Allison J33, mostly replaced by J48)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J48-P-8 centrifugal-flow turbojet engine"
+        ],
+        [
+          "w",
+          "The F9F-7 referred to the next batch of Cougars that were given the Allison J33"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951-09-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F9F-6 first flew on 20 September 1951"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (454 kg) bombs on inboard pylons"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4 (two inboard and two outer pylons)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (454 kg) bombs on inboard pylons plus 2 x 500 lb (227 kg) bombs on outer pylons"
+        ]
+      ],
+      "note": "Pylon count from the armament list."
+    },
+    "loadout": {
+      "value": "4× 20 mm AN/M3 cannon; 127 mm rockets; bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.79 in) AN/M3 cannon, 190 rounds per gun"
+        ],
+        [
+          "w",
+          "Rockets: 6 × 5 in (127 mm) rockets"
+        ],
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (454 kg) bombs on inboard pylons"
+        ]
+      ]
+    },
+    "built": {
+      "value": 814,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a total of 646 airframes were delivered"
+        ],
+        [
+          "w",
+          "A total of 168 were built"
+        ]
+      ],
+      "note": "646 F9F-6 plus 168 F9F-7; includes any F9F-6P photo aircraft counted within the F9F-6 total."
+    },
+    "builtScope": {
+      "value": "F9F-6 and F9F-7",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two F9F-8T trainers were acquired in 1962"
+        ],
+        [
+          "w",
+          "The only foreign air arm to use the F9F Cougar was the Argentine Naval Aviation"
+        ]
+      ],
+      "note": "The only export customer of the Cougar, Argentina, received F9F-8T trainers."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F9F-8; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f9f-6": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During December 1952, the F9F-6 was introduced to service"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The last Cougar was phased out when Training Squadron 4 (VT-4) re-equipped in February 1974."
+            ]
+          ],
+          "note": "Single-seat Cougars left front-line and reserve service; the last Cougar of any kind was phased out in 1974."
+        },
+        "operatorRole": {
+          "value": "Carrier-based swept-wing fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "keen to quickly introduce a naval fighter equipped with a swept wing"
+            ]
+          ]
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f9f-6": {
+      "tree": "united-states",
+      "from": "f9f-panther",
+      "to": "f9f-6",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Cougar adapted the F9F Panther by replacing its straight wing with a swept wing."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "adapt its earlier F9F Panther, replacing the straight wing of the Panther with a new swept wing"
+        ]
+      ]
+    }
+  }
+}

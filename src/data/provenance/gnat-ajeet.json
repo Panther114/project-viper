@@ -1,0 +1,235 @@
+{
+  "id": "gnat-ajeet",
+  "sources": {
+    "gnat": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Folland_Gnat&oldid=1359681216"
+    },
+    "ajeet": {
+      "url": "https://en.wikipedia.org/w/index.php?title=HAL_Ajeet&oldid=1384333136"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Gnat F.1",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Folland Gnat F.1 (including HAL licence production)",
+      "status": "derived",
+      "evidence": [
+        [
+          "gnat",
+          "This was also built in India under licence as the HAL Gnat."
+        ]
+      ],
+      "note": "Designation and licence producer combined."
+    },
+    "maker": {
+      "value": "Folland Aircraft / Hindustan Aeronautics Limited",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Folland Gnat",
+        "HAL Gnat",
+        "Sabre Slayer"
+      ],
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Lightweight day fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Single seat lightweight fighter exported to Finland, India and Yugoslavia"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Gnat was a small British light fighter that India built under licence through Hindustan Aeronautics. The Indian Air Force accepted its first aircraft in January 1958, and the type earned the nickname \"Sabre Slayer\" from combat against Pakistani F-86 Sabres. Its improved Indian derivative, the Ajeet, is listed separately.",
+      "status": "derived",
+      "evidence": [
+        [
+          "gnat",
+          "India placed a large order for the type, which included a licence for production by Hindustan Aeronautics Limited (HAL)."
+        ],
+        [
+          "gnat",
+          "accepted by the Air Force on 30 January 1958"
+        ],
+        [
+          "gnat",
+          "The Gnat was nicknamed \"Sabre Slayer\" within the IAF"
+        ],
+        [
+          "ajeet",
+          "The Ajeet is a derivative of the British Folland Gnat light fighter aircraft."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.98 (1,119 km/h at 6,100 m)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Maximum speed: 604 kn (695 mph, 1,119 km/h) at 20,000 ft (6,100 m)"
+        ],
+        [
+          "gnat",
+          "Maximum speed: Mach 0.98"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 804.7 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Range: 434.5 nmi (500.0 mi, 804.7 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Bristol Siddeley Orpheus 701-01 turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Powerplant: 1 × Bristol Siddeley BOr.2 Orpheus 701-01 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1955-07-18",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "First flight | 18 July 1955"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "gnat",
+          "Guns: 2 × 30mm ADEN cannon"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Underwing stations for two bombs or drop tanks, plus rocket rails."
+    },
+    "loadout": {
+      "value": "2× 30 mm ADEN cannon; 3 in rockets; 2× 500 lb bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "gnat",
+          "Guns: 2 × 30mm ADEN cannon with 115 rpg"
+        ],
+        [
+          "gnat",
+          "Rockets: 12 × 3 in (76 mm) rockets"
+        ],
+        [
+          "gnat",
+          "Bombs: 2 × 500 lb (227 kg) bombs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 260,
+      "status": "estimated",
+      "note": "50 Folland-built aircraft plus more than 200 built by HAL; plausible range 250-270 single-seat F.1."
+    },
+    "builtScope": {
+      "value": "Gnat F.1 single-seat fighters; T.1 trainers and Ajeet excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India",
+        "Finland"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "gnat",
+          "The Gnat F.1 was exported to Finland, Yugoslavia, and India."
+        ],
+        [
+          "gnat",
+          "Yugoslavia ordered two Gnat F.1s for evaluation"
+        ]
+      ],
+      "note": "Yugoslavia received two aircraft for evaluation only."
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-gnat-ajeet": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "gnat",
+              "accepted by the Air Force on 30 January 1958"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Gnat F.1",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ajeet",
+              "up until its retirement during the 1980s"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Lightweight day fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "gnat",
+              "Single seat lightweight fighter exported to Finland, India and Yugoslavia"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

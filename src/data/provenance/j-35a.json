@@ -1,0 +1,247 @@
+{
+  "id": "j-35a",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-35&oldid=1392945871"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Shenyang Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-35A",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Shenyang J-35A",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-35A Cloud Dragon"
+        ]
+      ],
+      "note": "Designation of the land-based variant."
+    },
+    "role": {
+      "value": "Stealth multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "designed for air superiority and surface strike missions"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-35A is the land-based variant of the twin-engine J-35 stealth fighter family, designed for air superiority and surface strike. It first flew on 26 September 2023 and was presented as part of the PLAAF fleet on 3 September 2025.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "twin-engine, all-weather, stealth multirole combat aircraft"
+        ],
+        [
+          "w",
+          "designed for air superiority and surface strike missions"
+        ],
+        [
+          "w",
+          "On 26 September 2023, the land-based variant of the J-35, named J-35A"
+        ],
+        [
+          "w",
+          "On 3 September 2025, Chinese state media China Daily announced the J-35 and the J-35A to be part of the aircraft fleet of the PLA Navy and the PLAAF."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ],
+      "note": "J-35 specification applied to the land-based variant."
+    },
+    "range": {
+      "value": "1,250 km combat radius on internal fuel",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 1,250 km (780 mi, 670 nmi) (radius) on internal fuel"
+        ]
+      ],
+      "note": "J-35 specification applied to the land-based variant."
+    },
+    "engine": {
+      "value": "2× Guizhou WS-21 or WS-19 afterburning turbofans",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Guizhou WS-19 afterburning turbofans"
+        ]
+      ],
+      "note": "The engine of early production J-35A aircraft is not officially stated."
+    },
+    "firstFlight": {
+      "value": "2023-09-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 26 September 2023, the land-based variant of the J-35"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "1 bay / 6 missile stations",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6 × internal hardpoints inside weapons bay"
+        ]
+      ],
+      "note": "Bay described for the FC-31 and J-35 family."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "6 × external hardpoints on wings"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "PL-10 and PL-15 air-to-air missiles; air-to-surface, anti-radiation and anti-ship missiles; guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "PL-10 short-range infrared homing"
+        ],
+        [
+          "w",
+          "PL-15 long range active radar homing"
+        ],
+        [
+          "w",
+          "8 × supersonic anti-radiation missiles"
+        ]
+      ],
+      "note": "J-35 family armament list."
+    },
+    "rcsEstimate": {
+      "value": "0.01-0.3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 30,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Number built | 57+ as of October 2025 |"
+        ]
+      ],
+      "note": "At least 57 J-35-family aircraft were reported by October 2025, including prototypes and naval aircraft; the J-35A share is estimated at 10-50."
+    },
+    "builtScope": {
+      "value": "J-35A production aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force : J-35A"
+        ]
+      ],
+      "note": "Export orders are not yet in service."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-35a": {
+      "tree": "plaaf",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 2025,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "3 September 2025 (J-35/J-35A)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Fielding / training",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "to be part of the aircraft fleet of the PLA Navy and the PLAAF"
+            ],
+            [
+              "w",
+              "may have entered early production and limited service"
+            ]
+          ],
+          "note": "Shown as part of the fleet in 2025; unit-level operational status is not documented."
+        },
+        "operatorRole": {
+          "value": "Stealth multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "stealth multirole combat aircraft"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J-35A",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-j-35a": {
+      "tree": "plaaf",
+      "from": "j-20-a",
+      "to": "j-35a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression within the PLAAF stealth fighter generation from the J-20 to the lighter J-35A."
+      },
+      "status": "editorial"
+    }
+  }
+}

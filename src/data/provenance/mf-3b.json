@@ -1,0 +1,232 @@
+{
+  "id": "mf-3b",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell F3H-2M / MF-3B Demon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the F3H-2M became MF-3B"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Missile-armed carrier interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Derivative of F3H-2N armed with four AIM-7 Sparrow air-to-air missiles."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The MF-3B was the 1962 designation of the F3H-2M, a derivative of the F3H-2N Demon armed with four AIM-7 Sparrow air-to-air missiles. A total of 80 were built. The Demon served the U.S. Navy as an all-weather, missile-armed interceptor and was withdrawn in 1964.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the F3H-2M became MF-3B"
+        ],
+        [
+          "w",
+          "Derivative of F3H-2N armed with four AIM-7 Sparrow air-to-air missiles. 80 built."
+        ],
+        [
+          "w",
+          "as an all-weather, missile-armed interceptor. The Demon was withdrawn in 1964"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,152 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 716 mph (1,152 km/h, 622 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,370 mi (2,200 km, 1,190 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Allison J71-A-2E",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J71-A-2E afterburning turbojet engine"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6,000 lb (2,700 kg) of external stores"
+        ]
+      ],
+      "note": "No weapon bay; armament is cannon and external stores."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Demon was flown as the U.S. Navy's front-line fighter up until 1962"
+        ]
+      ],
+      "note": "The page records U.S. Navy front-line service only and no export."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "On 7 August 1951, the XF3H-1 performed its maiden flight"
+        ]
+      ],
+      "note": "No page consulted dates the first flight of this mark; the XF3H-1 flew on 7 August 1951 and F3H-2 deliveries began before the March 1956 deployment. Plausible range 1955-1956."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "armed with four AIM-7 Sparrow air-to-air missiles"
+        ]
+      ],
+      "note": "Four Sparrow launch rails."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-7 Sparrow; AIM-9 Sidewinder",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Derivative of F3H-2N armed with four AIM-7 Sparrow air-to-air missiles."
+        ],
+        [
+          "w",
+          "were equipped to fire the Raytheon AAM-N-2 Sparrow and later the Sidewinder air-to-air missiles"
+        ],
+        [
+          "w",
+          "Guns: 4x 20 mm (0.787 in) Colt Mk 12 cannon"
+        ]
+      ]
+    },
+    "built": {
+      "value": 80,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "armed with four AIM-7 Sparrow air-to-air missiles. 80 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F3H-2M",
+      "status": "editorial"
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "5-11 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-mf-3b": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "On 7 March 1956, the Demon was introduced to operational service."
+            ]
+          ],
+          "note": "Entry of the Demon into operational service."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During September 1964, the final Demon-equipped squadron"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Missile-armed carrier interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Derivative of F3H-2N armed with four AIM-7 Sparrow air-to-air missiles."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F3H-2M Demon (later MF-3B)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-mf-3b": {
+      "tree": "united-states",
+      "from": "f3h-2n",
+      "to": "mf-3b",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F3H-2M was a derivative of the F3H-2N armed with four Sparrow missiles."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Derivative of F3H-2N armed with four AIM-7 Sparrow"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "id": "su-17m-m2",
+  "sources": {
+    "e17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210"
+    },
+    "r17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-17M and Su-17M2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "The design of the Su-17M was further modified into what would become the Su-17M2"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Tactical fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "is a variable-sweep wing fighter-bomber"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-17M adopted the AL-21F-3 engine and two additional fuselage hardpoints, raising the combat payload to four tons. The Su-17M2 extended and drooped the nose, added a laser rangefinder and new navigation equipment, and could use the Kh-25 laser-guided missile. The export Su-20 was delivered to Egypt, Poland and Syria.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "This version used the Lyulka AL-21F-3 engine"
+        ],
+        [
+          "e17",
+          "The combat payload for the Su-17M was increased to four tons with the addition of two extra fuselage hardpoints"
+        ],
+        [
+          "e17",
+          "The nose extended 38 cm (15 in), with removed ranging radar and 'drooping' to improve pilot visibility."
+        ],
+        [
+          "e17",
+          "The Su-17M2 was capable of carrying the Kh-25 air-to-ground missile"
+        ],
+        [
+          "e17",
+          "The Su-20 was exported to Egypt, Poland, and Syria."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Скорость максимальная на высоте, число Маха | 2,1 | 2,1 | 2,1 | 2,1 | 1,7"
+        ]
+      ],
+      "note": "Read from the Russian comparison table, which uses a decimal comma."
+    },
+    "range": {
+      "value": "2,500 km ferry range with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Перегоночная дальность полёта с ПТБ, км | 1930 | 2500 | 2500 | 2500 | 2550"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Lyulka AL-21F-3 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "This version used the Lyulka AL-21F-3 engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1971-12-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "This version was first flown on 28 December 1971"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "providing a total of eight BDZ-57M or MT hardpoints"
+        ]
+      ],
+      "note": "Stores are carried on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "providing a total of eight BDZ-57M or MT hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; Kh-23, Kh-25 (Su-17M2) and Kh-28 missiles; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "2 авиапушки НР-30 (по 80 патронов на пушку)"
+        ],
+        [
+          "e17",
+          "The Su-17M could carry the Kh-28 anti-radiation missile"
+        ],
+        [
+          "e17",
+          "designed to send command signals to the Kh-23 Grom missile"
+        ],
+        [
+          "e17",
+          "The Su-17M2 was capable of carrying the Kh-25 air-to-ground missile"
+        ]
+      ],
+      "note": "Condensed from the variant descriptions."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 520,
+      "status": "estimated",
+      "note": "No separate Su-17M/M2 total with export Su-20 and Su-22 derivatives was found. The family total is 2,867. Plausible range 450-700."
+    },
+    "builtScope": {
+      "value": "Su-17M and Su-17M2 families including export derivatives (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Algeria",
+        "Angola",
+        "Egypt",
+        "Iraq",
+        "Poland",
+        "Syria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Алжир: Су-20, Су-22У"
+        ],
+        [
+          "r17",
+          "Афганистан: Су-20, Су-22М, Су-22У, Су-22М4"
+        ],
+        [
+          "e17",
+          "The Soviets supplied the communist government of Angola with 12 Su-20Ms"
+        ],
+        [
+          "r17",
+          "Египет: Су-17К, Су-20"
+        ],
+        [
+          "r17",
+          "Ирак: Су-20, Су-22, Су-22У, Су-22М, Су-22М4"
+        ],
+        [
+          "e17",
+          "Poland operated 27 Su-20s from 1974 until the 1990s"
+        ],
+        [
+          "e17",
+          "The Su-20 was exported to Egypt, Poland, and Syria."
+        ]
+      ],
+      "note": "Operators of Su-20 and early Su-22 export aircraft."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-17m-m2": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e17",
+              "and entered service in 1973"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "Россия — сняты с вооружения в 1998 году"
+            ]
+          ],
+          "note": "All Russian Su-17 aircraft were withdrawn by 1998."
+        },
+        "operatorRole": {
+          "value": "Tactical fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "e17",
+              "is a variable-sweep wing fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-045": {
+      "tree": "soviet-russian",
+      "from": "su-17",
+      "to": "su-17m-m2",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Su-17M and Su-17M2 were improved production variants of the Su-17 with the AL-21F-3 engine and new avionics."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "This version used the Lyulka AL-21F-3 engine, and an updated navigation and attack computer."
+        ]
+      ],
+      "note": "Variant relationship inferred from the variant descriptions."
+    }
+  }
+}

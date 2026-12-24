@@ -1,0 +1,525 @@
+{
+  "id": "f-5ef",
+  "sources": {
+    "f5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+    },
+    "kkf5": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=%EC%A0%9C%EA%B3%B5%ED%98%B8&oldid=39038181"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Northrop F-5E and F-5F Tiger II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "The F-5E eventually received the official name Tiger II"
+        ]
+      ],
+      "note": "Maker and designations combined."
+    },
+    "builtScope": {
+      "value": "F-5E/F family including licence production",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Light multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "with better air-to-air performance against aircraft like the Soviet MiG-21"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-5E Tiger II was an improved development of the F-5A with more powerful J85-21 engines, enlarged leading-edge extensions and a radar. It first flew in August 1972; the two-seat F-5F retained combat capability. Licence production took place in Switzerland, South Korea and Taiwan.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "It had two more powerful GE J85-21 engines"
+        ],
+        [
+          "f5",
+          "crucially including a radar"
+        ],
+        [
+          "f5",
+          "The first F-5E flew on 11 August 1972."
+        ],
+        [
+          "f5",
+          "91 F-5Es and F-5Fs in Switzerland, 68 by Korean Air in South Korea, and 308 in Taiwan."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-5E); 2 (F-5F)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Crew: 1"
+        ],
+        [
+          "f5",
+          "the two-men crew"
+        ]
+      ],
+      "note": "The F-5F is the two-seat version."
+    },
+    "speed": {
+      "value": "Mach 1.63",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Maximum speed: Mach 1.63 (1,739 km/h; 1,080 mph) at 36,000 ft (11,000 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "891 km clean; 3,720 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Range: 481 nmi (554 mi, 891 km) clean"
+        ],
+        [
+          "f5",
+          "Ferry range: 2,010 nmi (2,310 mi, 3,720 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J85-GE-21",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Powerplant: 2 × General Electric J85-GE-21 afterburning turbojet engines"
+        ]
+      ],
+      "note": "F-5E engine."
+    },
+    "firstFlight": {
+      "value": "1972-08-11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "The first F-5E flew on 11 August 1972."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "The F-5 carries all stores externally."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 20 mm M39A2; AIM-9; AGM-65; bombs; rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Guns: 2× 20 mm (0.787 in) M39A2 Revolver cannon in the nose"
+        ],
+        [
+          "f5",
+          "2× AIM-9 Sidewinder air-to-air missile on wingtips"
+        ],
+        [
+          "f5",
+          "4× AGM-65 Maverick air-to-surface missiles"
+        ]
+      ],
+      "note": "Condensed from the F-5E armament list."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 1399,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "E/F: 1,399"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Brazil",
+        "Chile",
+        "Iran",
+        "Kenya",
+        "Malaysia",
+        "Morocco",
+        "Singapore",
+        "South Korea",
+        "Switzerland",
+        "Taiwan",
+        "Thailand",
+        "Tunisia",
+        "Bahrain",
+        "Honduras",
+        "Mexico",
+        "Saudi Arabia",
+        "Jordan",
+        "Indonesia",
+        "Austria",
+        "Yemen",
+        "Sudan",
+        "Ethiopia",
+        "Vietnam",
+        "South Vietnam"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "The F-5E served with the US Air Force from 1975 until 1990"
+        ],
+        [
+          "f5",
+          "Brazilian Air Force purchased 79 F-5s"
+        ],
+        [
+          "f5",
+          "Chile purchased 15 F-5Es"
+        ],
+        [
+          "f5",
+          "35 F-5E and 15 F-5F estimated operational"
+        ],
+        [
+          "f5",
+          "13 F-5E and two F-5F upgraded"
+        ],
+        [
+          "f5",
+          "Royal Malaysian Air Force used 4 F-5F"
+        ],
+        [
+          "f5",
+          "22 F-5Es and 4 F-5Fs remain in service"
+        ],
+        [
+          "f5",
+          "operated 32 F-5S"
+        ],
+        [
+          "f5",
+          "it purchased F-5Es in August 1974"
+        ],
+        [
+          "f5",
+          "110 F-5E/F12 were delivered"
+        ],
+        [
+          "f5",
+          "An additional 28 new F-5Es were issued to Taiwan"
+        ],
+        [
+          "f5",
+          "Now operating about 33 F-5E/F/T."
+        ],
+        [
+          "f5",
+          "Eight F-5E and four F-5F Tiger II were delivered"
+        ],
+        [
+          "f5",
+          "Bahrain Air Force received eight F-5Es"
+        ],
+        [
+          "f5",
+          "The United States delivered 10 F-5E and 2 F-5Fs"
+        ],
+        [
+          "f5",
+          "operated eight F-5Es and two F-5F"
+        ],
+        [
+          "f5",
+          "109 F-5E/Fs"
+        ],
+        [
+          "f5",
+          "Royal Jordanian Air Force"
+        ],
+        [
+          "f5",
+          "All 16 F-5E/Fs have been retired"
+        ],
+        [
+          "f5",
+          "On loan from Switzerland"
+        ],
+        [
+          "f5",
+          "twelve F-5E fighters delivered from the United States"
+        ],
+        [
+          "f5",
+          "Sudanese Air Force: 10 F-5Es"
+        ],
+        [
+          "f5",
+          "it has operated the A, B, and E variants."
+        ],
+        [
+          "f5",
+          "captured ex-RVNAF aircraft"
+        ],
+        [
+          "f5",
+          "USA also provided 54 F-5E Tiger 2s"
+        ]
+      ],
+      "note": "Operators of the F-5E/F."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-5ef": {
+      "tree": "united-states",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1975,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "The F-5E served with the US Air Force from 1975 until 1990"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "Currently, VFC-111 operates 18 Northrop F-5N/F Tiger IIs."
+            ]
+          ],
+          "note": "USAF use ended in 1990; Navy and Marine adversary squadrons still fly F-5N/F aircraft."
+        },
+        "operatorRole": {
+          "value": "Dissimilar air combat training aggressor",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "The F-5 was also adopted as an opposing forces (OPFOR) \"aggressor\""
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "USAF F-5E aggressors (1975-1990); Navy and Marine F-5N/F adversaries",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "The F-5E served with the US Air Force from 1975 until 1990"
+            ],
+            [
+              "f5",
+              "These were updated as F-5N/Fs"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-5E/F Tiger II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-5ef": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1974,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "First introduction: 30 October 1974"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "All F-5Es were retired in November 2023, with the remaining F-5Fs and RF-5E Tigergazers retired in July 2025."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "the F-5E/F series became second line fighters in ROCAF service"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "ROCAF and AIDC-built Chung Cheng F-5E/F; 308 built",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "F-5E/F built in Taiwan for Republic of China Air Force by AIDC."
+            ],
+            [
+              "f5",
+              "308 built."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-5E/F Tiger II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-5ef": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1974,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "it purchased F-5Es in August 1974"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf5",
+              "현재까지 1전비(206대대), 10전비(101대대, 201대대), 18전비(105대대, 112대대)에서 실전 운용되고 있으며"
+            ]
+          ],
+          "note": "Retirement has been progressive; ROKAF F-5 aircraft remained in service in 2022."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "The F-5E/Fs and KF-5E/Fs were to be replaced by FA-50s"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "US-built F-5E/F (KF-5E/F recorded separately)",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "126 F-5E, 20 F-5F, 48 KF-5E, and 20 KF-5F"
+            ]
+          ],
+          "note": "Imported aircraft."
+        },
+        "displayName": {
+          "value": "F-5E/F Tiger II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f-5ef": {
+      "tree": "united-states",
+      "from": "f-5ae",
+      "to": "f-5ef",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-5E was developed as the successor to the F-5A."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Northrop won the International Fighter Aircraft (IFA) competition to replace the F-5A"
+        ]
+      ]
+    },
+    "rel-republic-of-china-air-force-006": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-5ae",
+      "to": "f-5ef",
+      "value": {
+        "type": "direct_development",
+        "rationale": "Northrop developed the F-5E to replace the F-5A, with more powerful engines and improved avionics."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Northrop won the International Fighter Aircraft (IFA) competition to replace the F-5A"
+        ]
+      ]
+    },
+    "rel-republic-of-korea-air-force-004": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-5ae",
+      "to": "f-5ef",
+      "value": {
+        "type": "direct_development",
+        "rationale": "Northrop developed the F-5E to replace the F-5A, with more powerful engines and improved avionics."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "Northrop won the International Fighter Aircraft (IFA) competition to replace the F-5A"
+        ]
+      ]
+    }
+  }
+}

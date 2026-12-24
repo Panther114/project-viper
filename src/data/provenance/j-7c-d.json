@@ -1,0 +1,235 @@
+{
+  "id": "j-7c-d",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "J-7C: Renamed production version of the J-7III"
+        ],
+        [
+          "v",
+          "J-7D: Renamed production version"
+        ]
+      ],
+      "note": "Designations from the variant list.",
+      "value": "Chengdu J-7C and J-7D"
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "the first all-weather fighter models of the J-7"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-7C and J-7D are the first all-weather versions of the J-7, fitted with fire control radar in an enlarged nosecone and informed by the reverse-engineered MiG-21MF. The J-7C was built from 1989 to 1996 and the J-7D until 1999, with 17 and 32 aircraft respectively.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "The J-7III series was the first J-7 to be equipped with fire control radar"
+        ],
+        [
+          "v",
+          "the nosecone had to be enlarged"
+        ],
+        [
+          "v",
+          "The MiG-21MF was reverse-engineered from an Egyptian source"
+        ],
+        [
+          "v",
+          "A total of 17 were built in a production run lasting from 1989 to 1996."
+        ],
+        [
+          "v",
+          "A total of 32 had been built when production stopped in 1999."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "about Mach 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Figure given for the J-7 family."
+    },
+    "range": {
+      "value": "about 1,500-2,000 km",
+      "status": "estimated",
+      "note": "No value is published for the J-7C/D in the cited pages."
+    },
+    "engine": {
+      "value": "1× WP-13F (J-7C) or WP-13FI (J-7D) afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "Renamed production version of the J-7III powered by WP-13F"
+        ],
+        [
+          "v",
+          "with the WP-13FI engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1984-04-26",
+      "status": "estimated",
+      "note": "First flight date of the J-7III prototype; not confirmed by the cited pages."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "twin 23 mm guns"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Four underwing and one centreline station, as on related J-7 versions."
+    },
+    "loadout": {
+      "value": "23 mm cannon; PL-7 and PL-8 air-to-air missiles; bombs; rockets; drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Armed with PL-7 & PL-8 AAM and twin 23 mm guns."
+        ]
+      ],
+      "note": "J-7D prototype armament; J-7C assumed similar."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 49,
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "A total of 17 were built"
+        ],
+        [
+          "v",
+          "A total of 32 had been built"
+        ]
+      ],
+      "note": "17 J-7C plus 32 J-7D; prototypes excluded."
+    },
+    "builtScope": {
+      "value": "J-7C and J-7D production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "intended for domestic use"
+        ]
+      ],
+      "note": "Domestic versions only."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-7c-d": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1989,
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "a production run lasting from 1989 to 1996"
+            ]
+          ],
+          "note": "Start of the J-7C production run."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "with the PLAAF retiring the fleet in 2023"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "all-weather fighter models of the J-7"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-007": {
+      "tree": "plaaf",
+      "from": "j-7-i-ii",
+      "to": "j-7c-d",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The J-7C/D are radar-equipped all-weather developments of the J-7 line that drew on the reverse-engineered MiG-21MF."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The J-7III series was the first J-7 to be equipped with fire control radar"
+        ],
+        [
+          "v",
+          "The MiG-21MF was reverse-engineered from an Egyptian source"
+        ]
+      ],
+      "note": "J-7 series succession with radar added."
+    }
+  }
+}

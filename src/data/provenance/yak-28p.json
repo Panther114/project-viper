@@ -1,0 +1,251 @@
+{
+  "id": "yak-28p",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "Yak-28P (Izdeliye 40) (NATO reporting name – \"Firebar\")"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Design Bureau Yak-28P"
+    },
+    "role": {
+      "value": "Long-range all-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "A dedicated long-range interceptor version, the Yak-28P was developed from 1960 and deployed operationally from 1964."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-28P was a dedicated long-range interceptor version of the Yak-28, developed from 1960 and operational from 1964. The internal weapons bay was replaced by additional fuel tanks, and a new interception radar compatible with the R-98 missile was fitted. Production ended in 1967 after 435 aircraft, and the type was withdrawn in the early 1980s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "A dedicated long-range interceptor version, the Yak-28P was developed from 1960 and deployed operationally from 1964."
+        ],
+        [
+          "y28",
+          "It omitted the internal weapons bay in favor of additional fuselage tanks"
+        ],
+        [
+          "y28",
+          "added a new 'Oriol-D' interception radar compatible with the R-98"
+        ],
+        [
+          "y28",
+          "Produced until 1967, with 435 built."
+        ],
+        [
+          "y28",
+          "The Yak-28P was withdrawn in the early 1980s"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,840 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "Maximum speed: 1,840 km/h (1,140 mph, 990 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,500 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "Range: 2,500 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Tumansky R-11 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "Powerplant: 2 × Tumansky R-11 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1960",
+      "status": "estimated",
+      "evidence": [
+        [
+          "y28",
+          "A dedicated long-range interceptor version, the Yak-28P was developed from 1960 and deployed operationally from 1964."
+        ]
+      ],
+      "note": "Development began in 1960; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "It omitted the internal weapons bay in favor of additional fuselage tanks"
+        ]
+      ],
+      "note": "The internal bay was given over to fuel."
+    },
+    "externalSlots": {
+      "value": "2-4",
+      "status": "estimated",
+      "note": "Two medium-range missiles with two optional short-range missiles."
+    },
+    "loadout": {
+      "value": "R-8M/R-98 medium-range missiles; R-3S or K-13A short-range missiles; no gun",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r28",
+          "На самолёт подвешивались две ракеты «воздух-воздух» Р-8М-1 с полуактивной системой наведения"
+        ],
+        [
+          "r28",
+          "В дальнейшем машину довооружили ракетами Р-3С."
+        ],
+        [
+          "r28",
+          "На перехватчиках пушечное вооружение не устанавливалось."
+        ],
+        [
+          "y28",
+          "compatible with the R-98"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "8-16 m²"
+    },
+    "built": {
+      "value": 435,
+      "status": "sourced",
+      "evidence": [
+        [
+          "y28",
+          "Produced until 1967, with 435 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Yak-28P",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Turkmenistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "r28",
+          "Туркменистан — некоторое количество Як-28П"
+        ],
+        [
+          "r28",
+          "Различные модификации Як-28 стояли на вооружении на всей территории СССР"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-28p": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y28",
+              "A dedicated long-range interceptor version, the Yak-28P was developed from 1960 and deployed operationally from 1964."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y28",
+              "The Yak-28P was withdrawn in the early 1980s"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Long-range all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "y28",
+              "A dedicated long-range interceptor version, the Yak-28P was developed from 1960 and deployed operationally from 1964."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-027": {
+      "tree": "soviet-russian",
+      "from": "yak-25-m-k",
+      "to": "yak-28p",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Yak-28 was built using airframe components of the Yak-26, a bomber derivative of the Yak-25."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "r28",
+          "в 1957 году с использованием агрегатов планера серийного Як-26"
+        ],
+        [
+          "y25",
+          "The derivative Yak-26 was developed as a bomber"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y28": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263"
+    },
+    "r28": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690"
+    },
+    "y25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463"
+    }
+  }
+}

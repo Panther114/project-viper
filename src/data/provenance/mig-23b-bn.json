@@ -1,0 +1,394 @@
+{
+  "id": "mig-23b-bn",
+  "sources": {
+    "m23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+    },
+    "m27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185"
+    },
+    "de23": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377"
+    },
+    "ops23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882"
+    },
+    "sq221": {
+      "url": "https://en.wikipedia.org/w/index.php?title=No._221_Squadron_IAF&oldid=1389287214"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-23B and MiG-23BN",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "An upgraded version of the MiG-23B, the MiG-23BN differed"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Variable-geometry fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Created to meet the need for a new fighter-bomber, the MiG-23B was similar to the MiG-23S but with a redesigned forward fuselage"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-23B was a fighter-bomber version of the MiG-23S with a redesigned forward fuselage, a ground-attack sighting system in place of the radar and the Lyulka AL-21 engine. The MiG-23BN adopted the R-29 engine and the later wing, and was built from 1973 to 1985, mostly for export. Dissatisfaction with the MiG-23BN led to the MiG-27.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23B was similar to the MiG-23S but with a redesigned forward fuselage"
+        ],
+        [
+          "m23",
+          "a PrNK Sokol-23 ground attack sight system in place of the radar"
+        ],
+        [
+          "m23",
+          "the MiG-23B was fitted with the Lyulka AL-21 turbojet"
+        ],
+        [
+          "m23",
+          "a total of 624 MiG-23BNs were built, although only a small number served in VVS units with the rest exported"
+        ],
+        [
+          "m27",
+          "Dissatisfaction with the MiG-23BN led to the further development"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Crew: 1 sat on a Mikoyan KM-1M ejection seat"
+        ]
+      ],
+      "note": "Single-seat type; specification block is for the MiG-23MLD."
+    },
+    "speed": {
+      "value": "1,900 km/h at altitude (MiG-23BN)",
+      "status": "derived",
+      "evidence": [
+        [
+          "de23",
+          "Höchstgeschwindigkeit | 2450 km/h | 1900 km/h"
+        ]
+      ],
+      "note": "Second column of the German specification table is the MiG-23BN."
+    },
+    "range": {
+      "value": "1,810 km (MiG-23BN, fuel fit unstated)",
+      "status": "derived",
+      "evidence": [
+        [
+          "de23",
+          "Reichweite | 2420 km (ohne Zusatztanks 1350 km) | 1810 km"
+        ]
+      ],
+      "note": "Second column of the table is the MiG-23BN."
+    },
+    "engine": {
+      "value": "MiG-23B: 1× Lyulka AL-21F; MiG-23BN: 1× Tumansky R-29B-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23B was fitted with the Lyulka AL-21 turbojet"
+        ],
+        [
+          "de23",
+          "Tumanski R-29B-300"
+        ]
+      ],
+      "note": "Engine per variant."
+    },
+    "firstFlight": {
+      "value": "1970-08-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The first prototype of the MiG-23B, \"32-34\", flew on 20 August 1970"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "It was armed with the GSh-23L cannon"
+        ]
+      ],
+      "note": "Listed armament is carried externally or on the fixed gun; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5-6",
+      "status": "estimated",
+      "note": "No variant-specific pylon count was found; the range follows the MiG-23 family arrangement of five to six stations."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; Kh-23 missile; bombs (up to 3,000 kg); rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "It was armed with the GSh-23L cannon, carrying 200 rounds"
+        ],
+        [
+          "m23",
+          "the pylons were strengthened to increase the maximum bomb payload to 3,000 kg"
+        ],
+        [
+          "m23",
+          "Kh-23 Grom"
+        ]
+      ],
+      "note": "Missiles, rockets and tanks follow the family armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 648,
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "only three prototypes and 24 production aircraft of the MiG-23B were produced between 1971 and 1972"
+        ],
+        [
+          "m23",
+          "a total of 624 MiG-23BNs were built"
+        ]
+      ],
+      "note": "24 MiG-23B plus 624 MiG-23BN, prototypes excluded. The Russian article gives 624 for MiG-23B and BN together, so the range is 624-648."
+    },
+    "builtScope": {
+      "value": "Production MiG-23B and MiG-23BN",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Algeria",
+        "Angola",
+        "Bulgaria",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Ethiopia",
+        "India",
+        "Iraq",
+        "Libya",
+        "Syria",
+        "Uganda"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "ops23",
+          "27e Escadron d'Attaque (MiG-23BN)"
+        ],
+        [
+          "m23",
+          "The exact count is: 33 MiG-23BN"
+        ],
+        [
+          "ops23",
+          "14o Regimiento de Apoyo Tactico, Santa Clara (MiG-23BN)"
+        ],
+        [
+          "m23",
+          "Czech Air Force – MiG-23BN and MiG-23MF retired shortly after the dissolution of Czechoslovakia"
+        ],
+        [
+          "de23",
+          "beim JBG-37 (Cottbus-Drewitz) die MiG-23BN"
+        ],
+        [
+          "m23",
+          "Six MiG-23BN/MS/UBs were sent to China"
+        ],
+        [
+          "m23",
+          "Three Ethiopian MiG-23BNs were shot down"
+        ],
+        [
+          "m23",
+          "the Indian Air Force inducting 46 MiG-23MFs and 95 MiG-23BNs"
+        ],
+        [
+          "ops23",
+          "120 MiG-23BN Flogger-H"
+        ],
+        [
+          "m23",
+          "35 to 38 MiG-23BNs"
+        ],
+        [
+          "m23",
+          "Syrian MiG-23BNs bombed the city of Aleppo"
+        ],
+        [
+          "m23",
+          "Received 2 MiG-23BNs from Libya in 2002"
+        ]
+      ],
+      "note": "Angola is retained from the previous list without a variant-specific quote."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-23b-bn": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "24 production aircraft of the MiG-23B were produced between 1971 and 1972"
+            ]
+          ],
+          "note": "Induction taken as the first year of production."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the single-engine MiG-23s and MiG-27s were to be retired"
+            ]
+          ],
+          "note": "Russian retirement of single-engine MiG-23 types."
+        },
+        "operatorRole": {
+          "value": "Variable-geometry fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "Created to meet the need for a new fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Soviet MiG-23B; export-oriented MiG-23BN excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "Restrictions on the AL-21 also prevented the MiG-23B from being exported"
+            ]
+          ],
+          "note": "Scope statement."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-23b-bn": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m23",
+              "The BNs served in No.10 Squadron, No.221 Squadron and No. 220 Squadron from January 1981"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m23",
+              "The MiG-23BN ground attack aircraft was phased out on 6 March 2009"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Ground-attack fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "The MiG-23BN ground attack aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Indian Air Force ground-attack MiG-23BN",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "The MiG-23BN ground attack aircraft"
+            ]
+          ],
+          "note": "Scope statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-047": {
+      "tree": "soviet-russian",
+      "from": "mig-23s",
+      "to": "mig-23b-bn",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-23B was a fighter-bomber development similar to the MiG-23S with a redesigned forward fuselage."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23B was similar to the MiG-23S but with a redesigned forward fuselage"
+        ]
+      ]
+    },
+    "rel-indian-air-force-014": {
+      "tree": "indian-air-force",
+      "from": "su-7b-family",
+      "to": "mig-23b-bn",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "No. 221 Squadron IAF flew the Su-7 and then operated the MiG-23BN from February 1982."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "sq221",
+          "The squadron was subsequently equipped with Supermarine Spitfire, de Havilland Vampire and Su-7"
+        ],
+        [
+          "sq221",
+          "MiG-23 BN | February 1982"
+        ]
+      ],
+      "note": "Succession inferred from the squadron aircraft history."
+    }
+  }
+}

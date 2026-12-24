@@ -1,0 +1,242 @@
+{
+  "id": "mig-25r",
+  "sources": {
+    "m25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640"
+    },
+    "ru25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+    }
+  },
+  "create": true,
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-25R",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "MiG-25R (Izdeliye 02)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "High-altitude reconnaissance aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat high-altitude daylight reconnaissance aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-25R was a single-seat high-altitude daylight reconnaissance version of the MiG-25 fitted with cameras and electronic intelligence equipment. Full-scale production began at Gorky in 1969. It preceded the MiG-25RB reconnaissance-bomber family.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat high-altitude daylight reconnaissance aircraft, fitted with cameras and ELINT equipment"
+        ],
+        [
+          "m25",
+          "Full-scale production of the MiG-25R (\"Foxbat-B\") began in 1969"
+        ],
+        [
+          "m25",
+          "Single-seat reconnaissance-bomber derivative of MiG-25R"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.83 (3,000 km/h) at altitude, operational limit",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "The maximum speed of Mach 2.83 (3,000 km/h) is allowed for no more than 5 minutes"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,635 km supersonic / 1,865 km subsonic; 2,130 km / 2,400 km with drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "1635 / 2130 (с ПТБ) (М > 1)"
+        ],
+        [
+          "ru25",
+          "1865 / 2400 (с ПТБ) (М < 1)"
+        ]
+      ],
+      "note": "Reconnaissance-version column of the Russian specification table."
+    },
+    "engine": {
+      "value": "2× Tumansky R-15B-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Powerplant: 2 × Tumansky R-15B-300 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1964-03-06",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "The first prototype was a reconnaissance variant, designated Ye-155-R1, that made its first flight on 6 March 1964"
+        ]
+      ],
+      "note": "Date of the reconnaissance prototype."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "fitted with cameras and ELINT equipment"
+        ]
+      ],
+      "note": "No weapon bay; reconnaissance equipment only."
+    },
+    "externalSlots": {
+      "value": "1",
+      "status": "estimated",
+      "note": "Centerline drop-tank station; the unarmed version carries no weapon pylons."
+    },
+    "loadout": {
+      "value": "Unarmed; reconnaissance cameras and electronic intelligence equipment; drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "fitted with cameras and ELINT equipment"
+        ],
+        [
+          "ru25",
+          "подвесной топливный бак"
+        ]
+      ],
+      "note": "No weapons are listed for this version."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 30,
+      "status": "estimated",
+      "note": "No separate MiG-25R production figure was found; many were built before production moved to the MiG-25RB. Plausible range 20-60."
+    },
+    "builtScope": {
+      "value": "MiG-25R (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Iraq",
+        "Syria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "the USSR sent two MiG-25R and two MiG-25RB to Egypt"
+        ],
+        [
+          "m25",
+          "40 MiG-25R and 30 MiG-25 for conversion training in 2011"
+        ],
+        [
+          "m25",
+          "an Iraqi MiG-25R piloted by Colonel Abdullah Faraj Mohammad"
+        ],
+        [
+          "m25",
+          "Had 2 MiG-25Rs in service as of December 2022"
+        ]
+      ],
+      "note": "Operators of aircraft listed as MiG-25R; some listings may use the designation for the whole reconnaissance family."
+    },
+    "name": {
+      "value": "MiG-25R",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan-Gurevich",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-25r": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "estimated",
+          "note": "MiG-25R production began in 1969 and the type family entered service in 1970; sources range 1969-1972."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru25",
+              "разведчик на вооружении России более 40 лет — до 2013 года"
+            ],
+            [
+              "ru25",
+              "Перехватчик на вооружении ПВО СССР более 20 лет — с 1970 и до середины 1990-х годов"
+            ]
+          ],
+          "note": "All Russian MiG-25 versions had left service by 2013."
+        },
+        "operatorRole": {
+          "value": "High-altitude photo and electronic reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "fitted with cameras and ELINT equipment"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-mig-25r": {
+      "tree": "soviet-russian",
+      "from": "mig-25p",
+      "to": "mig-25r",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Reconnaissance branch of the MiG-25, developed in parallel with the interceptor."
+      },
+      "status": "editorial"
+    }
+  }
+}

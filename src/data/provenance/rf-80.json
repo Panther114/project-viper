@@ -1,0 +1,225 @@
+{
+  "id": "rf-80",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "RF-80A/C",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Lockheed",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Lockheed RF-80A/C Shooting Star",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "USAF designation of FP-80A, 66 operational F-80A's modified to RF-80A standard."
+        ]
+      ],
+      "note": "Designation for FP-80A and converted reconnaissance aircraft."
+    },
+    "role": {
+      "value": "Tactical photo reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "RF-80 photo-reconnaissance variants over Korea"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The RF-80 was the photo reconnaissance version of the F-80 Shooting Star, produced new as the FP-80A and by conversion of fighters. RF-80 reconnaissance aircraft flew over Korea, where the 8th Tactical Reconnaissance Squadron operated the type until after the armistice.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "152 block 15-LO; operational photo reconnaissance aircraft."
+        ],
+        [
+          "w",
+          "66 operational F-80A's modified to RF-80A standard."
+        ],
+        [
+          "w",
+          "RF-80 photo-reconnaissance variants over Korea"
+        ],
+        [
+          "w",
+          "served from 27 June 1950 at Itazuke, Japan"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 1,714 single-seat F-80A, F-80B, F-80C, and RF-80s"
+        ]
+      ],
+      "note": "Single-seat fighter airframe."
+    },
+    "speed": {
+      "value": "About Mach 0.76 (at sea level)",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 0.76"
+        ]
+      ],
+      "note": "Taken from the F-80C fighter; no separate reconnaissance figure found."
+    },
+    "range": {
+      "value": "About 2,200 km ferry",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,380 mi (2,220 km, 1,200 nmi)"
+        ]
+      ],
+      "note": "Taken from the F-80C fighter; no separate reconnaissance figure found."
+    },
+    "engine": {
+      "value": "1× Allison J33 turbojet",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J33-A-35"
+        ]
+      ],
+      "note": "Engine family of the F-80; dash number varies with the conversion."
+    },
+    "firstFlight": {
+      "value": "1944",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "USAAF photo reconnaissance prototype."
+        ]
+      ],
+      "note": "A photo-reconnaissance prototype was converted from a YP-80A in 1944; FP-80A dates are not given. Plausible range 1944-1946."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay; the nose holds cameras."
+    },
+    "externalSlots": {
+      "value": "2 (fuel tanks)",
+      "status": "estimated",
+      "note": "Tip-tank stations assumed; not documented in the consulted page."
+    },
+    "loadout": {
+      "value": "Unarmed; cameras",
+      "status": "estimated",
+      "note": "Photo version with camera nose; armament status not documented in the consulted page."
+    },
+    "built": {
+      "value": 218,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "152 block 15-LO; operational photo reconnaissance aircraft."
+        ],
+        [
+          "w",
+          "66 operational F-80A's modified to RF-80A standard."
+        ]
+      ],
+      "note": "152 new-build FP-80A plus 66 F-80A converted to RF-80A; 70 later RF-80C conversions drew on these and fighters and are not added."
+    },
+    "builtScope": {
+      "value": "FP-80A/RF-80A airframes; RF-80C conversions not added",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "8th Tactical Reconnaissance Squadron, later redesignated 15th TRS"
+        ]
+      ],
+      "note": "Only U.S. reconnaissance units are listed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-80A/B/C; no public measurement.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-rf-80": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1947,
+          "status": "estimated",
+          "note": "FP-80A aircraft entered squadrons after the war; exact year not found. Plausible range 1946-1948."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "1959; 67 years ago (1959) (United States)"
+            ]
+          ],
+          "note": "US F-80 service ended by 1959."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "RF-80 photo-reconnaissance variants over Korea"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-80A/C",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-rf-80": {
+      "tree": "united-states",
+      "from": "f-80abc",
+      "to": "rf-80",
+      "value": {
+        "type": "converted_from",
+        "rationale": "RF-80A aircraft were converted from operational F-80A fighters, alongside new-build FP-80A photo aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "66 operational F-80A's modified to RF-80A standard."
+        ]
+      ]
+    }
+  }
+}

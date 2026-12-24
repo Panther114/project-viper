@@ -1,0 +1,344 @@
+{
+  "id": "j-7e-g",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+    },
+    "j6": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "J-7E: Renamed production version"
+        ],
+        [
+          "v",
+          "J-7G: Upgraded J-7E"
+        ]
+      ],
+      "note": "Designations from the variant list.",
+      "value": "Chengdu J-7E and J-7G"
+    },
+    "role": {
+      "value": "Light interceptor / point-defense fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "is the day fighter series of the J-7"
+        ],
+        [
+          "w",
+          "is mainly designed for short range air-to-air combat"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-7E introduced a double-delta wing that improved manoeuvrability, carrying only ranging radar and close-range missiles. The J-7G is an upgraded J-7E with more than 30 improvements, including a new radar. The PLAAF retired the J-7 fleet in 2023.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "utilizes a double delta wing which greatly improved maneuverability"
+        ],
+        [
+          "v",
+          "Equipped with only ranging radar and close range AAM"
+        ],
+        [
+          "v",
+          "J-7G: Upgraded J-7E with more than 30 improvements"
+        ],
+        [
+          "v",
+          "a Chinese derivative of EL/M-2032"
+        ],
+        [
+          "w",
+          "with the PLAAF retiring the fleet in 2023"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "about Mach 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Figure given for the J-7MG of the J-7E family."
+    },
+    "range": {
+      "value": "2,200 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 2,200 km (1,400 mi, 1,200 nmi)"
+        ]
+      ],
+      "note": "Figure given for the J-7MG of the J-7E family."
+    },
+    "engine": {
+      "value": "1× Liyang WP-13F afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Liyang Wopen-13F afterburning turbojet"
+        ]
+      ],
+      "note": "J-7MG powerplant of the J-7E family."
+    },
+    "firstFlight": {
+      "value": "1990-05-18",
+      "status": "estimated",
+      "note": "Commonly cited first flight of the J-7E; the cited variant list reports prototype testing from 1990."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× 30 mm Type 30-1 cannon"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 5 total."
+        ]
+      ],
+      "note": "J-7MG station layout of the J-7E family."
+    },
+    "loadout": {
+      "value": "30 mm cannon; PL-5, PL-8 and PL-9 air-to-air missiles; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× 30 mm Type 30-1 cannon"
+        ],
+        [
+          "w",
+          "Air-to-air missiles: PL-2, PL-5, PL-7, PL-8, PL-9"
+        ]
+      ],
+      "note": "Condensed from the J-7MG armament list."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 310,
+      "status": "estimated",
+      "note": "No production total for J-7E/J-7G is published; plausible range 250-350 including export derivatives."
+    },
+    "builtScope": {
+      "value": "J-7E, J-7G and export derivatives",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Bangladesh",
+        "Namibia",
+        "Nigeria",
+        "Pakistan",
+        "Sri Lanka",
+        "Tanzania"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Significant sum in service from 1966 through 2023"
+        ],
+        [
+          "v",
+          "F-7MG for Bangladesh"
+        ],
+        [
+          "v",
+          "F-7MG derivative for Namibia"
+        ],
+        [
+          "v",
+          "F-7MG derivative for Nigeria"
+        ],
+        [
+          "v",
+          "Modified version of J-7G for Sri Lanka"
+        ],
+        [
+          "v",
+          "a total of 57 eventually delivered to PAF"
+        ],
+        [
+          "v",
+          "Cheaper version of J-7G for Tanzania"
+        ]
+      ],
+      "note": "Operators of J-7E/G and the F-7MG/PG/BG/NM/GS export derivatives."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-7e-g": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1993,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "Throughout the mid-1990s, the PLAAF began to replace its J-7B inventory"
+            ]
+          ],
+          "note": "PLAAF began replacing J-7B with J-7E in the mid-1990s; 1993 is the year prototype testing concluded."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "with the PLAAF retiring the fleet in 2023"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Light interceptor / point-defense fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is mainly designed for short range air-to-air combat"
+            ],
+            [
+              "v",
+              "is the day fighter series of the J-7"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-pakistan-air-force-j-7e-g": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2002,
+          "status": "estimated",
+          "evidence": [
+            [
+              "v",
+              "First batch of 20 was delivered at the end of 2001"
+            ],
+            [
+              "j6",
+              "retired from the Pakistan Air Force in 2002"
+            ]
+          ],
+          "note": "First F-7PG batch delivered at the end of 2001; squadron induction in 2002. Quote audit: Entry 2002 conflicts with quoted 2001 delivery; 2002 is retirement."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Pakistan Air Force: As of 2025"
+            ],
+            [
+              "w",
+              "17 Squadron, PAF Base Peshawar, F-7PG"
+            ]
+          ],
+          "note": "F-7 family aircraft remained in the inventory in 2025; status as of 2026-07-27."
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is mainly designed for short range air-to-air combat"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F-7PG, a Pakistan-specific F-7MG derivative",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "resulting in the J/F-7PG series"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-7PG",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-008": {
+      "tree": "plaaf",
+      "from": "j-7-i-ii",
+      "to": "j-7e-g",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The J-7E introduced a double-delta wing on the J-7 line and the J-7G upgraded the J-7E."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The J-7E (NATO reporting name: Fishcan-D) is the day fighter series of the J-7 that utilizes a double delta wing"
+        ]
+      ],
+      "note": "Succession within the J-7 series."
+    },
+    "rel-pakistan-air-force-005": {
+      "tree": "pakistan-air-force",
+      "from": "j-6",
+      "to": "j-7e-g",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-6 to the F-7PG in Pakistan Air Force air-defence service."
+      },
+      "status": "editorial"
+    }
+  }
+}

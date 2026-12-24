@@ -1,0 +1,245 @@
+{
+  "id": "phantom-fg1",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674"
+    },
+    "f": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "l": {
+      "url": "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "Up to 18,650 lb (8,460 kg) of weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "All stations are external; missiles sit in fuselage recesses."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "9-17 m²"
+    },
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the F-4K variant, designed from the outset as an air-defence interceptor"
+        ]
+      ],
+      "note": "British designation FG.1.",
+      "value": "McDonnell Douglas Phantom FG.1"
+    },
+    "role": {
+      "value": "Fleet-defense and air-defense fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "designed from the outset as an air-defence interceptor to be operated by the Fleet"
+        ]
+      ],
+      "note": "Fleet Air Arm, later RAF air defence."
+    },
+    "summary": {
+      "value": "The Phantom FG.1 (F-4K) was a British version of the US Navy F-4J powered by Rolls-Royce Spey turbofans. It was ordered for the Fleet Air Arm, and 20 airframes diverted from that order served the RAF in air defence; the Royal Navy aircraft followed in 1978. The last RAF FG.1 squadron stood down in January 1990.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F-4J variant, which was then the primary version in service with the USN, was the basis for the UK aircraft"
+        ],
+        [
+          "w",
+          "the use of the larger and more powerful Rolls-Royce Spey turbofan"
+        ],
+        [
+          "w",
+          "20 airframes originally ordered for the Fleet Air Arm were diverted to the RAF to serve in the air defence role."
+        ],
+        [
+          "w",
+          "Upon the withdrawal of HMS Ark Royal in 1978, the Phantoms of the Fleet Air Arm were handed over to the RAF"
+        ],
+        [
+          "w",
+          "before being stood down on 31 January for conversion to the Tornado."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "speed": {
+      "value": "Mach 1.9",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.9"
+        ]
+      ],
+      "note": "Specification of the F-4K."
+    },
+    "range": {
+      "value": "2,816 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,750 mi (2,816 km, 1,520 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Rolls-Royce Spey 201 (later 203)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Rolls-Royce Spey 203 low bypass turbofans"
+        ],
+        [
+          "w",
+          "The FG.1 was initially fitted with the Mark 201 version of the Rolls-Royce Spey"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "firstFlight": {
+      "value": "1966-06-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first UK Phantom, a YF-4K, initially flew on 27 June 1966"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-9 Sidewinder; AIM-7 Sparrow or Skyflash; SUU-23/A gun pod; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "4 × AIM-7 Sparrow or Skyflash in fuselage recesses plus 2 × Sparrow / Skyflash on underwing pylons and 4 × AIM-9 Sidewinders on underwing shoulder rails"
+        ],
+        [
+          "w",
+          "SUU-23/A gun pod on centreline pylon"
+        ],
+        [
+          "w",
+          "BL755 cluster bombs"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "built": {
+      "value": 50,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 52 (incl. 2 prototypes) |"
+        ]
+      ],
+      "note": "52 less 2 prototypes = 50."
+    },
+    "builtScope": {
+      "value": "FG.1 production (prototypes excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "was one of the principal combat aircraft of the United Kingdom (UK)"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-phantom-fg1": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Royal Air Force: 1 September 1969"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "before being stood down on 31 January for conversion to the Tornado."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Fleet-defense and air-defense fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "20 airframes originally ordered for the Fleet Air Arm were diverted to the RAF to serve in the air defence role."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "FG.1 (RAF; 20 airframes diverted from the Royal Navy order, plus ex-RN aircraft from 1978)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "20 airframes originally ordered for the Fleet Air Arm were diverted to the RAF"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  }
+}

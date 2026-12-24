@@ -1,0 +1,244 @@
+{
+  "id": "mitsubishi-f2",
+  "sources": {
+    "f2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mitsubishi_F-2&oldid=1386540889"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mitsubishi F-2A/B",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "The Mitsubishi F-2 is a multirole fighter"
+        ]
+      ],
+      "note": "Maker and designation combined."
+    },
+    "builtScope": {
+      "value": "F-2A and F-2B including four prototypes",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter with maritime strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "The Mitsubishi F-2 is a multirole fighter"
+        ],
+        [
+          "f2",
+          "4* × ASM-2"
+        ]
+      ],
+      "note": "Anti-ship role inferred from the missile load."
+    },
+    "summary": {
+      "value": "The F-2 is a multirole fighter derived from the F-16 and built by Mitsubishi and Lockheed Martin for the Japan Air Self-Defense Force. It carried one of the first AESA radars on a combat aircraft, entered service in 2000 and 98 airframes were produced.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "derived from the General Dynamics F-16 Fighting Falcon"
+        ],
+        [
+          "f2",
+          "The first active electronically scanned array (AESA) radar on a combat aircraft was the J/APG-1 introduced on the Mitsubishi F-2"
+        ],
+        [
+          "f2",
+          "service entry being delayed until 2000"
+        ],
+        [
+          "f2",
+          "with a total of 98 airframes produced."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-2A); 2 (F-2B)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "Crew: 1 (F-2B: 2)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.0 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "Maximum speed: Mach 2.0 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "833 km combat radius",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "Combat range: 833 km (518 mi, 450 nmi) +"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric F110-IHI-129",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "Powerplant: 1 × General Electric F110-IHI-129 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1995-10-07",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "The F-2's maiden flight was on 7 October 1995."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails"
+        ]
+      ],
+      "note": "All stores are carried on external stations."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "2 × wing-tip air-to-air missile launch rails, 8 × under-wing, and 1 × under-fuselage pylon(s)"
+        ]
+      ],
+      "note": "Two wingtip rails, eight underwing and one under-fuselage station."
+    },
+    "loadout": {
+      "value": "20 mm JM61A2; AAM-3, AAM-4, AAM-5, AIM-7; ASM-1, ASM-2, ASM-3; JDAM and guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f2",
+          "Guns: 1 × 20 mm (0.787 in) JM61A2 6-barrel rotary cannon"
+        ],
+        [
+          "f2",
+          "4 × Mitsubishi AAM-4"
+        ],
+        [
+          "f2",
+          "4* × ASM-2"
+        ],
+        [
+          "f2",
+          "8 × 500lb JDAM/LJDAMs"
+        ]
+      ],
+      "note": "Condensed from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 98,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "Number built | 98 (including 4 prototypes)"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Japan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f2",
+          "for the Japan Air Self-Defense Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-japanese-air-self-defense-force-mitsubishi-f2": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 2000,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f2",
+              "service entry being delayed until 2000"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f2",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Listed as in service."
+        },
+        "operatorRole": {
+          "value": "Multirole / maritime strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "f2",
+              "The Mitsubishi F-2 is a multirole fighter"
+            ],
+            [
+              "f2",
+              "4* × ASM-2"
+            ]
+          ],
+          "note": "Anti-ship role inferred from the missile load."
+        },
+        "operatorVariant": {
+          "value": "Single-seat F-2A and two-seat F-2B",
+          "status": "derived",
+          "evidence": [
+            [
+              "f2",
+              "Crew: 1 (F-2B: 2)"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-2A/B",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

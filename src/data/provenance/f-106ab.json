@@ -1,0 +1,245 @@
+{
+  "id": "f-106ab",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Convair_F-106_Delta_Dart&oldid=1384161635"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Convair F-106A/B Delta Dart",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "it was a development of the F-102 Delta Dagger"
+        ]
+      ],
+      "note": "Name composed from maker, designation and popular name."
+    },
+    "role": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the F-106 was the primary all-weather interceptor aircraft of the USAF"
+        ]
+      ],
+      "value": "All-weather interceptor"
+    },
+    "summary": {
+      "value": "The F-106 Delta Dart was developed from the F-102 and was at first designated F-102B. It became operational in June 1959 as the primary all-weather interceptor of the U.S. Air Force, carrying its missiles in an internal bay. It never saw combat and was not exported.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "it was a development of the F-102 Delta Dagger, and commenced as the F-102B"
+        ],
+        [
+          "w",
+          "Becoming operational in June 1959, the F-106 was the primary all-weather interceptor aircraft of the USAF"
+        ],
+        [
+          "w",
+          "It never saw combat and none were ever exported."
+        ],
+        [
+          "w",
+          "it carried its missiles in an internal weapons bay"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ],
+        [
+          "w",
+          "An F-106B two-seat trainer"
+        ]
+      ],
+      "note": "F-106A single-seat; F-106B two-seat trainer."
+    },
+    "speed": {
+      "value": "Mach 2.3 (at 12,200 m)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.3"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,472 km combat range; 4,345 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 1,335 nmi (1,536 mi, 2,472 km) with internal fuel"
+        ],
+        [
+          "w",
+          "Ferry range: 2,346 nmi (2,700 mi, 4,345 km) with external tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J75-P-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J75-P-17 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1956-12-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 26 December 1956, the first prototype F-106, an aerodynamic test bed, performed its maiden flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Missiles: 2 × AIM-4F Falcon and 2 × AIM-4G Falcon"
+        ],
+        [
+          "w",
+          "1 × AIR-2A Genie nuclear-armed rocket"
+        ]
+      ],
+      "note": "Four Falcons and one Genie in the internal bay."
+    },
+    "externalSlots": {
+      "value": "2 (fuel tanks only)",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "with external tanks at 530 kn"
+        ]
+      ],
+      "note": "External stations are documented only for tanks. Quote audit: externalSlots 2 not stated; quote only covers tank speed."
+    },
+    "loadout": {
+      "value": "AIM-4 Falcon; AIR-2 Genie; 20 mm M61A1 Vulcan (after 1972 refit)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Missiles: 2 × AIM-4F Falcon and 2 × AIM-4G Falcon"
+        ],
+        [
+          "w",
+          "1 × AIR-2A Genie nuclear-armed rocket"
+        ],
+        [
+          "w",
+          "M61A1 Vulcan 6-barreled rotary cannon (Available after 1972 refit)"
+        ]
+      ]
+    },
+    "built": {
+      "value": 340,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 342 (2 prototypes, 277 F-106A, 63 F-106B)"
+        ]
+      ],
+      "note": "277 F-106A + 63 F-106B; 2 prototypes excluded."
+    },
+    "builtScope": {
+      "value": "production F-106A and F-106B",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It never saw combat and none were ever exported."
+        ]
+      ],
+      "note": "Never exported."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "4-9 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-106ab": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Becoming operational in June 1959"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The F-106 remained in service in various USAF and ANG units until 1988."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the F-106 was the primary all-weather interceptor aircraft of the USAF"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-008": {
+      "tree": "united-states",
+      "from": "f-102a",
+      "to": "f-106ab",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-106 was developed from the F-102 and began as the F-102B."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "it was a development of the F-102 Delta Dagger, and commenced as the F-102B"
+        ]
+      ]
+    }
+  }
+}

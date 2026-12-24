@@ -1,0 +1,275 @@
+{
+  "id": "j-16",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-16&oldid=1389302649"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Shenyang J-16 (Chinese"
+        ]
+      ],
+      "value": "Shenyang J-16 Hidden Dragon"
+    },
+    "role": {
+      "value": "Long-range multirole strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "tandem-seat, twin-engine, multirole strike fighter built by Shenyang Aircraft Corporation"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-16 is a tandem-seat, twin-engine multirole strike fighter developed from the J-11BS with a design based on the Su-30MKK. It has an AESA radar, WS-10 engines and greater use of composite materials. It entered service in 2015.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "tandem-seat, twin-engine, multirole strike fighter"
+        ],
+        [
+          "w",
+          "The J-16 is a strike fighter derived from the J-11BS model."
+        ],
+        [
+          "w",
+          "Its design is based on Su-30MKK."
+        ],
+        [
+          "w",
+          "The J-16 is equipped with an active electronically scanned array (AESA) radar and is powered by two Chinese Shenyang WS-10A turbofan engines."
+        ],
+        [
+          "w",
+          "greater use of composite materials"
+        ],
+        [
+          "w",
+          "The J-16 entered service in 2015"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km range; 4,000 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 4,000 km (2,500 mi, 2,200 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Shenyang WS-10B afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Shenyang WS-10B afterburning turbofans"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2011-10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first flight took place in October 2011."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Munitions on 12 external hardpoints"
+        ]
+      ],
+      "note": "Only external hardpoints are listed."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Munitions on 12 external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm cannon; PL-10, PL-12, PL-15 and PL-17 air-to-air missiles; KD-88, YJ-83K and anti-radiation missiles; guided bombs; targeting and electronic warfare pods",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "internal EW system replaces IRST and 30 mm cannon"
+        ],
+        [
+          "w",
+          "PL-17"
+        ],
+        [
+          "w",
+          "YJ-83K"
+        ],
+        [
+          "w",
+          "KD-88"
+        ],
+        [
+          "w",
+          "LS-500J Laser guided bomb"
+        ],
+        [
+          "w",
+          "YINGS-III targeting pod"
+        ]
+      ],
+      "note": "The cannon follows from the J-16D deleting it; the remainder is from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "5-12 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 430,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force – 430 J-16, 20 J-16D as of 2026."
+        ],
+        [
+          "w",
+          "Number built | ~ 470 - ~ 500"
+        ]
+      ],
+      "note": "In-service open-source count as of 2026; production total is reported at about 470-500 including all variants. Quote audit: Built 430 conflicts with quoted number built of about 470-500."
+    },
+    "builtScope": {
+      "value": "J-16 strike fighters, excluding J-16D",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force – 430 J-16"
+        ]
+      ],
+      "note": "Only Chinese operator listed."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-16": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2015,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The J-16 entered service in 2015"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "430 J-16, 20 J-16D as of 2026."
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Long-range multirole strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "multirole strike fighter"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-018": {
+      "tree": "plaaf",
+      "from": "j-11b-bs",
+      "to": "j-16",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The J-16 is a strike fighter derived from the J-11BS."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-16 is a strike fighter derived from the J-11BS model."
+        ]
+      ]
+    },
+    "rel-plaaf-019": {
+      "tree": "plaaf",
+      "from": "su-30mkk-mk2",
+      "to": "j-16",
+      "value": {
+        "type": "technology_influence",
+        "rationale": "The J-16 design is based on the Su-30MKK."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Its design is based on Su-30MKK."
+        ]
+      ]
+    }
+  }
+}

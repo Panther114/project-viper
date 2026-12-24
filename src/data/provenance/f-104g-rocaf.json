@@ -1,0 +1,273 @@
+{
+  "id": "f-104g-rocaf",
+  "create": true,
+  "sources": {
+    "f104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    },
+    "ja104": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910"
+    },
+    "roc": {
+      "url": "https://www.916-starfighter.de/F-104_RoCAF_serials.htm"
+    },
+    "it104": {
+      "url": "https://it.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=153054553"
+    },
+    "ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002"
+    },
+    "zh104": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The F-104G was the most-produced version of the F-104 family, a multi-role fighter-bomber"
+        ]
+      ],
+      "note": "Single-seat fighter-bomber version; the TF-104G trainer is excluded."
+    },
+    "speed": {
+      "value": "Mach 2.0 (2,459 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Maximum speed: 1,528 mph (2,459 km/h, 1,328 kn)"
+        ],
+        [
+          "f104",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,620 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Ferry range: 1,630 mi (2,620 km, 1,420 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-11A afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "ゼネラル・エレクトリック J79-GE-11A"
+        ],
+        [
+          "f104",
+          "Powerplant: 1 × General Electric J79 afterburning turbojet"
+        ]
+      ],
+      "note": "Variant designation of the J79 is taken from the German engine entry."
+    },
+    "firstFlight": {
+      "value": "1960-10-05",
+      "status": "estimated",
+      "note": "First F-104G flight date as commonly published; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ],
+      "note": "No weapon bay; the cannon is internal."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; bombs, rockets and drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Guns: 1 × 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon, 725 rounds"
+        ],
+        [
+          "f104",
+          "Missiles: 4 × AIM-9 Sidewinder"
+        ],
+        [
+          "f104",
+          "Other: Bombs, rockets, or other stores"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Lockheed F-104G Starfighter (Republic of China Air Force)",
+      "status": "derived",
+      "evidence": [
+        [
+          "roc",
+          "During 1963 until 1965"
+        ]
+      ],
+      "note": "Name with operator qualifier."
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The F-104G was the most-produced version of the F-104 family, a multi-role fighter-bomber"
+        ],
+        [
+          "f104",
+          "four ROCAF F-104G aircraft engaged a formation of J-6/MiG-19s"
+        ]
+      ],
+      "note": "Role of the F-104G and its ROCAF combat use."
+    },
+    "summary": {
+      "value": "The Republic of China Air Force received F-104G Starfighters from 1963 under the Ali Shan projects, equipping the squadrons of 3 Wing. ROCAF F-104Gs fought J-6 fighters over Kinmen in January 1967, and second-hand aircraft later supplemented the new deliveries.",
+      "status": "derived",
+      "evidence": [
+        [
+          "roc",
+          "During 1963 until 1965, under projects “Ali Shan No.2, Ali Shan No.4 and Ali"
+        ],
+        [
+          "f104",
+          "On 13 January 1967, four ROCAF F-104G aircraft engaged a formation of J-6/MiG-19s"
+        ],
+        [
+          "it104",
+          "99 F-104G (di cui 38 ex Luftwaffe e 15 ex Flyvevåbnet)"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "built": {
+      "value": 99,
+      "status": "derived",
+      "evidence": [
+        [
+          "it104",
+          "99 F-104G (di cui 38 ex Luftwaffe e 15 ex Flyvevåbnet)"
+        ]
+      ],
+      "note": "Total F-104G supplied to the ROCAF according to the Italian list, new and second-hand; another source counts 69 delivered to 3 Wing in 1963-1965."
+    },
+    "builtScope": {
+      "value": "F-104G supplied to the ROCAF, new and second-hand",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Taiwan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ops",
+          "ROC operated a total of 282 aircraft funded by the Military Assistance Program"
+        ]
+      ]
+    },
+    "name": {
+      "value": "F-104G",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Lockheed",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-republic-of-china-air-force-f-104g": {
+      "tree": "republic-of-china-air-force",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "derived",
+          "evidence": [
+            [
+              "roc",
+              "During 1963 until 1965, under projects “Ali Shan No.2"
+            ]
+          ],
+          "note": "Start of the delivery period."
+        },
+        "displayName": {
+          "value": "F-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "zh104",
+              "1998年5月22日，中華民國空軍最后的G型机除役"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f104",
+              "four ROCAF F-104G aircraft engaged a formation of J-6/MiG-19s"
+            ]
+          ],
+          "note": "Air combat and general fighter-bomber duties."
+        },
+        "operatorVariant": {
+          "value": "F-104G (TF-104G trainers excluded)",
+          "status": "derived",
+          "evidence": [
+            [
+              "roc",
+              "Shan No.5” 3 Wing received 69 F-104G and 9 TF-104G"
+            ]
+          ],
+          "note": "Designation only."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-china-air-force-f-104g-rocaf": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-104ab-rocaf",
+      "to": "f-104g-rocaf",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the initial F-104A/B Starfighters to the multirole F-104G."
+      },
+      "status": "editorial"
+    }
+  }
+}

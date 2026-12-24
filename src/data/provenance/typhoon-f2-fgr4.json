@@ -1,0 +1,257 @@
+{
+  "id": "typhoon-f2-fgr4",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon_variants&oldid=1391017726"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Royal Air Force Typhoon F2"
+        ],
+        [
+          "w",
+          "RAF Typhoon FGR4 ZK356"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement.",
+      "value": "Eurofighter Typhoon F.2 and FGR.4"
+    },
+    "role": {
+      "value": "Air-superiority / multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Typhoon is a multi-role fighter with maturing air-to-ground capabilities."
+        ]
+      ],
+      "note": "RAF use as air defence and multirole."
+    },
+    "summary": {
+      "value": "The Eurofighter Typhoon is a canard-delta combat aircraft developed by a multinational programme including the United Kingdom, Germany, Italy and Spain. The RAF received aircraft from 2003; F2 aircraft took over quick reaction alert duties from the Tornado F3 in June 2007, and multirole capability followed, extended by Project Centurion in 2018.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a multinational collaboration among the UK, Germany, France, Italy and Spain."
+        ],
+        [
+          "w",
+          "The Typhoon is a dual engine, loosely coupled delta canard tailless design"
+        ],
+        [
+          "w",
+          "the in-service date (2003, defined as the date of delivery of the first aircraft to the RAF)"
+        ],
+        [
+          "w",
+          "No. 3 (F) Squadron Typhoon F2s took over QRA responsibilities from the Panavia Tornado F3 on 29 June 2007"
+        ],
+        [
+          "w",
+          "On 18 December 2018 the RAF approved release to service for the full Project Centurion package."
+        ]
+      ],
+      "note": "Condensed; France left the programme before production."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 or 2"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "speed": {
+      "value": "2,495 km/h at altitude (about Mach 2.35)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 2,495 km/h (1,550 mph, 1,347 kn) at 11 km altitude"
+        ]
+      ],
+      "note": "Manufacturer-level figure for the Typhoon family."
+    },
+    "range": {
+      "value": "2,900 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 2,900 km (1,800 mi, 1,600 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Eurojet EJ200",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Eurojet EJ200 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1994-03-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The maiden flight of the Eurofighter prototype took place in Bavaria on 27 March 1994"
+        ]
+      ],
+      "note": "First flight of the type prototype."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: Total of 13: 8 × under-wing; and 5 × under-fuselage pylon stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "13",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: Total of 13: 8 × under-wing; and 5 × under-fuselage pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "27 mm BK-27; ASRAAM; AMRAAM; Meteor; Brimstone; Storm Shadow; Paveway IV; targeting pod; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1 × 27 mm Mauser BK-27 revolver cannon"
+        ],
+        [
+          "w",
+          "Storm Shadow, Brimstone and Marte ER missiles."
+        ],
+        [
+          "w",
+          "the UK selected the Meteor from MBDA as the long range air-to-air missile armament"
+        ],
+        [
+          "w",
+          "used to cue an appropriately equipped short range missile, i.e. a missile with a high off-boresight tracking capability such as ASRAAM."
+        ],
+        [
+          "v",
+          "Paveway III & IV"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Reduced-signature canard-delta design; no public RAF measurement.",
+      "value": "0.5-2 m²"
+    },
+    "built": {
+      "value": 160,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Royal Air Force – 160 ordered, all of which had been delivered by September 2019."
+        ]
+      ],
+      "note": "Delivered RAF total including two-seat and tranche 1 aircraft later retired."
+    },
+    "builtScope": {
+      "value": "all RAF Typhoons delivered (including two-seaters)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the RAF has 137 aircraft, with 102 in service."
+        ]
+      ],
+      "note": "Record covers the RAF variant."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-typhoon-f2-fgr4": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2003,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the in-service date (2003, defined as the date of delivery of the first aircraft to the RAF)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "with 102 in service."
+            ]
+          ],
+          "note": "Still in service; no retirement of the fleet before 2026-07-27."
+        },
+        "operatorRole": {
+          "value": "Air-superiority / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The Typhoon is a multi-role fighter with maturing air-to-ground capabilities."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-018": {
+      "tree": "royal-air-force",
+      "from": "tornado-f",
+      "to": "typhoon-f2-fgr4",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Typhoon F2s took over quick reaction alert from the Tornado F3 in 2007."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "No. 3 (F) Squadron Typhoon F2s took over QRA responsibilities from the Panavia Tornado F3 on 29 June 2007"
+        ]
+      ]
+    }
+  }
+}

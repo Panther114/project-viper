@@ -1,0 +1,234 @@
+{
+  "id": "fj-1",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_FJ-1_Fury&oldid=1381050781"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "FJ-1 Fury",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "North American",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "North American FJ-1 Fury",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The North American FJ-1 Fury is an early turbojet-powered carrier-capable fighter aircraft used by the United States Navy"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based day fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The North American FJ-1 Fury is an early turbojet-powered carrier-capable fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The FJ-1 Fury was a straight-wing, single-engine carrier fighter and the first U.S. Navy jet to serve at sea under operational conditions. VF-51 operated it from USS Boxer from March 1948. Only 30 production aircraft were built, and the type was retired from Naval Reserve service in 1953. A land-based development of the design became the F-86 Sabre.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "it became the first jet aircraft in USN service to serve at sea under operational conditions"
+        ],
+        [
+          "w",
+          "This first version of the FJ was a straight-winged jet"
+        ],
+        [
+          "w",
+          "operated the type from Boxer in March 1948"
+        ],
+        [
+          "w",
+          "30 aircraft built and further 70 were cancelled"
+        ],
+        [
+          "w",
+          "the FJ-1 was eventually retired in 1953"
+        ],
+        [
+          "w",
+          "An evolution of the FJ-1 would become the land-based XP-86 prototype"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "880 km/h at 2,700 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 475 kn (547 mph, 880 km/h) at 9,000 ft (2,700 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,400 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,300 nmi (1,500 mi, 2,400 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Allison J35-A-2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J35-A-2 turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1946-11-27",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The first flight of the prototype XFJ-1 was conducted on 27 November 1946"
+        ]
+      ],
+      "note": "Date of the XFJ-1 prototype; no separate production first flight is given."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6"
+        ]
+      ],
+      "note": "No weapon bay; armament is fixed machine guns."
+    },
+    "externalSlots": {
+      "value": "2 (wingtip fuel tanks)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Wing Tip Tanks: 2"
+        ]
+      ],
+      "note": "Only wingtip tanks are listed as external stores."
+    },
+    "loadout": {
+      "value": "6× 12.7 mm M2 Browning machine guns",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × 0.50 in (12.7 mm) M2 Browning machine guns (1,500 rounds in total)"
+        ]
+      ]
+    },
+    "built": {
+      "value": 30,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "30 aircraft built and further 70 were cancelled"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production FJ-1; three XFJ-1 prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "used by the United States Navy (USN)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-86A/E/F; no public measurement.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fj-1": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1948,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "took place in March 1948"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the FJ-1 was eventually retired in 1953"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based day fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "first operational aircraft carrier landing with a jet fighter at sea"
+            ]
+          ]
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-fj-1": {
+      "tree": "united-states",
+      "from": "fh-1",
+      "to": "fj-1",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The FJ-1 Fury followed the FH-1 Phantom among the first-generation straight-wing naval jet fighters."
+      },
+      "status": "editorial"
+    }
+  }
+}

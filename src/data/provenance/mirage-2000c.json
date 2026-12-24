@@ -1,0 +1,266 @@
+{
+  "id": "mirage-2000c",
+  "sources": {
+    "m2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+    },
+    "fm2": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+    },
+    "f1": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "the first production Mirage 2000C (C for chasseur, \"fighter\") made its first flight"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage 2000C"
+    },
+    "role": {
+      "value": "Air-superiority / interceptor fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "the Delta 1000 was an interceptor first and a strike aircraft second"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage 2000 began as a single-engine delta interceptor, and the single-seat 2000C was its first French production version, with deliveries to the French Air Force from 1983 and service entry in 1984. Early aircraft carried the RDM radar and M53-5 engine; later ones received the M53-P2 and the RDI radar. France retired its last 2000Cs in June 2022.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "the Delta 1000 was an interceptor first and a strike aircraft second"
+        ],
+        [
+          "m2",
+          "Deliveries to the AdA began in 1983. The first 37 Mirage 2000Cs delivered were fitted with the Thomson-CSF Radar Doppler Multifunction (RDM), and were powered by the SNECMA M53-5 turbofan engine."
+        ],
+        [
+          "m2",
+          "The first aircraft entered service in July 1984."
+        ],
+        [
+          "m2",
+          "Thomson-CSF RDI (Radar Doppler à Impulsions) radar (Late Mirage 2000C, until S5 specification)."
+        ],
+        [
+          "m2",
+          "During June 2022, France retired the last of its Mirage 2000Cs"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Maximum speed: 2,336 km/h (1,452 mph, 1,261 kn) / Mach 2.2 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,550 km; 3,335 km ferry with auxiliary fuel",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Range: 1,550 km (960 mi, 840 nmi)"
+        ],
+        [
+          "m2",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi) with auxiliary fuel"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA M53-5 or M53-P2 afterburning turbofan, by batch",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "The first 37 Mirage 2000Cs delivered were fitted with the Thomson-CSF Radar Doppler Multifunction (RDM), and were powered by the SNECMA M53-5 turbofan engine. The 38th Mirage 2000C had an upgraded SNECMA M53-P2 turbofan engine."
+        ]
+      ],
+      "note": "First 37 aircraft had the M53-5."
+    },
+    "firstFlight": {
+      "value": "1982-11-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "On 20 November 1982, the first production Mirage 2000C (C for chasseur, \"fighter\") made its first flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 554 cannon; Super 530D and R550 Magic II AAMs; drop tanks and stores on nine stations",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Guns: 2× 30 mm (1.2 in) DEFA 554 revolver cannon, 125 rounds per gun"
+        ],
+        [
+          "m2",
+          "2 × Matra R550 Magic-II and 2× Matra Super 530D (Mirage 2000 C, Mirage 2000 H)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and the composite content and intake treatment of a fourth-generation fighter."
+    },
+    "built": {
+      "value": 124,
+      "status": "sourced",
+      "evidence": [
+        [
+          "fm2",
+          "124 Mirage 2000 C (nos 1 à 124) reçus entre décembre 1982 et juillet 1995"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Brazil"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "fm2",
+          "124 Mirage 2000 C (nos 1 à 124) reçus"
+        ],
+        [
+          "m2",
+          "These were second hand aircraft purchased from France in 2005."
+        ]
+      ],
+      "note": "Brazil received ex-French 2000C aircraft."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-2000c": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1984,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "The first aircraft entered service in July 1984."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "During June 2022, France retired the last of its Mirage 2000Cs"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "the Delta 1000 was an interceptor first"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French interceptor configurations",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "Thomson-CSF RDM (Radar Doppler Multifunctiont) radar (early Mirage 2000C)"
+            ],
+            [
+              "m2",
+              "Thomson-CSF RDI (Radar Doppler à Impulsions) radar (Late Mirage 2000C"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-011": {
+      "tree": "french-air-force",
+      "from": "mirage-iiie",
+      "to": "mirage-2000c",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mirage III generation to the Mirage 2000C."
+      },
+      "status": "editorial"
+    },
+    "rel-french-air-force-017": {
+      "tree": "french-air-force",
+      "from": "mirage-f1c",
+      "to": "mirage-2000c",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Mirage 2000 replaced the Mirage F1C-200 in the French air-defence role."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Following their replacement in the air defence role by the Mirage 2000, the French Air Force had a number of surplus Mirage F1C-200s"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "id": "mig-29-912-913",
+  "sources": {
+    "m29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710"
+    },
+    "ops29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450"
+    },
+    "ru29": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29&oldid=156244136"
+    },
+    "sq223": {
+      "url": "https://en.wikipedia.org/w/index.php?title=No._223_Squadron_IAF&oldid=1389287284"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-29 (Product 9.12 and 9.13)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "MiG-29 (Product 9.13) 'Fulcrum-C'"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Front-line air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Developed by the Mikoyan design bureau as an air superiority fighter during the 1970s"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-29 was developed during the 1970s as a twin-engine air-superiority fighter and entered Soviet service in 1983 in its 9.12 form. The 9.13 version, in service from 1986, added an enlarged dorsal spine with more fuel and a jammer. Export variants of the 9.12 had downgraded radar and avionics.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Developed by the Mikoyan design bureau as an air superiority fighter during the 1970s"
+        ],
+        [
+          "m29",
+          "Initial production version for Soviet Air Force; entered service in 1983"
+        ],
+        [
+          "m29",
+          "Variant possessed an enlarged dorsal spine to accommodate a larger No.1 fuel tank"
+        ],
+        [
+          "m29",
+          "Export variant of the 9.12 for Warsaw Pact countries which included a downgraded RPLK-29E radar"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,450 km/h (Mach 2.3) at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Maximum speed: 2,450 km/h (1,520 mph, 1,320 kn) at high altitude"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,430 km on internal fuel; 2,100 km ferry with one drop tank",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Range: 1,430 km (890 mi, 770 nmi) with maximum internal fuel"
+        ],
+        [
+          "m29",
+          "Ferry range: 2,100 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Klimov RD-33 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Powerplant: 2 × Klimov RD-33 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1977-10-06",
+      "status": "estimated",
+      "note": "The source dates first appearance to 1977 without an exact day; the day is the commonly cited prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Hardpoints: 7 × hardpoints (6 × underwing, 1 × fuselage)"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Hardpoints: 7 × hardpoints (6 × underwing, 1 × fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-60 missiles; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "m29",
+          "2-4 × R-27R/ER/T/ET/P/EP air-to-air missiles"
+        ],
+        [
+          "m29",
+          "6 × R-60/R-60M AAMs"
+        ],
+        [
+          "m29",
+          "6 × R-73 AAMs"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 1200,
+      "status": "estimated",
+      "note": "No separate total for 9.12 and 9.13 single-seaters was found. The maker built over 1,400 MiG-29 fighters of all single-seat and later versions by 2020; plausible range 1,100-1,300."
+    },
+    "builtScope": {
+      "value": "9.12 and 9.13 single-seaters (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine",
+        "Belarus",
+        "Bulgaria",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Eritrea",
+        "Hungary",
+        "India",
+        "Iran",
+        "Iraq",
+        "North Korea",
+        "Peru",
+        "Poland",
+        "Romania",
+        "Serbia",
+        "Slovakia",
+        "Sudan",
+        "Syria",
+        "Turkmenistan",
+        "Uzbekistan",
+        "Yemen",
+        "Czech Republic",
+        "Azerbaijan",
+        "Bangladesh",
+        "Kazakhstan",
+        "Germany",
+        "Myanmar",
+        "Moldova",
+        "Chad",
+        "Algeria",
+        "Malaysia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "filtered into frontline service with the Soviet Air Forces"
+        ],
+        [
+          "ops29",
+          "Russia had 260 MiG-29s in inventory"
+        ],
+        [
+          "ops29",
+          "Ukraine had 51 MiG-29s in service"
+        ],
+        [
+          "ops29",
+          "Belarus had 34 MiG-29 in service"
+        ],
+        [
+          "ops29",
+          "Bulgaria bought 15 MiG-29"
+        ],
+        [
+          "ops29",
+          "In 2022, Cuba has five MiG-29s in operation"
+        ],
+        [
+          "ops29",
+          "Czechoslovakia had 18 MiG-29A and 2 MiG-29UB"
+        ],
+        [
+          "ops29",
+          "East Germany received 24 aircraft"
+        ],
+        [
+          "ops29",
+          "Eritrea received 8 aircraft in 1998"
+        ],
+        [
+          "ops29",
+          "Hungary received 28 MIG-29s in 1993"
+        ],
+        [
+          "ops29",
+          "India had 115 MiG-29s in service"
+        ],
+        [
+          "ops29",
+          "Iran purchased 20 MiG-29(9.12B)"
+        ],
+        [
+          "ops29",
+          "Iraq received 50 aircraft"
+        ],
+        [
+          "ops29",
+          "North Korea had 35 MiG-29(9-13)s"
+        ],
+        [
+          "ops29",
+          "Peru acquired 18 aircraft from Belarus"
+        ],
+        [
+          "ops29",
+          "Poland bought 12 aircraft"
+        ],
+        [
+          "ops29",
+          "Romania purchased 17 MiG-29A"
+        ],
+        [
+          "ops29",
+          "Serbia inherited four MiG-29B"
+        ],
+        [
+          "ru29",
+          "разделены поровну между Чехией и Слова"
+        ],
+        [
+          "ops29",
+          "Sudan had 11 MiG-29s"
+        ],
+        [
+          "m29",
+          "Syria was the second export customer of the MiG-29"
+        ],
+        [
+          "ops29",
+          "Turkmenistan had 24 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Uzbekistan had 38 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Yemen had 23 MiG-29s"
+        ],
+        [
+          "ops29",
+          "The Czech Republic inherited 9 MiG-29A"
+        ],
+        [
+          "ops29",
+          "the Azerbaijani Air Forces operate 12 single seat"
+        ],
+        [
+          "ops29",
+          "Bangladesh had 8 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Kazakhstan had 23 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Upon the German Reunification in 1990 all were passed to the West German Air Force"
+        ],
+        [
+          "ops29",
+          "Myanmar had 36 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Moldova had 32 aircraft inherited from USSR"
+        ],
+        [
+          "m29",
+          "Received 3 MiG-29s from Ukraine in 2015"
+        ],
+        [
+          "ops29",
+          "Algeria had 36 MiG-29s"
+        ],
+        [
+          "ops29",
+          "Malaysia received 16 MiG-29N"
+        ]
+      ],
+      "note": "Algeria, Malaysia and Chad added: the listing records MiG-29 aircraft of these variants in their service."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-29-912-913": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m29",
+              "Initial production version for Soviet Air Force; entered service in 1983"
+            ]
+          ],
+          "note": "Formal adoption decree dated 1987."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops29",
+              "Russia had 260 MiG-29s in inventory"
+            ]
+          ],
+          "note": "MiG-29 variants remain in Russian inventory; unmodified 9.12/9.13 numbers are not separated."
+        },
+        "operatorRole": {
+          "value": "Front-line air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "as an air superiority fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-29-912-913": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m29",
+              "officially inducted into the IAF in 1987"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops29",
+              "two MiG-29UPG which were upgraded from the last two remaining legacy MiG-29s"
+            ]
+          ],
+          "note": "The last legacy airframes were upgraded in 2020."
+        },
+        "operatorRole": {
+          "value": "Air-defense fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "India was the first international customer of the MiG-29"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Indian 9.12B single-seaters, later rebuilt as MiG-29UPG; trainers excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "40 single-seat MiG-29 9.12Bs and four twin-seat MiG-29UBs"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29B (9.12B)",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-german-air-force-mig-29-912-913": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1990,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m29",
+              "reunification of Germany in October 1990, the MiG-29s and other aircraft of the East German Air Forces of the National People's Army were integrated into the West German Luftwaffe"
+            ]
+          ],
+          "note": "JG73 operated them at Laage from 1993."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m29",
+              "The last aircraft were transferred in August 2004"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-defense fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops29",
+              "operated MiG-29 (9.12A) and MiG-29UB (9.51) under local designation MiG-29G"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Germanized inherited 9.12A single-seaters; GT trainers excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "East German MiG-29A / 29UB upgraded to NATO standards"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29G",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-012": {
+      "tree": "soviet-russian",
+      "from": "mig-23ml-family",
+      "to": "mig-29-912-913",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive generations of Soviet front-line fighters."
+      },
+      "status": "editorial"
+    },
+    "rel-indian-air-force-012": {
+      "tree": "indian-air-force",
+      "from": "mig-23m",
+      "to": "mig-29-912-913",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "No. 223 Squadron IAF phased out the MiG-23 from May 1989 and re-equipped with the MiG-29 in 1990."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "sq223",
+          "In May 1989, the phasing out of MiG-23s started. Induction of the MiG-29s commenced in early 1990"
+        ]
+      ]
+    }
+  }
+}

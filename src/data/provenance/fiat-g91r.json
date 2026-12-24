@@ -1,0 +1,321 @@
+{
+  "id": "fiat-g91r",
+  "sources": {
+    "g91": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Fiat_G.91&oldid=1384816318"
+    },
+    "dg91": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Fiat_G.91&oldid=273231513"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Fiat G.91R Gina",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91",
+          "The G.91 has its origins in the NATO-organised NBMR-1 competition"
+        ]
+      ],
+      "note": "Type designation and Italian nickname combined."
+    },
+    "role": {
+      "value": "Light fighter-bomber / reconnaissance fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Single-seat ground-attack, reconnaissance version for the Luftwaffe."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Fiat G.91 won the NATO competition for a light strike fighter in 1958. The G.91R ground-attack and reconnaissance versions served the Italian and West German air forces and later Portugal. German G.91R/3 deliveries began in September 1960, while the R/4 was used only for weapons training before most went to Portugal.",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91",
+          "In January 1958, the Fiat G.91 was officially declared the winner of the competition."
+        ],
+        [
+          "g91",
+          "In September 1960, the Luftwaffe received their first two Fiat-built G.91 R/3 aircraft."
+        ],
+        [
+          "g91",
+          "These were used as training aircraft and were operated solely by Waffenschule 50."
+        ],
+        [
+          "g91",
+          "40 surviving airframes were sold to Portugal"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,075 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Maximum speed: 1,075 km/h (668 mph, 580 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,150 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Range: 1,150 km (710 mi, 620 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Bristol Siddeley Orpheus 803 turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Powerplant: 1 × Bristol Siddeley Orpheus 803 turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1956-08-09",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "On 9 August 1956, the prototype G.91 conducted its maiden flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91",
+          "The armament bay can accommodate up to four 12.7 mm"
+        ]
+      ],
+      "note": "Armament bay holds the guns only."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Hardpoints: 4× under-wing pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon or 4× 12.7 mm machine guns; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "g91",
+          "up to four 12.7 mm (0.50 in) M2 Browning machine guns with 300 rounds of ammo per gun, or alternatively up to two 30 mm (1.18 in) DEFA cannon"
+        ]
+      ],
+      "note": "Gun fit differs between sub-variants."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 491,
+      "status": "derived",
+      "evidence": [
+        [
+          "g91",
+          "operated 31 Fiat G.91, 97 Fiat G.91R"
+        ],
+        [
+          "dg91",
+          "344 Exemplare der G.91 R/3"
+        ],
+        [
+          "dg91",
+          "insgesamt 50 Exemplare der G.91R/4"
+        ]
+      ],
+      "note": "97 Italian G.91R plus 344 G.91R/3 and 50 G.91R/4 for West Germany."
+    },
+    "builtScope": {
+      "value": "Single-seat G.91R variants delivered to Italy and West Germany; Portuguese aircraft came from German stock",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany",
+        "Italy",
+        "Portugal"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "g91",
+          "Primary users | Italian Air Force German Air Force"
+        ],
+        [
+          "g91",
+          "Portuguese Air Force − 40 G.91/R4s. Purchased from West Germany in 1965"
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "Gina",
+        "G.91R/3",
+        "G.91R/4"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-german-air-force-fiat-g91r": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "sourced",
+          "evidence": [
+            [
+              "g91",
+              "In September 1960, the Luftwaffe received their first two Fiat-built G.91 R/3 aircraft."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Fiat G.91R/3",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "g91",
+              "the last G.91 aircraft were officially retired in 1982"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "Single-seat ground-attack, reconnaissance version for the Luftwaffe."
+            ]
+          ],
+          "note": "R/3 role statement."
+        },
+        "operatorVariant": {
+          "value": "Operational R/3; weapons-school R/4 excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "These were used as training aircraft and were operated solely by Waffenschule 50."
+            ]
+          ],
+          "note": "R/4 use documented as training only."
+        }
+      }
+    },
+    "pl-italian-air-force-fiat-g91r": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "During 1961, the G.91 entered into operational service with the Italian Air Force"
+            ]
+          ],
+          "note": "Operational service date of the type in Italy; pre-production aircraft were evaluated from 1958."
+        },
+        "displayName": {
+          "value": "Fiat G.91R",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "the last flight of the G.91R from Treviso airport (April 9,1992)"
+            ]
+          ],
+          "note": "Last G.91R flight from Treviso."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "production standard G.91 R/1 combat aircraft"
+            ]
+          ],
+          "note": "Role of the single-seat R variants."
+        },
+        "operatorVariant": {
+          "value": "Italian camera-nose fighter-bomber variants",
+          "status": "derived",
+          "evidence": [
+            [
+              "g91",
+              "production standard G.91 R/1 combat aircraft"
+            ]
+          ],
+          "note": "Italian R/1 series."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-german-air-force-001": {
+      "tree": "german-air-force",
+      "from": "f-84f",
+      "to": "fiat-g91r",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-84F to the lighter G.91R in the Luftwaffe fighter-bomber and reconnaissance role."
+      },
+      "status": "editorial"
+    },
+    "rel-italian-air-force-004": {
+      "tree": "italian-air-force",
+      "from": "f-84f",
+      "to": "fiat-g91r",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-84F to the lighter G.91R in Italian fighter-bomber units."
+      },
+      "status": "editorial"
+    }
+  }
+}

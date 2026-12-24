@@ -1,0 +1,292 @@
+{
+  "id": "f-104g-germany",
+  "sources": {
+    "f104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    },
+    "ja104": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910"
+    },
+    "de104": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944"
+    },
+    "ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002"
+    },
+    "jg71": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Taktisches_Luftwaffengeschwader_71_%E2%80%9ERichthofen%E2%80%9C&oldid=272704876"
+    },
+    "de86": {
+      "url": "https://de.wikipedia.org/w/index.php?title=North_American_F-86&oldid=273319791"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The F-104G was the most-produced version of the F-104 family, a multi-role fighter-bomber"
+        ]
+      ],
+      "note": "Single-seat fighter-bomber version; the TF-104G trainer is excluded."
+    },
+    "speed": {
+      "value": "Mach 2.0 (2,459 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Maximum speed: 1,528 mph (2,459 km/h, 1,328 kn)"
+        ],
+        [
+          "f104",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,620 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Ferry range: 1,630 mi (2,620 km, 1,420 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-11A afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "ゼネラル・エレクトリック J79-GE-11A"
+        ],
+        [
+          "f104",
+          "Powerplant: 1 × General Electric J79 afterburning turbojet"
+        ]
+      ],
+      "note": "Variant designation of the J79 is taken from the German engine entry."
+    },
+    "firstFlight": {
+      "value": "1960-10-05",
+      "status": "estimated",
+      "note": "First F-104G flight date as commonly published; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ],
+      "note": "No weapon bay; the cannon is internal."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; bombs, rockets and drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Guns: 1 × 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon, 725 rounds"
+        ],
+        [
+          "f104",
+          "Missiles: 4 × AIM-9 Sidewinder"
+        ],
+        [
+          "f104",
+          "Other: Bombs, rockets, or other stores"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Lockheed F-104G Starfighter (German Air Force)",
+      "status": "derived",
+      "evidence": [
+        [
+          "de104",
+          "Die Bundeswehr nutzte dabei die Versionen F-104G"
+        ]
+      ],
+      "note": "Name with operator qualifier."
+    },
+    "role": {
+      "value": "Interceptor / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "de104",
+          "Die Bundeswehr nutzte dabei die Versionen F-104G in unterschiedlichen Rüstzuständen als Jäger, konventionellen Jagdbomber, Nuklearwaffenträger und zur Seekriegsführung."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-104G was the Starfighter version used by the West German forces as a fighter, conventional fighter-bomber, nuclear strike and maritime aircraft. The Bundeswehr procured 586 F-104G and retired its last Starfighters in May 1991.",
+      "status": "derived",
+      "evidence": [
+        [
+          "de104",
+          "Die Bundeswehr nutzte dabei die Versionen F-104G in unterschiedlichen Rüstzuständen als Jäger, konventionellen Jagdbomber, Nuklearwaffenträger und zur Seekriegsführung."
+        ],
+        [
+          "de104",
+          "(30 F-104F, 586 F-104G, 163 RF-104G und 137 TF‑104G"
+        ],
+        [
+          "de104",
+          "bis zur Ausmusterung am 22. Mai 1991"
+        ]
+      ],
+      "note": "Condensed from the German statements."
+    },
+    "built": {
+      "value": 586,
+      "status": "sourced",
+      "evidence": [
+        [
+          "de104",
+          "(30 F-104F, 586 F-104G, 163 RF-104G und 137 TF‑104G"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-104G procured by the Bundeswehr (Luftwaffe and Marineflieger)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ops",
+          "West Germany received 916 F-104s"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-german-air-force-f-104ac": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "derived",
+          "evidence": [
+            [
+              "de104",
+              "Von Februar 1962 bis Mai 1991 wurden dabei insgesamt"
+            ],
+            [
+              "jg71",
+              "Vom 26. bis 30. April 1962 wurden alle Sabre des Geschwader"
+            ]
+          ],
+          "note": "First unit conversions and flying from 1962; F-104F trainers arrived earlier."
+        },
+        "displayName": {
+          "value": "F-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de104",
+              "bis zur Ausmusterung am 22. Mai 1991"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de104",
+              "Als Jäger wurde der Starfighter in den Jagdgeschwadern 71 und 74, als Jagdbomber in den Jagdbombergeschwadern 31, 32, 33, 34 und 36"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "German F-104G",
+          "status": "derived",
+          "evidence": [
+            [
+              "de104",
+              "Die Bundeswehr nutzte dabei die Versionen F-104G"
+            ]
+          ],
+          "note": "Designation only."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-german-air-force-003": {
+      "tree": "german-air-force",
+      "from": "canadair-sabre-mk56",
+      "to": "f-104g-germany",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "JG 71 gave up its Sabres in April 1962 while preparing to take over the F-104."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "jg71",
+          "Anfang März 1962 wurde ein Vorauskommando unter Führung des Kommandeurs der Technischen Gruppe zur Vorbereitung der Übernahme des Geräts für das Kampfflugzeug F-104 Starfighter"
+        ],
+        [
+          "jg71",
+          "Vom 26. bis 30. April 1962 wurden alle Sabre des Geschwader"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    },
+    "rel-german-air-force-004": {
+      "tree": "german-air-force",
+      "from": "f-86k",
+      "to": "f-104g-germany",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-86K all-weather wing JG 74 received its first Starfighter in May 1964."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "de86",
+          "am 12. Mai 1964 landete so auch der erste für das JG 74 bestimmte Starfighter"
+        ],
+        [
+          "de86",
+          "Fliegerhorst Neuburg, Mai 1961 bis Dezember 1965, F-86K im Jagdgeschwader 74"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

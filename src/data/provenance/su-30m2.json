@@ -1,0 +1,249 @@
+{
+  "id": "su-30m2",
+  "sources": {
+    "e30": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662"
+    },
+    "emkk": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKK&oldid=1386955040"
+    },
+    "r30": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30M2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Su-30M2 (Flanker-G+)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Two-seat multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "The Russian Air Force (VVS) variant is the Su-30M2"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-30M2 is the Russian Air Force version of the Su-30MK2, developed by KnAAPO and first ordered in 2009. It was procured to sustain domestic industry and was less advanced than the Su-30SM. Twenty aircraft were delivered.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "A Su-30MK2 version developed by KnAAPO. The Russian Air Force placed an initial order for the variant in 2009."
+        ],
+        [
+          "emkk",
+          "it was procured to sustain domestic industry and was less advanced than the Su-30SM"
+        ],
+        [
+          "emkk",
+          "20 delivered"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Family figure for the non-canard KnAAPO variant."
+    },
+    "range": {
+      "value": "3,000 km at cruise altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "Range: 3,000 km"
+        ]
+      ],
+      "note": "Family figure for the non-canard KnAAPO variant."
+    },
+    "engine": {
+      "value": "2× Saturn/Lyulka AL-31F afterburning turbofans",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "The engines are two Saturn AL-31F turbofans."
+        ]
+      ],
+      "note": "Engine of the Su-30MK2 on which the variant is based."
+    },
+    "firstFlight": {
+      "value": "2010",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "В 2010 году завершены заводские лётные испытания первого серийного Су-30М2."
+        ]
+      ],
+      "note": "Year in which factory flight tests of the first series aircraft were completed."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "are added for a total of 12"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "are added for a total of 12"
+        ]
+      ],
+      "note": "Station count of the Su-30MK family."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77 missiles; air-to-surface and anti-ship missiles; guided and unguided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "emkk",
+          "Guns: 1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "emkk",
+          "integrated the Kh-31A anti-ship missile"
+        ],
+        [
+          "emkk",
+          "R-77"
+        ]
+      ],
+      "note": "Based on the Su-30MK2 weapon set."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 20,
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "20 delivered; first batch by 2009 and a second by 2012."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Russian Su-30M2",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "emkk",
+          "The Russian Air Force (VVS) variant is the Su-30M2"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-30m2": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2010,
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "Factory tests were completed in September 2010."
+            ]
+          ],
+          "note": "Sources differ: first batch dated by 2009 or delivered in 2010, after factory tests completed in 2010."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r30",
+              "19 Су-30М2 по состоянию на 2024 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Two-seat multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "emkk",
+              "The Russian Air Force (VVS) variant is the Su-30M2"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Initial aircraft from the 2009 contract; further batch delivered by 2012",
+          "status": "derived",
+          "evidence": [
+            [
+              "emkk",
+              "first batch by 2009 and a second by 2012"
+            ]
+          ],
+          "note": "Condensed from the delivery record."
+        },
+        "displayName": {
+          "value": "Su-30M2",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-054": {
+      "tree": "soviet-russian",
+      "from": "su-30-k",
+      "to": "su-30m2",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the early two-seat Su-30 to the later Russian two-seat Su-30M2."
+      },
+      "status": "editorial"
+    }
+  }
+}

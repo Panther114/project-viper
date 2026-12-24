@@ -1,0 +1,241 @@
+{
+  "id": "j-11b-bs",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-11&oldid=1390158575"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-11B: An indigenized derivative of the J-11/Su-27SK"
+        ],
+        [
+          "w",
+          "J-11BS: A tandem-seat trainer variant of the J-11B."
+        ]
+      ],
+      "note": "Designation combined from the variant list.",
+      "value": "Shenyang J-11B and J-11BS"
+    },
+    "role": {
+      "value": "Air-superiority / multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-11B is a multirole variant of the J-11 incorporating Chinese subsystems."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-11B is an indigenised derivative of the J-11 with a Chinese pulse-Doppler radar, avionics and weapons. The first production batch kept the Russian AL-31F engine and later batches adopted the WS-10A. The J-11BS is its tandem-seat trainer variant.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-11B: An indigenized derivative of the J-11/Su-27SK, equipped with a Chinese-made Type 1493 pulse-Doppler radar, avionics and weapon systems."
+        ],
+        [
+          "w",
+          "the first production batch retained the Russian-made AL-31F; later batches adopted the WS-10A."
+        ],
+        [
+          "w",
+          "J-11BS: A tandem-seat trainer variant of the J-11B."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ],
+        [
+          "w",
+          "J-11BS: A tandem-seat trainer variant of the J-11B."
+        ]
+      ],
+      "note": "Single-seat J-11B and tandem-seat J-11BS."
+    },
+    "speed": {
+      "value": "Mach 2.35 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.35 (2,500 km/h, 1,553 mph) at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,530 km range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 3,530 km (2,190 mi, 1,910 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Shenyang WS-10A afterburning turbofans (AL-31F on the first batch)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the first production batch retained the Russian-made AL-31F; later batches adopted the WS-10A."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2004",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The prototype first flew in 2004"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10: 2 under fuselage"
+        ]
+      ],
+      "note": "Only external hardpoints are listed."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10: 2 under fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; PL-8B and PL-12 air-to-air missiles; PL-10 and PL-15 on the upgraded J-11BG; unguided bombs and rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The J-11B may carry the PL-12 and PL-8B air-to-air missiles."
+        ],
+        [
+          "w",
+          "The J-11BG upgrade is capable of PL-15 and PL-10 missiles as well."
+        ],
+        [
+          "w",
+          "Guns: 1× 30 mm (1.18 in) Gryazev-Shipunov GSh-30-1 cannon"
+        ]
+      ],
+      "note": "Bomb and rocket carriage follows the Su-27 standard."
+    },
+    "rcsEstimate": {
+      "value": "7-14 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 270,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "100 J-11A, 180 J-11B and 90 J-11BS"
+        ]
+      ],
+      "note": "180 J-11B and 90 J-11BS in PLAAF service as of 2018; naval J-11BH/BSH are excluded and later production is not counted."
+    },
+    "builtScope": {
+      "value": "PLAAF J-11B and J-11BS",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force: 100 J-11A, 180 J-11B"
+        ]
+      ],
+      "note": "Chinese air force and naval aviation only."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-11b-bs": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2007,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the first production batch entered service in 2007."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "180 J-11B and 90 J-11BS"
+            ],
+            [
+              "w",
+              "Status | In active service |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Air-superiority / multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The J-11B is a multirole variant of the J-11"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-016": {
+      "tree": "plaaf",
+      "from": "j-11a",
+      "to": "j-11b-bs",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The J-11B is an indigenised derivative of the J-11 with a Chinese radar, avionics and weapons and later the WS-10A engine."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-11B: An indigenized derivative of the J-11/Su-27SK"
+        ]
+      ]
+    }
+  }
+}

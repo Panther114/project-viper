@@ -1,0 +1,259 @@
+{
+  "id": "jf-17",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=CAC%2FPAC_JF-17_Thunder&oldid=1392213561"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The CAC/PAC JF-17 Thunder, also known as FC-1 Xiaolong"
+        ]
+      ],
+      "note": "Manufacturer prefixes and name.",
+      "value": "PAC / Chengdu JF-17 Thunder"
+    },
+    "role": {
+      "value": "Light multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-engine lightweight supersonic multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The JF-17 is a single-engine lightweight multirole fighter developed jointly by the Pakistan Aeronautical Complex and Chengdu Aircraft Corporation. The first Pakistan Air Force squadron was inducted in February 2010. Block 2 added air-to-air refuelling, data link, improved avionics and electronic warfare capability.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-engine lightweight supersonic multirole combat aircraft developed jointly by the Pakistan Aeronautical Complex (PAC) and the Chengdu Aircraft Corporation (CAC) of China"
+        ],
+        [
+          "w",
+          "On 18 February 2010, the first JF-17 squadron, No. 26 Black Spiders, was officially inducted into the PAF"
+        ],
+        [
+          "w",
+          "These have an air-to-air refuelling capability, improved avionics, enhanced load carrying capacity, data link, and electronic warfare capabilities."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (single-seat JF-17), 2 (dual-seat JF-17B)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,482 km ferry with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "3,482 km (2,163 mi, 1,880 nmi) with drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Klimov RD-93 afterburning turbofan (RD-93MA on Block 3)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powered by the Russian Klimov RD-93 (JF-17 Blocks 1 and 2) or Klimov RD-93MA (JF-17 Block 3) afterburning turbofan engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2003-08-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight on 25 August 2003."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "1 × 23 mm GSh-23 twin-barrel cannon"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "7 on Block I/II (8 on Block III)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "mounted externally on the aircraft's seven hardpoints"
+        ],
+        [
+          "w",
+          "Hardpoints: 8 (2 × wingtip"
+        ]
+      ],
+      "note": "Seven hardpoints in the text; eight in the Block 3 specification."
+    },
+    "loadout": {
+      "value": "23 mm GSh-23-2 cannon; PL-5, PL-10, SD-10 and PL-15 missiles; guided bombs; anti-ship and standoff weapons; targeting pods",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "23-mm GSh-23-2 twin-barrel autocannon"
+        ],
+        [
+          "w",
+          "PL-5EII"
+        ],
+        [
+          "w",
+          "PL-12AE (SD-10A)"
+        ],
+        [
+          "w",
+          "PL-15/PL-15E"
+        ],
+        [
+          "w",
+          "anti-ship missiles; guided and unguided bombs"
+        ],
+        [
+          "w",
+          "targeting pods can be carried"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 200,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Number built | >200 |"
+        ]
+      ],
+      "note": "Production exceeds 200 aircraft of all blocks; the share excluding Block 3 is not published (plausible 150-200)."
+    },
+    "builtScope": {
+      "value": "JF-17 production, all blocks including dual-seat",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan",
+        "Myanmar",
+        "Nigeria",
+        "Azerbaijan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Azerbaijani Air Forces: 9 delivered"
+        ],
+        [
+          "w",
+          "Myanmar Air Force: 13 delivered"
+        ],
+        [
+          "w",
+          "Nigerian Air Force: 3 delivered"
+        ],
+        [
+          "w",
+          "Pakistan Air Force: 180 delivered"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-jf-17": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2010,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 18 February 2010, the first JF-17 squadron, No. 26 Black Spiders, was officially inducted into the PAF"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Pakistan Air Force: 180 delivered"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Light multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "single-engine lightweight supersonic multirole combat aircraft"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "JF-17 Blocks I and II",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "JF-17 Block 1 — Single-seat variant"
+            ],
+            [
+              "w",
+              "JF-17 Block 2 — Single-seat variant"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JF-17 Block I/II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

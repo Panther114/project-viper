@@ -1,0 +1,312 @@
+{
+  "id": "mirage-5f",
+  "sources": {
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    },
+    "fm5": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=239913627"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "The Dassault Mirage 5 is a French supersonic attack aircraft/fighter-bomber"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage 5F"
+    },
+    "role": {
+      "value": "Strike fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Single-seat ground-attack fighter aircraft for the French Air Force."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage 5 was a simplified attack derivative of the Mirage III. The French Mirage 5F fleet originated in 50 Mirage 5Js ordered by Israel and embargoed by France, to which eight new-built replacements were later added; it served from 1972 to 1994. Pakistan acquired the related Mirage 5PA, with deliveries from January 1973.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "It was derived from Dassault's popular Mirage III fighter"
+        ],
+        [
+          "m5",
+          "50 ex-Israeli Mirage 5Js. Eight aircraft withdrawn for conversion to Mirage 50C for Chile, with eight new-build 5Fs built as replacements."
+        ],
+        [
+          "fm5",
+          "France (de 1972 à 1994)"
+        ],
+        [
+          "m5",
+          "formed No.9 Squadron upon the commencing of delivery in January 1973"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,350 km/h at 12,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Maximum speed: 2,350 km/h"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,250 km combat (hi-lo-hi); 4,000 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Combat range: 1,250 km (780 mi, 670 nmi) hi-lo-hi profile"
+        ],
+        [
+          "m5",
+          "Ferry range: 4,000 km (2,500 mi, 2,200 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Powerplant: 1 × SNECMA Atar 9C afterburning turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "The first Mirage 5 flew on 19 May 1967."
+        ]
+      ],
+      "value": "1967-05-19"
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; bombs; rockets; air-to-air missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "The Mirage 5 retained the IIIE's twin DEFA guns"
+        ],
+        [
+          "m5",
+          "including a variety of bombs, reconnaissance pods or Drop tanks"
+        ]
+      ],
+      "note": "Cannon as retained from the IIIE; stores as listed."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and untreated intakes."
+    },
+    "builtScope": {
+      "value": "French 5F (58) and Pakistani 5PA (28)",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 86,
+      "status": "derived",
+      "evidence": [
+        [
+          "fm5",
+          "ce qui amène à 58 exemplaires"
+        ],
+        [
+          "m5",
+          "Mirage 5PA : Single-seat radarless version of the Mirage 5 for Pakistan; 28 built."
+        ]
+      ],
+      "note": "58 Mirage 5F and 28 Mirage 5PA; 5PA2 and 5PA3 are separate records."
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Pakistan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "fm5",
+          "France (de 1972 à 1994)"
+        ],
+        [
+          "m5",
+          "Mirage 5PA : Single-seat radarless version of the Mirage 5 for Pakistan"
+        ]
+      ],
+      "note": "Operators of the 5F and 5PA."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-5f": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1972,
+          "status": "sourced",
+          "evidence": [
+            [
+              "fm5",
+              "France (de 1972 à 1994)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fm5",
+              "France (de 1972 à 1994)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "Single-seat ground-attack fighter aircraft for the French Air Force."
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French low-level strike variant",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "Single-seat ground-attack fighter aircraft for the French Air Force."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-pakistan-air-force-mirage-5f": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "formed No.9 Squadron upon the commencing of delivery in January 1973"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "about 90 Mirage 5EF, 5F, 5PA in different ROSE Configurations are in active service with the PAF"
+            ]
+          ],
+          "note": "Mirage 5 aircraft including 5PA remain active."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "They came equipped with the AIDA II radar"
+            ],
+            [
+              "m5",
+              "Mirage 5PA : Single-seat radarless version of the Mirage 5 for Pakistan"
+            ]
+          ],
+          "note": "The 5PA carried air-to-air radar and ground-attack stores."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-012": {
+      "tree": "french-air-force",
+      "from": "mirage-iiie",
+      "to": "mirage-5f",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Mirage 5 was derived from the Mirage III as a simplified attack aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "It was derived from Dassault's popular Mirage III fighter"
+        ]
+      ]
+    },
+    "rel-pakistan-air-force-004": {
+      "tree": "pakistan-air-force",
+      "from": "mirage-iiie",
+      "to": "mirage-5f",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Mirage 5PA belongs to the Mirage 5 line derived from the Mirage III."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "It was derived from Dassault's popular Mirage III fighter"
+        ]
+      ]
+    }
+  }
+}

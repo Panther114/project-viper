@@ -1,0 +1,259 @@
+{
+  "id": "f9f-panther",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F9F_Panther&oldid=1387520298"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Grumman F9F-2/4/5 Panther",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Grumman F9F Panther is an early carrier-based jet fighter"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based day fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Grumman designed a single-engined, straight-winged day fighter"
+        ],
+        [
+          "w",
+          "Type | Carrier-based fighter-bomber |"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F9F Panther was Grumman's first jet fighter, a single-engine, straight-wing day fighter with four 20 mm cannon. It was used extensively by the Navy and Marine Corps in Korea, increasingly for ground attack. It was withdrawn from front-line service in 1956 and from reserve use in 1958. Argentina was the only export customer.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "as well as being Grumman's first jet fighter."
+        ],
+        [
+          "w",
+          "Grumman designed a single-engined, straight-winged day fighter that was armed with four 20 mm (0.79 in) cannons"
+        ],
+        [
+          "w",
+          "The Panther was used extensively by the U.S. Navy and Marine Corps in the Korean War."
+        ],
+        [
+          "w",
+          "Panthers became primarily tasked with ground-attack missions"
+        ],
+        [
+          "w",
+          "During 1956, the Panther was withdrawn from frontline combat service"
+        ],
+        [
+          "w",
+          "until 1958"
+        ],
+        [
+          "w",
+          "The aircraft's only export customer was Argentina"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "932 km/h (F9F-5 at 1,500 m)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 503 kn (579 mph, 932 km/h) at 5,000 ft (1,500 m)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,100 km (F9F-5)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,100 nmi (1,300 mi, 2,100 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "F9F-2: Pratt & Whitney J42; F9F-4: Allison J33; F9F-5: Pratt & Whitney J48-P-6A",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "First production version, powered by Pratt & Whitney J42 engine"
+        ],
+        [
+          "w",
+          "greater fuel load and powered by J33 engine"
+        ],
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J48-P-6A turbojet"
+        ]
+      ],
+      "note": "Engines by mark."
+    },
+    "firstFlight": {
+      "value": "1947-11-21",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 21 November 1947"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 8 with a capacity of 3,465 lb"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 8 with a capacity of 3,465 lb"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm AN/M3 cannon; bombs and rockets on underwing racks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.79 in) AN/M3 cannon"
+        ],
+        [
+          "w",
+          "underwing racks for bombs and rockets"
+        ]
+      ]
+    },
+    "built": {
+      "value": 1308,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 1,385 |"
+        ],
+        [
+          "w",
+          "Unarmed photo-reconnaissance version used in Korea, 36 built."
+        ],
+        [
+          "w",
+          "redesignated RF-9D in 1962, 36 built."
+        ],
+        [
+          "w",
+          "Single-engined day fighter prototypes, two built."
+        ],
+        [
+          "w",
+          "Prototype for the F9F-3, one built."
+        ],
+        [
+          "w",
+          "Prototypes used in the development of the F9F-4, two built."
+        ]
+      ],
+      "note": "1,385 built less 5 prototypes, 36 F9F-2P and 36 F9F-5P; includes the 54 F9F-3 later converted to F9F-2 standard."
+    },
+    "builtScope": {
+      "value": "F9F-2 to F9F-5 fighters; photo versions and prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Argentina"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The aircraft's only export customer was Argentina"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f9f-panther": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "| May 1949 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1958, U.S. Navy"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Grumman designed a single-engined, straight-winged day fighter"
+            ],
+            [
+              "w",
+              "Type | Carrier-based fighter-bomber |"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

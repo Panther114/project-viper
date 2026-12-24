@@ -1,0 +1,263 @@
+{
+  "id": "f-4e-kurnass-2000",
+  "create": true,
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "F-4E Kurnass 2000",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Modernized Israeli F-4Es, AN/APG-76 radar."
+        ]
+      ],
+      "note": "Designation as used in the source."
+    },
+    "builtScope": {
+      "value": "Israeli F-4E airframes upgraded",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Strike / multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "the ability to deploy Popeye missil"
+        ]
+      ],
+      "note": "Strike-oriented modernisation."
+    },
+    "summary": {
+      "value": "The Kurnass 2000 was the Israeli modernisation of the F-4E with the APG-76 radar, new mission computer, HOTAS controls and Popeye missile capability. The upgraded aircraft first flew in July 1987, entered service in 1989 and was retired in 2004.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "The upgraded aircraft first flew on 15 July 1987 and was formally accepted on 11 August 1987."
+        ],
+        [
+          "f4x",
+          "The main updates involved the APG-76 radar, Elbit ACE-3 mission computer, HOTAS"
+        ],
+        [
+          "f4v",
+          "Entered service in 1989, retired in 2004."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "A planned program to replace the original General Electric J79 engines with the Pratt & Whitney PW1120 was cancelled"
+        ]
+      ],
+      "note": "The planned PW1120 engine change was cancelled."
+    },
+    "firstFlight": {
+      "value": "1987-07-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4x",
+          "The upgraded aircraft first flew on 15 July 1987"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; Python 3 and other air-to-air missiles; Popeye and standoff weapons; bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Israeli F-4 Kurnass 2000 carried Python-3"
+        ],
+        [
+          "f4x",
+          "the ability to deploy Popeye missil"
+        ],
+        [
+          "f4v",
+          "Support for standoff weapons became standard"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 53,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4x",
+          "53 F-4E Kurnass 2000"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "Modernized Israeli F-4Es"
+        ]
+      ]
+    },
+    "name": {
+      "value": "F-4E Kurnass 2000",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell Douglas / Israel Aircraft Industries",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-f-4e-kurnass-2000": {
+      "tree": "israeli-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1989,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4v",
+              "Entered service in 1989, retired in 2004."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4v",
+              "Entered service in 1989, retired in 2004."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Strike / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "the ability to deploy Popeye missil"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-4E modernised to Kurnass 2000 standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "the fleet was updated to Kurnass 2000 standards."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-4E Kurnass 2000",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-f-4e-kurnass-2000": {
+      "tree": "israeli-air-force",
+      "from": "f-4e",
+      "to": "f-4e-kurnass-2000",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The Kurnass 2000 was an upgrade of the existing F-4E Kurnass fleet."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4x",
+          "the fleet was updated to Kurnass 2000 standards."
+        ]
+      ]
+    }
+  }
+}

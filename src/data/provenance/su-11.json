@@ -1,0 +1,250 @@
+{
+  "id": "su-11",
+  "sources": {
+    "e11": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-11&oldid=1338776365"
+    },
+    "r11": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-11&oldid=146373966"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-11",
+      "status": "derived",
+      "evidence": [
+        [
+          "e11",
+          "The Su-11 was an upgraded version of the Sukhoi Su-9"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "r11",
+          "всепогодный истребитель-перехватчик"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-11 was an upgraded version of the Su-9 with a longer nose for the Oryol radar, a more powerful engine and two R-98 missiles. Development problems and accidents delayed squadron service until 1964, and only about 108 aircraft were delivered. The design bureau regarded it as much inferior to the following Su-15.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e11",
+          "had a longer nose to accommodate the more powerful 'Oryol'"
+        ],
+        [
+          "e11",
+          "replaced by a pair of R-98"
+        ],
+        [
+          "e11",
+          "Development problems and accidents delayed squadron introduction"
+        ],
+        [
+          "e11",
+          "after about 108 aircraft had been delivered"
+        ],
+        [
+          "e11",
+          "much inferior to the far more formidable Su-15"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e11",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.2 (2,340 km/h at 12,000 m)",
+      "status": "derived",
+      "evidence": [
+        [
+          "e11",
+          "Maximum speed: Mach 2.2"
+        ],
+        [
+          "r11",
+          "Максимальная скорость: 2 340км/ч на 12 000 м"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,350 km on internal fuel / 1,800 km with drop tanks; combat radius 500 km",
+      "status": "derived",
+      "evidence": [
+        [
+          "r11",
+          "без ПТБ: 1 350 км"
+        ],
+        [
+          "r11",
+          "с ПТБ: 1 800 км"
+        ],
+        [
+          "r11",
+          "Боевой радиус: 500 км"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Lyulka AL-7F-2 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e11",
+          "Powerplant: 1 × Lyulka AL-7F-2 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1958-12-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r11",
+          "прототипа Т47-3 состоялся 25 декабря 1958 года"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r11",
+          "Объём подвесных топливных баков: 2 × 600 л"
+        ]
+      ],
+      "note": "Stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "r11",
+          "Объём подвесных топливных баков: 2 × 600 л"
+        ],
+        [
+          "r11",
+          "2 × К-8М"
+        ]
+      ],
+      "note": "Two missile pylons and two drop-tank stations."
+    },
+    "loadout": {
+      "value": "2× R-98MR/R-98MT (K-8M) radar- and infrared-guided missiles; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e11",
+          "usually one R-98MR semi-active radar homing and one R-98MT infrared guided"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 108,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e11",
+          "after about 108 aircraft had been delivered"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production Su-11",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r11",
+          "три истребительных полка авиации ПВО"
+        ]
+      ],
+      "note": "Only Soviet units are listed as operators."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-11": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e11",
+              "until 1964 and only small number of aircraft were delivered"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e11",
+              "The last Su-11s left front-line service around 1983."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "r11",
+              "всепогодный истребитель-перехватчик"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-018": {
+      "tree": "soviet-russian",
+      "from": "su-9",
+      "to": "su-11",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Su-11 was an upgraded Su-9 with a new radar, a more powerful engine and R-98 missiles."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e11",
+          "The Su-11 was an upgraded version of the Sukhoi Su-9"
+        ]
+      ]
+    }
+  }
+}

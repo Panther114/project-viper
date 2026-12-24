@@ -1,0 +1,243 @@
+{
+  "id": "f3b",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell F3H-2 / F-3B Demon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "and the F3H-2 changed to F-3B."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat strike fighter version"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-3B was the 1962 designation of the F3H-2, the single-seat strike fighter version of the Demon. It retained the Sidewinder and Sparrow capability of the earlier -2M and -2N marks and added a 6,000 lb load of bombs or rockets. The first F3H-2s deployed in March 1956, and the final Demon squadron converted to the F-4 Phantom II in September 1964.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "and the F3H-2 changed to F-3B."
+        ],
+        [
+          "w",
+          "Single-seat strike fighter version, retaining Sidewinder and Sparrow capability of the"
+        ],
+        [
+          "w",
+          "adding payload of 6,000 lb (2,730 kg) bombs or rockets"
+        ],
+        [
+          "w",
+          "the first of which being deployed during March 1956"
+        ],
+        [
+          "w",
+          "traded their F-3s for F-4 Phantom IIs"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,152 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 716 mph (1,152 km/h, 622 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,370 mi (2,200 km, 1,190 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Allison J71-A-2E",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J71-A-2E afterburning turbojet engine"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6,000 lb (2,700 kg) of external stores"
+        ]
+      ],
+      "note": "No weapon bay; armament is cannon and external stores."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Demon was flown as the U.S. Navy's front-line fighter up until 1962"
+        ]
+      ],
+      "note": "The page records U.S. Navy front-line service only and no export."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "On 7 August 1951, the XF3H-1 performed its maiden flight"
+        ]
+      ],
+      "note": "No page consulted dates the first flight of this mark; the XF3H-1 flew on 7 August 1951 and F3H-2 deliveries began before the March 1956 deployment. Plausible range 1955-1956."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "6,000 lb (2,700 kg) of external stores"
+        ]
+      ],
+      "note": "Station count is not published on the page consulted; underwing and fuselage stations for missiles, bombs, rockets and tanks. Plausible range 4-8."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-7 Sparrow; AIM-9 Sidewinder; bombs and rockets (2,700 kg)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4x 20 mm (0.787 in) Colt Mk 12 cannon with 150 rpg"
+        ],
+        [
+          "w",
+          "Missiles: 4x AIM-7 Sparrow or 4x AIM-9 Sidewinder"
+        ],
+        [
+          "w",
+          "Bombs: 6,000 lb (2,700 kg) of external stores"
+        ]
+      ]
+    },
+    "built": {
+      "value": 239,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the U.S. Navy placed an order for 239 F3H-2s"
+        ],
+        [
+          "w",
+          "adding payload of 6,000 lb (2,730 kg) bombs or rockets. 239 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F3H-2",
+      "status": "editorial"
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "5-11 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f3b": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the first of which being deployed during March 1956"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During September 1964, the final Demon-equipped squadron"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Single-seat strike fighter version"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F3H-2 Demon (later F-3B)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f3b": {
+      "tree": "united-states",
+      "from": "f3h-2n",
+      "to": "f3b",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F3H-2 was a strike fighter version of the Demon that retained the missile capability of the -2M and -2N."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "retaining Sidewinder and Sparrow capability of the"
+        ]
+      ]
+    }
+  }
+}

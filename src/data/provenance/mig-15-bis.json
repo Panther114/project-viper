@@ -1,0 +1,407 @@
+{
+  "id": "mig-15-bis",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "developed by Mikoyan-Gurevich OKB"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-15 and MiG-15bis"
+    },
+    "role": {
+      "value": "Jet fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Fighter-bomber modifications were dubbed \"IB\", \"SD-21\", and \"SD-5\"."
+        ]
+      ],
+      "note": "Fighter with fighter-bomber modifications of the bis."
+    },
+    "summary": {
+      "value": "The MiG-15 was a swept-wing jet fighter developed from experience with the straight-wing MiG-9 and powered by engines derived from British designs. The MiG-15bis, which entered service in early 1950 with the Klimov VK-1 engine, was the improved standard version. The family saw large-scale combat over Korea and was also built under licence in Czechoslovakia and Poland.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Designers at MiG's OKB-155 started with the earlier MiG-9 jet fighter. The new fighter used Klimov's British-derived engines, swept wings"
+        ],
+        [
+          "m15",
+          "An improved variant, the MiG-15bis (\"second\"), entered service in early 1950 with a Klimov VK-1 engine"
+        ],
+        [
+          "m15",
+          "It was also built under license in Czechoslovakia as the S-102 (MiG-15, 821 aircraft)"
+        ],
+        [
+          "m15",
+          "The MiG-15 threat forced the Far East Air Forces to cancel B-29 daylight raids"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m15",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,076 km/h at sea level (Mach 0.87), MiG-15bis",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Maximum speed: 1,076 km/h (669 mph, 581 kn) at sea level"
+        ],
+        [
+          "m15",
+          "Maximum speed: Mach 0.87 at sea level"
+        ]
+      ],
+      "note": "MiG-15bis figure."
+    },
+    "range": {
+      "value": "2,520 km ferry with drop tanks (MiG-15bis)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Ferry range: 2,520 km"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "MiG-15: 1× Klimov RD-45F; MiG-15bis: 1× Klimov VK-1 turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "First production version powered by a Klimov RD-45F. Entered service as the MiG-15."
+        ],
+        [
+          "m15",
+          "Powerplant: 1 × Klimov VK-1 centrifugal-flow turbojet"
+        ]
+      ],
+      "note": "Combined from the variant list and specification table."
+    },
+    "firstFlight": {
+      "value": "1947-12-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m15",
+          "Its first flight was 30 December 1947"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "1 × 37 mm Nudelman N-37 autocannon in the lower right fuselage"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m15",
+          "Hardpoints: 2 , with provisions to carry combinations of:"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 37 mm N-37 cannon; 2× 23 mm NR-23 cannon; 100 kg bombs, unguided rockets or drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m15",
+          "1 × 37 mm Nudelman N-37 autocannon in the lower right fuselage"
+        ],
+        [
+          "m15",
+          "2 × 23 mm Nudelman-Rikhter NR-23 autocannon in the lower left fuselage"
+        ],
+        [
+          "m15",
+          "Bombs: 100 kg (220 lb) bombs"
+        ],
+        [
+          "m15",
+          "Other: drop tanks, or unguided rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 9696,
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "The USSR built 1344 MiG-15, 8352 MiG-15bis and 3434 two-seaters."
+        ]
+      ],
+      "note": "1,344 MiG-15 plus 8,352 MiG-15bis built in the USSR; two-seaters and licence production excluded."
+    },
+    "builtScope": {
+      "value": "Soviet-built single-seat MiG-15 and MiG-15bis",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Angola",
+        "Bulgaria",
+        "Cambodia",
+        "China",
+        "Republic of the Congo",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Finland",
+        "Guinea",
+        "Hungary",
+        "Indonesia",
+        "Iraq",
+        "Mali",
+        "Morocco",
+        "Mongolia",
+        "Mozambique",
+        "Nigeria",
+        "North Korea",
+        "Vietnam",
+        "Pakistan",
+        "Poland",
+        "Romania",
+        "Somalia",
+        "Sri Lanka",
+        "Syria",
+        "Uganda",
+        "Yemen"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Former operators\n[edit | edit source]\nAfghanistan"
+        ],
+        [
+          "m15",
+          "Afghan Air Force\nAlbania\nAlbanian Air Force\nAlgeria\nAlgerian Air Force\nAngola"
+        ],
+        [
+          "m15",
+          "Bulgaria\nBulgarian Air Force\nCambodia\nRoyal Cambodian Air Force\nChina"
+        ],
+        [
+          "m15",
+          "Republic of the Congo\nCongolese Air Force\nCuba"
+        ],
+        [
+          "m15",
+          "East Germany\nAir Forces of the National People's Army\nEgypt\nEgyptian Air Force\nFinland\nFinnish Air Force\nGuinea\nGuinea Air Force"
+        ],
+        [
+          "m15",
+          "Indonesia\nIndonesian Air Force\nIraq\nIraqi Air Force"
+        ],
+        [
+          "m15",
+          "Mali\nMalian Air Force\nMorocco\nRoyal Moroccan Air Force\nMongolia"
+        ],
+        [
+          "m15",
+          "Mozambique\nMozambique Air Force\nNigeria\nNigerian Air Force"
+        ],
+        [
+          "m15",
+          "Pakistan\nPakistan Air Force\nPoland\nPolish Air Force\nPolish Navy\nRomania"
+        ],
+        [
+          "m15",
+          "Somalia\nSomali Aeronautical Corps"
+        ],
+        [
+          "m15",
+          "Soviet Union\nSoviet Air Forces\nSoviet Air Defence Forces"
+        ],
+        [
+          "m15",
+          "Sri Lanka\nSri Lanka Air Force\nSyria\nSyrian Air Force\nUganda"
+        ]
+      ],
+      "note": "Operator list of the MiG-15 family; some operators (for example Finland and Pakistan) may have used only two-seat trainers, which the list does not distinguish. The United States test programme is omitted."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-15-bis": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "rm15",
+              "1949 год"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "Former operators\n[edit | edit source]\nAfghanistan"
+            ],
+            [
+              "m15",
+              "Soviet Union\nSoviet Air Forces"
+            ]
+          ],
+          "note": "The Soviet Union is listed among former operators."
+        },
+        "operatorRole": {
+          "value": "Jet fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "Fighter-bomber modifications were dubbed \"IB\", \"SD-21\", and \"SD-5\"."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-plaaf-mig-15-bis": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1950,
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "In February 1950, the 50th Fighter Aviation Division (50 IAD) of the Soviet Air Defence Forces, equipped with the MiG-15bis, was deployed to southern China"
+            ]
+          ],
+          "note": "Soviet MiG-15bis units began training Chinese pilots in China in 1950."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "Former operators\n[edit | edit source]\nAfghanistan"
+            ],
+            [
+              "m15",
+              "China\nPeople's Liberation Army Air Force"
+            ]
+          ],
+          "note": "China is listed among former operators."
+        },
+        "operatorRole": {
+          "value": "Jet fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "Fighter-bomber modifications were dubbed \"IB\", \"SD-21\", and \"SD-5\"."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "MiG-15bis and MiG-15 (Chinese designation J-2)",
+          "status": "derived",
+          "evidence": [
+            [
+              "m15",
+              "the Soviet Union delivered hundreds of MiG-15s to China, where they received the designation J-2"
+            ]
+          ],
+          "note": "Both marks share the placement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-004": {
+      "tree": "soviet-russian",
+      "from": "mig-9",
+      "to": "mig-15-bis",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The MiG-9 was quickly replaced by the MiG-15."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m9",
+          "The MiG-9 was quickly replaced by the MiG-15."
+        ]
+      ]
+    },
+    "rel-soviet-russian-005": {
+      "tree": "soviet-russian",
+      "from": "la-15",
+      "to": "mig-15-bis",
+      "value": {
+        "type": "competed_against",
+        "rationale": "The La-15 competed with the MiG-15, which was favoured for mass production."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "la",
+          "a combination of easier manufacture and lower costs led to the MiG-15 being favoured"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-15&oldid=1391019961"
+    },
+    "rm15": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-15&oldid=156415339"
+    },
+    "m9": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-9&oldid=1385468173"
+    },
+    "la": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lavochkin_La-15&oldid=1373635950"
+    }
+  }
+}

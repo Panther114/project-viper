@@ -1,0 +1,407 @@
+{
+  "id": "mig-21-f-f13",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-21F and MiG-21F-13"
+    },
+    "role": {
+      "value": "Light supersonic day fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Short-range day fighter; the MiG-21F-13 was the first MiG-21 model to be produced in large numbers."
+        ],
+        [
+          "m21v",
+          "Single-seat day fighter aircraft."
+        ]
+      ],
+      "note": "Light and supersonic describe the design; the source states a short-range day fighter."
+    },
+    "summary": {
+      "value": "The MiG-21F and F-13 were the first production versions of the MiG-21, short-range day fighters without radar. The F-13 carried one 30 mm cannon instead of two and added K-13 air-to-air missiles. It was the first MiG-21 model produced in large numbers and was also built under licence in Czechoslovakia.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "It was the first production aircraft, with 93 machines being made"
+        ],
+        [
+          "r21",
+          "Радиолокатора не было. Выпускался с 1960 по 1965 год"
+        ],
+        [
+          "m21v",
+          "the MiG-21F-13 had only one NR-30 cannon on the starboard side, with only 60 rounds; however, it added the capability to use the K-13 missile system"
+        ],
+        [
+          "m21v",
+          "the MiG-21F-13 version was manufactured under license by Aero Vodochody in Czechoslovakia"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "about Mach 2.05",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Family figure (MiG-21bis and PFM tables); MiG-21F/F-13 performance was not separately documented."
+    },
+    "range": {
+      "value": "1,200-1,700 km",
+      "status": "estimated",
+      "note": "Family range with and without drop tank; no F/F-13 specific figure was verified."
+    },
+    "engine": {
+      "value": "MiG-21F: 1× Tumansky R-11F-300; MiG-21F-13: 1× R-11F-300 or R-11F2-300 (sources differ)",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Двигатель Р-11Ф-300, тяга без форсажа — 3880 кгс"
+        ],
+        [
+          "r21",
+          "Двигатель Р-11Ф2-300, тяга без форсажа — 3950 кгс"
+        ]
+      ],
+      "note": "Russian Wikipedia gives the R-11F2-300 for the F-13; other accounts give the R-11F-300 as built."
+    },
+    "firstFlight": {
+      "value": "1958-05-20",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "В 1958 году были построены три Е-6, а первый полёт новой машины состоялся 20 мая."
+        ]
+      ],
+      "note": "First flight of the Ye-6 that preceded the production MiG-21F."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "had only one NR-30 cannon on the starboard side"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "под фюзеляжем на центральном пилоне самолёт мог нести подвесной топливный бак"
+        ],
+        [
+          "r21",
+          "подвешивать на подкрыльевых пилонах управляемые ракеты «воздух-воздух» К-13 (Р-3С)"
+        ]
+      ],
+      "note": "Two underwing pylons and one centreline station for the drop tank."
+    },
+    "loadout": {
+      "value": "MiG-21F: 2× 30 mm NR-30 cannon; MiG-21F-13: 1× NR-30 cannon and 2× K-13 (R-3S) missiles; bombs, S-5 and S-24 rockets, drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "subsequent aircraft were armed with two 30-mm NR-30 cannons 60 shells each"
+        ],
+        [
+          "m21v",
+          "it added the capability to use the K-13 missile system, of which two could be carried on underwing hardpoints"
+        ],
+        [
+          "r21",
+          "блоков неуправляемых ракет С-5 (по 16 ракет в каждом блоке), ракет С-24, бомб"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 800,
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "with 93 machines being made"
+        ],
+        [
+          "r21",
+          "построено 513 самолетов"
+        ],
+        [
+          "m21v",
+          "built a total of 194 planes during this period"
+        ]
+      ],
+      "note": "93 MiG-21F and 513 MiG-21F-13 built in the USSR plus 194 Czechoslovak S-106; Russian Wikipedia gives 83 for the MiG-21F (total 790)."
+    },
+    "builtScope": {
+      "value": "Soviet MiG-21F and F-13 and Czechoslovak S-106; Chinese J-7 copies excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Albania",
+        "Bulgaria",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Finland",
+        "Hungary",
+        "Indonesia",
+        "Iraq",
+        "North Korea",
+        "Poland",
+        "Romania",
+        "Syria",
+        "Vietnam",
+        "Yugoslavia",
+        "China",
+        "Afghanistan",
+        "Algeria",
+        "Cuba",
+        "India"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "Алжир — ВВС Алжира получили 40 МиГ-21Ф-13"
+        ],
+        [
+          "r21",
+          "получили в 1973 г. 40 МиГ-21Ф-13"
+        ],
+        [
+          "r21",
+          "19-й истребительный авиаполк получил 12 МиГ-21Ф-13"
+        ],
+        [
+          "r21",
+          "СССР поставил Венгрии 48 истребителей МиГ-21Ф-13"
+        ],
+        [
+          "r21",
+          "первые МиГ-21Ф-13 получил авиаполк JG-8"
+        ],
+        [
+          "r21",
+          "20 МиГ-21Ф-13 и 2 МиГ-21У были получены в 1962 г."
+        ],
+        [
+          "r21",
+          "получил свои первые 16 МиГ-21Ф-13"
+        ],
+        [
+          "r21",
+          "первые МиГ-21Ф-13 Польские ВВС получили в 1961 году"
+        ],
+        [
+          "r21",
+          "22 МиГ-21Ф-13 поставлено в 1963—1986 г."
+        ],
+        [
+          "r21",
+          "ВВС Югославии начали получать МиГ-21"
+        ]
+      ],
+      "note": "Most are documented as F-13 users; Albania, North Korea, Romania, Syria and Vietnam are retained without variant-specific documentation."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-21-f-f13": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "| 1959 (MiG-21F)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "The Soviet Air Forces are listed as a historical user."
+        },
+        "operatorRole": {
+          "value": "Light supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "Short-range day fighter; the MiG-21F-13 was the first MiG-21 model to be produced in large numbers."
+            ]
+          ],
+          "note": "Role wording condensed from a short-range day fighter."
+        }
+      }
+    },
+    "pl-plaaf-mig-21-f-f13": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "estimated",
+          "evidence": [
+            [
+              "m21v",
+              "the handful of MiG-21F-13s supplied from the USSR"
+            ]
+          ],
+          "note": "A handful of Soviet MiG-21F-13s were supplied before relations broke down; delivery around 1961-1962 is assumed. Licence-built J-7 production dates from 1966."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No statement on withdrawal of the Soviet-supplied aircraft was found; retirement is near certain given their age."
+        },
+        "operatorRole": {
+          "value": "Light supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "Short-range day fighter"
+            ]
+          ],
+          "note": "Role wording condensed from a short-range day fighter."
+        },
+        "displayName": {
+          "value": "MiG-21F-13",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-indian-air-force-mig-21-f-f13": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "In 1963, the MiG-21 became the first supersonic fighter aircraft to enter service with the IAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "Indian Air Force – retired from operational service on 26 September 2025"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Light supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21",
+              "In 1963, the MiG-21 became the first supersonic fighter aircraft to enter service with the IAF."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "MiG-21F-13 (Type 74)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-008": {
+      "tree": "soviet-russian",
+      "from": "mig-19-s",
+      "to": "mig-21-f-f13",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive generations of Mikoyan-Gurevich supersonic fighters."
+      },
+      "status": "editorial"
+    },
+    "rel-plaaf-003": {
+      "tree": "plaaf",
+      "from": "j-5",
+      "to": "mig-21-f-f13",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the subsonic J-5 to the supersonic MiG-21F-13 in Chinese service."
+      },
+      "status": "editorial"
+    },
+    "rel-indian-air-force-006": {
+      "tree": "indian-air-force",
+      "from": "mystere-iv",
+      "to": "mig-21-f-f13",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mystère IVA to the first supersonic fighter of the Indian Air Force."
+      },
+      "status": "editorial"
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

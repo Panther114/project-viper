@@ -1,0 +1,222 @@
+{
+  "id": "f9f-8p",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F9F-8P Cougar",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Grumman",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Grumman F9F-8P / RF-9J Cougar",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Photo-reconnaissance versions built from F9F-8s; later redesignated RF-9J"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based photo-reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 110 F9F-8Ps (photo-reconnaissance) were produced"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F9F-8P was the photo-reconnaissance version of the Cougar, with an extensively modified nose carrying cameras. A total of 110 were produced. The aircraft were withdrawn to reserve squadrons after 1960 and redesignated RF-9J in 1962.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 110 F9F-8Ps (photo-reconnaissance) were produced with an extensively modified nose carrying cameras."
+        ],
+        [
+          "w",
+          "They were withdrawn after 1960 to reserve squadrons."
+        ],
+        [
+          "w",
+          "remaining F9F-6P and F9F-8P aircraft were re-designated RF-9F and RF-9J respectively"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat Cougar airframe."
+    },
+    "speed": {
+      "value": "about 1,000 km/h",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 654 mph (1,053 km/h, 568 kn) at sea level"
+        ]
+      ],
+      "note": "No F9F-8P figure published; the camera nose lengthens the F9F-8 airframe. Plausible range 950-1,040 km/h."
+    },
+    "range": {
+      "value": "about 1,900 km ferry",
+      "status": "estimated",
+      "note": "No F9F-8P figure published. Plausible range 1,600-2,000 km."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J48",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Photo-reconnaissance versions built from F9F-8s"
+        ]
+      ],
+      "note": "F9F-8 airframe engine family; mark not stated."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "note": "No first-flight date found. Plausible range 1954-1955."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an extensively modified nose carrying cameras"
+        ]
+      ],
+      "note": "No weapon bay; camera nose."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "External tank stations only, not documented (0-4)."
+    },
+    "loadout": {
+      "value": "Cameras; unarmed",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an extensively modified nose carrying cameras"
+        ]
+      ],
+      "note": "The nose was rebuilt for cameras; guns are not mentioned for this version."
+    },
+    "built": {
+      "value": 110,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 110 F9F-8Ps (photo-reconnaissance) were produced"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F9F-8P",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two F9F-8T trainers were acquired in 1962"
+        ],
+        [
+          "w",
+          "F9F-8Bs from VA-192 and an F9F-8P of VFP-61"
+        ]
+      ],
+      "note": "The only export Cougars were F9F-8T trainers."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F9F-8; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f9f-8p": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "F9F-8Bs from VA-192 and an F9F-8P of VFP-61"
+            ]
+          ],
+          "note": "Squadron entry is not dated in the sources consulted; an F9F-8P of VFP-61 is recorded in 1957. Plausible range 1955-1957."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "They were withdrawn after 1960 to reserve squadrons."
+            ]
+          ],
+          "note": "Withdrawn to reserve squadrons after 1960; no Cougar remains in service."
+        },
+        "operatorRole": {
+          "value": "Carrier-based photo-reconnaissance aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "A total of 110 F9F-8Ps (photo-reconnaissance) were produced"
+            ]
+          ]
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f9f-8p": {
+      "tree": "united-states",
+      "from": "f9f-8",
+      "to": "f9f-8p",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F9F-8P was a photo-reconnaissance version built from the F9F-8."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Photo-reconnaissance versions built from F9F-8s"
+        ]
+      ]
+    }
+  }
+}

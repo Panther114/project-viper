@@ -1,0 +1,230 @@
+{
+  "id": "swift-fr5",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Supermarine Swift FR.5",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The next in the line, the FR Mk 5"
+        ]
+      ],
+      "note": "Maker name added."
+    },
+    "role": {
+      "value": "Low-level fighter reconnaissance",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "to allow a reconnaissance role"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "summary": {
+      "value": "The Swift FR.5 was a fighter-reconnaissance development of the Swift with a longer nose carrying cameras and twin ADEN cannon. It first flew in 1955, entered service the following year with two squadrons in RAF Germany, and was replaced by the Hunter FR.10, leaving RAF service in 1961.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the FR Mk 5, had a longer nose to accommodate a number of cameras to allow a reconnaissance role"
+        ],
+        [
+          "w",
+          "It first flew in 1955 and entered service the following year"
+        ],
+        [
+          "w",
+          "was eventually replaced by the Hunter FR.10, with the FR.5 leaving RAF service entirely in 1961."
+        ],
+        [
+          "w",
+          "based with two squadrons that were assigned to RAF Germany."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,150 km/h at sea level",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 620 kn (710 mph, 1,150 km/h) at sea level"
+        ]
+      ],
+      "note": "Reheated Avon 114 airframe."
+    },
+    "range": {
+      "value": "1,014.0 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 547.5 nmi (630.1 mi, 1,014.0 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Avon 114",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "powered by a Rolls-Royce Avon 114 afterburning turbojet engine, armed with two 30-mm ADEN cannons."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It first flew in 1955 and entered service the following year"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay on the airframe."
+    },
+    "externalSlots": {
+      "value": "0-2",
+      "status": "estimated",
+      "note": "External fuel tank stations are not enumerated in the source."
+    },
+    "loadout": {
+      "value": "2× 30 mm ADEN; nose reconnaissance cameras",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "armed with two 30-mm ADEN cannons."
+        ],
+        [
+          "w",
+          "to accommodate three cameras"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related Swift F.1/2/4; no public measurement.",
+      "value": "4-8 m²"
+    },
+    "built": {
+      "value": 94,
+      "status": "estimated",
+      "note": "About 94 FR.5 (new and converted) is the commonly published figure; not stated in the cited page."
+    },
+    "builtScope": {
+      "value": "FR.5 aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "that was operated by the Royal Air Force (RAF)."
+        ]
+      ],
+      "note": "RAF only."
+    },
+    "name": {
+      "value": "Swift FR.5",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Supermarine Aviation Works",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-swift-fr5": {
+      "tree": "royal-air-force",
+      "column": "Strike",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "It first flew in 1955 and entered service the following year"
+            ]
+          ],
+          "note": "1955 plus one year."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "with the FR.5 leaving RAF service entirely in 1961."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Low-level fighter reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "to allow a reconnaissance role"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "Swift FR.5",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-swift-fr5": {
+      "tree": "royal-air-force",
+      "from": "swift-fighter",
+      "to": "swift-fr5",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The FR.5 was a lengthened-nose reconnaissance variant of the Swift fighter."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the FR Mk 5, had a longer nose to accommodate a number of cameras to allow a reconnaissance role"
+        ]
+      ]
+    }
+  }
+}

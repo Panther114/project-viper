@@ -1,0 +1,238 @@
+{
+  "id": "su-15",
+  "sources": {
+    "e15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-15&oldid=1384725034"
+    },
+    "r15": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-15&oldid=152258961"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-15",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "The Sukhoi Su-15 (NATO reporting name: Flagon)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Twin-engine supersonic interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "is a twinjet supersonic interceptor aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-15 was a twin-engine supersonic interceptor designed to replace the Su-11 and Su-9. Side-mounted intakes freed the nose for a large search radar, and primary armament was the R-8 (later R-98) missile. It was never exported and formed a significant part of the Soviet air defence interceptor force.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "The Su-15 was designed to replace the Sukhoi Su-11 and Sukhoi Su-9"
+        ],
+        [
+          "e15",
+          "The change allowed room in the nose for a powerful search radar"
+        ],
+        [
+          "e15",
+          "Primary armament of the Su-15 was the R-8/K-8"
+        ],
+        [
+          "e15",
+          "was never exported to the Warsaw Pact or any other country"
+        ],
+        [
+          "e15",
+          "The Su-15 formed a significant part of the V-PVO's interceptor force"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.1 (2,230 km/h at altitude)",
+      "status": "derived",
+      "evidence": [
+        [
+          "r15",
+          "на высоте: 2230 км/ч на 13 000 м"
+        ]
+      ],
+      "note": "Figure published for the later Su-15TM; early versions were comparable."
+    },
+    "range": {
+      "value": "About 1,300-1,550 km practical range",
+      "status": "estimated",
+      "note": "No early-version figure was obtained; the later Su-15TM table gives 1,380 km."
+    },
+    "engine": {
+      "value": "2× Tumansky R-11F2S-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "two powerful turbojet engines, initially the Tumansky R-11F2S-300"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1962-05-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "the prototype first flew on 30 May 1962"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "Early models carried two missiles"
+        ]
+      ],
+      "note": "Weapons are carried on external pylons."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Two to four missile pylons plus fuselage tank stations depending on production series."
+    },
+    "loadout": {
+      "value": "2-4× R-8M/R-98 radar- and infrared-guided missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "Early models carried two missiles, but 'Flagon-D' and later versions could carry four."
+        ],
+        [
+          "e15",
+          "made in both infrared and semi-active radar homing versions"
+        ]
+      ],
+      "note": "Condensed from the armament description."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 560,
+      "status": "estimated",
+      "note": "About 1,300 Su-15 of all versions were built, including 450 Su-15TM and two trainer versions; no separate baseline total was found. Plausible range 500-700."
+    },
+    "builtScope": {
+      "value": "single-seat Su-15 before the Su-15T (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "the Su-15 was abruptly retired from the new Russian Air Force in 1994"
+        ],
+        [
+          "e15",
+          "Ukrainian Air Force retired in 1996."
+        ]
+      ],
+      "note": "Successor states inherited the fleet."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-15": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e15",
+              "It entered service in 1965"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e15",
+              "Russian Air Force retired all from front line duty in 1994"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "e15",
+              "is a twinjet supersonic interceptor aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-019": {
+      "tree": "soviet-russian",
+      "from": "su-11",
+      "to": "su-15",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Su-15 was designed to replace the Su-11 and Su-9 interceptors."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "The Su-15 was designed to replace the Sukhoi Su-11 and Sukhoi Su-9"
+        ]
+      ]
+    },
+    "rel-soviet-russian-028": {
+      "tree": "soviet-russian",
+      "from": "yak-28p",
+      "to": "su-15",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Both types were twin-engine supersonic interceptors of the Soviet air defence forces in the same generation."
+      },
+      "status": "editorial"
+    }
+  }
+}

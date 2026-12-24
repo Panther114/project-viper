@@ -1,0 +1,252 @@
+{
+  "id": "mirage-2000-5f",
+  "sources": {
+    "m2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+    },
+    "fm2": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "The upgraded aircraft were redesignated Mirage 2000-5F"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage 2000-5F"
+    },
+    "role": {
+      "value": "Air-defense interceptor fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "it was designed only for France's defense needs"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage 2000-5F is an upgrade of 37 French Mirage 2000Cs with the multi-target RDY radar, MICA missiles and new cockpit displays. It entered French service in the late 1990s. France delivered aircraft to Ukraine from February 2025.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "in 1993, the AdA decided to upgrade 37 of their existing Mirage 2000s to the 2000-5 specification"
+        ],
+        [
+          "m2",
+          "The centrepiece of the Mirage 2000-5F overhaul is the Thomson-CSF RDY (radar Doppler multitarget)"
+        ],
+        [
+          "m2",
+          "This addition allowed the aircraft to be equipped with MICA EM and IR long range missiles."
+        ],
+        [
+          "m2",
+          "On 6 February 2025, the first ex-French Mirage 2000-5s fighters have arrived in Ukraine."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat conversion of the 2000C."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Maximum speed: 2,336 km/h (1,452 mph, 1,261 kn) / Mach 2.2 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,550 km; 3,335 km ferry with auxiliary fuel",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Range: 1,550 km (960 mi, 840 nmi)"
+        ],
+        [
+          "m2",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi) with auxiliary fuel"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA M53-P2 afterburning turbofan",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Powerplant: 1 × SNECMA M53-P2 afterburning turbofan engine"
+        ]
+      ],
+      "note": "Family engine."
+    },
+    "firstFlight": {
+      "value": "1990-10-24",
+      "status": "estimated",
+      "note": "Date of the first 2000-5 prototype flight as previously recorded; not found in the sources consulted. Range 1990-1991.",
+      "evidence": [
+        [
+          "m2",
+          "Dassault in April 1989 announced that with the cooperation of Thomson-CSF"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Hardpoints: nine total (four under-wing and five under-fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 554 cannon; MICA EM/IR and R550 Magic II; drop tanks; aircraft for Ukraine can carry SCALP-EG and AASM",
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Guns: 2× 30 mm (1.2 in) DEFA 554 revolver cannon, 125 rounds per gun"
+        ],
+        [
+          "m2",
+          "MICA EM and IR long range missiles"
+        ],
+        [
+          "m2",
+          "These aircraft are capable of carrying SCALP EG, MICA missiles and AASM stand-off munitions"
+        ]
+      ],
+      "note": "French aircraft were air-defence only."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and the composite content and intake treatment of a fourth-generation fighter."
+    },
+    "built": {
+      "value": 37,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "in 1993, the AdA decided to upgrade 37 of their existing Mirage 2000s to the 2000-5 specification"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Ukraine"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "The French Air Force operates 97 Mirage 2000s."
+        ],
+        [
+          "m2",
+          "Ukrainian Air Force: Mirage 2000-5 donated by France."
+        ]
+      ],
+      "note": "Ukraine received ex-French aircraft."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-2000-5f": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1998,
+          "status": "sourced",
+          "evidence": [
+            [
+              "fm2",
+              "entrés en service en avril 1998 à l'escadron de chasse 1/2 Cigognes"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "This force comprises 65 Mirage 2000D fighters, 26 Mirage 2000-5F fighters"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-superiority interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "it was designed only for France's defense needs"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "37 converted French air-defense aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "upgrade 37 of their existing Mirage 2000s to the 2000-5 specification"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-018": {
+      "tree": "french-air-force",
+      "from": "mirage-2000c",
+      "to": "mirage-2000-5f",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The French Mirage 2000-5F fleet was produced by upgrading existing Mirage 2000 interceptors."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "fm2",
+          "37 Mirage 2000 C sont transformés en Mirage 2000-5"
+        ]
+      ]
+    }
+  }
+}

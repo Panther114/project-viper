@@ -1,0 +1,357 @@
+{
+  "id": "mig-27-md",
+  "sources": {
+    "m27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185"
+    },
+    "ru27": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-27&oldid=156815212"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-27, MiG-27M, MiG-27D and MiG-27ML Bahadur",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "The improved MiG-27M/D versions were introduced during the 1980s"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Dedicated tactical attack aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "is a variable-sweep ground-attack aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-27 is a variable-sweep ground-attack aircraft based on the MiG-23 and optimised for air-to-ground attack. It has a stronger undercarriage and simpler intakes than the MiG-23BN and no radar. The MiG-27M and D introduced improved equipment, and India built the MiG-27ML under licence.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "It is based on the Mikoyan-Gurevich MiG-23 fighter aircraft, but optimised for air-to-ground attack"
+        ],
+        [
+          "m27",
+          "accommodate a stronger undercarriage, simpler intakes and a shorter exhaust nozzle, without radar"
+        ],
+        [
+          "m27",
+          "licence-produced in India by Hindustan Aeronautics as the Bahadur"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,885 km/h (Mach 1.7) at 8,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Maximum speed: 1,885 km/h (1,171 mph, 1,018 kn) / M1.7 at 8,000 m"
+        ]
+      ],
+      "note": "Specification block is for the MiG-27K, which shares the airframe and engine."
+    },
+    "range": {
+      "value": "2,500 km ferry; 780 km combat radius with external tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Ferry range: 2,500 km"
+        ],
+        [
+          "m27",
+          "Combat range: 780 km"
+        ]
+      ],
+      "note": "Specification block is for the MiG-27K."
+    },
+    "engine": {
+      "value": "1× Tumansky R-29B-300 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Powerplant: 1 × Tumansky R-29-B-300 afterburning turbojet"
+        ]
+      ],
+      "note": "Specification block is for the MiG-27K; the family shares the engine."
+    },
+    "firstFlight": {
+      "value": "1972-11-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru27",
+          "Первый МиГ-23БМ поднялся в воздух 17 ноября 1972 года"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Hardpoints: 1 × centerline, 4 × fuselage and 2 × wing glove pylons"
+        ]
+      ],
+      "note": "All listed stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru27",
+          "на 7 узлах подвески вооружения"
+        ]
+      ],
+      "note": "Two further fixed underwing pylons can be fitted for ferry use."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-6-30 rotary cannon; air-to-surface missiles; bombs; rockets; gun pods; up to 4,000 kg of stores",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "1 × 30 mm Gryazev-Shipunov GSh-6-30 rotary cannon"
+        ],
+        [
+          "m27",
+          "with a capacity of 4,000 kg"
+        ],
+        [
+          "ru27",
+          "СППУ-22"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 732,
+      "status": "derived",
+      "evidence": [
+        [
+          "ru27",
+          "Всего изготовлено 360 самолётов"
+        ],
+        [
+          "ru27",
+          "Всего изготовлено 162 машины"
+        ],
+        [
+          "ru27",
+          "индийские ВВС получили 210 МиГ-27М"
+        ]
+      ],
+      "note": "360 MiG-27 plus 162 Soviet MiG-27M plus 210 aircraft for India. MiG-27D are conversions and are not added. Sources conflict (the English article gives 200 MiG-27M and 150-165 Indian assemblies); plausible range 690-875."
+    },
+    "builtScope": {
+      "value": "New-build MiG-27, MiG-27M and Indian MiG-27M/ML; MiG-27D conversions and MiG-27K excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Kazakhstan",
+        "Sri Lanka",
+        "Ukraine",
+        "Russia",
+        "India",
+        "Belarus"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "The MiG-27 entered frontline service with Soviet Air Force Tactical Aviation in 1975"
+        ],
+        [
+          "m27",
+          "The Kazakh Air Force operated 12 MiG-27Ms"
+        ],
+        [
+          "m27",
+          "Sri Lanka Air Force had 4 MiG-27Ms"
+        ],
+        [
+          "m27",
+          "The Ukrainian Air Force has retired their MiG-27M/D/K"
+        ],
+        [
+          "m27",
+          "The Air Force of the Russian Federation inherited most of the Soviet MiG-27s"
+        ],
+        [
+          "m27",
+          "The MiG-27 was inducted into the Indian Air Force in 1985"
+        ],
+        [
+          "m27",
+          "The Belarusian Air Force inherited a small number of MiG-27K"
+        ]
+      ],
+      "note": "Belarus received MiG-27K only per this source; retained for family-level completeness."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-27-md": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1975,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m27",
+              "The MiG-27 entered frontline service with Soviet Air Force Tactical Aviation in 1975"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "Retired | 1993 (Russia)"
+            ]
+          ],
+          "note": "Russian retirement."
+        },
+        "operatorRole": {
+          "value": "Dedicated tactical attack aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "is a variable-sweep ground-attack aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-27-md": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1985,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m27",
+              "The MiG-27 was inducted into the Indian Air Force in 1985"
+            ]
+          ],
+          "note": "The Russian article dates first MiG-27ML deliveries to 1984."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m27",
+              "the final batch was retired from service on 27 December 2019"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Dedicated tactical attack aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "is a variable-sweep ground-attack aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "IAF MiG-27ML (export MiG-27M), 165 aircraft licence-built by HAL",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "165 MiG-27Ms licensed built by HAL"
+            ]
+          ],
+          "note": "The same article also gives 150 assembled."
+        },
+        "displayName": {
+          "value": "MiG-27ML Bahadur",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-048": {
+      "tree": "soviet-russian",
+      "from": "mig-23b-bn",
+      "to": "mig-27-md",
+      "value": {
+        "type": "direct_development",
+        "rationale": "Dissatisfaction with the MiG-23BN led to further development of the airframe as the MiG-27."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Dissatisfaction with the MiG-23BN led to the further development of the basic airframe"
+        ]
+      ]
+    },
+    "rel-indian-air-force-013": {
+      "tree": "indian-air-force",
+      "from": "hf-24-marut",
+      "to": "mig-27-md",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive Indian Air Force ground-attack types."
+      },
+      "status": "editorial"
+    },
+    "rel-indian-air-force-015": {
+      "tree": "indian-air-force",
+      "from": "mig-23b-bn",
+      "to": "mig-27-md",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The MiG-27 was developed from the MiG-23BN airframe with a stronger undercarriage and simpler intakes."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Dissatisfaction with the MiG-23BN led to the further development of the basic airframe"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "id": "yak-28-bli",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "The Yakovlev Yak-28"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Design Bureau Yak-28B, Yak-28L, and Yak-28I"
+    },
+    "role": {
+      "value": "Supersonic tactical bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "крупносерийный сверхзвуковой фронтовой бомбардировщик"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-28 was the first Soviet supersonic front-line bomber produced in large numbers. The Yak-28L used a ground-referenced targeting system, and the Yak-28I carried the Initsiativa-2 ground-mapping radar. The aircraft proved rather complex and unreliable in service.",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Первый в СССР крупносерийный сверхзвуковой фронтовой бомбардировщик"
+        ],
+        [
+          "y28",
+          "Tactical bomber with ground-controlled targeting system using triangulation from ground-based transmitter sites. A total of 111 built."
+        ],
+        [
+          "y28",
+          "Tactical bomber with the internal targeting system \"Initsiativa-2\" 360-degree ground-mapping radar. A total of 223 built."
+        ],
+        [
+          "r28",
+          "В эксплуатации самолёт оказался достаточно сложным и в значительной степени отказным"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, navigator)",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Экипаж: 2 человека"
+        ]
+      ],
+      "note": "Two-seat crew of the family."
+    },
+    "speed": {
+      "value": "about 1,830 km/h at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Максимальная скорость (согласно гос. испытаниям): 1830 км/ч"
+        ]
+      ],
+      "note": "Family table figure from state trials; variant figures differ."
+    },
+    "range": {
+      "value": "about 2,070 km",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Дальность полёта: 2070 км"
+        ]
+      ],
+      "note": "Family table figure; variant figures differ."
+    },
+    "engine": {
+      "value": "2× Tumansky R-11AF-300, later R-11AF2-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r28",
+          "Силовая установка состоит из 2 ТРДФ Р11АФ-300 (позже Р11АФ2-300)"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1958-03-05",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "5 марта 1958 года самолёт Як-28 совершил первый полёт"
+        ]
+      ],
+      "note": "First flight of the Yak-28 prototype that led to the bomber variants."
+    },
+    "internalSlots": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "y28",
+          "It omitted the internal weapons bay in favor of additional fuselage tanks"
+        ]
+      ],
+      "note": "Internal weapons bay, inferred from its removal in the interceptor version."
+    },
+    "externalSlots": {
+      "value": "2-4",
+      "status": "estimated",
+      "note": "Underwing stations for bombs, rockets and drop tanks are assumed."
+    },
+    "loadout": {
+      "value": "1× 23 mm NR-23 or GSh-23 cannon; bombs in the internal bay",
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "одна пушка справа спереди НР-23, в дальнейшем заменённая на ГШ-23, с боезапасом в 50 патронов"
+        ],
+        [
+          "r28",
+          "фронтового бомбардировщика"
+        ]
+      ],
+      "note": "Bomb load inferred from the bomber role."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "10-20 m²"
+    },
+    "built": {
+      "value": 371,
+      "status": "estimated",
+      "evidence": [
+        [
+          "y28",
+          "Tactical bomber with ground-controlled targeting system using triangulation from ground-based transmitter sites. A total of 111 built."
+        ],
+        [
+          "y28",
+          "Tactical bomber with the internal targeting system \"Initsiativa-2\" 360-degree ground-mapping radar. A total of 223 built."
+        ],
+        [
+          "y28",
+          "Production number unknown."
+        ]
+      ],
+      "note": "Sum of 111 Yak-28L and 223 Yak-28I plus an assumed 37 Yak-28B, whose production number is unknown; range about 340-450."
+    },
+    "builtScope": {
+      "value": "Yak-28B, L and I bombers",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r28",
+          "Различные модификации Як-28 стояли на вооружении на всей территории СССР"
+        ]
+      ],
+      "note": "Bomber versions served in Soviet units."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-28-bli": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "sourced",
+          "evidence": [
+            [
+              "r28",
+              "1960 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "y28",
+              "flying until at least 1992"
+            ]
+          ],
+          "note": "Remaining versions served only until after the end of the Soviet Union."
+        },
+        "operatorRole": {
+          "value": "Tactical bomber · strike branch",
+          "status": "derived",
+          "evidence": [
+            [
+              "y28",
+              "Produced initially as a tactical medium bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "sources": {
+    "y28": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-28&oldid=1390406263"
+    },
+    "r28": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-28&oldid=156407690"
+    }
+  }
+}

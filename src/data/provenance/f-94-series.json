@@ -1,0 +1,248 @@
+{
+  "id": "f-94-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-94_Starfire&oldid=1377001919"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed F-94 Starfire",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Lockheed F-94 Starfire is a first-generation jet-powered all-weather day/night interceptor aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "all-weather day/night interceptor aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-94 Starfire was a two-seat all-weather interceptor derived from the T-33 trainer. It was the first operational U.S. Air Force fighter with an afterburner and reached service in 1950. The F-94C was extensively modified with a new wing, a J48 engine and all-rocket armament.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-94 was derived from the successful Lockheed T-33 Shooting Star trainer"
+        ],
+        [
+          "w",
+          "it was the first operational United States Air Force (USAF) fighter equipped with an afterburner"
+        ],
+        [
+          "w",
+          "During May 1950, the F-94A reached operational service"
+        ],
+        [
+          "w",
+          "The F-94C Starfire was extensively modified"
+        ],
+        [
+          "w",
+          "All of the guns were removed and replaced with all-rocket armament"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.84 (F-94C, 1,030 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 0.84"
+        ],
+        [
+          "w",
+          "Maximum speed: 640 mph (1,030 km/h, 560 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,296 km; 2,052 km ferry (F-94C)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 805 mi (1,296 km, 700 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,275 mi (2,052 km, 1,108 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "F-94A/B: 1× Allison J33-A-33; F-94C: 1× Pratt & Whitney J48-P-5",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a more powerful afterburner-equipped model, the J-33-A-33"
+        ],
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J48-P-5"
+        ]
+      ],
+      "note": "Both versions quoted."
+    },
+    "firstFlight": {
+      "value": "1949-04-16",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 16 April 1949, the prototype YF-94 conducted its maiden flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "All of the guns were removed and replaced with all-rocket armament"
+        ]
+      ],
+      "note": "No weapon bay; F-94C rockets sit in retractable nose panels."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two 165-US-gallon (620 L) drop tanks, as carried by the F-80 and T-33, could be carried beneath the wingtips."
+        ]
+      ],
+      "note": "Wingtip-area stations for drop tanks or bombs (F-94A)."
+    },
+    "loadout": {
+      "value": ".50 in M3 machine guns (F-94A/B); 70 mm folding-fin rockets (F-94C); bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "four 0.50 in (12.7 mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Rockets: 24 or 48 × 2.75 in (70 mm) Mk 4/Mk 40 Folding-Fin Aerial Rockets"
+        ],
+        [
+          "w",
+          "could be replaced by 1,000-pound (450 kg) bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 855,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 855"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all F-94 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Primary users | United States Air Force Air National Guard"
+        ]
+      ],
+      "note": "Only U.S. operators are listed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "5-10 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-94-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1950,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During May 1950, the F-94A reached operational service"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "1959 (ANG)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "all-weather day/night interceptor aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-044": {
+      "tree": "united-states",
+      "from": "f-80abc",
+      "to": "f-94-series",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The F-94 was derived from the T-33 trainer, which was itself the two-seat development of the F-80."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "derived from the TF-80C (later designated T-33A Shooting Star) which was a two-seat trainer version of the F-80 Shooting Star"
+        ]
+      ]
+    }
+  }
+}

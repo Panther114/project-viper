@@ -43,7 +43,7 @@ npm run validate
 | `src/App.tsx` | Sheet selector, tree, drawer, record page, search/filters |
 | `src/styles.css` | Layout + dual-theme tokens |
 | `src/data/aircraft-library.json` | Unified aircraft identity/facts database shared by every tree |
-| `src/data/aircraft-research.json` | Sources and field-level provenance claims |
+| `src/data/provenance/` | Evidence record for each aircraft; see `docs/VERIFICATION.md` |
 | `src/data/tech-trees.json` | Per-tree metadata, columns, aircraft references, and timeline positions |
 | `src/relationships.ts` | All tree-specific lineage edges |
 | `src/sheets.ts` | Resolves tree references into UI-ready sheets |

@@ -1,0 +1,251 @@
+{
+  "id": "su-30sm2",
+  "sources": {
+    "e30": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662"
+    },
+    "r30": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30SM2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Su-30SM2 (Flanker-H)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Modernized multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Модификация Су-30СМ для ВВС России."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Su-30SM2 is a modernization of the Russian Su-30SM with enhanced detection range and strengthened armament. It introduces the AL-41F-1S engines also used in the Su-35S and a modernized radar, with part of the avionics unified with the Su-35S. The first aircraft flew in 2021 and Russian Naval Aviation received its first four aircraft in 2022.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "enhanced detection range and strengthened armament"
+        ],
+        [
+          "r30",
+          "Установлены новые двигатели АЛ-41Ф1С от Су-35С"
+        ],
+        [
+          "r30",
+          "часть БРЭО унифицирована с БРЭО самолёта Су-35С"
+        ],
+        [
+          "r30",
+          "Первый полёт февраль 2021 года."
+        ],
+        [
+          "r30",
+          "Для Морской авиации ВМФ России построены первые четыре истребителя Су-30СМ2 21/01/2022"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Crew: 2"
+        ]
+      ],
+      "note": "Two-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.75-2.0 at altitude",
+      "status": "estimated",
+      "note": "No SM2-specific figure was found; range taken from the canard Su-30 family."
+    },
+    "range": {
+      "value": "About 3,000 km at high altitude",
+      "status": "estimated",
+      "note": "No SM2-specific figure was found; taken from the Su-30 family."
+    },
+    "engine": {
+      "value": "2× AL-41F-1S thrust-vectoring afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Установлены новые двигатели АЛ-41Ф1С от Су-35С с управляемым вектором тяги."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2021-02",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Первый полёт февраль 2021 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ],
+      "note": "Station count of the Su-30 family."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-73, R-77-1 and R-37M missiles; air-to-surface and anti-ship missiles; guided and unguided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "R-37M (on the SM2 variant)"
+        ],
+        [
+          "r30",
+          "Расширена номенклатура применяемого вооружения."
+        ],
+        [
+          "e30",
+          "RVV-AE(R-77)-1/M"
+        ]
+      ],
+      "note": "Based on the family weapon list and SM2 additions."
+    },
+    "rcsEstimate": {
+      "value": "8-18 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 40,
+      "status": "estimated",
+      "note": "No total was found; contracts include 21 naval aircraft ordered in 2020 and Belarus had 8 in early 2026. Plausible range 25-60."
+    },
+    "builtScope": {
+      "value": "new-build and upgraded Su-30SM2 (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "Belarus"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Belarusian Air Force – 8 Su-30SMs and 6 Su-30SM2s"
+        ],
+        [
+          "r30",
+          "8+ Су-30СМ2"
+        ]
+      ],
+      "note": "Iran orders are excluded pending delivery confirmation."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-30sm2": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2022,
+          "status": "sourced",
+          "evidence": [
+            [
+              "r30",
+              "Для Морской авиации ВМФ России построены первые четыре истребителя Су-30СМ2 21/01/2022"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e30",
+              "4+ Su-30SM2 (2024)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Modernized multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "r30",
+              "Модификация Су-30СМ для ВВС России."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-055": {
+      "tree": "soviet-russian",
+      "from": "su-30sm-sme",
+      "to": "su-30sm2",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Su-30SM2 is a modernization of the Russian Su-30SM."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Модификация Су-30СМ для ВВС России."
+        ]
+      ]
+    },
+    "rel-soviet-russian-056": {
+      "tree": "soviet-russian",
+      "from": "su-35s-sk",
+      "to": "su-30sm2",
+      "value": {
+        "type": "technology_influence",
+        "rationale": "The Su-30SM2 adopts the AL-41F-1S engines and part of the avionics of the Su-35S."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Установлены новые двигатели АЛ-41Ф1С от Су-35С"
+        ],
+        [
+          "r30",
+          "часть БРЭО унифицирована с БРЭО самолёта Су-35С"
+        ]
+      ]
+    }
+  }
+}

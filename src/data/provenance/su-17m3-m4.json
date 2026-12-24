@@ -1,0 +1,357 @@
+{
+  "id": "su-17m3-m4",
+  "sources": {
+    "e17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210"
+    },
+    "r17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-17M3 and Su-17M4",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "The Su-17M4 differed from the Su-17M3"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Advanced tactical fighter-bomber / precision strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "is a variable-sweep wing fighter-bomber"
+        ],
+        [
+          "e17",
+          "Many aircraft were equipped for the use of video-guided missiles"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-17M3 used the two-seat airframe to add an avionics bay and more internal fuel, and added a laser rangefinder-designator and air-to-air missile rails. The Su-17M4 was the final production version, with upgraded navigation and avionics and a fixed intake cone that limited maximum speed to Mach 1.75. The M3 and its export versions were the most numerous variant of the family.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "adding an avionics bay and an additional fuel tank in place of the rear cockpit"
+        ],
+        [
+          "e17",
+          "The M3 was equipped with the Klen-P laser rangefinder/target designator."
+        ],
+        [
+          "e17",
+          "This was the final production version, with upgraded avionics"
+        ],
+        [
+          "e17",
+          "restricted the maximum allowable flight speed to Mach 1.75"
+        ],
+        [
+          "e17",
+          "The Su-17M3 and its export versions represented the most numerous variant"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.1 (Su-17M3); Mach 1.7 (Su-17M4) at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Скорость максимальная на высоте, число Маха | 2,1 | 2,1 | 2,1 | 2,1 | 1,7"
+        ]
+      ],
+      "note": "Read from the Russian comparison table, which uses a decimal comma."
+    },
+    "range": {
+      "value": "2,500 km (Su-17M3) / 2,550 km (Su-17M4) ferry with drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Перегоночная дальность полёта с ПТБ, км | 1930 | 2500 | 2500 | 2500 | 2550"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Lyulka AL-21F-3 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "The Su-17M4 was equipped with the AL-21F-3 engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1976-06-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "The Su-17M3 first flew on 30 June 1976"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Hardpoints: 10 hardpoints"
+        ]
+      ],
+      "note": "Stores are carried on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "Hardpoints: 10 hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; Kh-23, Kh-25, Kh-29 and Kh-58 missiles; guided and unguided bombs; rockets; R-60; gun pods; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Kh-23 Grom"
+        ],
+        [
+          "e17",
+          "Kh-29L/T/D"
+        ],
+        [
+          "e17",
+          "Kh-58"
+        ],
+        [
+          "e17",
+          "laser-guided bombs, electro-optical bombs"
+        ],
+        [
+          "e17",
+          "R-60"
+        ]
+      ],
+      "note": "Condensed from the Su-17M4 specification."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 1400,
+      "status": "estimated",
+      "note": "The M3 and export versions reached almost 1,000 and the M4 family followed; no exact combined total was found. Plausible range 1,200-1,600."
+    },
+    "builtScope": {
+      "value": "Su-17M3 and Su-17M4 with Su-22M3/M4 export versions (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine",
+        "Belarus",
+        "Azerbaijan",
+        "Armenia",
+        "Georgia",
+        "Afghanistan",
+        "Algeria",
+        "Angola",
+        "Bulgaria",
+        "Czechoslovakia",
+        "Czech Republic",
+        "Slovakia",
+        "East Germany",
+        "Hungary",
+        "Iran",
+        "Iraq",
+        "Libya",
+        "Poland",
+        "Syria",
+        "Vietnam",
+        "Yemen"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Россия — сняты с вооружения в 1998 году"
+        ],
+        [
+          "r17",
+          "Украина — 30 Су-17, по состоянию на 1992 год."
+        ],
+        [
+          "e17",
+          "The Belarusian Air Force inherited Su-17s"
+        ],
+        [
+          "r17",
+          "Беларусь Азербайджан Армения"
+        ],
+        [
+          "e17",
+          "Georgia"
+        ],
+        [
+          "e17",
+          "45 Su-22M4s delivered from 1984"
+        ],
+        [
+          "r17",
+          "Алжир: Су-20, Су-22У"
+        ],
+        [
+          "r17",
+          "Ангола — 13 Су-22"
+        ],
+        [
+          "e17",
+          "The Bulgarian Air Force operated 18 Su-22M4"
+        ],
+        [
+          "e17",
+          "The Czechoslovak Air Force's Su-22 inventory"
+        ],
+        [
+          "e17",
+          "The Czech Air Force inherited 31 Su-22M4s"
+        ],
+        [
+          "e17",
+          "The Slovak Air Force inherited 18 Su-22M4"
+        ],
+        [
+          "e17",
+          "East Germany operated 48 Su-22M4s"
+        ],
+        [
+          "e17",
+          "Aircraft were inherited from the Hungarian People's Republic."
+        ],
+        [
+          "e17",
+          "Iran received 40 Su-20/22s from Iraq in 1991."
+        ],
+        [
+          "r17",
+          "Ирак: Су-20, Су-22, Су-22У, Су-22М, Су-22М4"
+        ],
+        [
+          "e17",
+          "The Libyan Air Force operated as many as 90 Su-22 aircraft"
+        ],
+        [
+          "e17",
+          "The Polish Air Force operates 12 Su-22M4"
+        ],
+        [
+          "r17",
+          "Баасистская Сирия — 20 Су-22М3/Су-22М4"
+        ],
+        [
+          "e17",
+          "Three regiments of Su-22UM3K and Su-22M4 aircraft served with the Vietnam Air Force."
+        ],
+        [
+          "r17",
+          "Йемен: Су-22, Су-22М3"
+        ]
+      ],
+      "note": "Combined from the operator lists; some entries concern other Su-22 marks."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-17m3-m4": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1977,
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "Поставки в строевые части начались в 1977 году."
+            ],
+            [
+              "r17",
+              "Серийное производство велось на заводе в Комсомольске-на-Амуре с 1976 по 1981 год."
+            ]
+          ],
+          "note": "Production of the Su-17M3 began in 1976; reconnaissance M3 deliveries to line units began in 1977."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e17",
+              "the Russian Air Force retired its last Su-17M4 along with its fleet of MiG-23/27s in 1998."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Advanced tactical fighter-bomber / precision strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "e17",
+              "is a variable-sweep wing fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-046": {
+      "tree": "soviet-russian",
+      "from": "su-17m-m2",
+      "to": "su-17m3-m4",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Su-17M3 and M4 were further developments of the Su-17 with more internal fuel, new sighting equipment and more hardpoints."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "The M3 was based on the revised airframe of the Su-17UM"
+        ]
+      ],
+      "note": "Variant relationship inferred from the variant descriptions."
+    }
+  }
+}

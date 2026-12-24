@@ -1,0 +1,425 @@
+{
+  "id": "rf-104g",
+  "create": true,
+  "sources": {
+    "f104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    },
+    "it104": {
+      "url": "https://it.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=153054553"
+    },
+    "ja104": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910"
+    },
+    "ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002"
+    },
+    "de104": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944"
+    },
+    "it3": {
+      "url": "https://it.wikipedia.org/w/index.php?title=3%C2%BA_Stormo&oldid=151258330"
+    },
+    "roc": {
+      "url": "https://www.916-starfighter.de/F-104_RoCAF_serials.htm"
+    },
+    "zh104": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed RF-104G Starfighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The RF-104G was the tactical reconnaissance model of the F-104G, usually with three KS-67A cameras in the forward fuselage in place of the cannon. Many of the 189 built were later reconfigured to F-104G standard. West German, Italian and Taiwanese units were among its operators.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "usually with three KS-67A cameras mounted in the forward fuselage in place of the internal cannon. Many of the 189 built were subsequently reconfigured to the F-104G standard."
+        ],
+        [
+          "it104",
+          "118 RF-104G"
+        ],
+        [
+          "it104",
+          "20 RF-104G"
+        ],
+        [
+          "it104",
+          "21 RF-104G (alcuni successivamente modificati in RF-104Gev)"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ],
+      "note": "Single-seat airframe based on the F-104G."
+    },
+    "speed": {
+      "value": "Mach 2.0",
+      "status": "estimated",
+      "note": "F-104G figure; no RF-104G-specific value was found."
+    },
+    "range": {
+      "value": "About 2,600 km ferry",
+      "status": "estimated",
+      "note": "F-104G figure; no RF-104G-specific value was found."
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-11A afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "ゼネラル・エレクトリック J79-GE-11A"
+        ],
+        [
+          "f104",
+          "based on the F-104G"
+        ]
+      ],
+      "note": "Engine of the parent F-104G."
+    },
+    "firstFlight": {
+      "value": "1962",
+      "status": "estimated",
+      "note": "Within 1961-1963; the F-104G base variant flew in 1960 and RF-104G units formed in 1963."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "in place of the internal cannon"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Wingtip, wing and centreline stations of the parent type; some operators used a centreline reconnaissance pod."
+    },
+    "loadout": {
+      "value": "Three KS-67A cameras in place of the cannon; drop tanks; later reconnaissance pods on some operators' aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "usually with three KS-67A cameras mounted in the forward fuselage in place of the internal cannon"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 189,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Many of the 189 built were subsequently reconfigured to the F-104G standard."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All new-built RF-104G",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany",
+        "Greece",
+        "Italy",
+        "Netherlands",
+        "Norway",
+        "Taiwan",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "it104",
+          "118 RF-104G"
+        ],
+        [
+          "it104",
+          "22 RF-104G (tutti ex Luftwaffe)"
+        ],
+        [
+          "it104",
+          "20 RF-104G"
+        ],
+        [
+          "it104",
+          "18 RF-104G"
+        ],
+        [
+          "it104",
+          "16 RF-104G (convertiti in F-104G)"
+        ],
+        [
+          "it104",
+          "21 RF-104G (alcuni successivamente modificati in RF-104Gev)"
+        ],
+        [
+          "it104",
+          "33 RF-104G (di cui 22 ex Koninklijke Luchtmacht e 9 ex Luftforsvaret)"
+        ]
+      ],
+      "note": "Operators listed with RF-104G holdings, including second-hand transfers."
+    },
+    "name": {
+      "value": "RF-104G",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Lockheed",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-german-air-force-rf-104g": {
+      "tree": "german-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "derived",
+          "evidence": [
+            [
+              "it104",
+              "Aufklärungsgeschwader 51 (Manching, poi Bremgarten) (dicembre 1963-aprile 1971)"
+            ]
+          ],
+          "note": "Reconnaissance wing AG 51 received the type from December 1963."
+        },
+        "displayName": {
+          "value": "RF-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops",
+              "The two squadrons operating the RF-104G were re-equipped with RF-4E Phantoms in the early 1970s."
+            ]
+          ],
+          "note": "The reconnaissance squadrons re-equipped with RF-4E in the early 1970s."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de104",
+              "Daneben wurde die Version RF-104G eingesetzt, die als Aufklärungsversion (Reconnaissance) mehrere Kameras"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "West German RF-104G",
+          "status": "derived",
+          "evidence": [
+            [
+              "it104",
+              "118 RF-104G"
+            ]
+          ],
+          "note": "Designation only."
+        }
+      }
+    },
+    "pl-italian-air-force-rf-104g": {
+      "tree": "italian-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "derived",
+          "evidence": [
+            [
+              "it3",
+              "Il 27 febbraio 1970 vengono consegnati al 28º Gruppo i primi RF-104G"
+            ]
+          ],
+          "note": "3rd reconnaissance wing history; national summaries give a 1963 operational date for the whole F-104G/RF-104G order, which is not specific to this variant."
+        },
+        "displayName": {
+          "value": "RF-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "it3",
+              "Nel maggio 1993 lo Stormo lascia l'F-104."
+            ]
+          ],
+          "note": "The wing left the F-104 in May 1993."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "it3",
+              "i primi RF-104G, versione da ricognizione del velivolo Lockheed F-104 Starfighter"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Italian RF-104G",
+          "status": "derived",
+          "evidence": [
+            [
+              "it104",
+              "20 RF-104G"
+            ]
+          ],
+          "note": "Designation only."
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-rf-104g": {
+      "tree": "republic-of-china-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "derived",
+          "evidence": [
+            [
+              "roc",
+              "In August 1963 12th Squadron (SMS) received RF-104G under project “Ali"
+            ]
+          ],
+          "note": "First RF-104G received by 12 Squadron in August 1963."
+        },
+        "displayName": {
+          "value": "RF-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "it104",
+              "Tèshū Rènwù Zhōngduì 12 (Taoyuan, poi Hsinchu) (196?-22 maggio 1998)"
+            ]
+          ],
+          "note": "Last G-model Starfighters retired in 1998."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "zh104",
+              "中華民國空軍1架RF-104G執行偵照"
+            ]
+          ],
+          "note": "ROCAF aircraft flew photo missions along the mainland coast."
+        },
+        "operatorVariant": {
+          "value": "ROCAF RF-104G",
+          "status": "derived",
+          "evidence": [
+            [
+              "roc",
+              "received RF-104G under project “Ali"
+            ]
+          ],
+          "note": "Designation only."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-german-air-force-rf-104g": {
+      "tree": "german-air-force",
+      "from": "f-104g-germany",
+      "to": "rf-104g",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ]
+    },
+    "rel-italian-air-force-rf-104g": {
+      "tree": "italian-air-force",
+      "from": "f-104g-italy",
+      "to": "rf-104g",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ]
+    },
+    "rel-republic-of-china-air-force-rf-104g": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-104g-rocaf",
+      "to": "rf-104g",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-104G was the tactical reconnaissance model based on the F-104G."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "The RF-104G was a tactical reconnaissance model based on the F-104G"
+        ]
+      ]
+    }
+  }
+}

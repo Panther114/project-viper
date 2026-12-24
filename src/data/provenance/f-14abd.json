@@ -1,0 +1,280 @@
+{
+  "id": "f-14abd",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-14_Tomcat&oldid=1390074211"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Grumman F-14A/B/D Tomcat",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Grumman F-14 Tomcat is an American carrier-capable supersonic, twin-engine, tandem two-seat"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fleet defense interceptor and multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "primary maritime air superiority fighter, fleet defense interceptor, and tactical aerial reconnaissance platform"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-14 Tomcat was a twin-engine, two-seat, variable-sweep wing carrier fighter that made its first deployment in 1974, replacing the F-4 Phantom II. It served as the Navy's primary maritime air superiority fighter, fleet defense interceptor and tactical reconnaissance platform, and later flew precision strike missions. The U.S. Navy retired it in 2006; Iran, the only export customer, continues to list it in service.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "twin-engine, tandem two-seat, twin-tail, all-weather-capable variable-sweep wing fighter aircraft"
+        ],
+        [
+          "w",
+          "made its first deployment in 1974 with the U.S. Navy aboard the aircraft carrier USS Enterprise, replacing the McDonnell Douglas F-4 Phantom II"
+        ],
+        [
+          "w",
+          "primary maritime air superiority fighter, fleet defense interceptor, and tactical aerial reconnaissance platform"
+        ],
+        [
+          "w",
+          "the F-14 air-to-ground program was resurrected"
+        ],
+        [
+          "w",
+          "Retired | 22 September 2006"
+        ],
+        [
+          "w",
+          "the sole foreign customer for the Tomcat"
+        ],
+        [
+          "w",
+          "Status | In service with Iran |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, radar intercept officer)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2 (pilot and radar intercept officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.34 at 12,190 m (F-14D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.34"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,000 km (F-14D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,600 nmi (1,800 mi, 3,000 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "F-14A: 2× Pratt & Whitney TF30; F-14B/D: 2× General Electric F110-GE-400",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The design reused the TF30 engines from the F-111B"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × General Electric F110-GE-400 afterburning turbofans"
+        ]
+      ],
+      "note": "Engines by variant."
+    },
+    "firstFlight": {
+      "value": "1970-12-21",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-14 first flew on 21 December 1970"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10 total: 6× under-fuselage"
+        ]
+      ],
+      "note": "No weapon bay; all hardpoints are external, some semi-recessed under the fuselage."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10 total: 6× under-fuselage, 2× under nacelles and 2× on wing gloves"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-54 Phoenix; AIM-7 Sparrow; AIM-9 Sidewinder; Mk 80-series bombs; Paveway; JDAM",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "1× 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon"
+        ],
+        [
+          "w",
+          "Missiles: AIM-54 Phoenix, AIM-7 Sparrow, AIM-9 Sidewinder air-to-air missiles"
+        ],
+        [
+          "w",
+          "JDAM precision-guided munition (PGMs)"
+        ],
+        [
+          "w",
+          "Paveway series of laser-guided bombs"
+        ],
+        [
+          "w",
+          "Mk 80 series of unguided iron bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 712,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 712 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all F-14 variants, including exports to Iran",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Iran"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Primary users | United States Navy (historical)"
+        ],
+        [
+          "w",
+          "Islamic Republic of Iran Air Force"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "8-16 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-14abd": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1974,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "starting in September 1974 with squadrons VF-1"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 22 September 2006"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fleet air-defense / air-superiority fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "primary maritime air superiority fighter, fleet defense interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F-14A baseline Tomcat",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "He later became an F-14A instructor assigned to VF-124"
+            ],
+            [
+              "w",
+              "to fleet service between 1972 and 1975"
+            ]
+          ],
+          "note": "The first fleet aircraft were F-14As."
+        },
+        "displayName": {
+          "value": "F-14A Tomcat",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-029": {
+      "tree": "united-states",
+      "from": "f-4-series",
+      "to": "f-14abd",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-14 replaced the F-4 Phantom II in U.S. Navy service from September 1974."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-14 began replacing the F-4 Phantom II in U.S. Navy service starting in September 1974"
+        ]
+      ],
+      "fromPlacementId": "pl-united-states-f-4-series"
+    }
+  }
+}

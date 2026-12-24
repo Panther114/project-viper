@@ -1,0 +1,236 @@
+{
+  "id": "cf-100",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Avro_Canada_CF-100_Canuck&oldid=1392587203"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Avro Canada CF-100 Canuck (affectionately known as the \"Clunk\") is a Canadian twinjet fighter-interceptor"
+        ]
+      ],
+      "value": "Avro Canada CF-100 Canuck"
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two-seat all-weather long-range interceptor fighter aircraft."
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "summary": {
+      "value": "The CF-100 was a Canadian twin-jet fighter-interceptor designed and produced by Avro Canada for long-range, all-weather operations. It was the only Canadian-designed fighter to enter mass production and served with the RCAF at NATO bases in Europe and in North America under NORAD, with small numbers going to Belgium. The CF-101 Voodoo replaced it in the interceptor role from 1961.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "designed and produced by aircraft manufacturer Avro Canada. It was the only Canadian-designed fighter to have entered mass production."
+        ],
+        [
+          "w",
+          "the CF-100 was typically deployed at NATO bases in Europe, and in North America as part of North American Aerospace Defense Command (NORAD)"
+        ],
+        [
+          "w",
+          "From 1961, RCAF CF-100s were withdrawn from the interceptor role, replaced by the McDonnell-Douglas CF-101 Voodoo"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: two"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "888 km/h maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 552 mph (888 km/h, 480 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 2,000 mi (3,200 km, 1,700 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Avro Canada Orenda 11 or 14 (Mk.4B/Mk.5)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "CF-100 Mk 5 : Two-seat all-weather long-range interceptor fighter aircraft, powered by two Orenda 11 or Orenda 14 turbojet engines."
+        ],
+        [
+          "w",
+          "powered by two Orenda 8 turbojet engines."
+        ]
+      ],
+      "note": "Mk.4B/Mk.5 engines; earlier marks used Orenda 2, 8 or 9."
+    },
+    "firstFlight": {
+      "value": "1950-01-19",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 19 January 1950, the CF-100 Mark 1 prototype, 18101, had its maiden flight"
+        ]
+      ],
+      "note": "Prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Eight .5-inch Browning M3 guns (200 rounds per gun) in a forward firing ventral gun pack."
+        ]
+      ],
+      "note": "Ventral gun pack only; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Rockets: 2 wingtip pods of 29 x 70-mm (2.75 in) \"Mighty Mouse\" fin-folding aerial rockets"
+        ]
+      ],
+      "note": "Counted as the two wingtip stations."
+    },
+    "loadout": {
+      "value": "70 mm rocket wingtip pods; 8× .50 cal guns (Mk.3/4); AIM-7 Sparrow II (few Mk.5M)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Eight .5-inch Browning M3 guns (200 rounds per gun)"
+        ],
+        [
+          "w",
+          "Rockets: 2 wingtip pods of 29 x 70-mm (2.75 in) \"Mighty Mouse\" fin-folding aerial rockets"
+        ],
+        [
+          "w",
+          "Small number of CF-100 Mk 5s equipped to carry the AIM-7 Sparrow II"
+        ]
+      ],
+      "note": "Guns removed on Mk.5."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "5-10 m²"
+    },
+    "built": {
+      "value": 692,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "692 CF-100s of different variants were manufactured, including the 53 purchased by Belgium."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Canada",
+        "Belgium"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "it was also procured in small numbers by Belgium"
+        ],
+        [
+          "w",
+          "The CF-100 principally served with the Royal Canadian Air Force"
+        ]
+      ],
+      "note": "Canada and Belgium."
+    }
+  },
+  "placements": {
+    "pl-royal-canadian-air-force-cf-100": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the first entering service in 1953."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1981, all remaining CF-100s were withdrawn from service."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather fighter-interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Two-seat all-weather long-range interceptor fighter aircraft."
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-canadian-air-force-002": {
+      "tree": "royal-canadian-air-force",
+      "from": "canadair-sabre-rcaf",
+      "to": "cf-100",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "CF-100 squadrons deployed to Europe replaced RCAF Sabre day-fighter squadrons to provide all-weather defence."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "replacing NATO RCAF squadrons equipped with Canadair Sabre day fighters to provide all-weather defense against Soviet intruders."
+        ]
+      ]
+    }
+  }
+}

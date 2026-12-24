@@ -1,0 +1,266 @@
+{
+  "id": "tejas-mk1",
+  "sources": {
+    "tejas": {
+      "url": "https://en.wikipedia.org/w/index.php?title=HAL_Tejas&oldid=1392803573"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "HAL Tejas Mk 1 and Mk 1A",
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "It has two production combat variants – Mark 1 and Mark 1A apart from trainers."
+        ]
+      ],
+      "note": "Both production variants combined."
+    },
+    "role": {
+      "value": "Lightweight multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "single-engine, 4.5 generation, delta wing, multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Tejas is an Indian single-engine delta-wing multirole fighter designed by the Aeronautical Development Agency and built by HAL. The first technology demonstrator flew in January 2001, the first IAF squadron became operational in 2016 and final operational clearance followed in February 2019. The Mk 1A adds an AESA radar and improved electronic warfare equipment.",
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "designed by the Aeronautical Development Agency and manufactured by Hindustan Aeronautics Limited (HAL)"
+        ],
+        [
+          "tejas",
+          "On 4 January 2001, the first technology demonstrator (TD-1) successfully achieved flight."
+        ],
+        [
+          "tejas",
+          "No. 45 Squadron IAF (Flying Daggers) became operational in 2016"
+        ],
+        [
+          "tejas",
+          "On 20 February 2019, during the Aero India 2019 show, FOC was formally awarded to the Tejas."
+        ],
+        [
+          "tejas",
+          "Upgraded Mark 1A features a new avionic suite centred on EL/M-2052 AESA Radar"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "Crew: 1 or 2"
+        ]
+      ],
+      "note": "Single-seat fighter; two-seat trainers also exist."
+    },
+    "speed": {
+      "value": "Mach 1.8",
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "Maximum speed: Mach 1.8"
+        ]
+      ],
+      "note": "Published figure for the Mk 1A."
+    },
+    "range": {
+      "value": "3,000 km ferry; 739 km combat range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "Ferry range: 3,000 km (1,864.1 mi, 1,619.9 nmi)"
+        ],
+        [
+          "tejas",
+          "Combat range: 739 km (459 mi, 399 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric F404-GE-IN20 afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "Powerplant: 1 × General Electric F404-GE-IN20 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2001-01-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "On 4 January 2001, the first technology demonstrator (TD-1) successfully achieved flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "Tejas has eight hardpoints"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "Tejas has eight hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "23 mm GSh-23 cannon; R-73, Python-5, ASRAAM, I-Derby ER and Astra missiles; laser-guided bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "The Tejas weapon suite consists of I-Derby ER and Astra beyond visual range air-to-air missiles and R-73, Python-5 and ASRAAM close combat missiles."
+        ],
+        [
+          "tejas",
+          "internal 23 mm Gryazev-Shipunov GSh-23 twin-barreled autocannon"
+        ],
+        [
+          "tejas",
+          "three are wet hardpoints which can carry drop tanks"
+        ],
+        [
+          "tejas",
+          "laser-guided bomb trials"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-2 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 40,
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "the last of the 40 Tejas aircraft - LT-5208 - took its first flight"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Mk 1 production aircraft; no Mk 1A delivery had been completed by December 2026",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "tejas",
+          "manufactured by Hindustan Aeronautics Limited (HAL) for the Indian Air Force (IAF) and the Indian Navy"
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "LCA Tejas",
+        "Light Combat Aircraft"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-tejas-mk1": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2016,
+          "status": "sourced",
+          "evidence": [
+            [
+              "tejas",
+              "No. 45 Squadron IAF (Flying Daggers), the first Tejas squadron, was operationalised in July 2016."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Tejas Mk1",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "tejas",
+              "the IAF has about 30 Mark 1 aircraft and six trainers in its inventory across two squadrons"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "tejas",
+              "multirole combat aircraft"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Tejas Mk1 IOC and FOC production aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "tejas",
+              "By August 2023, the delivery of all 32 single-seat Tejas Mk 1 aircraft (IOC and FOC) were completed."
+            ]
+          ],
+          "note": "Production standards delivered."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-009": {
+      "tree": "indian-air-force",
+      "from": "mig-21bison",
+      "to": "tejas-mk1",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Tejas programme was conceived to replace the MiG-21."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "tejas",
+          "While the project was initially conceived to replace the MiG-21 aircraft"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

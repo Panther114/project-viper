@@ -1,0 +1,225 @@
+{
+  "id": "saab-j32e",
+  "create": true,
+  "sources": {
+    "s32": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=1390179316"
+    },
+    "sv32": {
+      "url": "https://sv.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=59502189"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab J 32E Lansen",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "A J 32E Lansen on static display"
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "Electronic warfare and jamming aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "ECM (electronic warfare and countermeasures) version"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J 32E was an electronic warfare and countermeasures conversion of the J 32B, also used for training. Fourteen aircraft were modified and fitted with the G 24 jamming system and jamming pods. The type was retired in 1997.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "ECM (electronic warfare and countermeasures) version, used also for ECM training. Fourteen J 32B were modified. Retired in 1997."
+        ],
+        [
+          "s32",
+          "Aircraft was equipped with jamming system G 24"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Crew: 2"
+        ]
+      ],
+      "note": "Converted from the two-seat J 32B."
+    },
+    "speed": {
+      "value": "About 1,200 km/h",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Maximum speed: 1,200 km/h (750 mph, 650 kn)"
+        ]
+      ],
+      "note": "J 32B figure; the conversion keeps the airframe and engine."
+    },
+    "range": {
+      "value": "About 2,000 km",
+      "status": "estimated",
+      "note": "J 32B figure; external jamming pods would reduce it."
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM6A afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Fourteen J 32B were modified."
+        ],
+        [
+          "s32",
+          "Powerplant: 1 × Svenska Flygmotor RM6A"
+        ]
+      ],
+      "note": "Engine of the converted J 32B."
+    },
+    "firstFlight": {
+      "value": "1972",
+      "status": "estimated",
+      "note": "Within 1971-1973; conversion date of the first J 32E is not documented on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "three underwing hardpoints"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Underwing stations carrying jamming pods."
+    },
+    "loadout": {
+      "value": "G 24 jamming system; Adrian and Petrus jamming pods",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Aircraft was equipped with jamming system G 24"
+        ],
+        [
+          "s32",
+          "Adrian (for S and C bands) and Petrus (for X band) pods were used for jamming aerial radars."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 14,
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Fourteen J 32B were modified."
+        ]
+      ],
+      "note": "Conversions from J 32B; a Swedish table lists 12."
+    },
+    "builtScope": {
+      "value": "J 32B airframes converted to J 32E",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Fourteen J 32B were modified."
+        ]
+      ],
+      "note": "Only Swedish use is documented."
+    },
+    "name": {
+      "value": "J 32E Lansen",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Saab",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-j32e": {
+      "tree": "swedish-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1972,
+          "status": "derived",
+          "evidence": [
+            [
+              "sv32",
+              "1972–1999"
+            ]
+          ],
+          "note": "Start of the service period in the Swedish variant table."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s32",
+              "Fourteen J 32B were modified. Retired in 1997."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Electronic warfare / jamming",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s32",
+              "used for jamming ground and naval radars"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-saab-j32e": {
+      "tree": "swedish-air-force",
+      "from": "saab-j32b",
+      "to": "saab-j32e",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The J 32E was converted from J 32B airframes for electronic warfare."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Fourteen J 32B were modified."
+        ]
+      ]
+    }
+  }
+}

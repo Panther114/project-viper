@@ -1,0 +1,272 @@
+{
+  "id": "j-5",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-5&oldid=1380443128"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Shenyang J-5"
+        ],
+        [
+          "w",
+          "derived from the Soviet Mikoyan-Gurevich MiG-17"
+        ]
+      ],
+      "note": "Designation with the licensed source type.",
+      "value": "Shenyang J-5 (Chinese license-built MiG-17F)"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Chinese-built single-seat jet interceptor and fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-5 is a Chinese-built single-seat fighter derived from the Soviet MiG-17. Production aircraft were designated J-5 from 1964, having earlier been known as Type 56 and Dongfeng-101, and the export designation was F-5. It was retired from Chinese service in 1992.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Shenyang J-5 (Chinese"
+        ],
+        [
+          "w",
+          "Chinese-built single-seat jet interceptor and fighter aircraft derived from the Soviet Mikoyan-Gurevich MiG-17. The J-5 was exported as the F-5 and was originally designated Dongfeng-101 (East Wind-101) and also Type 56 before being designated J-5 in 1964."
+        ],
+        [
+          "w",
+          "Retired | 1992 (China) |"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "single-seat jet interceptor and fighter aircraft"
+        ]
+      ],
+      "note": "The J-5 is single-seat."
+    },
+    "speed": {
+      "value": "about 1,145 km/h",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,130 km/h (700 mph, 610 kn) at 5,000 m"
+        ]
+      ],
+      "note": "Figure quoted for the J-5A; the day-fighter J-5 is expected to be similar."
+    },
+    "range": {
+      "value": "about 1,400 km, 1,730 km with drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,424 km (885 mi, 769 nmi) with drop tanks at 10,000 m"
+        ]
+      ],
+      "note": "Figures quoted for the J-5A."
+    },
+    "engine": {
+      "value": "1× Wopen WP-5 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wopen WP-5 turbojet engine"
+        ]
+      ],
+      "note": "Engine quoted for the J-5A, the same family powerplant."
+    },
+    "firstFlight": {
+      "value": "1956-07-19",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 19 July 1956 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 3 x Type 23-1 23 mm (0.906 in) aircraft cannon"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Two underwing stations, as on the MiG-17F; not stated on the cited page."
+    },
+    "loadout": {
+      "value": "1× 37 mm and 2× 23 mm cannon; unguided rockets; bombs; drop tanks",
+      "status": "estimated",
+      "note": "MiG-17F standard armament; the cited page lists only the J-5A fit."
+    },
+    "rcsEstimate": {
+      "value": "3-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 767,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "767 built, all single-seat variants."
+        ]
+      ],
+      "note": "The variant list gives 767 single-seat J-5s; the history text instead gives 767 for J-5 and J-5A together, so the figure may include J-5As (plausible range 460-767)."
+    },
+    "builtScope": {
+      "value": "J-5 day fighters; J-5A and JJ-5 excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Albania",
+        "Bangladesh",
+        "Cambodia",
+        "Indonesia",
+        "North Korea",
+        "Sri Lanka",
+        "Sudan",
+        "Vietnam",
+        "Zambia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force"
+        ],
+        [
+          "w",
+          "Twelve F-5s and eight FT-5s were delivered"
+        ],
+        [
+          "w",
+          "All retired in 1980."
+        ],
+        [
+          "w",
+          "Ten Shenyang J-5 jets were delivered"
+        ],
+        [
+          "w",
+          "North Korean Air Force — 106 Shenyang F-5s"
+        ],
+        [
+          "w",
+          "12 J-5s were delivered in 1959"
+        ],
+        [
+          "w",
+          "J-5s were used as jet familiarisation trainers"
+        ],
+        [
+          "w",
+          "16 F-5s and FT-5s were delivered in 1969"
+        ],
+        [
+          "w",
+          "Vietnamese Air Force used J-5s"
+        ],
+        [
+          "w",
+          "12 F-5s and FT-5s delivered"
+        ]
+      ],
+      "note": "Operators of the single-seat J-5 (F-5) listed on the page; operators of the FT-5 trainer only are excluded."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-5": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "| 1957 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1992 (China) |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the PLAAF obtained plans for the MiG-17F Fresco-C day fighter in 1955"
+            ]
+          ],
+          "note": "Day-fighter version of the MiG-17F."
+        },
+        "operatorVariant": {
+          "value": "J-5 day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "767 built, all single-seat variants."
+            ]
+          ],
+          "note": "Single-seat day-fighter variant."
+        },
+        "displayName": {
+          "value": "J-5",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-001": {
+      "tree": "plaaf",
+      "from": "mig-15-bis",
+      "to": "j-5",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the MiG-15bis to the J-5, a licence version of the following MiG-17 fighter."
+      },
+      "status": "editorial"
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "id": "f9f-5p",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F9F_Panther&oldid=1387520298"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F9F-5P Panther",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Grumman",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Grumman F9F-5P Panther",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based photo-reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F9F-5P was the unarmed photo-reconnaissance version of the F9F-5 Panther, with a longer nose to house cameras. A total of 36 were built, and they were redesignated RF-9D in 1962.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose; redesignated RF-9D in 1962, 36 built."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat Panther airframe."
+    },
+    "speed": {
+      "value": "about 930 km/h",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 503 kn (579 mph, 932 km/h) at 5,000 ft (1,500 m)"
+        ]
+      ],
+      "note": "No F9F-5P figure published; the F9F-5 value is used. Plausible range 900-935 km/h."
+    },
+    "range": {
+      "value": "about 2,100 km",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,100 nmi (1,300 mi, 2,100 km)"
+        ]
+      ],
+      "note": "No F9F-5P figure published; the F9F-5 range is used."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J48",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Variant of F9F-4, but powered by Pratt & Whitney J48 engine"
+        ]
+      ],
+      "note": "Engine of the F9F-5 airframe."
+    },
+    "firstFlight": {
+      "value": "1951",
+      "status": "estimated",
+      "note": "No first-flight date found; F9F-5 production dates from the Korean War period. Plausible range 1950-1952."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ],
+      "note": "No weapon bay; camera nose."
+    },
+    "externalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ],
+      "note": "Unarmed; any tank provision is not documented."
+    },
+    "loadout": {
+      "value": "Cameras; unarmed",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ]
+    },
+    "built": {
+      "value": 36,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesignated RF-9D in 1962, 36 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F9F-5P",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "The only foreign buyer of the Panther was the Argentine Naval Aviation, which purchased 28 ex-USN F9F-2B aircraft"
+        ]
+      ],
+      "note": "The page names no operator for the photo version; U.S. Navy and Marine use is inferred, and the only export customer of the family received F9F-2B fighters."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F9F-2/4/5; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f9f-5p": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "Unarmed photo-reconnaissance version, with longer nose"
+            ]
+          ],
+          "note": "Squadron entry is not dated in the sources consulted. Plausible range 1951-1952."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1958, U.S. Navy"
+            ]
+          ],
+          "note": "The Panther family had left U.S. Navy service by 1958; surviving aircraft were redesignated in 1962."
+        },
+        "operatorRole": {
+          "value": "Carrier-based photo-reconnaissance aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Unarmed photo-reconnaissance version, with longer nose"
+            ]
+          ]
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f9f-5p": {
+      "tree": "united-states",
+      "from": "f9f-panther",
+      "to": "f9f-5p",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F9F-5P was the unarmed photo-reconnaissance version of the Panther with a longer nose."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Unarmed photo-reconnaissance version, with longer nose"
+        ]
+      ]
+    }
+  }
+}

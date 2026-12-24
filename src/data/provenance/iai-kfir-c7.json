@@ -1,0 +1,255 @@
+{
+  "id": "iai-kfir-c7",
+  "create": true,
+  "sources": {
+    "kf": {
+      "url": "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566"
+    },
+    "hk": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Israel Aircraft Industries Kfir C.7",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.7: Vastly modified variant."
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Kfir C.7",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Israel Aircraft Industries",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "C.7 conversions, mostly from C.2 airframes",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "is an Israeli all-weather multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Kfir C.7 was an extensively modified Kfir with a J79-J1E engine of increased thrust, two additional stores stations and improved avionics. Most C.2 aircraft were converted to this standard.",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.7: Vastly modified variant. Most if not all C.2 aircraft were modified to this variant."
+        ],
+        [
+          "kf",
+          "It included an improved J79-GE-J1E engine that provided an additional 1,000 pounds-force"
+        ],
+        [
+          "kf",
+          "2 more hardpoints under the air intakes, better avionics such as a MFD."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.3 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Maximum speed: Mach 2.3"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,000 km combat radius (attack)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Combat range: 1,000 or 670 km (620 or 420 mi, 540 or 360 nmi) Depends on if in attack or interceptor configuration"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-J1E afterburning turbojet (IAI-built)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Powerplant: 1 × IAl Bedek-built General Electric J79-J1E turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1981",
+      "status": "estimated",
+      "note": "No dated C.7 first flight found; range 1980-1983."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 553 cannon; Sidewinder or Python AAMs; guided and unguided bombs; rockets; reconnaissance pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Guns: 2× Rafael-built 30 mm (1.18 in) DEFA 553 cannon with 140 rpg"
+        ],
+        [
+          "kf",
+          "Missiles: 4× AIM-9 Sidewinders or Python-series AAMs"
+        ],
+        [
+          "kf",
+          "including bombs such as the Mark 80 series, Paveway series of LGBs"
+        ],
+        [
+          "kf",
+          "Rockets: FFAR and Zuni unguided air-to-ground rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "built": {
+      "value": 120,
+      "status": "estimated",
+      "note": "Conversion total not published. Most Israeli C.2 aircraft were converted and further export airframes followed; plausible range 90-150.",
+      "evidence": [
+        [
+          "kf",
+          "Most if not all C.2 aircraft were modified to this variant."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel",
+        "Colombia",
+        "Sri Lanka"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "all IAF C.2s began to be upgraded to the C.7 version"
+        ],
+        [
+          "kf",
+          "all the C.2s have been upgraded to the C.7 variant"
+        ],
+        [
+          "kf",
+          "two C.7s and six C.2s"
+        ]
+      ],
+      "note": "Operators of C.7 aircraft."
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-iai-kfir-c7": {
+      "tree": "israeli-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "derived",
+          "evidence": [
+            [
+              "kf",
+              "Shortly afterwards, all IAF C.2s began to be upgraded to the C.7 version"
+            ],
+            [
+              "hk",
+              "דגם זה נכנס לשירות חיל האוויר בתחילת שנות ה-80"
+            ]
+          ],
+          "note": "Upgrades of Israeli C.2s began shortly after the 1982 Lebanon campaign; Hebrew Wikipedia says the early 1980s."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "hk",
+              "1975–1996 (כ־21 שנים)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / precision strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "hk",
+              "השדרוג העיקרי של דגם זה היה הוספת יכולת נשיאת והכוונת פצצות מונחות לייזר"
+            ]
+          ],
+          "note": "The C.7 added laser-guided bomb delivery."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-iai-kfir-c7": {
+      "tree": "israeli-air-force",
+      "from": "iai-kfir-c2",
+      "to": "iai-kfir-c7",
+      "value": {
+        "type": "converted_from",
+        "rationale": "Most C.2 aircraft were modified to the C.7 standard."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Most if not all C.2 aircraft were modified to this variant."
+        ]
+      ]
+    }
+  }
+}

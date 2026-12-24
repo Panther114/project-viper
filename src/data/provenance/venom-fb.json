@@ -1,0 +1,257 @@
+{
+  "id": "venom-fb",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The de Havilland DH 112 Venom is a British post-war single-engined jet aircraft"
+        ],
+        [
+          "w",
+          "Final Venom for the RAF, single-seat fighter-bomber."
+        ]
+      ],
+      "note": "FB.1 and FB.4 marks.",
+      "value": "de Havilland Venom FB.1 and FB.4"
+    },
+    "role": {
+      "value": "Fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter-bomber, entered service in 1952"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The de Havilland Venom was a single-engined jet developed from the Vampire, with a thinner wing and a more powerful Ghost engine. The FB.1 entered RAF service in 1952 and the FB.4 added ejector seats and powered ailerons. RAF Venoms flew operations in the Malayan and Aden emergencies, and were withdrawn from front-line use in 1962.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Much of its design was derived from the de Havilland Vampire"
+        ],
+        [
+          "w",
+          "it had a thinner wing and a more powerful de Havilland Ghost 103 turbojet engine"
+        ],
+        [
+          "w",
+          "Ghost 103 engine, ejector seats, powered ailerons and structural modifications; 250 built."
+        ],
+        [
+          "w",
+          "British Venoms flew on operations on several occasions, including the Suez Crisis, the Malayan Emergency, and the Aden Emergency."
+        ],
+        [
+          "w",
+          "It was withdrawn from front line operations by the service in 1962"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,030 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 640 mph (1,030 km/h, 560 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,740 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,080 mi (1,740 km, 940 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× de Havilland Ghost 103",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × de Havilland Ghost 103 centrifugal-flow turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1949-09-02",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "VV612 converted from a Vampire FB.5 and first flown as a DH.112 on 2 September 1949."
+        ]
+      ],
+      "note": "Prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (.79 in) Hispano Mk.V cannon"
+        ]
+      ],
+      "note": "Cannon only; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2 (plus rocket rails)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "could carry either two 1,000 lb (approx 450 kg) bombs or eight RP-3"
+        ]
+      ],
+      "note": "Two bomb stations or rocket rails."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; 8× RP-3 rockets or 2× 1,000 lb bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (.79 in) Hispano Mk.V cannon"
+        ],
+        [
+          "w",
+          "Rockets: 8 × RP-3 \"60 lb\" (27 kg) rockets or"
+        ],
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (450 kg) MC bombs"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "5-10 m²"
+    },
+    "built": {
+      "value": 625,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter-bomber, entered service in 1952; 375 built."
+        ],
+        [
+          "w",
+          "structural modifications; 250 built."
+        ]
+      ],
+      "note": "375 (FB.1) + 250 (FB.4) = 625."
+    },
+    "builtScope": {
+      "value": "FB.1 and FB.4 (export FB.50 excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom",
+        "New Zealand",
+        "Switzerland",
+        "Venezuela",
+        "Italy",
+        "Iraq"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "sold in substantial numbers to Iraq, New Zealand, Sweden, Switzerland and Venezuela."
+        ],
+        [
+          "w",
+          "Export version used by Iraq and Italy in the 1950s; 15 Built."
+        ]
+      ],
+      "note": "Countries using fighter-bomber Venoms; Sweden used only night fighters."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-venom-fb": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Venom entered service with the RAF in 1952"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "It was withdrawn from front line operations by the service in 1962"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "it was operated as both a single-seat fighter-bomber and two-seat night fighter."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-003": {
+      "tree": "royal-air-force",
+      "from": "vampire-f-fb",
+      "to": "venom-fb",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Venom was derived from the Vampire, with a thinner wing and a more powerful Ghost engine."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Much of its design was derived from the de Havilland Vampire"
+        ]
+      ]
+    }
+  }
+}

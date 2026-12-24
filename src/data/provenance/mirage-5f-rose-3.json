@@ -1,0 +1,228 @@
+{
+  "id": "mirage-5f-rose-3",
+  "create": true,
+  "sources": {
+    "rose": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Project_ROSE&oldid=1351802155"
+    },
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Mirage 5F ROSE III",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Dassault Mirage 5F ROSE III",
+      "status": "derived",
+      "evidence": [
+        [
+          "rose",
+          "Mirage 5 ROSE III"
+        ]
+      ],
+      "note": "Designation from the upgrade programme."
+    },
+    "maker": {
+      "value": "Dassault Aviation / Pakistan Aeronautical Complex",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "Ex-French Mirage 5F aircraft upgraded under ROSE III",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Night attack / strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "specialize in night-time surface strike"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "Mirage 5F ROSE III aircraft were ex-French Mirage 5Fs upgraded in Pakistan with the ROSE II fit plus a new head-up display, multi-function display and radar warning receiver. Fourteen were converted, and No. 27 Squadron was raised in April 2007 to operate them.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "14 ex-French Air Force aircraft that hadn't been upgraded to ROSE II standards were upgraded to ROSE III standards in Pakistan."
+        ],
+        [
+          "rose",
+          "a new head-up display, a new multi-function display, and a Chinese-made radar warning receiver"
+        ],
+        [
+          "rose",
+          "A new PAF squadron was raised on 19 April 2007"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,350 km/h at 12,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Maximum speed: 2,350 km/h"
+        ]
+      ],
+      "note": "Figure for the basic airframe; no upgrade-specific value published."
+    },
+    "range": {
+      "value": "1,250 km combat",
+      "status": "estimated",
+      "note": "No upgrade-specific range published; based on the basic airframe."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Powerplant: 1 × SNECMA Atar 9C afterburning turbojet"
+        ]
+      ],
+      "note": "The avionics upgrade retained the basic engine."
+    },
+    "firstFlight": {
+      "value": "2006",
+      "status": "estimated",
+      "note": "No first flight date of an upgraded aircraft found; range 2004-2007."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "No internal weapon bay on the Mirage III/5 airframe."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "Station count of the basic airframe."
+    },
+    "loadout": {
+      "value": "30 mm DEFA cannon; bombs; air-to-air missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "The Mirage 5 retained the IIIE's twin DEFA guns"
+        ],
+        [
+          "m5",
+          "including a variety of bombs, reconnaissance pods or Drop tanks"
+        ]
+      ],
+      "note": "Basic Mirage 5 weapon fit; no upgrade-specific weapon list was found."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and untreated intakes."
+    },
+    "built": {
+      "value": 14,
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "14 ex-French Air Force aircraft that hadn't been upgraded to ROSE II standards were upgraded to ROSE III standards"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "Project ROSE (\"Retrofit of Strike Element\") was a program by the Pakistan Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-mirage-5f-rose-3": {
+      "tree": "pakistan-air-force",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 2007,
+          "status": "sourced",
+          "evidence": [
+            [
+              "rose",
+              "A new PAF squadron was raised on 19 April 2007"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "about 90 Mirage 5EF, 5F, 5PA in different ROSE Configurations are in active service with the PAF alongside 69 Mirage IIIs of various configurations"
+            ]
+          ],
+          "note": "ROSE-configured Mirages remain in PAF service."
+        },
+        "operatorRole": {
+          "value": "Night attack / strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rose",
+              "specialize in night-time surface strike"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-pakistan-air-force-mirage-5f-rose-3": {
+      "tree": "pakistan-air-force",
+      "from": "mirage-5f-rose-2",
+      "to": "mirage-5f-rose-3",
+      "value": {
+        "type": "variant_of",
+        "rationale": "ROSE III extended the ROSE II upgrade with further cockpit and self-protection equipment."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "rose",
+          "In addition to the upgrades embodied in the ROSE II standard, the ROSE III modernization includes a new head-up display"
+        ]
+      ]
+    }
+  }
+}

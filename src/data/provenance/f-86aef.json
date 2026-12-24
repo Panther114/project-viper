@@ -1,0 +1,572 @@
+{
+  "id": "f-86aef",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+    },
+    "c": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+    },
+    "p": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903"
+    },
+    "att": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Attacker&oldid=1374371553"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American F-86A/E/F Sabre",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The North American F-86 Sabre, sometimes called the Sabrejet, is a transonic, jet-powered fighter aircraft."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-86 was produced as both a fighter-interceptor and fighter-bomber."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-86 Sabre was the first U.S. swept-wing fighter able to counter the Soviet MiG-15 over Korea. It entered U.S. Air Force service in 1949, and the F-86F introduced an uprated engine and a larger \"6-3\" wing. The type was supplied to many allied air forces and licence-built in Japan.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the Sabre is best known as the United States' first swept-wing fighter that could counter the swept-wing Soviet MiG-15"
+        ],
+        [
+          "w",
+          "The F-86 entered service with the USAF in 1949"
+        ],
+        [
+          "w",
+          "Uprated engine and larger \"6–3\" wing without leading-edge slats"
+        ],
+        [
+          "w",
+          "Mitsubishi built 300 F-86Fs under license"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,106 km/h (687 mph) at sea level (F-86F-40)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 687 mph (1,106 km/h, 597 kn) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,454 km (F-86F-40)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,525 mi (2,454 km, 1,325 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-27 (F-86F)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × General Electric J47-GE-27 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1947-10-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first flight occurred on 1 October 1947"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 x 0.50 in (12.7 mm) M3 Browning machine guns"
+        ]
+      ],
+      "note": "No weapon bay; guns are fixed in the nose."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "payload on four external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "6× .50 in M3 machine guns; rockets; bombs and napalm up to 5,300 lb; AIM-9 on later foreign aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 x 0.50 in (12.7 mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Bombs: 5,300 lb (2,400 kg) of payload on four external hardpoints"
+        ],
+        [
+          "w",
+          "some PAF F-86Fs received modifications to allow for the use of the AIM-9B Sidewinder"
+        ]
+      ]
+    },
+    "built": {
+      "value": 3249,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "554 built, North American model NA-151"
+        ],
+        [
+          "w",
+          "456 built, North American model NA-170"
+        ],
+        [
+          "w",
+          "2,239 built; North American model NA-172"
+        ]
+      ],
+      "note": "554 F-86A + 456 F-86E + 2,239 F-86F; other variants and Canadair/CAC production excluded."
+    },
+    "builtScope": {
+      "value": "F-86A, F-86E and F-86F",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Argentina",
+        "Bangladesh",
+        "Colombia",
+        "Ethiopia",
+        "Honduras",
+        "Iran",
+        "Italy",
+        "Japan",
+        "Norway",
+        "Pakistan",
+        "Peru",
+        "Philippines",
+        "Portugal",
+        "Saudi Arabia",
+        "South Africa",
+        "South Korea",
+        "Spain",
+        "Taiwan",
+        "Thailand",
+        "Tunisia",
+        "Turkey",
+        "Venezuela",
+        "Yugoslavia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Acquired 28 F-86Fs in 1960."
+        ],
+        [
+          "w",
+          "Captured 8 F-86F-40-NAs from Pakistan."
+        ],
+        [
+          "w",
+          "Acquired 14 F-86Fs in 1960."
+        ],
+        [
+          "w",
+          "Acquired 115 F-86Fs"
+        ],
+        [
+          "w",
+          "Acquired 26 U.S.-built F-86Fs in 1955"
+        ],
+        [
+          "w",
+          "Acquired 50 F-86Fs in 1957."
+        ],
+        [
+          "w",
+          "Acquired 65 Sabres including 50 U.S.-built F-86Fs"
+        ],
+        [
+          "w",
+          "Acquired 16 U.S.-built F-86Fs in 1958"
+        ],
+        [
+          "w",
+          "Loaned 22 U.S.-built F-86F-30s"
+        ],
+        [
+          "w",
+          "Acquired 270 U.S.-built F-86Fs"
+        ],
+        [
+          "w",
+          "Acquired 40 U.S.-built F-86Fs, 1962"
+        ],
+        [
+          "w",
+          "Acquired 15 used U.S.-built F-86F in 1969."
+        ],
+        [
+          "w",
+          "Acquired 30 U.S.-built F-86Fs, October 1955"
+        ]
+      ],
+      "note": "Countries from the operator sections; includes Canadair-built F-86E(M) operators shown in this entry. Belgium (no operational unit) and countries documented only with other variants are omitted."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-86aef": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The F-86 entered service with the USAF in 1949"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "1994 (Bolivian Air Force)"
+            ]
+          ],
+          "note": "US service ended long ago; the last operator anywhere retired the type in 1994. Quote audit: US Retired status cited to Bolivian Air Force quote."
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The F-86 was produced as both a fighter-interceptor and fighter-bomber."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-italian-air-force-f-86aef": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "c",
+              "redesignated F-86E(M) from 1956 until 1976"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "c",
+              "redesignated F-86E(M) from 1956 until 1976"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "c",
+              "In mid-1952, the Sabre Mk.4 went into production"
+            ]
+          ],
+          "note": "Sabre Mk.4 day fighter role."
+        },
+        "operatorVariant": {
+          "value": "179 ex-RAF Canadair CL-13 Sabre Mk.4 (F-86E(M))",
+          "status": "sourced",
+          "evidence": [
+            [
+              "c",
+              "Italian Air Force operated 179 former Royal Air Force Canadair CL-13 Sabre Mk.4"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Canadair CL-13 Sabre Mk.4 (F-86E(M))",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-japanese-air-self-defense-force-f-86aef": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Acquired 180 U.S. F-86Fs, 1955–1957."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Some aircraft were returned to the Naval Air Weapons Station China Lake, California, as drones."
+            ]
+          ],
+          "note": "JASDF later replaced the type; no retirement date quoted."
+        },
+        "operatorRole": {
+          "value": "Day fighter / support fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "were assigned to 10 fighter hikōtai or squadrons"
+            ]
+          ],
+          "note": "Role condensed."
+        },
+        "operatorVariant": {
+          "value": "180 US-supplied and 300 Mitsubishi-built F-86F",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Acquired 180 U.S. F-86Fs, 1955–1957. Mitsubishi built 300 F-86Fs under license 1956–1961"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-86F Sabre",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-f-86aef": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1954, Pakistan started receiving the first of a total of 102 F-86F Sabres"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The last few of the Sabres were withdrawn from PAF service in 1980"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The F-86F remained a potent aircraft for use against ground targets."
+            ]
+          ],
+          "note": "Used in air combat and ground attack."
+        },
+        "displayName": {
+          "value": "F-86F Sabre",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-86aef": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "From December 1954 to June 1956, the ROC Air Force received 160 ex-USAF F-86F"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No dated retirement source consulted; the type is long withdrawn."
+        },
+        "operatorRole": {
+          "value": "Air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "ROCAF F-86Fs flying combat air patrol over the islands"
+            ]
+          ],
+          "note": "Combat air patrol use."
+        },
+        "operatorVariant": {
+          "value": "320 F-86F delivered",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "with 320 F-86Fs and seven RF-86Fs having been delivered"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-86F Sabre",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-86aef": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Acquired 112 U.S.-built F-86Fs and 10 RF-86Fs, beginning 20 June 1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The last F-86s retired in 1990."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "assigned to ROKAF 10th Wing"
+            ]
+          ],
+          "note": "Fighter use by the ROKAF 10th Wing."
+        },
+        "displayName": {
+          "value": "F-86F Sabre",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-001": {
+      "tree": "united-states",
+      "from": "f-80abc",
+      "to": "f-86aef",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The F-86 took over the air superiority role from the F-80 in Korea."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "p",
+          "F-80s were soon replaced in the air superiority role by the North American F-86"
+        ]
+      ]
+    },
+    "rel-republic-of-china-air-force-001": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-84bcdeg",
+      "to": "f-86aef",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The swept-wing F-86F followed the straight-wing F-84G as a later jet generation in Republic of China Air Force service."
+      },
+      "status": "editorial"
+    },
+    "rel-pakistan-air-force-attacker-to-f-86aef": {
+      "tree": "pakistan-air-force",
+      "from": "supermarine-attacker",
+      "to": "f-86aef",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Pakistani Attackers were replaced by North American F-86F Sabres."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "att",
+          "when they were replaced with the North American F-86F Sabres"
+        ]
+      ]
+    }
+  }
+}

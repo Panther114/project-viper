@@ -1,0 +1,254 @@
+{
+  "id": "f-104s-asa",
+  "sources": {
+    "s104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Aeritalia_F-104S_Starfighter&oldid=1388992120"
+    },
+    "f104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    },
+    "it51": {
+      "url": "https://it.wikipedia.org/w/index.php?title=51%C2%BA_Stormo&oldid=150930522"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Aeritalia F-104S, ASA and ASA-M Starfighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "The Aeritalia F-104S Starfighter is a licensed production Italian version of the Lockheed F-104 Starfighter"
+        ],
+        [
+          "s104",
+          "resulting in the F-104S-ASA and F-104S-ASA/M."
+        ]
+      ],
+      "note": "Original version and both upgrade standards combined."
+    },
+    "role": {
+      "value": "All-weather interceptor / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Lockheed produced two main variants of the F-104S: an all-weather interceptor (caccia intercettore, CI) and a strike aircraft (caccia bombardiere, CB)"
+        ]
+      ],
+      "note": "Combines the interceptor and strike sub-variants."
+    },
+    "summary": {
+      "value": "The F-104S was a licence-built Italian Starfighter with the J79-GE-19 engine, nine hardpoints in the attack role and AIM-7 Sparrow capability. The ASA upgrade added the FIAR R21G/M1 radar with look-down capability and Aspide compatibility, and the later ASA/M upgrade removed strike equipment and renewed navigation and cockpit systems. Italy retired the upgraded aircraft in October 2004.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "The F-104S was designed to carry AIM-7 Sparrow missiles (while deleting the Vulcan gun). In the attack role, the F-104S had nine hardpoints"
+        ],
+        [
+          "s104",
+          "introduced a FIAR R21G/M1 Setter radar, with 'look-down' capability and compatibility with the Selenia Aspide missile"
+        ],
+        [
+          "s104",
+          "All strike-related equipment was removed"
+        ],
+        [
+          "s104",
+          "The F-104S (upgraded to ASA/M standard) was retired from service in October 2004."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "246 aircraft produced mainly by Fiat and Aeritalia"
+        ]
+      ],
+      "note": "Single-seat production variant; the TF-104G trainers upgraded alongside are not part of this entry."
+    },
+    "speed": {
+      "value": "Mach 2.2 (about 2,330 km/h at altitude)",
+      "status": "estimated",
+      "note": "Published F-104S figures range from Mach 2.2 to Mach 2.4."
+    },
+    "range": {
+      "value": "2,920 km ferry",
+      "status": "estimated",
+      "note": "Published ferry figure for the F-104S; not confirmed on the pages consulted."
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-19 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "The J79-GE-19 allowed a faster climb"
+        ]
+      ],
+      "note": "Engine designation from the variant description."
+    },
+    "firstFlight": {
+      "value": "1966-12-22",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s104",
+          "First flight | 22 December 1966"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "In the attack role, the F-104S had nine hardpoints"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s104",
+          "In the attack role, the F-104S had nine hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-9 Sidewinder; AIM-7 Sparrow or Aspide; M61 cannon (strike version) and bombs; air-to-air stores only on ASA/M",
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "The F-104S was designed to carry AIM-7 Sparrow missiles (while deleting the Vulcan gun)."
+        ],
+        [
+          "s104",
+          "AIM-9Ls were then used as the main armament"
+        ],
+        [
+          "s104",
+          "All strike-related equipment was removed"
+        ]
+      ],
+      "note": "Summarises the interceptor, strike and upgrade configurations."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 246,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s104",
+          "Number built | 246 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All new-built F-104S, including the Turkish aircraft; ASA and ASA/M are conversions of these",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Italy",
+        "Turkey"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "s104",
+          "Primary users | Italian Air Force Turkish Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-italian-air-force-f-104s-asa": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s104",
+              "The new type entered service in mid-1969, with 22° Gruppo (51° Stormo)"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-104S / ASA / ASA-M Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s104",
+              "was retired from service in October 2004"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "s104",
+              "Type | Interceptor aircraft |"
+            ]
+          ],
+          "note": "Primary role; a strike sub-variant also served."
+        },
+        "operatorVariant": {
+          "value": "Italian F-104S interceptor/fighter-bomber (22º Gruppo, 51º Stormo from June 1969)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "it51",
+              "Nel giugno 1969 il 22º Gruppo del 51º Stormo fu il primo reparto dell'A.M. equipaggiato con l'F-104S."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-006": {
+      "tree": "italian-air-force",
+      "from": "f-104g-italy",
+      "to": "f-104s-asa",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-104S was derived from Lockheed Starfighter design studies as an improvement on the F-104G."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "s104",
+          "Derived from Lockheed's design studies on a \"Super Starfighter\""
+        ],
+        [
+          "s104",
+          "an improvement over the F-104G"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

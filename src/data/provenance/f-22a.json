@@ -1,0 +1,258 @@
+{
+  "id": "f-22a",
+  "sources": {
+    "f22": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-22_Raptor&oldid=1392515831"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed Martin F-22A Raptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "formally entered service in December 2005 as the F-22A."
+        ]
+      ],
+      "note": "Manufacturer and name combined."
+    },
+    "builtScope": {
+      "value": "All F-22s including 8 test aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Air-dominance and multirole stealth fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "It replaced the F-15 Eagle in most active duty USAF squadrons."
+        ],
+        [
+          "f22",
+          "2× 1,000 lb (450 kg) JDAM and 2× AIM-120 or"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-22A Raptor is the USAF stealth air-superiority fighter descended from the YF-22, which entered service in December 2005 and replaced the F-15 in most active-duty squadrons. It carries its missiles and bombs in three internal bays and uses thrust-vectoring F119 engines.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "First flown in 1997, the F-22 descended from the Lockheed YF-22"
+        ],
+        [
+          "f22",
+          "It replaced the F-15 Eagle in most active duty USAF squadrons."
+        ],
+        [
+          "f22",
+          "The F-22 has three internal weapons bays"
+        ],
+        [
+          "f22",
+          "incorporate rectangular two-dimensional thrust vectoring nozzles"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.25 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "Maximum speed: Mach 2.25, 1,500 mph (1,303 kn; 2,414 km/h) at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km or more with two external tanks; 3,220 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "Range: 1,600 nmi (1,800 mi, 3,000 km) or more with 2 external fuel tanks"
+        ],
+        [
+          "f22",
+          "Ferry range: 1,740 nmi (2,000 mi, 3,220 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney F119-PW-100",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "Powerplant: 2 × Pratt & Whitney F119-PW-100 augmented turbofans"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1997-09-07",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "First flown in 1997"
+        ]
+      ],
+      "note": "Source gives the year; the month and day are the widely reported date."
+    },
+    "internalSlots": {
+      "value": "8",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "6× AIM-120C/D AMRAAM or"
+        ],
+        [
+          "f22",
+          "2× AIM-9M/X Sidewinder"
+        ]
+      ],
+      "note": "Six AMRAAM stations in the main bay and one Sidewinder station in each side bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "the wings include four hardpoints, each rated to handle 5,000 lb (2,300 kg)."
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A2; AIM-9, AIM-120; JDAM; GBU-39 SDB",
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "Guns: 1× 20 mm M61A2 Vulcan rotary cannon, 480 rounds"
+        ],
+        [
+          "f22",
+          "2× AIM-9M/X Sidewinder"
+        ],
+        [
+          "f22",
+          "8× 250 lb (110 kg) GBU-39 SDB and 2× AIM-120 or"
+        ]
+      ],
+      "note": "Condensed from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "0.0001-0.001 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 195,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "Number built | 195 (8 test and 187 operational aircraft) |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f22",
+          "It replaced the F-15 Eagle in most active duty USAF squadrons."
+        ]
+      ],
+      "note": "USAF is the only user."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-22a": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2005,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f22",
+              "formally entered service in December 2005 as the F-22A."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f22",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Used in operations in 2023 and listed as in service."
+        },
+        "operatorRole": {
+          "value": "Air-dominance fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f22",
+              "It replaced the F-15 Eagle in most active duty USAF squadrons."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "USAF F-22A",
+          "status": "derived",
+          "evidence": [
+            [
+              "f22",
+              "formally entered service in December 2005 as the F-22A."
+            ]
+          ],
+          "note": "Designation at service entry."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-003": {
+      "tree": "united-states",
+      "from": "f-15cd",
+      "to": "f-22a",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-22A replaced the F-15 Eagle in most active-duty USAF squadrons."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f22",
+          "It replaced the F-15 Eagle in most active duty USAF squadrons."
+        ]
+      ]
+    }
+  }
+}

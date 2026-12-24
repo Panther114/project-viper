@@ -1,0 +1,343 @@
+{
+  "id": "mig-25rb",
+  "sources": {
+    "m25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640"
+    },
+    "ru25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-25RB",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "MiG-25RB (Izdeliye 02B)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "High-speed reconnaissance / strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat reconnaissance-bomber derivative of MiG-25R"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-25RB was a single-seat reconnaissance-bomber developed from the MiG-25R with improved reconnaissance systems and the Peleng automatic bombing system. It could carry eight 500 kg bombs. Later sub-variants carried different electronic intelligence or side-looking radar equipment.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat reconnaissance-bomber derivative of MiG-25R, fitted with improved reconnaissance systems and a Peleng automatic bombing system"
+        ],
+        [
+          "m25",
+          "The aircraft can carry a bombload of eight 500 kg (1,100 lb) bombs"
+        ],
+        [
+          "m25",
+          "with Sablya-E side looking airborne radar"
+        ],
+        [
+          "m25",
+          "with Tangazh ELINT equipment"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.83 (3,000 km/h) at altitude, operational limit",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "The maximum speed of Mach 2.83 (3,000 km/h) is allowed for no more than 5 minutes"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,635 km supersonic / 1,865 km subsonic; 2,130 km / 2,400 km with drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "1635 / 2130 (с ПТБ) (М > 1)"
+        ],
+        [
+          "ru25",
+          "1865 / 2400 (с ПТБ) (М < 1)"
+        ]
+      ],
+      "note": "Reconnaissance-version column of the Russian specification table."
+    },
+    "engine": {
+      "value": "2× Tumansky R-15B-300 afterburning turbojets (R-15BD-300 on RBT, RBF and RBSh)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Powerplant: 2 × Tumansky R-15B-300 afterburning turbojet engines"
+        ],
+        [
+          "ru25",
+          "МиГ-25РБТ/РБФ/РБШ монтировались двигатели типа Р15БД-300"
+        ]
+      ],
+      "note": "Combined from family and sub-variant statements."
+    },
+    "firstFlight": {
+      "value": "1970",
+      "status": "estimated",
+      "note": "The Russian article dates the RB entry to 1970 without a separate first-flight date; range 1969-1970."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески"
+        ]
+      ],
+      "note": "Weapons and stores are carried on external pylons; no weapon bay exists."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "4 многозамковых балочных держателя МБД3-У2"
+        ],
+        [
+          "ru25",
+          "подвесной топливный бак, который подвешивается под фюзеляжем"
+        ]
+      ],
+      "note": "Four bomb racks plus the centerline tank station."
+    },
+    "loadout": {
+      "value": "Cameras and electronic reconnaissance sensors; up to eight 500 kg bombs; drop tank; no gun",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "The aircraft can carry a bombload of eight 500 kg (1,100 lb) bombs"
+        ],
+        [
+          "m25",
+          "fitted with improved reconnaissance systems"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "5-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 220,
+      "status": "estimated",
+      "note": "No RB-family total was found. Total MiG-25 output of 1,119-1,186 less 460 P and 104 PD leaves several hundred for reconnaissance, strike, suppression and trainer versions; plausible range 170-260."
+    },
+    "builtScope": {
+      "value": "MiG-25RB family (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Belarus",
+        "Ukraine",
+        "Syria",
+        "Algeria",
+        "Iraq",
+        "India",
+        "Kazakhstan",
+        "Bulgaria",
+        "Libya"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "the USSR sent two MiG-25R and two MiG-25RB to Egypt"
+        ],
+        [
+          "ru25",
+          "Россия — получила около 40 МиГ-25РБ"
+        ],
+        [
+          "ru25",
+          "16 МиГ-25РБТ"
+        ],
+        [
+          "m25",
+          "8 MiG-25RBs"
+        ],
+        [
+          "m25",
+          "10 MiG-25RB reconnaissance/strike aircraft"
+        ],
+        [
+          "m25",
+          "nine MiG-25RBs"
+        ],
+        [
+          "m25",
+          "six MiG-25RBKs and two MiG-25RUs in 1981"
+        ],
+        [
+          "m25",
+          "Possessed 16 MiG-25RBs"
+        ],
+        [
+          "m25",
+          "Three MiG-25RBTs"
+        ],
+        [
+          "m25",
+          "7 MiG-25RBs in service"
+        ],
+        [
+          "m25",
+          "MiG-25RBS on static display at the Stalin Line Museum"
+        ]
+      ],
+      "note": "Belarus is inferred from a preserved MiG-25RBS and its inherited MiG-25 fleet."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-25rb": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m25",
+              "Entered service in 1970"
+            ]
+          ],
+          "note": "Formal adoption by decree is dated to 1972 in other accounts."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru25",
+              "разведчик на вооружении России более 40 лет — до 2013 года"
+            ],
+            [
+              "ru25",
+              "Перехватчик на вооружении ПВО СССР более 20 лет — с 1970 и до середины 1990-х годов"
+            ]
+          ],
+          "note": "All Russian MiG-25 versions had left service by 2013."
+        },
+        "operatorRole": {
+          "value": "High-speed reconnaissance / strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "Single-seat reconnaissance-bomber derivative"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-25rb": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m25",
+              "six MiG-25RBKs and two MiG-25RUs in 1981"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m25",
+              "Retired from service in May 2006"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Strategic reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "conducting aerial reconnaissance sorties over Pakistan"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Indian MiG-25RBK reconnaissance-bombers; MiG-25RU trainers excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "six MiG-25RBKs and two MiG-25RUs"
+            ]
+          ],
+          "note": "Sources also call the Indian aircraft MiG-25R or RB."
+        },
+        "displayName": {
+          "value": "MiG-25RBK Garuda",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-031": {
+      "tree": "soviet-russian",
+      "from": "mig-25r",
+      "to": "mig-25rb",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-25RB was a reconnaissance-bomber derivative of the MiG-25R."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Single-seat reconnaissance-bomber derivative of MiG-25R"
+        ]
+      ]
+    }
+  }
+}

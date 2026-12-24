@@ -1,0 +1,232 @@
+{
+  "id": "yak-25rv",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "Yak-25RV",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Yakovlev",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Mandrake"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "A reconnaissance derivative of the Yak-25, the Yak-25RV"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Yak-25RV"
+    },
+    "role": {
+      "value": "High-altitude reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "\"high-altitude reconnaissance\")High-altitude reconnaissance version with new wing"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Yak-25RV was a high-altitude reconnaissance derivative of the Yak-25 with a new long-span straight wing and camera and sensor packs in the fuselage. It had marginal altitude performance and a high crew workload but remained in service until 1974. A total of 155 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "A reconnaissance derivative of the Yak-25, the Yak-25RV"
+        ],
+        [
+          "y25",
+          "It had a completely new, long-span straight wing of 23.4 meters"
+        ],
+        [
+          "y25",
+          "Camera and sensor packs were added in the fuselage."
+        ],
+        [
+          "y25",
+          "The Soviet Air Force nevertheless kept the Yak-25RV in service until 1974."
+        ],
+        [
+          "y25",
+          "155 aircraft built."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "estimated",
+      "note": "The high-altitude version is generally described as single-seat; the cited pages do not state the crew."
+    },
+    "speed": {
+      "value": "about 870 km/h",
+      "status": "estimated",
+      "note": "Estimate for a straight-wing subsonic high-altitude aircraft; no figure was found."
+    },
+    "range": {
+      "value": "2,000-3,500 km",
+      "status": "estimated",
+      "note": "Estimate from the long-span wing and Yak-25 fuel capacity; no figure was found."
+    },
+    "engine": {
+      "value": "2× Tumansky R-11 turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r25",
+          "с двигателями Р-11Ф-300"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1959",
+      "status": "estimated",
+      "evidence": [
+        [
+          "y25",
+          "was developed in 1959"
+        ]
+      ],
+      "note": "Development year; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "Camera and sensor packs were added in the fuselage."
+        ]
+      ],
+      "note": "No weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No external stores are documented."
+    },
+    "loadout": {
+      "value": "Camera and sensor packs; some aircraft may have retained one cannon",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "Camera and sensor packs were added in the fuselage. Some versions may have retained one cannon."
+        ]
+      ],
+      "note": "Condensed from the variant description."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related Yak-25/M/K; no public measurement.",
+      "value": "8-16 m²"
+    },
+    "built": {
+      "value": 155,
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "155 aircraft built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Yak-25RV production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "The Soviet Air Force nevertheless kept the Yak-25RV in service until 1974."
+        ]
+      ],
+      "note": "No export operator is recorded."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-25rv": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "estimated",
+          "evidence": [
+            [
+              "y25",
+              "was developed in 1959"
+            ]
+          ],
+          "note": "Developed in 1959; service entry around 1961 is assumed."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y25",
+              "The Soviet Air Force nevertheless kept the Yak-25RV in service until 1974."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "High-altitude photographic reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y25",
+              "Camera and sensor packs were added in the fuselage."
+            ],
+            [
+              "y25",
+              "\"high-altitude reconnaissance\")"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-yak-25rv": {
+      "tree": "soviet-russian",
+      "from": "yak-25-m-k",
+      "to": "yak-25rv",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Yak-25RV was a high-altitude reconnaissance derivative of the Yak-25."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "A reconnaissance derivative of the Yak-25, the Yak-25RV"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463"
+    },
+    "r25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-25&oldid=156411289"
+    }
+  }
+}

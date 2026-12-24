@@ -1,0 +1,339 @@
+{
+  "id": "mig-29smt-ubt-upg",
+  "sources": {
+    "m29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710"
+    },
+    "ru29": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29&oldid=156244136"
+    },
+    "ops29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-29SMT, MiG-29UBT and MiG-29UPG",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "MiG-29SMT (Product 9.17 & 9.19R)"
+        ],
+        [
+          "m29",
+          "MiG-29UBT (Product 9.51T)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Modernized multirole fighter / conversion trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "The MiG-29SMT is an upgrade of first-generation MiG-29s"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-29SMT is an upgrade of first-generation MiG-29s with additional fuel in an enlarged spine, a glass cockpit and the Zhuk-ME radar with guided air-to-ground weapons. The MiG-29UBT applies the standard to the two-seater. India's MiG-29UPG is a similar upgrade with an imported avionics suite.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "The MiG-29SMT is an upgrade of first-generation MiG-29s (9.12 to 9.13)"
+        ],
+        [
+          "m29",
+          "Additional fuel tanks in a further enlarged spine"
+        ],
+        [
+          "m29",
+          "thus the SMT upgrade adds the upgraded Zhuk-ME radar"
+        ],
+        [
+          "m29",
+          "SMT standard upgrade for the MiG-29UB"
+        ],
+        [
+          "m29",
+          "The version is similar to the SMT variant with an imported avionics suite"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "SMT standard upgrade for the MiG-29UB"
+        ],
+        [
+          "m29",
+          "Crew: 1"
+        ]
+      ],
+      "note": "UBT is the two-seat form."
+    },
+    "speed": {
+      "value": "2,450 km/h (Mach 2.3) at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Maximum speed: 2,450 km/h (1,520 mph, 1,320 kn) at high altitude"
+        ]
+      ],
+      "note": "Base MiG-29 figure; no separate SMT figure found."
+    },
+    "range": {
+      "value": "2,100 km maximum internal-fuel range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "provide a maximum internal flight range of 2,100 km (1,300 mi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Klimov RD-33 Series 3 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "upgraded RD-33 ser.3 engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1998",
+      "status": "estimated",
+      "note": "No dated first flight was found in the sources consulted; commonly reported as 1997-1998."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Hardpoints: 7 × hardpoints (6 × underwing, 1 × fuselage)"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "on six underwing and one ventral hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77 missiles; guided air-to-ground weapons including Kh-29; bombs; rockets; drop tanks; up to 4,500 kg of stores",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "The weapons load was increased to 4,500 kg"
+        ],
+        [
+          "m29",
+          "integrates air-to-ground guided weapons"
+        ],
+        [
+          "m29",
+          "2 × Kh-29T/TE (MiG-29SMT"
+        ]
+      ],
+      "note": "Air-to-air missiles follow the family listing."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 138,
+      "status": "estimated",
+      "note": "No program total was found. Indian UPG conversions (about 69) plus Russian SMT/UBT deliveries (at least 46) and export aircraft; plausible range 120-160. Mostly conversions or completions of older airframes."
+    },
+    "builtScope": {
+      "value": "Converted or completed aircraft (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "India",
+        "Yemen",
+        "Algeria",
+        "Syria"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "ru29",
+          "2009 г. (МиГ-29СМТ — 28 ед., МиГ-29УБМ — 6 ед.)"
+        ],
+        [
+          "m29",
+          "the fleet of 69 IAF MiG-29s were upgraded to UPG standard"
+        ],
+        [
+          "ops29",
+          "Since 2005 the standard was MiG-29SMT"
+        ],
+        [
+          "m29",
+          "Namely users, Russia, Algeria and Yemen"
+        ],
+        [
+          "m29",
+          "Syrian MiG-29s"
+        ]
+      ],
+      "note": "Syria is retained from the previous list: its documented upgrade is the MiG-29SM, so SMT service is doubtful. Quote audit: Syria listed for SMT/UBT; quote says only Syrian MiG-29s, SMT doubtful."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-29smt-ubt-upg": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2009,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru29",
+              "2009 г. (МиГ-29СМТ — 28 ед., МиГ-29УБМ — 6 ед.)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru29",
+              "14 МиГ-29СМТ, 2 МиГ-29УБТ на вооружении по состоянию на 2024 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Modernized multirole fighter / conversion trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "The MiG-29SMT is an upgrade of first-generation MiG-29s"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian SMT/UBT fleet; Indian MiG-29UPG excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru29",
+              "МиГ-29СМТ — 28 ед."
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29SMT/UBT",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-indian-air-force-mig-29smt-ubt-upg": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2012,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m29",
+              "(10 December 2012). \"Russia delivers 3 upgraded MiG-29s to India\""
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "As of 2026"
+            ]
+          ],
+          "note": "The listing gives 65 MiG-29UPG in service as of 2026."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "many MiG-29s have been furnished as multirole fighters"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "IAF MiG-29B (9.12B) and MiG-29UB aircraft converted to UPG standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "intended to upgrade the MiG-29Bs used by the Indian Air Force"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29UPG",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-014": {
+      "tree": "soviet-russian",
+      "from": "mig-29s-se",
+      "to": "mig-29smt-ubt-upg",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Later upgrade standard of the first-generation MiG-29 following the MiG-29S."
+      },
+      "status": "editorial"
+    },
+    "rel-indian-air-force-011": {
+      "tree": "indian-air-force",
+      "from": "mig-29-912-913",
+      "to": "mig-29smt-ubt-upg",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The MiG-29UPG is an upgrade of the Indian Air Force MiG-29B fleet."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "The UPG was a modified variant intended to upgrade the MiG-29Bs used by the Indian Air Force"
+        ]
+      ]
+    }
+  }
+}

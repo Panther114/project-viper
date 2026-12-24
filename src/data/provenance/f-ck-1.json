@@ -1,0 +1,255 @@
+{
+  "id": "f-ck-1",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=AIDC_F-CK-1_Ching-kuo&oldid=1386344488"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The AIDC F-CK-1 Ching-Kuo"
+        ]
+      ],
+      "value": "AIDC F-CK-1 Ching-Kuo Indigenous Defense Fighter"
+    },
+    "role": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "is a multirole combat aircraft named after Chiang Ching-kuo"
+        ]
+      ],
+      "value": "Light multirole fighter"
+    },
+    "summary": {
+      "value": "Taiwan developed the twin-engine F-CK-1 as an indigenous fighter after the Republic of China Air Force was unable to buy new fighters from the United States. The first pre-production aircraft were delivered in March 1992 and the first squadron entered service in the latter part of 1994. A total of 71 A/B aircraft were upgraded to F-CK-1 C/D standard, the last being delivered in 2018.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "AIDC officially began the IDF development project in May 1982 following the ROCAF's inability to purchase new fighters from the US"
+        ],
+        [
+          "w",
+          "The first four were delivered in March 1992"
+        ],
+        [
+          "w",
+          "The first squadron entered service during the latter part of the 1994."
+        ],
+        [
+          "w",
+          "upgrade 71 F-CK-1 A/B to F-CK-1 C/D"
+        ],
+        [
+          "w",
+          "In 2018 AIDC delivered the last upgraded F-CK-1 C/D to the ROCAF."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ],
+        [
+          "w",
+          "three single-seaters followed by a two-seater"
+        ]
+      ],
+      "note": "The specification table gives one seat; a two-seat version was also built."
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8 (1379 mph, 2,220 km/h)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,100 km range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,100 km (680 mi, 590 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Honeywell/ITEC F125-GA-100 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Honeywell/ITEC F125-GA-100 turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1989-05-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first successful test flight by single-seater FSD A1 was made on 28 May 1989."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× 20 mm (0.787 in) M61A1 6-barreled Gatling cannon"
+        ]
+      ],
+      "note": "The armament listing contains a gun and external stores only; no internal weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "estimated",
+      "note": "Station count was not confirmed in the cited page; the value follows commonly published figures, range 6-9."
+    },
+    "loadout": {
+      "value": "20 mm M61A1 cannon; Sky Sword I and II and AIM-9 air-to-air missiles; AGM-65 Maverick; Wan Chien standoff weapon; Mark 82 and Mk-20 bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× 20 mm (0.787 in) M61A1 6-barreled Gatling cannon"
+        ],
+        [
+          "w",
+          "4× Sky Sword II"
+        ],
+        [
+          "w",
+          "4× AGM-65 Maverick air-to-surface missiles"
+        ],
+        [
+          "w",
+          "2x Wan Chien air-to-ground cruise missile"
+        ],
+        [
+          "w",
+          "10x Mk-20 Rockeye II"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 131,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 137 (6 prototypes and 131 serials)"
+        ]
+      ],
+      "note": "137 airframes less 6 prototypes; the 131 serial aircraft include pre-production examples."
+    },
+    "builtScope": {
+      "value": "serial A/B aircraft, excluding prototypes; C/D aircraft are conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Taiwan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Primary user | Republic of China (Taiwan) Air Force"
+        ]
+      ],
+      "note": "Only the Republic of China Air Force is listed as operator."
+    }
+  },
+  "placements": {
+    "pl-republic-of-china-air-force-f-ck-1": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "displayName": {
+          "value": "F-CK-1A/B/C/D Ching-Kuo",
+          "status": "editorial"
+        },
+        "entryYear": {
+          "value": 1994,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The first squadron entered service during the latter part of the 1994."
+            ]
+          ],
+          "note": "First squadron service; pre-production deliveries began in 1992."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is a multirole combat aircraft"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F-CK-1A/B production fleet; 71 aircraft upgraded to F-CK-1C/D under Project Hsiang Chan",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "upgrade 71 F-CK-1 A/B to F-CK-1 C/D"
+            ],
+            [
+              "w",
+              "under Project Hsiang Chan"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-china-air-force-007": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-5ef",
+      "to": "f-ck-1",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-5E/F light fighter to the indigenous F-CK-1 light fighter in Republic of China Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

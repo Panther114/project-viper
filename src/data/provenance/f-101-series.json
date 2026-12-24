@@ -1,0 +1,235 @@
+{
+  "id": "f-101-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+    },
+    "c": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_CF-101_Voodoo&oldid=1391970424"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the USAF assigned the designation F-101B."
+        ]
+      ],
+      "value": "McDonnell Aircraft Corporation F-101A/B/C Voodoo"
+    },
+    "role": {
+      "value": "Fighter-bomber / all-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was also adapted as a nuclear-armed fighter-bomber"
+        ],
+        [
+          "w",
+          "a role that was eventually won by the F-101B Voodoo"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-101 Voodoo began as a long-range bomber escort and was adapted as a nuclear-armed fighter-bomber (F-101A/C). The two-seat F-101B became an all-weather interceptor with a rotary weapons bay and was also supplied to Canada. Reconnaissance derivatives were built separately and are listed as their own entry.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Development of the F-101 began in the late 1940s as a long-range bomber escort"
+        ],
+        [
+          "w",
+          "It was also adapted as a nuclear-armed fighter-bomber"
+        ],
+        [
+          "w",
+          "a second crew member to operate it, and a new weapons bay using a rotating door"
+        ],
+        [
+          "w",
+          "The only foreign customer for the F-101B was Canada"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a second crew member to operate it"
+        ]
+      ],
+      "note": "Single-seat A/C; two-seat B."
+    },
+    "speed": {
+      "value": "Mach 1.72 (F-101B at altitude)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.72"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,450 km (F-101B)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,520 mi (2,450 km, 1,320 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "F-101A: 2× Pratt & Whitney J57-P-13; F-101B: 2× J57-P-55",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F-101A was powered by two Pratt & Whitney J57-P-13 turbojets"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × Pratt & Whitney J57-P-55 afterburning turbojet engines"
+        ]
+      ],
+      "note": "F-101C shares the A powerplant class."
+    },
+    "firstFlight": {
+      "value": "1954-09-29",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first production aircraft, F-101A serial number 53–2418, performed its maiden flight on 29 September 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0–4 (F-101B rotary weapons bay: 4)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "carried four AIM-4 Falcon air-to-air missiles instead, arranged two apiece on a rotating pallet"
+        ]
+      ],
+      "note": "A/C carried cannon and no operational missile bay load; the B carried four Falcons on a rotating pallet."
+    },
+    "externalSlots": {
+      "value": "2–3",
+      "status": "estimated",
+      "note": "Centreline nuclear store on A/C plus two drop-tank stations; no station count found in the sources consulted."
+    },
+    "loadout": {
+      "value": "F-101A/C: 20 mm M39 cannon and nuclear bombs; F-101B: AIM-4 Falcon and AIR-2 Genie",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-101B was stripped of the four M39 cannons and carried four AIM-4 Falcon air-to-air missiles instead"
+        ],
+        [
+          "w",
+          "Missiles: 4 (originally 6) × AIM-4 Falcon or 2 × AIR-2 Genie nuclear rockets"
+        ],
+        [
+          "w",
+          "primary mission of delivering nuclear weapons at extremely low altitudes"
+        ]
+      ]
+    },
+    "built": {
+      "value": 603,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 77 F-101As were built"
+        ],
+        [
+          "w",
+          "Improved fighter-bomber, 47 built."
+        ],
+        [
+          "w",
+          "a total of 479 being delivered by the end of production in 1961"
+        ]
+      ],
+      "note": "77 F-101A + 47 F-101C + 479 F-101B (the B total includes the F-101F trainer); reconnaissance RF-101A/C excluded."
+    },
+    "builtScope": {
+      "value": "F-101A, F-101B/F and F-101C; reconnaissance builds excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Canada"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The only foreign customer for the F-101B was Canada"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "8-16 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-101-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 2 May 1957, the first F-101A was delivered to the 27th Strategic Fighter Wing"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The last Voodoo in US service was flown on 14 April 1983"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "It was also adapted as a nuclear-armed fighter-bomber"
+            ],
+            [
+              "w",
+              "a role that was eventually won by the F-101B Voodoo"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  }
+}

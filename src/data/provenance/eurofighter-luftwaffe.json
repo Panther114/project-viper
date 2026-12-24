@@ -1,0 +1,267 @@
+{
+  "id": "eurofighter-luftwaffe",
+  "sources": {
+    "ec": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340"
+    },
+    "ecv": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon_variants&oldid=1391017726"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "1 or 2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Crew: 1 or 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.35 (2,495 km/h) at 11 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Maximum speed: 2,495 km/h (1,550 mph, 1,347 kn) at 11 km altitude — or Mach 2.35"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,790 km ferry with 3 drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Ferry range: 3,790 km (2,350 mi, 2,050 nmi) with 3 × drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Eurojet EJ200 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Powerplant: 2 × Eurojet EJ200 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1994-03-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "The maiden flight of the Eurofighter prototype took place in Bavaria on 27 March 1994"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "Hardpoints: Total of 13: 8 × under-wing; and 5 × under-fuselage pylon stations"
+        ]
+      ],
+      "note": "No internal weapon bay; all listed stations are external pylons."
+    },
+    "externalSlots": {
+      "value": "13",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "The Eurofighter Typhoon has 13 hardpoints for carrying armament."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-1.5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Eurofighter (German Air Force)",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "the German Air Force accepted its first series production Eurofighter"
+        ]
+      ],
+      "note": "Type name with operator qualifier."
+    },
+    "role": {
+      "value": "Multirole fighter / air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "The Eurofighter Typhoon is a highly agile aircraft, designed to be an effective dogfighter in combat."
+        ]
+      ],
+      "note": "Role wording condensed from the type description and German service."
+    },
+    "summary": {
+      "value": "The Luftwaffe accepted its first series-production Eurofighter in August 2003, starting the replacement of the MiG-29s inherited from the East German Air Force. JG 73 was the first wing to accept the type, on 30 April 2004, and Eurofighters took over quick-reaction alert from the F-4F in June 2008. A total of 143 aircraft from the initial orders were delivered.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "On 4 August 2003, the German Air Force accepted its first series production Eurofighter (30+03) starting the replacement process of the Mikoyan MiG-29s"
+        ],
+        [
+          "ec",
+          "The first Luftwaffe Wing to accept the Eurofighter was Jagdgeschwader 73 \"Steinhoff\" on 30 April 2004"
+        ],
+        [
+          "ec",
+          "The Luftwaffe assigned their Eurofighters to QRA on 3 June 2008, taking over from the F-4F Phantom II."
+        ],
+        [
+          "ec",
+          "German Air Force – 143 ordered, and all delivered."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "loadout": {
+      "value": "27 mm BK-27 cannon; IRIS-T; AIM-120 AMRAAM; Meteor; guided bombs; Taurus; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "Guns: 1 × 27 mm Mauser BK-27 revolver cannon with 150 rounds"
+        ],
+        [
+          "ec",
+          "Available weapons include the AIM-120 AMRAAM and MBDA Meteor beyond visual range radar-guided missiles and the ASRAAM, IRIS-T"
+        ],
+        [
+          "ec",
+          "Taurus KEPD 350"
+        ]
+      ],
+      "note": "Type armament list; integration varies by tranche and Taurus integration on German aircraft is not confirmed here."
+    },
+    "built": {
+      "value": 143,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "German Air Force – 143 ordered, and all delivered."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Luftwaffe aircraft of the initial orders, excluding later follow-on orders",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "German Air Force – 143 ordered, and all delivered."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-german-air-force-eurofighter-luftwaffe": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2004,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ec",
+              "The first Luftwaffe Wing to accept the Eurofighter was Jagdgeschwader 73 \"Steinhoff\" on 30 April 2004"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Eurofighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "ec",
+              "As of 14 March 2025,[update] 138 are in service."
+            ]
+          ],
+          "note": "138 of 143 aircraft reported in service in March 2025."
+        },
+        "operatorRole": {
+          "value": "Air-superiority / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "ec",
+              "The Luftwaffe assigned their Eurofighters to QRA on 3 June 2008"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "German single- and two-seat Eurofighter configurations",
+          "status": "derived",
+          "evidence": [
+            [
+              "ecv",
+              "Germany ordered thirty single-seater and eight twin-seater Tranche 4 Eurofighters"
+            ]
+          ],
+          "note": "Summarises the German delivery batches."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-german-air-force-006": {
+      "tree": "german-air-force",
+      "from": "mig-29-912-913",
+      "to": "eurofighter-luftwaffe",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Eurofighter deliveries started the replacement of the MiG-29s inherited from the East German Air Force."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "starting the replacement process of the Mikoyan MiG-29s inherited from the East German Air Force"
+        ]
+      ]
+    },
+    "rel-german-air-force-f4f-to-eurofighter": {
+      "tree": "german-air-force",
+      "from": "f-4f",
+      "to": "eurofighter-luftwaffe",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Eurofighter took over Luftwaffe quick-reaction alert from the F-4F in June 2008."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "The Luftwaffe assigned their Eurofighters to QRA on 3 June 2008, taking over from the F-4F Phantom II."
+        ]
+      ]
+    }
+  }
+}

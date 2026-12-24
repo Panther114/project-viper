@@ -1,0 +1,236 @@
+{
+  "id": "saab-j32b",
+  "sources": {
+    "s32": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_32_Lansen&oldid=1390179316"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab J 32B Lansen",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "All-weather fighter version, initially operated only for bad weather and night fighter duties."
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "All-weather fighter / interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "All-weather fighter version, initially operated only for bad weather and night fighter duties."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J 32B was the all-weather fighter version of the Lansen, powered by the more powerful RM6A engine and armed with four 30 mm cannon, Rb 24 missiles or rocket pods. Two prototypes and 118 production aircraft were built between 1958 and 1960.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "Two prototypes and 118 production aircraft built between 1958 and 1960."
+        ],
+        [
+          "s32",
+          "Armed with four 30 mm ADEN guns, Rb 24 missiles"
+        ],
+        [
+          "s32",
+          "J 32B was powered by more powerful Svenska Flygmotor RM6A"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,200 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Maximum speed: 1,200 km/h (750 mph, 650 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,000 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Range: 2,000 km (1,200 mi, 1,100 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM6A afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Powerplant: 1 × Svenska Flygmotor RM6A afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1957-01-07",
+      "status": "estimated",
+      "note": "Commonly published first flight of the J 32B; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s32",
+          "three underwing hardpoints"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Sources describe underwing hardpoints without a clear J 32B station count; 3 to 4 plausible."
+    },
+    "loadout": {
+      "value": "4× 30 mm ADEN cannon; Rb 24 Sidewinder; 75 mm rocket pods",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Guns: 4 × 30 mm ADEN cannons"
+        ],
+        [
+          "s32",
+          "Missiles: 4 × Rb 24 air-to-air missiles"
+        ],
+        [
+          "s32",
+          "Rockets: 4 × 75 mm air-to-air rocket pods"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 118,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Two prototypes and 118 production aircraft built between 1958 and 1960."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Production J 32B; later J 32D and J 32E conversions included",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "s32",
+          "Deliveries of the Lansen to the Swedish Air Force (Flygvapnet) took place between 1955 and 1960."
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "Lansen",
+        "Jaktlansen"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-j32b": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "derived",
+          "evidence": [
+            [
+              "s32",
+              "Two prototypes and 118 production aircraft built between 1958 and 1960."
+            ],
+            [
+              "s32",
+              "Deliveries of this variant proceeded through to mid 1958, at which point manufacturing activity switched to the other two variants of the Lansen, the J 32B and S 32C."
+            ]
+          ],
+          "note": "Fighter production and delivery began in 1958."
+        },
+        "displayName": {
+          "value": "J 32B Lansen",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s32",
+              "Retired in 1973. Armed with four 30 mm ADEN guns"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s32",
+              "All-weather fighter version"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Two-seat all-weather fighter variant",
+          "status": "derived",
+          "evidence": [
+            [
+              "s32",
+              "All-weather fighter version"
+            ]
+          ],
+          "note": "Variant summary."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-001": {
+      "tree": "swedish-air-force",
+      "from": "saab-j29",
+      "to": "saab-j32b",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the J 29 day fighter to the radar-equipped J 32B all-weather fighter."
+      },
+      "status": "editorial"
+    }
+  }
+}

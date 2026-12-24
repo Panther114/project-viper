@@ -1,0 +1,238 @@
+{
+  "id": "su-17m2r-m3r",
+  "sources": {
+    "e17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210"
+    },
+    "r17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+    }
+  },
+  "create": true,
+  "fields": {
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat version."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Скорость максимальная на высоте, число Маха | 2,1 | 2,1 | 2,1 | 2,1 | 1,7"
+        ]
+      ],
+      "note": "Read from the Russian comparison table, which uses a decimal comma."
+    },
+    "range": {
+      "value": "2,500 km ferry range with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Перегоночная дальность полёта с ПТБ, км | 1930 | 2500 | 2500 | 2500 | 2550"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Lyulka AL-21F-3 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Модификация с новым двигателем АЛ-21Ф-3."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "подфюзеляжного контейнера комплексной разведки"
+        ]
+      ],
+      "note": "Reconnaissance equipment is carried in an external pod."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-17M2R and Su-17M3R",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Су-17М2Р"
+        ],
+        [
+          "r17",
+          "Су-17М3Р"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Tactical reconnaissance aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Разведывательный вариант Су-17М3."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-17M2R and Su-17M3R were tactical reconnaissance versions of the Su-17M2 and Su-17M3 carrying the KKR reconnaissance pod. The Su-17M3R was created to replace the MiG-21R and provided photographic, television, thermal and electronic reconnaissance. Deliveries of the M3R to line units began in 1977.",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Разведывательный вариант Су-17М2."
+        ],
+        [
+          "r17",
+          "Создан для замены самолётов МиГ-21Р и предназначался для фотографической, телевизионной, тепловой и радиотехнической разведки"
+        ],
+        [
+          "r17",
+          "Поставки в строевые части начались в 1977 году."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "firstFlight": {
+      "value": "1975",
+      "status": "estimated",
+      "note": "No separate first-flight date was found; the Su-17M2 base variant first flew in 1973."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "estimated",
+      "note": "Family hardpoint figure; the pod occupies the centreline station."
+    },
+    "loadout": {
+      "value": "KKR reconnaissance pod; retains strike weapons and NR-30 cannon; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "ККР-1/54"
+        ],
+        [
+          "r17",
+          "при сохранении возможности применения обычного ударного вооружения"
+        ],
+        [
+          "r17",
+          "2 авиапушки НР-30 (по 80 патронов на пушку)"
+        ]
+      ],
+      "note": "The reconnaissance aircraft could still use conventional strike weapons."
+    },
+    "built": {
+      "value": 150,
+      "status": "estimated",
+      "note": "No production total was found; the reconnaissance fit was applied to selected aircraft. Plausible range 80-250."
+    },
+    "builtScope": {
+      "value": "Su-17M2R and Su-17M3R (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Россия — сняты с вооружения в 1998 году"
+        ],
+        [
+          "e17",
+          "the first variable-sweep wing aircraft to enter Soviet service"
+        ]
+      ],
+      "note": "Soviet service and successor inheritance; export reconnaissance fits of Su-20/22 are not counted."
+    },
+    "name": {
+      "value": "Su-17M2R/M3R",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Sukhoi",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-17m2r-m3r": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1975,
+          "status": "estimated",
+          "note": "The Su-17M2 entered service in 1975 and the M3R followed in 1977; no first-delivery date for the M2R was found."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "Россия — сняты с вооружения в 1998 году"
+            ]
+          ],
+          "note": "All Russian Su-17 aircraft were withdrawn by 1998."
+        },
+        "operatorRole": {
+          "value": "Tactical photo and electronic reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "предназначался для фотографической, телевизионной, тепловой и радиотехнической разведки"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "Su-17M2R/M3R",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-su-17m2r-m3r": {
+      "tree": "soviet-russian",
+      "from": "su-17m-m2",
+      "to": "su-17m2r-m3r",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-17M2R was a reconnaissance version of the Su-17M2, followed by the M3R based on the Su-17M3."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Разведывательный вариант Су-17М2."
+        ]
+      ]
+    }
+  }
+}

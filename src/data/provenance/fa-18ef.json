@@ -1,0 +1,284 @@
+{
+  "id": "fa-18ef",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Boeing_F%2FA-18E%2FF_Super_Hornet&oldid=1391775188"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Boeing F/A-18E/F Super Hornet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Boeing F/A-18E and F/A-18F Super Hornet are a series of American supersonic twin-engine, carrier-capable, multirole fighter aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based multirole strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "carrier-capable, multirole fighter aircraft derived from the McDonnell Douglas F/A-18 Hornet"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F/A-18E/F Super Hornet is a larger carrier-capable multirole fighter derived from the F/A-18 Hornet, with a single-seat E and a two-seat F model. It entered fleet service in 1999, supplanting the F-14 Tomcat, and became the backbone of U.S. carrier aviation. Australia and Kuwait also operate it, and Block III aircraft were first delivered in 2021.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "multirole fighter aircraft derived from the McDonnell Douglas F/A-18 Hornet"
+        ],
+        [
+          "w",
+          "The F/A-18E single-seat and F tandem-seat variants are larger"
+        ],
+        [
+          "w",
+          "entered fleet service with the U.S. Navy in 1999, supplanting the Grumman F-14 Tomcat"
+        ],
+        [
+          "w",
+          "became the backbone of U.S. carrier aviation"
+        ],
+        [
+          "w",
+          "is in service with the armed forces of the United States, Australia, and Kuwait"
+        ],
+        [
+          "w",
+          "Block III aircraft, first delivered in 2021"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: F/A-18E: 1 (pilot), F/A-18F: 2 (pilot and weapon systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 at 12,190 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8, 1,030 kn (1,185 mph; 1,908 km/h) clean at 40,000 ft"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,346 km with 2 AIM-9; 3,330 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,275 nmi (1,458 mi, 2,346 km) with armament of two AIM-9s"
+        ],
+        [
+          "w",
+          "Ferry range: 1,800 nmi (2,070 mi, 3,330 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "2× General Electric F414-GE-400",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × General Electric F414-GE-400 turbofans"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1995-11-29",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Super Hornet first flew on 29 November 1995"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 (2× wingtips, 6× under-wing, and 3× under-fuselage)"
+        ]
+      ],
+      "note": "No weapon bay on production aircraft."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 (2× wingtips, 6× under-wing, and 3× under-fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A2 Vulcan; AIM-9; AIM-120; AIM-174B; AGM-65; AGM-84 Harpoon/SLAM-ER; AGM-88 HARM; JSOW; JASSM; LRASM",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "1× 20 mm (0.787 in) M61A2 Vulcan"
+        ],
+        [
+          "w",
+          "4× AIM-174B, 3× AIM-120, and 2× AIM-9"
+        ],
+        [
+          "w",
+          "AGM-65E/F Maverick"
+        ],
+        [
+          "w",
+          "AGM-84H/K SLAM-ER"
+        ],
+        [
+          "w",
+          "AGM-88 HARM"
+        ],
+        [
+          "w",
+          "AGM-158 JASSM"
+        ],
+        [
+          "w",
+          "AGM-154 Joint Standoff Weapon (JSOW)"
+        ],
+        [
+          "w",
+          "AGM-84 Harpoon"
+        ],
+        [
+          "w",
+          "AGM-158C LRASM"
+        ]
+      ]
+    },
+    "built": {
+      "value": 632,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | ≥632 as of April 2020 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "minimum as of April 2020; production continues",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia",
+        "Kuwait"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "is in service with the armed forces of the United States, Australia, and Kuwait"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "0.5-1.5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fa-18ef": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1999,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "entered fleet service with the U.S. Navy in 1999"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is in service with the armed forces of the United States"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based multirole strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "carrier-capable, multirole fighter aircraft derived from"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-030": {
+      "tree": "united-states",
+      "from": "f-14abd",
+      "to": "fa-18ef",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Super Hornet entered fleet service in 1999, supplanting the F-14 Tomcat."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "entered fleet service with the U.S. Navy in 1999, supplanting the Grumman F-14 Tomcat"
+        ]
+      ]
+    },
+    "rel-united-states-033": {
+      "tree": "united-states",
+      "from": "fa-18cd",
+      "to": "fa-18ef",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Super Hornet is a larger aircraft derived from the F/A-18 Hornet."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "multirole fighter aircraft derived from the McDonnell Douglas F/A-18 Hornet"
+        ]
+      ]
+    }
+  }
+}

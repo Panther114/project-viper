@@ -1,0 +1,353 @@
+{
+  "id": "mirage-iiie",
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "fm3": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+    },
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Dassault turned its attention towards the development of a multirole/strike variant"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage IIIE"
+    },
+    "role": {
+      "value": "Multirole fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat tactical strike and fighter-bomber aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIE was the multirole strike version of the Mirage III, with a lengthened forward fuselage, more avionics space and a Cyrano II radar with air-to-ground modes. The first production aircraft reached the French Air Force in January 1964. It was widely exported and was also built under licence in Australia and Switzerland.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Dassault turned its attention towards the development of a multirole/strike variant"
+        ],
+        [
+          "m3",
+          "Fitted with Cyrano II radar with additional air-to-ground modes compared to Mirage IIIC"
+        ],
+        [
+          "m3",
+          "On 14 January 1964, the first production Mirage IIIE was delivered to the AdA"
+        ],
+        [
+          "m3",
+          "Variants of the Mirage IIIE were built under license in both Australia (as the IIIO) by GAF, and Switzerland (as the IIIS)"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat tactical strike and fighter-bomber aircraft"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,200 km combat; 3,335 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Combat range: 1,200 km (750 mi, 650 nmi)"
+        ],
+        [
+          "m3",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi)"
+        ]
+      ],
+      "note": "Both published figures."
+    },
+    "engine": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Powerplant: 1 × SNECMA Atar 09C afterburning turbojet engine"
+        ]
+      ],
+      "value": "1× SNECMA Atar 09C afterburning turbojet"
+    },
+    "firstFlight": {
+      "value": "1961-04-05",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "On 5 April 1961, the first of a batch of three prototypes performed its first flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; air-to-air missiles; bombs; reconnaissance pods; AN-52 nuclear bomb (French aircraft); drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "The Mirage IIIC was armed with twin 30 mm DEFA cannon"
+        ],
+        [
+          "m3",
+          "including a variety of bombs, reconnaissance pods or Drop tanks; French Air Force IIIEs through to 1991 were equipped to carry the AN-52 nuclear bomb"
+        ],
+        [
+          "m3",
+          "two AIM-9 Sidewinder missiles under the wings"
+        ]
+      ],
+      "note": "Cannon fit follows the IIIC; stores as listed for the IIIE."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "builtScope": {
+      "value": "Dassault-built IIIE single-seat aircraft; licence-built IIIO and IIIS excluded",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 292,
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "183 built for the French Air Force."
+        ],
+        [
+          "m3",
+          "Mirage IIIEA : Mirage IIIE for the Argentine Air Force. 17 built."
+        ],
+        [
+          "m3",
+          "16 built, locally designated F-103E"
+        ],
+        [
+          "m3",
+          "24 delivered from 1970"
+        ],
+        [
+          "m3",
+          "10 delivered from 1967 to 1969"
+        ],
+        [
+          "m3",
+          "18 delivered 1967–1969"
+        ],
+        [
+          "m3",
+          "Seven built. Survivors upgraded to Mirage 50EV standard."
+        ],
+        [
+          "m3",
+          "17 delivered 1965–1972"
+        ]
+      ],
+      "note": "183 French plus export batches EA 17, EBR 16, EE 24, EL 10, EP 18, EV 7 and EZ 17."
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Argentina",
+        "Australia",
+        "Brazil",
+        "Lebanon",
+        "Pakistan",
+        "South Africa",
+        "Spain",
+        "Switzerland",
+        "Venezuela"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Argentina as the Mirage IIIEA, Brazil as the Mirage IIIEBR, Lebanon as the Mirage IIIEL, Pakistan as the Mirage IIIEP, South Africa as the Mirage IIIEZ, Spain as the Mirage IIIEE, and Venezuela as the Mirage IIIEV"
+        ],
+        [
+          "m3",
+          "183 built for the French Air Force."
+        ],
+        [
+          "m3",
+          "built under license in both Australia (as the IIIO) by GAF, and Switzerland (as the IIIS)"
+        ]
+      ],
+      "note": "Includes licence-built variants in Australia and Switzerland."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-iiie": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "On 14 January 1964, the first production Mirage IIIE was delivered to the AdA"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fm3",
+              "France, Armée de l'air française : retiré en 1994"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole / strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "Single-seat tactical strike and fighter-bomber aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "French multirole and nuclear-strike variant",
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "French Air Force IIIEs through to 1991 were equipped to carry the AN-52 nuclear bomb"
+            ]
+          ],
+          "note": "Nuclear capability applied to French aircraft until 1991."
+        }
+      }
+    },
+    "pl-pakistan-air-force-mirage-iiie": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "18 delivered 1967–1969"
+            ],
+            [
+              "m3",
+              "5 Squadron, PAF Base Mushaf, Mirage IIIEP, IIIDP, IIIRP - (1968–2010)"
+            ]
+          ],
+          "note": "IIIEP deliveries ran 1967-1969; No. 5 Squadron flew the type from 1968."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "in active service with the PAF alongside 69 Mirage IIIs of various configurations"
+            ]
+          ],
+          "note": "Mirage IIIs of several configurations remain active; the number of original IIIEP airframes is not published."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "the Mirages were frequently employed for Airfield Interdiction, strike, as well as CAP missions"
+            ]
+          ],
+          "note": "PAF used the type for strike and air defence."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-009": {
+      "tree": "french-air-force",
+      "from": "mirage-iiic",
+      "to": "mirage-iiie",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The IIIE was developed from the IIIC as a multirole and strike version with a lengthened fuselage."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "While the initial Mirage IIIC model was heading towards quantity production, Dassault turned its attention towards the development of a multirole/strike variant of the aircraft."
+        ]
+      ]
+    },
+    "rel-pakistan-air-force-003": {
+      "tree": "pakistan-air-force",
+      "from": "f-104ac",
+      "to": "mirage-iiie",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-104 to the Mirage IIIEP in the Pakistani high-performance fighter fleet."
+      },
+      "status": "editorial"
+    }
+  }
+}

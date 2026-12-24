@@ -1,0 +1,216 @@
+{
+  "id": "f7u-3",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Vought_F7U_Cutlass&oldid=1392581274"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Vought F7U-3 Cutlass",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Vought F7U-3 Cutlass"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "US Navy carrier-based fighter-bomber aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F7U-3 was the definitive production version of the tailless Vought Cutlass, with more powerful J46 engines and a stronger, enlarged airframe. The first fleet squadron received F7Us in April 1954. The type suffered from insufficient thrust and poor carrier handling, had the highest accident rate of all Navy swept-wing fighters by 1957, and was retired in 1959.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The definitive production version, 180 built."
+        ],
+        [
+          "w",
+          "the use of more powerful Westinghouse J46 engines, a stronger airframe that was enlarged by one-third"
+        ],
+        [
+          "w",
+          "was Fighter Squadron 81 (VF-81) in April 1954"
+        ],
+        [
+          "w",
+          "The F7U's performance suffered due to a lack of sufficient engine thrust"
+        ],
+        [
+          "w",
+          "the Cutlass had the highest accident rate of all Navy swept-wing fighters"
+        ],
+        [
+          "w",
+          "Retired | 2 March 1959 |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Westinghouse J46-WE-8B",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powered by two Westinghouse J46-WE-8B turbojets"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,122 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 606 kn (697 mph, 1,122 km/h) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,500 km combat",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 800 nmi (920 mi, 1,500 km)"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 with a capacity of 5,500 lb"
+        ]
+      ],
+      "note": "No weapon bay; stores are external."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 with a capacity of 5,500 lb"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "US Navy carrier-based fighter-bomber aircraft in service 1951"
+        ]
+      ],
+      "note": "Only U.S. Navy and Marine squadrons are recorded; no export is listed."
+    },
+    "firstFlight": {
+      "value": "1951-12-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 20 December 1951, the improved F7U-3 took off for its maiden flight"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm M3 cannon; bombs and unguided rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4x 20mm M3 cannon, 180 rpg"
+        ],
+        [
+          "w",
+          "a Cutlass armed with 2.75 inch rockets"
+        ]
+      ],
+      "note": "Stores of the fighter-bomber version; accident reports record 2.75 inch rockets."
+    },
+    "built": {
+      "value": 180,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The definitive production version, 180 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F7U-3; F7U-3M and F7U-3P excluded",
+      "status": "editorial"
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "5-11 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f7u-3": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "was Fighter Squadron 81 (VF-81) in April 1954"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 2 March 1959 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "US Navy carrier-based fighter-bomber aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

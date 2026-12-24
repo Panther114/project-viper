@@ -1,0 +1,364 @@
+{
+  "id": "mig-23m",
+  "sources": {
+    "m23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+    },
+    "de23": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377"
+    },
+    "ops23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882"
+    },
+    "sq223": {
+      "url": "https://en.wikipedia.org/w/index.php?title=No._223_Squadron_IAF&oldid=1389287284"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-23M",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The MiG-23M, the definitive first-generation variant of the fighter"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Beyond-visual-range fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "became the VVS' chief air superiority fighter, giving it a true look-down/shoot-down capability"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-23M was the most produced first-generation MiG-23 and became the chief air-superiority fighter of the Soviet Air Forces. It combined the Sapfir-23 look-down/shoot-down radar with R-23 and R-60 missiles and the R-29 engine. About 1,300 were produced from 1972 to 1978.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "The most produced variant of the first-generation MiG-23s, the MiG-23M first flew in June 1972"
+        ],
+        [
+          "m23",
+          "allowing the MiG-23M to carry a pair of R-23 missiles and R-60 missiles"
+        ],
+        [
+          "m23",
+          "Around 1,300 MiG-23Ms were produced for the VVS and PVO from 1972 to 1978"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Crew: 1 sat on a Mikoyan KM-1M ejection seat"
+        ]
+      ],
+      "note": "Single-seat type; specification block is for the MiG-23MLD."
+    },
+    "speed": {
+      "value": "2,450 km/h at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "de23",
+          "Höchstgeschwindigkeit | 2450 km/h"
+        ]
+      ],
+      "note": "Value for the MiG-23MF, the export form of the MiG-23M with the same airframe and engine."
+    },
+    "range": {
+      "value": "1,350 km without external tanks; 2,420 km with tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "de23",
+          "Reichweite | 2420 km (ohne Zusatztanks 1350 km)"
+        ]
+      ],
+      "note": "Value for the MiG-23MF, the export form of the MiG-23M."
+    },
+    "engine": {
+      "value": "1× Tumansky R-29-300 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The variant was powered by an uprated R-27 turbojet, the Tumansky R-29-300"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1972-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23M first flew in June 1972"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "allowing the MiG-23M to carry a pair of R-23 missiles"
+        ]
+      ],
+      "note": "Listed armament is carried externally or on the fixed gun; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "No variant-specific count was found; five stations (centerline, two fuselage, two wing glove) excluding ferry-tank pylons."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-23R/T and R-60 missiles; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "carry a pair of R-23 missiles (either the R-23R SARH or R-23T IR variants) and a pair of R-60"
+        ],
+        [
+          "m23",
+          "allow the MiG-23M to carry 800-litre (211 US gal) drop tanks"
+        ],
+        [
+          "m23",
+          "1 × 23 mm Gryazev-Shipunov GSh-23L autocannon"
+        ]
+      ],
+      "note": "Bombs and rockets follow the family armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 1300,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "Around 1,300 MiG-23Ms were produced for the VVS and PVO from 1972 to 1978"
+        ]
+      ],
+      "note": "Approximate figure; export MiG-23MF and MiG-23MS excluded."
+    },
+    "builtScope": {
+      "value": "Soviet MiG-23M production (approximate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "India",
+        "Bulgaria",
+        "Czechoslovakia",
+        "East Germany",
+        "Poland",
+        "Romania",
+        "Syria",
+        "Libya",
+        "Iraq",
+        "Algeria",
+        "Cuba",
+        "Turkmenistan",
+        "Ukraine",
+        "Kazakhstan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Around 1,300 MiG-23Ms were produced for the VVS and PVO"
+        ],
+        [
+          "m23",
+          "the Indian Air Force inducting 46 MiG-23MFs"
+        ],
+        [
+          "ops23",
+          "18th IAP, Dobroslavtsi (MiG-23MF, MiG-23UB)"
+        ],
+        [
+          "m23",
+          "Czech Air Force – MiG-23BN and MiG-23MF retired"
+        ],
+        [
+          "de23",
+          "eine Staffel MiG-23MF stationiert"
+        ],
+        [
+          "m23",
+          "36 MiG-23MF single-seaters and six MiG-23UB trainers were delivered to the Polish Air Force"
+        ],
+        [
+          "m23",
+          "36 MiG-23MF and 10 MiG-23UB"
+        ],
+        [
+          "m23",
+          "The MiG-23MF, MiG-23MS and MiG-23BN were used in combat by Syria"
+        ],
+        [
+          "m23",
+          "Around 20 MiG-23MFs were received in 1984"
+        ],
+        [
+          "ops23",
+          "18 MiG-23MF Flogger-B"
+        ],
+        [
+          "m23",
+          "16 MiG-23MF delivered in 1982"
+        ],
+        [
+          "ops23",
+          "232o Escuadron de Caza, San Julián (MiG-23MF"
+        ],
+        [
+          "ops23",
+          "VVS depot, Serdar (MiG-23M"
+        ],
+        [
+          "ops23",
+          "737th VAP, Chervonoglinskoye (MiG-23M"
+        ],
+        [
+          "ops23",
+          "715th IAP, Loogovaya (MiG-23M"
+        ]
+      ],
+      "note": "Includes the export MiG-23MF. Egypt was removed because its purchase is documented as MiG-23MS, not MiG-23M/MF."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-23m": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m23",
+              "The first MiG-23Ms entered service with the 4th TsBPiPLS in 1973"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the single-engine MiG-23s and MiG-27s were to be retired"
+            ]
+          ],
+          "note": "Russian retirement of single-engine MiG-23 types."
+        },
+        "operatorRole": {
+          "value": "Beyond-visual-range fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "became the VVS' chief air superiority fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-23m": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1982,
+          "status": "derived",
+          "evidence": [
+            [
+              "sq223",
+              "223 Squadron IAF was formed on 10 May 1982. It was the first Squadron in the IAF to be equipped with MiG-23 MF"
+            ]
+          ],
+          "note": "Induction year of the first MiG-23MF squadron."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m23",
+              "the MiG-23MF air defence interceptor phased out in 2007"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-defense interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the MiG-23MF air defence interceptor"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Indian Air Force MiG-23MF",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the Indian Air Force inducting 46 MiG-23MFs"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-23MF",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-010": {
+      "tree": "soviet-russian",
+      "from": "mig-23s",
+      "to": "mig-23m",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-23M was the definitive first-generation variant following the initial MiG-23S."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "(\"Flogger-A\") was the initial production variant"
+        ],
+        [
+          "m23",
+          "The MiG-23M, the definitive first-generation variant of the fighter"
+        ]
+      ],
+      "note": "Succession within one aircraft family."
+    }
+  }
+}

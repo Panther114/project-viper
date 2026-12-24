@@ -1,0 +1,250 @@
+{
+  "id": "f-4g",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "jf4": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706"
+    },
+    "f105": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-4G Phantom II Wild Weasel V",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "F-4E converted to SEAD aircraft for the U.S. Air Force."
+        ],
+        [
+          "f4",
+          "F-4G Wild Weasel Vs"
+        ]
+      ],
+      "note": "Designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-4E airframes converted to F-4G",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Wild Weasel / suppression of enemy air defenses (SEAD) electronic-warfare aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "F-4E converted to SEAD aircraft for the U.S. Air Force."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4G Wild Weasel V was a suppression-of-enemy-air-defences conversion of the F-4E in which the cannon was replaced by radar homing and warning equipment. It carried AGM-45, AGM-78 and AGM-88 anti-radiation missiles and saw wide use in the Gulf War.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "their cannon replaced by the APR-38 RHAW and later the AN/APR-47"
+        ],
+        [
+          "f4v",
+          "the ability to carry AGM-45 Shrike, AGM-78 Standard, and AGM-88 HARM anti-radiation missiles. Widely used during the Gulf War"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "F-4E-family engine."
+    },
+    "firstFlight": {
+      "value": "1975-12",
+      "status": "estimated",
+      "note": "The first converted prototype is widely reported to have flown in December 1975; no dated statement was found in the fetched pages."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "AGM-45, AGM-78, AGM-88; AGM-65; AIM-7; ECM pods",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "AGM-45 Shrike, AGM-78 Standard, and AGM-88 HARM anti-radiation missiles"
+        ],
+        [
+          "f4",
+          "4× AIM-7 Sparrow in fuselage recesses"
+        ]
+      ],
+      "note": "Cannon removed in the conversion."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 134,
+      "status": "sourced",
+      "evidence": [
+        [
+          "jf4",
+          "134機がF-4Eより改修された。"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "F-4G 1978 to 1996"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-united-states-f-4g": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1978,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4G 1978 to 1996"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4G 1978 to 1996"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Wild Weasel / suppression of enemy air defenses (SEAD) electronic-warfare aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "The F-4G was the only aircraft in the USAF inventory equipped for the Suppression of Enemy Air Defenses role"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-018": {
+      "tree": "united-states",
+      "from": "f-105g",
+      "to": "f-4g",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "F-105G Wild Weasels were gradually replaced by F-4G Wild Weasels."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f105",
+          "They were gradually replaced by F-4G Wild Weasel"
+        ]
+      ],
+      "note": "Inferred from the quoted statements."
+    },
+    "rel-united-states-020": {
+      "tree": "united-states",
+      "from": "f-4-series",
+      "to": "f-4g",
+      "value": {
+        "type": "converted_from",
+        "rationale": "F-4G aircraft were converted F-4E airframes with the cannon replaced by radar-warning equipment."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "F-4E converted to SEAD aircraft for the U.S. Air Force."
+        ]
+      ],
+      "fromPlacementId": "pl-united-states-f-4-series-2"
+    }
+  }
+}

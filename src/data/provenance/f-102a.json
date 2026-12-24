@@ -1,0 +1,242 @@
+{
+  "id": "f-102a",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Convair_F-102_Delta_Dagger&oldid=1384159473"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Convair F-102 Delta Dagger is an interceptor aircraft designed and produced by American aircraft manufacturer Convair."
+        ]
+      ],
+      "value": "Convair F-102A Delta Dagger"
+    },
+    "role": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Its main purpose was to be the backbone of American air defenses and to intercept approaching Soviet strategic bomber fleets"
+        ]
+      ],
+      "value": "All-weather interceptor"
+    },
+    "summary": {
+      "value": "The F-102 Delta Dagger was the first operational supersonic interceptor and delta-wing fighter of the U.S. Air Force. It was designed to intercept Soviet bomber formations and relied on missiles and rockets instead of a gun. It was also exported to Greece and Turkey.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the F-102 was the first operational supersonic interceptor and delta-wing fighter operated by the United States Air Force (USAF)."
+        ],
+        [
+          "w",
+          "The F-102 was the first USAF fighter to be designed without a gun"
+        ],
+        [
+          "w",
+          "The F-102 and TF-102 were exported overseas to both Turkey and Greece."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.25 (at altitude)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.25, Mach 0.95 with drop tanks"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,170 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,350 mi (2,170 km, 1,170 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J57-P-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J57-P-25 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1953-10-24",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 24 October 1953"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "6 × AIM-4 Falcon air-to-air missiles"
+        ]
+      ]
+    },
+    "externalSlots": {
+      "value": "2 (drop tanks only)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "internal + 2 × 215 US gal (179 imp gal; 810 L) drop tanks"
+        ]
+      ],
+      "note": "The only external stores listed are two drop tanks."
+    },
+    "loadout": {
+      "value": "AIM-4 Falcon; AIM-26 Falcon; 2.75-inch FFAR rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "6 × AIM-4 Falcon air-to-air missiles"
+        ],
+        [
+          "w",
+          "1 × AIM-26 Falcon with conventional or nuclear warhead"
+        ],
+        [
+          "w",
+          "24 × 2.75 in (70 mm) FFAR (Folding Fin Aerial Rocket) unguided rockets in missile bay doors"
+        ]
+      ]
+    },
+    "built": {
+      "value": 887,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Initial eight pre-production aircraft built with non-area ruled fuselage. Remainder built (879) with area ruled fuselage."
+        ]
+      ],
+      "note": "8 pre-production plus 879 area-ruled F-102A; the 2 YF-102 and 111 TF-102A excluded."
+    },
+    "builtScope": {
+      "value": "F-102A including 8 pre-production aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Greece",
+        "Turkey"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-102 and TF-102 were exported overseas to both Turkey and Greece."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "4-9 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-102a": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In June 1956, operational use of the F-102A commenced"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1979"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Its main purpose was to be the backbone of American air defenses"
+            ]
+          ],
+          "note": "Role from the interceptor requirement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-005": {
+      "tree": "united-states",
+      "from": "f-94-series",
+      "to": "f-102a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-102A followed the F-94 as a later generation of all-weather interceptor."
+      },
+      "status": "editorial"
+    },
+    "rel-united-states-006": {
+      "tree": "united-states",
+      "from": "f-89-series",
+      "to": "f-102a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-102A followed the F-89 as a supersonic interceptor generation."
+      },
+      "status": "editorial"
+    },
+    "rel-united-states-007": {
+      "tree": "united-states",
+      "from": "f-86dl",
+      "to": "f-102a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-102A followed the F-86D/L as a supersonic interceptor generation."
+      },
+      "status": "editorial"
+    }
+  }
+}

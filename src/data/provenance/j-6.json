@@ -1,0 +1,371 @@
+{
+  "id": "j-6",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Shenyang J-6"
+        ],
+        [
+          "w",
+          "The J-6 was equivalent, but not identical, to the MiG-19S."
+        ]
+      ],
+      "note": "Designation with the licensed source type.",
+      "value": "Shenyang J-6 (Chinese license-built MiG-19S)"
+    },
+    "role": {
+      "value": "Supersonic day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Day fighter version with three 30mm cannons"
+        ],
+        [
+          "w",
+          "Close Air Support missions"
+        ]
+      ],
+      "note": "Day fighter also used for ground attack."
+    },
+    "summary": {
+      "value": "The J-6 is the Chinese-built equivalent of the Soviet MiG-19S, produced in China between 1958 and 1981. A practical production standard was reached in 1964. It served as the basis of the Q-5 ground attack aircraft, was widely exported as the F-6 and was retired from Chinese service in the late 1990s.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-6 was equivalent, but not identical, to the MiG-19S."
+        ],
+        [
+          "w",
+          "produced it for their own use between 1958 and 1981"
+        ],
+        [
+          "w",
+          "(1964, practical type)"
+        ],
+        [
+          "w",
+          "The J-6 airframe contributed to the Chinese ground attack version, the Q-5"
+        ],
+        [
+          "w",
+          "Retired | Late 1990s (China)"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (JJ-6 trainer"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,540 km/h maximum (about Mach 1.3-1.45)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,540 km/h (960 mph, 830 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,400 km; 2,200 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,400 km (870 mi, 760 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 2,200 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Wopen WP-6A afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Wopen WP-6A afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1959-09-23",
+      "status": "estimated",
+      "note": "First flight of the restarted Chinese production aircraft; the cited page does not give this date."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Up to 250 kg (550 lb) of unguided bombs or rocket pods"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "air-to-air missiles on 4 underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "3× 30 mm cannon; PL-2/PL-5 air-to-air missiles; unguided bombs and rocket pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "3x 30 mm NR-30 cannons"
+        ],
+        [
+          "w",
+          "Up to 250 kg (550 lb) of unguided bombs or rocket pods or PL-2/PL-5"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 4500,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 4,500+ (including JJ-6 trainer)"
+        ]
+      ],
+      "note": "Production total including the JJ-6 trainer; the single-seat share is not separated (plausible 3,800-4,500)."
+    },
+    "builtScope": {
+      "value": "all J-6 production including JJ-6",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Albania",
+        "Bangladesh",
+        "Cambodia",
+        "Egypt",
+        "Iran",
+        "Iraq",
+        "Myanmar",
+        "North Korea",
+        "Pakistan",
+        "Somalia",
+        "Sudan",
+        "Tanzania",
+        "Vietnam",
+        "Zambia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Myanmar Air Force – 1 F-6 fighter"
+        ],
+        [
+          "w",
+          "North Korea Air Force – 97 F-6s"
+        ],
+        [
+          "w",
+          "Albanian Air Force – 71 F-6"
+        ],
+        [
+          "w",
+          "Egyptian Air Force – 40 delivered"
+        ],
+        [
+          "w",
+          "At least 16 were delivered between 1982 and 1984"
+        ],
+        [
+          "w",
+          "Iraqi Air Force − 40 delivered"
+        ],
+        [
+          "w",
+          "Somali Air Force – At least 30 delivered"
+        ],
+        [
+          "w",
+          "Sudanese Air Force – 8 F-6 fighters"
+        ],
+        [
+          "w",
+          "Tanzanian Air Force – 3 F-6 fighters"
+        ],
+        [
+          "w",
+          "Vietnam People's Air Force – 44 delivered"
+        ],
+        [
+          "w",
+          "Zambian Air Force – 8 F-6 fighters"
+        ],
+        [
+          "w",
+          "Air Force of the Revolutionary Army of Kampuchea"
+        ],
+        [
+          "w",
+          "Pakistan Air Force (PAF) received 260 F-6 fighters"
+        ]
+      ],
+      "note": "Operators of F-6 fighters listed on the page."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-6": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "(1964, practical type)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | Late 1990s (China)"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The J-6 was equivalent, but not identical, to the MiG-19S."
+            ]
+          ],
+          "note": "Day-fighter variant."
+        },
+        "operatorVariant": {
+          "value": "Practical production-standard J-6",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "(1964, practical type)"
+            ]
+          ],
+          "note": "The source dates the practical type to 1964."
+        },
+        "displayName": {
+          "value": "J-6",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-j-6": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Between 1965 and 1980, the Pakistan Air Force (PAF) received 260 F-6 fighters"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "all F-6 fighters retired in 2002"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic day fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "interceptor and close air support roles"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Chinese-built F-6 fighter in PAF service",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Pakistan Air Force (PAF) received 260 F-6 fighters"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-6",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-002": {
+      "tree": "plaaf",
+      "from": "j-5",
+      "to": "j-6",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the subsonic J-5 to the supersonic J-6 day fighter."
+      },
+      "status": "editorial"
+    },
+    "rel-pakistan-air-force-002": {
+      "tree": "pakistan-air-force",
+      "from": "f-86aef",
+      "to": "j-6",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-86 Sabre to the F-6 day fighter in Pakistan Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

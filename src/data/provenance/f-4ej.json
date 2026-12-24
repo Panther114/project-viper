@@ -1,0 +1,247 @@
+{
+  "id": "f-4ej",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mitsubishi / McDonnell Douglas F-4EJ Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Built under licence in Japan, by Mitsubishi Heavy Industries for the Japan Air Self-Defense Force"
+        ]
+      ],
+      "note": "Licence builder and designation combined."
+    },
+    "builtScope": {
+      "value": "All F-4EJ, including two McDonnell-built",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Air-defense interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Two-seat all-weather air defense fighter version of F-4E"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4EJ was the air-defence version of the F-4E for the Japan Air Self-Defense Force, initially without ground-attack or aerial-refuelling capability. Of 140 aircraft, 138 were built under licence by Mitsubishi, and the type served from 1971 to 2021.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "initially lacked ground attack and in flight refueling capabilities."
+        ],
+        [
+          "f4v",
+          "140 built (138 by Mitsubishi)."
+        ],
+        [
+          "f4",
+          "F-4EJ 1971 to 2021"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Two-seat all-weather air defense fighter version of F-4E"
+        ],
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "F-4E engine."
+    },
+    "firstFlight": {
+      "value": "1971-01-14",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4x",
+          "which first flew on 14 January 1971."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-7, AIM-9 class air-to-air missiles; no ground-attack fit",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "F-4EJ Phantoms without aerial refueling, AGM-12 Bullpup missile system, nuclear control system or ground attack capabilities."
+        ],
+        [
+          "f4",
+          "4× AIM-7 Sparrow in fuselage recesses"
+        ]
+      ],
+      "note": "Japanese aircraft omitted Bullpup and ground-attack equipment."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 140,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "140 built (138 by Mitsubishi)."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Japan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "for the Japan Air Self-Defense Force; 140 built"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-japanese-air-self-defense-force-f-4-series": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4EJ 1971 to 2021"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4EJ 1971 to 2021"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4v",
+              "Two-seat all-weather air defense fighter version of F-4E"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Japanese air-defense Phantom before Kai modernization",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "96 F-4EJs were modified to the F-4EJ Kai"
+            ]
+          ],
+          "note": "Scope wording."
+        },
+        "displayName": {
+          "value": "F-4EJ Phantom II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-japanese-air-self-defense-force-003": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-104j",
+      "to": "f-4ej",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Phantom interceptor following the F-104J in the JASDF interceptor lane."
+      },
+      "status": "editorial"
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "f10b",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Douglas_F3D_Skyknight&oldid=1361112210"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Douglas F-10B Skyknight",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Douglas F3D Skyknight (later redesignated F-10 Skyknight) is an American twin-engined, mid-wing jet fighter aircraft"
+        ],
+        [
+          "w",
+          "F3D-2 was redesignated F-10B."
+        ]
+      ]
+    },
+    "role": {
+      "value": "All-weather night fighter / interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Its primary mission was to locate and destroy enemy aircraft at night."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-10B was the 1962 tri-service designation of the Douglas F3D-2 Skyknight, a twin-engine, two-seat, radar-equipped naval night fighter. It saw combat with Marine Corps squadrons in Korea, where the Skyknight shot down more enemy aircraft than any other single type of naval aircraft. Some F3D-2 aircraft were converted to carry Sparrow missiles, and others were converted to electronic warfare aircraft, later designated EF-10B.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "F3D-2 was redesignated F-10B."
+        ],
+        [
+          "w",
+          "a jet-powered, radar-equipped, carrier-based night fighter"
+        ],
+        [
+          "w",
+          "The Skyknight was responsible for downing more enemy aircraft over Korea than any other single type of naval aircraft."
+        ],
+        [
+          "w",
+          "16 F3D-2s were converted into missile armed aircraft."
+        ],
+        [
+          "w",
+          "35 F3D-2s were converted into electronic warfare aircraft."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "roomy fuselage that accommodated its two-man crew"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "850 km/h (460 kn) at 3,000 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 460 kn (530 mph, 850 km/h) at 10,000 ft (3,000 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,843 km combat range; 2,213 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 995 nmi (1,145 mi, 1,843 km) on internals"
+        ],
+        [
+          "w",
+          "Ferry range: 1,195 nmi (1,375 mi, 2,213 km) with 2"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Westinghouse J34-WE-36 or J34-WE-38",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "powered by two 3,400 lbf (15 kN) Westinghouse J34-WE-36 and later by two 3,600 lbf (16 kN) Westinghouse J34-WE-38 turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951",
+      "status": "estimated",
+      "note": "No page consulted dates the first F3D-2 flight; production F3D-2 deliveries fall in 1951. The F3D-1 flew in February 1950 and the XF3D-1 on 23 March 1948. Plausible range 1951-1952."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4"
+        ]
+      ],
+      "note": "No weapon bay is listed; armament is fixed cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Missiles: 4× Sparrow I air-to-air missiles (F3D-2M)"
+        ]
+      ],
+      "note": "Station count not published in the sources consulted; up to four Sparrow missiles (F3D-2M) imply four underwing stations."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano-Suiza M2 cannon; Tiny Tim rockets; 2,000 lb bombs; Sparrow I (F3D-2M conversions only)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.787 in) Hispano-Suiza M2 cannon, 200 rpg"
+        ],
+        [
+          "w",
+          "Rockets: 2 × 11.75 in (298 mm) Tiny Tim unguided rockets"
+        ],
+        [
+          "w",
+          "Bombs: 2 × 2,000 lb (910 kg) bombs"
+        ],
+        [
+          "w",
+          "Missiles: 4× Sparrow I air-to-air missiles (F3D-2M)"
+        ]
+      ]
+    },
+    "built": {
+      "value": 237,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 265 |"
+        ],
+        [
+          "w",
+          "The 28 F3D-1s produced were primarily used to train F3D crews"
+        ]
+      ],
+      "note": "265 aircraft of all versions less the 28 F3D-1s; the three XF3D-1 prototypes are not separated by the source, so the figure may include them (range 234-237)."
+    },
+    "builtScope": {
+      "value": "F3D-2 production aircraft, including later conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F3D saw service with the United States Navy and United States Marine Corps."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "8-16 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f10b": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "| 1951 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During May 1970, the U.S. Marine Corps retired the last of its EF-10Bs."
+            ],
+            [
+              "w",
+              "Retired | 1970 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather night fighter / interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Its primary mission was to locate and destroy enemy aircraft at night."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F3D-2 Skyknight",
+          "status": "editorial"
+        }
+      }
+    }
+  }
+}

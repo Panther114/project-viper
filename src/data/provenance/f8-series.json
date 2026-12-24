@@ -1,0 +1,262 @@
+{
+  "id": "f8-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Vought_F-8_Crusader&oldid=1389558781"
+    },
+    "c": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Vought F-8 Crusader",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Vought F-8 Crusader (originally F8U under the 1922 designation system)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based air superiority fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "carrier-based air superiority fighter designed and produced by the American aircraft manufacturer Vought"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-8 Crusader was a single-engine supersonic carrier fighter with a variable-incidence wing, and the last American fighter with guns as the primary weapon. It entered U.S. Navy service in March 1957 and saw combat over Vietnam. The French Navy and the Philippine Air Force also operated it. Reconnaissance RF-8 aircraft are listed separately.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an innovative high-mounted variable-incidence wing"
+        ],
+        [
+          "w",
+          "It was the last American fighter that had guns as the primary weapon"
+        ],
+        [
+          "w",
+          "During March 1957, the F-8 was introduced into regular operations with the US Navy."
+        ],
+        [
+          "w",
+          "American F-8s saw active combat during the Vietnam War"
+        ],
+        [
+          "w",
+          "the type was also operated by the French Navy, and the Philippine Air Force"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 (F-8E at 11,000 m)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "730 km combat; 2,791 km ferry (F-8E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 394 nmi (453 mi, 730 km)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,507 nmi (1,734 mi, 2,791 km) with external fuel"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J57 (P-4A, P-16, P-20 or P-20A by mark)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J57-P-12 engine replaced with more powerful J57-P-4A"
+        ],
+        [
+          "w",
+          "F8U-2 (F-8C) – J57-P-16 engine"
+        ],
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J57-P-20A afterburning turbojet engine"
+        ]
+      ],
+      "note": "Engine marks combined across variants."
+    },
+    "firstFlight": {
+      "value": "1955-03-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 25 March 1955, the first prototype performed its maiden flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the unguided rocket tray was sealed shut because it was never used operationally"
+        ]
+      ],
+      "note": "No weapon bay; early marks had an internal unguided rocket tray that was sealed from the F-8B."
+    },
+    "externalSlots": {
+      "value": "4 (2 fuselage pylons, 2 underwing)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 2× side fuselage mounted Y-pylons (for mounting AIM-9 Sidewinders and Zuni rockets) and 2× underwing pylon stations"
+        ]
+      ],
+      "note": "F-8E configuration."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; Zuni rockets; AGM-12 Bullpup; Mk 80-series bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4× 20 mm (0.79 in) Colt Mk 12 cannons"
+        ],
+        [
+          "w",
+          "2× LAU-10 rocket pods"
+        ],
+        [
+          "w",
+          "2× AGM-12 Bullpup air-to-surface missiles"
+        ],
+        [
+          "w",
+          "8× 500 lb (227 kg) Mark 82 bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 1075,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Number built | 1,219 |"
+        ],
+        [
+          "w",
+          "unarmed photo-reconnaissance version of F8U-1E, 144 built."
+        ]
+      ],
+      "note": "1,219 aircraft built for the U.S. Navy line less 144 F8U-1P (RF-8A) reconnaissance aircraft; whether the 42 French F-8E(FN) are within 1,219 is not stated (range about 1,075-1,115)."
+    },
+    "builtScope": {
+      "value": "F-8 fighter variants; RF-8 excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "France",
+        "Philippines"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the type was also operated by the French Navy, and the Philippine Air Force"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f8-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During March 1957, the F-8 was introduced into regular operations with the US Navy."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1976 (fighter, U.S. Navy)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based air superiority fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "carrier-based air superiority fighter designed and produced"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-025": {
+      "tree": "united-states",
+      "from": "f9f-8",
+      "to": "f8-series",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "F9F-8 Cougars were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "c",
+          "F9F-8s were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+        ]
+      ]
+    }
+  }
+}

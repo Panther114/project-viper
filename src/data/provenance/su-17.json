@@ -1,0 +1,237 @@
+{
+  "id": "su-17",
+  "sources": {
+    "e17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-17&oldid=1392321210"
+    },
+    "r17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-17&oldid=156815481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "The Sukhoi Su-17 (Russian: Су-17; NATO reporting name: Fitter)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Variable-geometry fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "is a variable-sweep wing fighter-bomber"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-17 was developed from the Su-7 as the first Soviet variable-sweep wing aircraft to enter service. The movable outer wing panels improved take-off, landing, range and endurance. The initial production version kept the AL-7 engine family of the Su-7, and 224 were built between 1969 and 1973.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "the Su-17 was the first variable-sweep wing aircraft to enter Soviet service"
+        ],
+        [
+          "e17",
+          "the configuration improved both take-off/landing characteristics, range and endurance"
+        ],
+        [
+          "e17",
+          "It was powered by the same Lyulka AL-7F-1 engine as the Su-7. It was manufactured between 1969 and 1973, with a total of 224 built."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat fighter-bomber; crew figure from the family specification."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Скорость максимальная на высоте, число Маха | 2,1 | 2,1 | 2,1 | 2,1 | 1,7"
+        ]
+      ],
+      "note": "Read from the Russian comparison table, which uses a decimal comma."
+    },
+    "range": {
+      "value": "1,930 km ferry range with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Перегоночная дальность полёта с ПТБ, км | 1930 | 2500 | 2500 | 2500 | 2550"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Lyulka AL-7F1-250 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "powered by a modified Lyulka AL-7F1-250"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1969-07-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r17",
+          "Первый полёт на предсерийном С-32-1 лётчик-испытатель ОКБ Е. К. Кукушев выполнил 1 июля 1969 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "two extra fuselage hardpoints, providing a total of eight"
+        ]
+      ],
+      "note": "Stores are carried on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "derived",
+      "evidence": [
+        [
+          "e17",
+          "two extra fuselage hardpoints, providing a total of eight BDZ-57M or MT hardpoints"
+        ]
+      ],
+      "note": "The Su-17M added two stations to reach eight."
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; bombs including a tactical nuclear bomb; unguided rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "2 авиапушки НР-30 (по 80 патронов на пушку)"
+        ],
+        [
+          "r17",
+          "Для подвески тактического ядерного боеприпаса (бомбы свободного падения) имелся специальный подфюзеляжный балочный держатель"
+        ]
+      ],
+      "note": "Condensed from family armament statements."
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 224,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "with a total of 224 built"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "initial Su-17 production version",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Egypt"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r17",
+          "Небольшое количество Су-17, доработанных в экспортный вариант. В 1973 году были поставлены в Египет."
+        ],
+        [
+          "e17",
+          "the first variable-sweep wing aircraft to enter Soviet service"
+        ]
+      ],
+      "note": "Egypt received converted Su-17K export aircraft."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-17": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e17",
+              "Introduction date | 1970"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "r17",
+              "Россия — сняты с вооружения в 1998 году"
+            ]
+          ],
+          "note": "All Russian Su-17 aircraft were withdrawn by 1998."
+        },
+        "operatorRole": {
+          "value": "Variable-geometry fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "e17",
+              "is a variable-sweep wing fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-044": {
+      "tree": "soviet-russian",
+      "from": "su-7b-family",
+      "to": "su-17",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Su-17 was developed from the Su-7 fighter-bomber with a variable-sweep wing."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e17",
+          "Developed from the Sukhoi Su-7"
+        ]
+      ]
+    }
+  }
+}

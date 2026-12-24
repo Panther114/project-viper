@@ -1,0 +1,266 @@
+{
+  "id": "mig-21fl",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "MiG-21FL",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan-Gurevich / Hindustan Aeronautics Limited",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Type 77",
+        "Trishul"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-21FL",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ],
+        [
+          "m21v",
+          "Export (Third world) model of the MiG-21PF."
+        ]
+      ],
+      "note": "Design bureau and variant name combined."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Export (Third world) model of the MiG-21PF."
+        ]
+      ],
+      "note": "Export version of the PF interceptor."
+    },
+    "summary": {
+      "value": "The MiG-21FL was an export version of the MiG-21PF with an R-11F-300 engine, a simplified radar and no provision for beam-riding missiles. Hindustan Aeronautics built 205 in India between 1966 and 1972 as the Type 77. The Indian Air Force decommissioned the variant in December 2013.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Export (Third world) model of the MiG-21PF."
+        ],
+        [
+          "m21v",
+          "Downgraded from baseline MiG-21PF with older and less powerful R11F-300 engine, no provision for carrying RS-2US beam-riding missiles"
+        ],
+        [
+          "m21v",
+          "205 MiG-21FLs, designated Type 77 and nicknamed Trishul (\"Trident\"), were built in India between 1966 and 1972"
+        ],
+        [
+          "m21",
+          "In December 2013, the MiG-21FL variants were decommissioned by the IAF."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "about Mach 2.05",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Family figure (MiG-21bis and PFM tables); MiG-21FL performance was not separately documented."
+    },
+    "range": {
+      "value": "1,300-1,700 km",
+      "status": "estimated",
+      "note": "Based on the closely related MiG-21PF/PFM."
+    },
+    "engine": {
+      "value": "1× Tumansky R-11F-300",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "with older and less powerful R11F-300 engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1964",
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21ФЛ (тип 77) (1964)"
+        ]
+      ],
+      "note": "Variant year in Russian Wikipedia; no first-flight date was found."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Под монтаж контейнеров ГП-9 были доработаны и индийские МиГ-21ФЛ"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "estimated",
+      "note": "Two underwing pylons and one centreline station, as on the PF."
+    },
+    "loadout": {
+      "value": "K-13 (R-3S) missiles; GP-9 pod with 23 mm GSh-23L (modified Indian aircraft); bombs, rockets, drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "damaged a F-86E with two R-3S missiles"
+        ],
+        [
+          "r21",
+          "Под монтаж контейнеров ГП-9 были доработаны и индийские МиГ-21ФЛ"
+        ],
+        [
+          "m21v",
+          "Export (Third world) model of the MiG-21PF."
+        ]
+      ],
+      "note": "Combined from variant statements; no RS-2US capability."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related MiG-21PF/PFS/PFM; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 205,
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "205 MiG-21FLs, designated Type 77 and nicknamed Trishul (\"Trident\"), were built in India between 1966 and 1972"
+        ]
+      ],
+      "note": "Indian-built aircraft only; Soviet-built FL for export are not counted because no total was found."
+    },
+    "builtScope": {
+      "value": "Hindustan Aeronautics production of the MiG-21FL",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India",
+        "Soviet Union"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "Некоторое количество МиГ-21ФЛ попало и в советские ВВС"
+        ]
+      ],
+      "note": "India is documented; Russian Wikipedia notes some FLs in Soviet service. Other export users are not documented here."
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-mig-21fl": {
+      "tree": "indian-air-force",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1966,
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "started with the MiG-21FL in 1966"
+            ]
+          ],
+          "note": "Year Indian licence production began; kits were supplied from 1964."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "In December 2013, the MiG-21FL variants were decommissioned by the IAF."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "Export (Third world) model of the MiG-21PF."
+            ]
+          ],
+          "note": "Export version of the PF interceptor."
+        },
+        "operatorVariant": {
+          "value": "MiG-21FL (Type 77)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "Built under license in India as the Type 77."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-mig-21fl": {
+      "tree": "indian-air-force",
+      "from": "mig-21-pf-family",
+      "to": "mig-21fl",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-21FL was the export model derived from the MiG-21PF."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "Export (Third world) model of the MiG-21PF."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

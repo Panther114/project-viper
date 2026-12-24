@@ -1,0 +1,232 @@
+{
+  "id": "tu-128",
+  "sources": {
+    "e128": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Tupolev_Tu-28&oldid=1381081749"
+    },
+    "r128": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A2%D1%83-128&oldid=156381828"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Tupolev Design Bureau Tu-128",
+      "status": "derived",
+      "evidence": [
+        [
+          "e128",
+          "The official designation was Tu-128"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Long-range heavy interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r128",
+          "советский тяжёлый двухместный барражирующий перехватчик ПВО"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Tu-128 was a two-seat long-range interceptor and the largest and heaviest fighter to enter serial production. It carried four R-4 air-to-air missiles and a large Smerch radar. It remained in service until about 1990, with units converting to the MiG-31 during the 1980s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e128",
+          "It was the largest and heaviest fighter to ever enter serial production."
+        ],
+        [
+          "e128",
+          "Armament of the Tu-128 was four Bisnovat R-4 air-to-air missiles"
+        ],
+        [
+          "e128",
+          "a large nose radome housing a radar, known as RP-S Smerch"
+        ],
+        [
+          "e128",
+          "The aircraft remained in service until 1990."
+        ],
+        [
+          "e128",
+          "units armed with the Tu-128 converted to the Mikoyan MiG-31"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,665 km/h (about Mach 1.5) armed; 1,910 km/h clean",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r128",
+          "максимальная с четырьмя ракетами, км/ч: 1655"
+        ],
+        [
+          "e128",
+          "Maximum speed: 1,665 km/h (1,035 mph, 899 kn) / M1.5 armed"
+        ],
+        [
+          "r128",
+          "максимальная без нагрузки, км/ч: 1910"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,565 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "Range: 2,565 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Lyulka AL-7F-2 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "Powerplant: 2 × Lyulka AL-7F-2 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1961-03-18",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r128",
+          "Первый полёт 18 марта 1961 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "There was no internal weapons bay."
+        ]
+      ]
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "Hardpoints: 4"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× R-4R radar-guided and 2× R-4T infrared-guided long-range missiles; no gun",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e128",
+          "usually 2 × radar-guided R-4R and 2 × infrared-homing R-4T"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 188,
+      "status": "derived",
+      "evidence": [
+        [
+          "e128",
+          "Number built | 198 (including 10 trainers)"
+        ],
+        [
+          "r128",
+          "Всего было построено 188 машин."
+        ]
+      ],
+      "note": "198 aircraft including 10 trainers; the Russian page gives 188."
+    },
+    "builtScope": {
+      "value": "Tu-128 interceptors (trainers excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "r128",
+          "барражирующий перехватчик ПВО"
+        ],
+        [
+          "e128",
+          "interceptor aircraft introduced by the Soviet Union in the 1960s"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-tu-128": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "r128",
+              "комплекс Ту-128С-4 был принят на вооружение"
+            ],
+            [
+              "r128",
+              "от 30 апреля 1965 года"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e128",
+              "The aircraft remained in service until 1990."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Long-range heavy interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "e128",
+              "is a long-range interceptor aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

@@ -1,0 +1,254 @@
+{
+  "id": "f-105bdf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995"
+    },
+    "h": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-100_Super_Sabre&oldid=1392518657"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Republic F-105 Thunderchief is an American fighter-bomber that served with the United States Air Force from 1958 to 1984."
+        ]
+      ],
+      "value": "Republic Aviation F-105B/D/F Thunderchief"
+    },
+    "role": {
+      "value": "Supersonic tactical fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "American fighter-bomber"
+        ],
+        [
+          "w",
+          "Capable of Mach 2"
+        ]
+      ],
+      "note": "Wild Weasel role belongs to the F-105G entry."
+    },
+    "summary": {
+      "value": "The F-105 Thunderchief was a Mach 2 fighter-bomber designed for high-speed low-altitude nuclear penetration with an internal weapon bay. It entered service in 1958 and flew the majority of strike bombing missions in the early years of the Vietnam War. The two-seat F-105F was a combat-capable trainer version of the F-105D.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "its design was tailored to high-speed low-altitude penetration carrying a single nuclear weapon internally"
+        ],
+        [
+          "w",
+          "First flown in 1955, the Thunderchief entered service in 1958."
+        ],
+        [
+          "w",
+          "it conducted the majority of strike bombing missions during the early years of the Vietnam War"
+        ],
+        [
+          "w",
+          "It was fully combat-capable and had dual controls"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (F-105F: 2)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.1 (at 11,000 m)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,210 kn (1,390 mph, 2,240 km/h) / Mach 2.1 at 35,000 ft (11,000 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,252 km combat range; 3,550 km ferry (F-105D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 676 nmi (778 mi, 1,252 km)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,917 nmi (2,206 mi, 3,550 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J75-P-19W",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J75-P-19W afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1955-10-22",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 22 October 1955, the YF-105A prototype made its maiden flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "plus an internal bomb bay with a capacity"
+        ]
+      ]
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 5 total: 4 × under-wing, 1 × centerline pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-9 Sidewinder; AGM-12 Bullpup; AGM-45 Shrike; general-purpose, cluster and nuclear bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1 × 20 mm (0.787 in) M61A1 Vulcan"
+        ],
+        [
+          "w",
+          "AIM-9 Sidewinder air-to-air missiles"
+        ],
+        [
+          "w",
+          "AGM-12 Bullpup air-to-surface missiles"
+        ],
+        [
+          "w",
+          "AGM-45 Shrike anti-radiation missiles"
+        ],
+        [
+          "w",
+          "M117 and Mark 80 series of general-purpose bombs"
+        ],
+        [
+          "w",
+          "Cluster munitions of various types"
+        ]
+      ]
+    },
+    "built": {
+      "value": 833,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 833 F-105s were completed before production ended in 1964."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all F-105 airframes; the F-105G entry counts conversions of F-105F airframes within this total",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "served with the United States Air Force from 1958 to 1984"
+        ]
+      ],
+      "note": "The operator list contains only U.S. services."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "8-16 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-105bdf": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "First flown in 1955, the Thunderchief entered service in 1958."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "served with the United States Air Force from 1958 to 1984"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic tactical fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "American fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-016": {
+      "tree": "united-states",
+      "from": "f-100-series",
+      "to": "f-105bdf",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The F-105 superseded the F-100 in the tactical strike role."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "h",
+          "before being superseded by the high-speed Republic F-105 Thunderchief in the strike mission role"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "id": "javelin",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Gloster_Javelin&oldid=1381610158"
+    },
+    "m": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Gloster Javelin is a twin-engined all-weather interceptor aircraft designed and produced by the Gloster Aircraft Company."
+        ]
+      ],
+      "note": "FAW.1 to FAW.9 marks.",
+      "value": "Gloster Javelin FAW.1 through FAW.9"
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Javelin was the RAF's first purpose-built all-weather interceptor aircraft."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The Gloster Javelin was a twin-engined, T-tailed delta-wing all-weather interceptor powered by Armstrong Siddeley Sapphire engines. It was the RAF's first purpose-built all-weather interceptor, operating from the mid-1950s until the late 1960s. The Lightning replaced it in the interceptor role, and it was retired in April 1968.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It was a T-tailed delta-wing aircraft powered by a pair of Armstrong Siddeley Sapphire turbojet engines."
+        ],
+        [
+          "w",
+          "The Javelin was the RAF's first purpose-built all-weather interceptor aircraft."
+        ],
+        [
+          "w",
+          "It was operated by the Royal Air Force from the mid-1950s until the late 1960s"
+        ],
+        [
+          "w",
+          "The Javelin was replaced in the interceptor role by the English Electric Lightning"
+        ],
+        [
+          "w",
+          "Retired | April 1968 |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,140 km/h at 12,000 m (Mach 0.93)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 710 mph (1,140 km/h, 620 kn) at 40,000 ft (12,000 m)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,535 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 954 mi (1,535 km, 829 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Armstrong Siddeley Sapphire Sa.6, Sa.7 or Sa.7R, mark-dependent",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Initial version with Armstrong Siddeley Sapphire Sa.6 engines"
+        ],
+        [
+          "w",
+          "Introduced new Sa.7 engines"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × Armstrong Siddeley Sapphire 7R afterburning turbojet engines"
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "firstFlight": {
+      "value": "1951-11-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "WD804 - Unarmed first prototype with Sapphire Sa.3 engines first flown from Moreton Valance on 26 November 1951."
+        ]
+      ],
+      "note": "Prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Fuel and armaments were housed in the delta wing"
+        ]
+      ],
+      "note": "Wing-mounted cannon and external missiles; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Missiles: Up to four de Havilland Firestreak air-to-air missiles"
+        ]
+      ],
+      "note": "Four missile stations; tanks used additional stations."
+    },
+    "loadout": {
+      "value": "4× or 2× 30 mm ADEN; Firestreak air-to-air missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 30 mm ADEN cannon"
+        ],
+        [
+          "w",
+          "Armed with two 30 mm ADEN plus four Firestreak air-to-air missiles."
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "10-20 m²"
+    },
+    "built": {
+      "value": 435,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 435 aircraft were built by Gloster (302 built) and Armstrong-Whitworth (133 built)"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Javelin production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It was operated by the Royal Air Force"
+        ]
+      ],
+      "note": "United Kingdom only."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-javelin": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Introduction date"
+            ],
+            [
+              "w",
+              "| 29 February 1956 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | April 1968 |"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The Javelin was the RAF's first purpose-built all-weather interceptor aircraft."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-008": {
+      "tree": "royal-air-force",
+      "from": "meteor-nf",
+      "to": "javelin",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Javelin replaced the Meteor in RAF service, including the night-fighter role."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "in RAF service, the Meteor was replaced by newer types such as the Hawker Hunter and Gloster Javeli"
+        ]
+      ],
+      "note": "The source names the Javelin as a Meteor replacement; night-fighter squadrons were the Javelin role."
+    },
+    "rel-royal-air-force-009": {
+      "tree": "royal-air-force",
+      "from": "venom-nf",
+      "to": "javelin",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "RAF Venom night fighters were withdrawn from 1957 in favour of the Javelin."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "in 1957, the RAF's night fighter Venoms began to be withdrawn in favour of the newly introduced Gloster Javelin"
+        ]
+      ]
+    }
+  }
+}

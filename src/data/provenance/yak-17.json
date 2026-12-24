@@ -1,0 +1,275 @@
+{
+  "id": "yak-17",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "The Yakovlev Yak-17"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Yakovlev Design Bureau Yak-17"
+    },
+    "role": {
+      "value": "Jet fighter / conversion trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "is an early Soviet jet fighter. It was developed from the Yak-15"
+        ],
+        [
+          "y17",
+          "The trainer version, known as the Yak-17UTI"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-17 was developed from the Yak-15, the primary difference being tricycle landing gear. Speed, range and engine reliability remained poor, but its simple handling made it a good transitional aircraft. The two-seat Yak-17UTI was the only Soviet jet trainer of the 1940s, and both versions were exported in small numbers.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "It was developed from the Yak-15, the primary difference being tricycle landing gear."
+        ],
+        [
+          "y17",
+          "including relatively low speed and range, and an unreliable engine"
+        ],
+        [
+          "y17",
+          "its handling was very simple, and similar to popular propeller fighters such as the Yak-3 and Yak-9. This made it an excellent transitional machine"
+        ],
+        [
+          "y17",
+          "was the only Soviet jet trainer of the 1940s. Both aircraft were exported in small numbers"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "Crew: 1"
+        ],
+        [
+          "y17",
+          "the Yak-17UTI was a tandem-seat, dual-control trainer"
+        ]
+      ],
+      "note": "One in the Yak-17; two in the Yak-17UTI trainer."
+    },
+    "speed": {
+      "value": "744 km/h at 4,250 m (about Mach 0.64)",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "Maximum speed: 744 km/h (462 mph, 402 kn) at 4,250 m"
+        ]
+      ],
+      "note": "Mach number computed with the standard atmosphere."
+    },
+    "range": {
+      "value": "395 km; 710 km ferry with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y17",
+          "Range: 395 km (245 mi, 213 nmi)"
+        ],
+        [
+          "y17",
+          "Ferry range: 710 km (440 mi, 380 nmi) with drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Klimov RD-10A turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y17",
+          "Powerplant: 1 × Klimov RD-10A axial-flow turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1947-06-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ry17",
+          "6 июня 1947 года"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "Guns: 2 × 23 mm (0.91 in) Nudelman-Suranov NS-23K autocannon"
+        ]
+      ],
+      "note": "No weapon bay is listed."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "the addition of two 200-liter"
+        ]
+      ],
+      "note": "Two 200 L drop tanks were carried; no weapon pylons are documented."
+    },
+    "loadout": {
+      "value": "Yak-17: 2× 23 mm Nudelman-Suranov NS-23K cannon; drop tanks. Yak-17UTI: unarmed in series production",
+      "status": "derived",
+      "evidence": [
+        [
+          "y17",
+          "Guns: 2 × 23 mm (0.91 in) Nudelman-Suranov NS-23K autocannon"
+        ],
+        [
+          "y17",
+          "Initially it was planned to include a single UBS machine gun, but this was omitted on series-produced aircraft."
+        ]
+      ],
+      "note": "Combined from the armament table and the variant description."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 430,
+      "status": "sourced",
+      "evidence": [
+        [
+          "y17",
+          "Number built | 430 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Yak-17 and Yak-17UTI production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Bulgaria",
+        "China",
+        "Czechoslovakia",
+        "Poland",
+        "Romania"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "y17",
+          "Bulgarian Air Force operated a small number of Yak-17UTI between 1951-1954."
+        ],
+        [
+          "y17",
+          "People's Liberation Army Air Force (PLAAF) received one Yak-17UTI"
+        ],
+        [
+          "y17",
+          "Czechoslovak Air Force tested one Yak-17."
+        ],
+        [
+          "y17",
+          "Polish Air Force operated three Yak-17"
+        ],
+        [
+          "y17",
+          "Romanian Air Force operated nine Yak-17UTIs"
+        ],
+        [
+          "y17",
+          "Soviet Air Force operated Yak-17 aircraft from 1948 into the early 1950s."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-17": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1948,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y17",
+              "Soviet Air Force operated Yak-17 aircraft from 1948 into the early 1950s."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y17",
+              "Retired | Early 1960s |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Jet fighter / conversion trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "y17",
+              "is an early Soviet jet fighter"
+            ],
+            [
+              "y17",
+              "This made it an excellent transitional machine"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-001": {
+      "tree": "soviet-russian",
+      "from": "yak-15",
+      "to": "yak-17",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Yak-17 was developed from the Yak-15, chiefly by adopting tricycle landing gear."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "y17",
+          "It was developed from the Yak-15, the primary difference being tricycle landing gear."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-17&oldid=1383220245"
+    },
+    "ry17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-17&oldid=156414454"
+    }
+  }
+}

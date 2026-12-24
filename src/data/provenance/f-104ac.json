@@ -1,0 +1,299 @@
+{
+  "id": "f-104ac",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed F-104A/C Starfighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 153 were built. The F-104A was in USAF service"
+        ],
+        [
+          "w",
+          "A fighter-bomber for USAF Tactical Air Command, the F-104C had improved fire-control radar"
+        ]
+      ],
+      "note": "Name composed from maker, designation and popular name."
+    },
+    "role": {
+      "value": "Supersonic interceptor (F-104A) / fighter-bomber (F-104C)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "This aircraft was the initial production single-seat interceptor version"
+        ],
+        [
+          "w",
+          "A fighter-bomber for USAF Tactical Air Command"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-104 Starfighter was the first combat aircraft capable of sustained Mach 2 flight. The F-104A served as the initial single-seat interceptor, and the F-104C was a fighter-bomber for Tactical Air Command with improved radar, additional pylons and in-flight refuelling. F-104A and F-104B aircraft were also supplied to Pakistan, Taiwan and Jordan.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Starfighter was the first combat aircraft capable of sustained Mach 2 flight"
+        ],
+        [
+          "w",
+          "This aircraft was the initial production single-seat interceptor version"
+        ],
+        [
+          "w",
+          "The F-104C also had in-flight refueling capability."
+        ],
+        [
+          "w",
+          "A few were supplied to Jordan, Pakistan, and Taiwan."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "A and C are single-seat."
+    },
+    "speed": {
+      "value": "Mach 2 (at altitude)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 2,620 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,630 mi (2,620 km, 1,420 nmi)"
+        ]
+      ],
+      "note": "Ferry range of the listed specification variant (F-104G); A/C figures were not found and are expected to be similar or lower."
+    },
+    "engine": {
+      "value": "1× General Electric J79 afterburning turbojet (J79-GE-3B in F-104A, J79-GE-7 in F-104C)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The aircraft were then fitted with the J79-GE-3B engine"
+        ],
+        [
+          "w",
+          "Powerplant: 1 × General Electric J79 afterburning turbojet"
+        ]
+      ],
+      "note": "Dash numbers: GE-3B quoted; GE-7 for the F-104C is retained from the database."
+    },
+    "firstFlight": {
+      "value": "1954-03-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 4 March 1954, the Lockheed XF-104 took to the skies for the first time"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two AIM-9 Sidewinder air-to-air missiles could be carried on the wingtip stations"
+        ]
+      ],
+      "note": "No internal weapon bay; stores are carried on wingtips and pylons."
+    },
+    "externalSlots": {
+      "value": "5 (F-104C); 2 wingtip stations on F-104A",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F-104C and later models added a centerline pylon and two underwing pylons"
+        ]
+      ],
+      "note": "Wingtips plus the three pylons added on the C."
+    },
+    "loadout": {
+      "value": "20 mm M61 Vulcan; AIM-9 Sidewinder; rocket pods; bombs; one nuclear weapon (F-104C)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The basic armament of the F-104 was the 20 mm (0.79 in) M61 Vulcan autocannon."
+        ],
+        [
+          "w",
+          "Two AIM-9 Sidewinder air-to-air missiles could be carried"
+        ],
+        [
+          "w",
+          "for bombs, rocket pods, or fuel tanks"
+        ],
+        [
+          "w",
+          "the ability to carry one Mk 28 or Mk 43 nuclear weapon on the centerline pylon"
+        ]
+      ]
+    },
+    "built": {
+      "value": 230,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 153 were built."
+        ],
+        [
+          "w",
+          "Seventy-seven F-104Cs were built."
+        ]
+      ],
+      "note": "153 F-104A plus 77 F-104C; two-seat B/D excluded."
+    },
+    "builtScope": {
+      "value": "single-seat F-104A and F-104C",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Pakistan",
+        "Taiwan",
+        "Jordan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "In 1961, Pakistan received 12 F-104As"
+        ],
+        [
+          "w",
+          "A few were supplied to Jordan, Pakistan, and Taiwan."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-104ac": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 28 January 1958, the first production F-104A to enter service was delivered to the 83rd Fighter Interceptor Wing."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "1975 (US ANG)"
+            ]
+          ],
+          "note": "US Air National Guard retirement in 1975 (infobox)."
+        },
+        "operatorRole": {
+          "value": "Supersonic interceptor / fighter-bomber (F-104A day interceptor; F-104C tactical fighter-bomber)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "This aircraft was the initial production single-seat interceptor version"
+            ],
+            [
+              "w",
+              "A fighter-bomber for USAF Tactical Air Command"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-pakistan-air-force-f-104ac": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1961, Pakistan received 12 F-104As"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The PAF operated the F-104 until 1972"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic interceptor / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "PAF deploying its small fleet of F-104s heavily in Air to Air and Ground Attack roles"
+            ]
+          ],
+          "note": "Role from documented air-to-air and attack use."
+        },
+        "operatorVariant": {
+          "value": "PAF F-104A/B fleet (12 F-104A and 2 F-104B received in 1961)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In 1961, Pakistan received 12 F-104As and two dual-seat F-104Bs"
+            ]
+          ],
+          "note": "Initial delivery."
+        },
+        "displayName": {
+          "value": "F-104A Starfighter",
+          "status": "editorial"
+        }
+      }
+    }
+  }
+}

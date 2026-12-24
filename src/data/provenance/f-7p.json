@@ -1,0 +1,235 @@
+{
+  "id": "f-7p",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-7&oldid=1391476518"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Chengdu_J-7_variants&oldid=1392665342"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Chengdu Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "F-7P/MP Skybolt",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Chengdu F-7P/F-7MP Skybolt",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The PAF does not distinguish between the two, referring to both as Sky Bolt"
+        ]
+      ],
+      "note": "PAF name for both versions."
+    },
+    "role": {
+      "value": "Light interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "it the first export version of the F-7 series to be an all-weather fighter"
+        ],
+        [
+          "w",
+          "is mainly designed for short range air-to-air combat"
+        ]
+      ],
+      "note": "Export fighter of the J-7 family with air-to-air radar."
+    },
+    "summary": {
+      "value": "The F-7MP and F-7P are J-7 versions tailored for Pakistan, both known to the Pakistan Air Force as Sky Bolt. They added Martin-Baker or improved ejection seats, Western avionics and Grifo fire control radar. Twenty F-7MP were delivered in July 1988 and delivery of 40 F-7P began in September 1989.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "The PAF does not distinguish between the two, referring to both as Sky Bolt"
+        ],
+        [
+          "v",
+          "using a Martin-Baker Mk 10 ejection seat"
+        ],
+        [
+          "v",
+          "equipped with the Italian Grifo-7 fire control radar"
+        ],
+        [
+          "v",
+          "All 20 were delivered to the PAF on July 26, 1988."
+        ],
+        [
+          "v",
+          "Delivery of 40 aircraft to the PAF began in September 1989."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat version."
+    },
+    "speed": {
+      "value": "about Mach 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "J-7 family figure."
+    },
+    "range": {
+      "value": "about 1,700 km ferry",
+      "status": "estimated",
+      "note": "No value is published for the F-7P in the cited pages; plausible 1,500-2,200 km."
+    },
+    "engine": {
+      "value": "1× WP-7 series afterburning turbojet",
+      "status": "estimated",
+      "note": "The F-7M family used WP-7 series engines (WP-7IIB on export aircraft); exact F-7P variant not cited."
+    },
+    "firstFlight": {
+      "value": "1988",
+      "status": "estimated",
+      "note": "Development followed evaluation from 1983; aircraft were delivered in 1988."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The outer wing pylons are modified to fire AAM"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Four underwing and one centreline station as on the F-7M."
+    },
+    "loadout": {
+      "value": "30 mm cannon; AIM-9 class and PL air-to-air missiles; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The outer wing pylons are modified to fire AAM in addition to rockets and bombs."
+        ],
+        [
+          "w",
+          "Air-to-air missiles: PL-2, PL-5"
+        ]
+      ],
+      "note": "Condensed from the variant entry and family armament."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 60,
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "All 20 were delivered to the PAF on July 26, 1988."
+        ],
+        [
+          "v",
+          "Delivery of 40 aircraft to the PAF began"
+        ]
+      ],
+      "note": "20 F-7MP plus 40 F-7P delivered to Pakistan."
+    },
+    "builtScope": {
+      "value": "F-7MP and F-7P for Pakistan",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Development of the F-7M tailored for Pakistan"
+        ]
+      ],
+      "note": "Pakistan-specific versions."
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-f-7p": {
+      "tree": "pakistan-air-force",
+      "column": "Interceptors",
+      "fields": {
+        "entryYear": {
+          "value": 1988,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "All 20 were delivered to the PAF on July 26, 1988."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "Combat Commanders School, PAF Base Mushaf, F-7P - (1993–2021)"
+            ]
+          ],
+          "note": "Squadron listings end F-7P service by 2021; the 2025 inventory counts F-7 aircraft without separating the subtype."
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "the first export version of the F-7 series to be an all-weather fighter"
+            ]
+          ],
+          "note": "All-weather radar-equipped export version."
+        },
+        "displayName": {
+          "value": "F-7P/MP",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-pakistan-air-force-f-7p": {
+      "tree": "pakistan-air-force",
+      "from": "j-6",
+      "to": "f-7p",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-6 to the radar-equipped F-7P in Pakistan Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

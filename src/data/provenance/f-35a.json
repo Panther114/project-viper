@@ -1,0 +1,455 @@
+{
+  "id": "f-35a",
+  "sources": {
+    "f35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+    },
+    "f35proc": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II_procurement&oldid=1391455024"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed Martin F-35A Lightning II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35A is the conventional take-off and landing (CTOL) variant"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-35A only; share of a combined F-35 total",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Conventional take-off and landing stealth multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35A is the conventional take-off and landing (CTOL) variant"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-35A is the conventional take-off and landing variant of the Lightning II and the smallest and lightest of the three versions. It entered USAF service in 2016 and carries four weapons stations in two internal bays, with six external stations for non-stealth missions.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "It is the smallest, lightest version and capable of 9 g"
+        ],
+        [
+          "f35",
+          "USAF F-35As first achieved IOC in 2016"
+        ],
+        [
+          "f35",
+          "the F-35 has two internal weapons bays, each with two weapons stations."
+        ],
+        [
+          "f35",
+          "The aircraft can use six external weapons stations"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an American family of single-seat, single-engine, supersonic stealth strike fighters."
+        ]
+      ],
+      "note": "Single-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "All variants have a top speed of Mach 1.6 (1,220 mph; 1,960 km/h)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "More than 2,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          ">1,200 nmi (1,400 mi; 2,200 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F135-PW-100",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "Powerplant: 1 × Pratt & Whitney F135-PW-100 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2006-12-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "15 December 2006;"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "the F-35 has two internal weapons bays, each with two weapons stations."
+        ]
+      ],
+      "note": "Two bays with two stations each."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "The aircraft can use six external weapons stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "25 mm GAU-22/A; AIM-9X, AIM-120; JDAM, Paveway, JSOW, SDB; B61-12",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "Guns: 1 × 25 mm GAU-22/A 4-barrel rotary cannon, 180 rounds"
+        ],
+        [
+          "f35",
+          "Air-to-surface weapons for the outboard station include the Joint Direct Attack Munition (JDAM)"
+        ],
+        [
+          "f35",
+          "The F-35A is only certified to carry the B61 Mod 12 variant"
+        ]
+      ],
+      "note": "Condensed from the armament statements."
+    },
+    "rcsEstimate": {
+      "value": "0.001-0.01 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 989,
+      "status": "estimated",
+      "note": "No per-variant total was found. More than 1,420 F-35s had been built by December 2026, most of them F-35A; 900-1,100 is plausible.",
+      "evidence": [
+        [
+          "f35",
+          "Number built | 1,420+ as of 1 December 2026"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia",
+        "Belgium",
+        "Denmark",
+        "Finland",
+        "Germany",
+        "Italy",
+        "Japan",
+        "Netherlands",
+        "Norway",
+        "Poland",
+        "South Korea"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "United States Air Force – 400+ delivered"
+        ],
+        [
+          "f35proc",
+          "63 F-35A are already delivered to RAAF"
+        ],
+        [
+          "f35",
+          "Belgian Air Force – 12 delivered"
+        ],
+        [
+          "f35",
+          "Royal Danish Air Force – 21 F-35As delivered"
+        ],
+        [
+          "f35",
+          "During early 2026, eight F-35As were delivered to Ebbing Air National Guard Base"
+        ],
+        [
+          "f35",
+          "Germany receives first F-35 jet from US"
+        ],
+        [
+          "f35",
+          "Italian Air Force – 24 F-35As and 8 F-35Bs delivered"
+        ],
+        [
+          "f35",
+          "Japan Air Self-Defense Force – 47 F-35As and F-35Bs delivered"
+        ],
+        [
+          "f35",
+          "Royal Netherlands Air and Space Force – 52 F-35As delivered"
+        ],
+        [
+          "f35",
+          "Royal Norwegian Air Force – 52 F-35As delivered."
+        ],
+        [
+          "f35",
+          "with 8 delivered as of 2025."
+        ],
+        [
+          "f35",
+          "Republic of Korea Air Force – 40 F-35As ordered and delivered"
+        ]
+      ],
+      "note": "Countries with delivered F-35A aircraft; Israel flies the F-35I, recorded separately, and Swiss deliveries have not begun."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-35a": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2016,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "USAF F-35As first achieved IOC in 2016"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "F-35As were first deployed on 15 April 2019 to Al Dhafra Air Base"
+            ]
+          ],
+          "note": "Deployed and in USAF use."
+        },
+        "operatorRole": {
+          "value": "Conventional take-off and landing stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35A is the conventional take-off and landing (CTOL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-italian-air-force-f-35a": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2016,
+          "status": "estimated",
+          "note": "The first Italian F-35A is widely reported to have reached Amendola in December 2016; no dated statement was found. IOC followed in November 2018.",
+          "evidence": [
+            [
+              "f35",
+              "Italy's F-35As were declared to have reached initial operational capability (IOC) on 30 November 2018."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Italian Air Force – 24 F-35As and 8 F-35Bs delivered as of April 2025"
+            ]
+          ],
+          "note": "Fleet delivered and in service."
+        },
+        "operatorRole": {
+          "value": "Multirole stealth fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35A is the conventional take-off and landing (CTOL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Italian Air Force F-35A",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Italian Air Force – 24 F-35As and 8 F-35Bs delivered"
+            ]
+          ],
+          "note": "Designation combined with operator."
+        },
+        "displayName": {
+          "value": "F-35A Lightning II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-japanese-air-self-defense-force-f-35a": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 2018,
+          "status": "estimated",
+          "note": "The first JASDF F-35A arrived at Misawa in early 2018 (widely reported); IOC was declared in March 2019.",
+          "evidence": [
+            [
+              "f35",
+              "Japan's F-35As were declared to have reached initial operational capability (IOC) on 29 March 2019."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Japan Air Self-Defense Force – 47 F-35As and F-35Bs delivered and operational as of December 2025"
+            ]
+          ],
+          "note": "Fleet delivered and operational."
+        },
+        "operatorRole": {
+          "value": "Multirole stealth fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35A is the conventional take-off and landing (CTOL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "JASDF conventional-take-off F-35A",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "105 F-35As and 42 F-35Bs"
+            ]
+          ],
+          "note": "Variant wording condensed."
+        },
+        "displayName": {
+          "value": "F-35A Lightning II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-35a": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2019,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35proc",
+              "The arrival of the first F-35s in South Korea occurred in March 2019"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35proc",
+              "13 F-35A of 17th Fighter Wing has declared as operational within the Republic of Korea Air Force (ROKAF)."
+            ]
+          ],
+          "note": "Declared operational in December 2019."
+        },
+        "operatorRole": {
+          "value": "Stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35A is the conventional take-off and landing (CTOL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "F-35A Lightning II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-021": {
+      "tree": "united-states",
+      "from": "f-16cd",
+      "to": "f-35a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Fifth-generation multirole fighter following the F-16 in the USAF multirole lane."
+      },
+      "status": "editorial"
+    },
+    "rel-japanese-air-self-defense-force-f-35a": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-4ej-kai",
+      "to": "f-35a",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-35A was chosen to replace the F-4, and the 302nd Tactical Fighter Squadron became the first JASDF F-35 squadron."
+      },
+      "status": "derived",
+      "note": "The F-4EJ Kai were the last fighter Phantoms in service.",
+      "evidence": [
+        [
+          "f4",
+          "After studying several replacement fighters the F-35A Lightning II was chosen in 2011. The 302nd Tactical Fighter Squadron became the first JASDF F-35 Squadron"
+        ]
+      ]
+    }
+  }
+}

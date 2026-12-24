@@ -12,9 +12,6 @@ const catalog = JSON.parse(
 const relationships = JSON.parse(
   await readFile(new URL('../src/data/relationships.json', import.meta.url), 'utf8'),
 )
-const research = JSON.parse(
-  await readFile(new URL('../src/data/aircraft-research.json', import.meta.url), 'utf8'),
-)
 const coverage = JSON.parse(
   await readFile(new URL('../src/data/coverage-candidates.json', import.meta.url), 'utf8'),
 )
@@ -27,8 +24,7 @@ test('canonical entity IDs are unique', () => {
   const relationshipIds = Object.values(relationships.trees)
     .flat()
     .map((relationship) => relationship.id)
-  const claimIds = research.claims.map((claim) => claim.id)
-  for (const values of [ids, placementIds, relationshipIds, claimIds]) {
+  for (const values of [ids, placementIds, relationshipIds]) {
     assert.equal(new Set(values).size, values.length)
   }
 })
@@ -58,24 +54,6 @@ test('pending images use null paths and available images use complete paths', ()
       assert.match(aircraft.images.top, /^\/aircraft\//)
       assert.match(aircraft.images.threeQuarter, /^\/aircraft\//)
     }
-  }
-})
-
-test('accepted evidence has exact locators and resolvable sources', () => {
-  const sources = new Set(research.sources.map((source) => source.id))
-  for (const claim of research.claims.filter(
-    (candidate) => candidate.reviewStatus === 'accepted',
-  )) {
-    assert.ok(sources.has(claim.sourceId), `${claim.id} source does not resolve`)
-    assert.ok(
-      Object.values(claim.locator).some((value) => String(value).trim()),
-      `${claim.id} has no usable locator`,
-    )
-    assert.doesNotMatch(
-      JSON.stringify(claim.locator),
-      /pending migration review|generic landing page/i,
-      `${claim.id} still has a placeholder locator`,
-    )
   }
 })
 

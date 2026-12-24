@@ -1,0 +1,369 @@
+{
+  "id": "meteor-nf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "designed and built by Armstrong Whitworth"
+        ],
+        [
+          "w",
+          "The final Meteor night fighter was the NF.14."
+        ]
+      ],
+      "note": "NF.11 to NF.14 marks.",
+      "value": "Armstrong Whitworth Meteor NF.11, NF.12, NF.13, and NF.14"
+    },
+    "role": {
+      "value": "All-weather night fighter / interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Night Fighter variant with airborne interception (AI) radar designed and built by Armstrong Whitworth"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "summary": {
+      "value": "The Meteor night fighters were designed and built by Armstrong Whitworth, based on the two-seat T.7 with the fuselage and tail of the F.8, the longer wings of the F.3 and an extended radar nose. The NF.12 and NF.14 carried longer noses for newer equipment, and the tropicalised NF.13 served in the Middle East. France and other countries received the type.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "work on the project was swiftly transferred to Armstrong Whitworth"
+        ],
+        [
+          "w",
+          "Although based on the T.7 twin seater, it used the fuselage and tail of the F.8, and the longer wings of the F.3."
+        ],
+        [
+          "w",
+          "An extended nose contained the AI Mk 10"
+        ],
+        [
+          "w",
+          "The NF.12 first flew on 21 April 1953."
+        ],
+        [
+          "w",
+          "A \"tropicalised\" version of the NF.11 for the Middle East was developed"
+        ],
+        [
+          "w",
+          "Belgium (24), Denmark (20) and France (41) were foreign customers for the NF.11."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "with the pilot in the front seat and the navigator in the rear."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "speed": {
+      "value": "Mach 0.76",
+      "status": "estimated",
+      "note": "No night-fighter specification is quoted; the NF.11-14 are commonly given about 930 km/h (Mach 0.76-0.78) maximum."
+    },
+    "range": {
+      "value": "1,520 km",
+      "status": "estimated",
+      "note": "No night-fighter specification is quoted; commonly cited ferry figures are about 1,500-1,600 km."
+    },
+    "engine": {
+      "value": "2× Rolls-Royce Derwent 8 (NF.11/13/14) or Derwent 9 (NF.12)",
+      "status": "estimated",
+      "note": "Derwent 8 (NF.11/13/14) and Derwent 9 (NF.12) as commonly published; not stated in the cited passages."
+    },
+    "firstFlight": {
+      "value": "1950-05-31",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the first prototype flew on 31 May 1950."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the 20 mm cannons were moved into the wings, outboard of the engines."
+        ]
+      ],
+      "note": "Wing cannon; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A ventral fuel tank and wing mounted drop tanks completed the Armstrong Whitworth Meteor NF.11."
+        ]
+      ],
+      "note": "Count is of drop-tank positions (ventral plus two wing)."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the 20 mm cannons were moved into the wings"
+        ],
+        [
+          "w",
+          "A ventral fuel tank and wing mounted drop tanks"
+        ]
+      ],
+      "note": "Four cannon as on other marks."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "7-13 m²"
+    },
+    "built": {
+      "value": 571,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "three prototypes followed by 311 production aircraft for the Royal Air Force and 20 for the Royal Danish Air Force."
+        ],
+        [
+          "w",
+          "100 built by Armstrong Whitworth."
+        ],
+        [
+          "w",
+          "The first of 40 production aircraft built by Armstrong Whitworth"
+        ],
+        [
+          "w",
+          "was followed by 100 production aircraft built by Armstrong Whitworth for the Royal Air Force."
+        ]
+      ],
+      "note": "311 + 20 (NF.11) + 100 (NF.12) + 40 (NF.13) + 100 (NF.14) = 571; prototypes excluded."
+    },
+    "builtScope": {
+      "value": "NF.11 to NF.14 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Belgium (24), Denmark (20) and France (41) were foreign customers for the NF.11. Ex-RAF NF.13s were sold to France (two), Syria (six), Egypt (six) and Israel (six)."
+        ]
+      ],
+      "note": "Plus the United Kingdom.",
+      "value": [
+        "United Kingdom",
+        "Belgium",
+        "Denmark",
+        "France",
+        "Israel",
+        "Syria",
+        "Egypt"
+      ]
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-meteor-nf": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1951, 29, 141, 85 and 264 squadrons each received a number of NF.11 aircraft"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "in RAF service, the Meteor was replaced by newer types such as the Hawker Hunter and Gloster Javeli"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "All-weather night fighter / interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "To replace the increasingly obsolete de Havilland Mosquito as a night fighter"
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    },
+    "pl-french-air-force-meteor-nf11": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1953, 25 new-build aircraft were diverted from RAF orders to fulfil a French order"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "until replaced by the Sud Aviation Vautour in 1957."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Night interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The NF Mk.11s replaced the Mosquito night fighter with the Escadre de Chasse (EC) 30"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "operatorVariant": {
+          "value": "Meteor NF.11",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "a further 16 ex-RAF NF.11s were purchased in 1954"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    },
+    "pl-israeli-air-force-meteor-nf13": {
+      "tree": "israeli-air-force",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1956, Israel purchased six NF Mk.13s, with three delivered that year"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "an Israeli NF.13 took part in Operation Tarnegol"
+            ]
+          ],
+          "note": "Long withdrawn from service. Quote audit: Israeli Retired status; quote describes operation, not retirement."
+        },
+        "operatorRole": {
+          "value": "Night fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "in which it successfully located and shot down an Egyptian Ilyush"
+            ]
+          ],
+          "note": "Radar night fighter."
+        },
+        "operatorVariant": {
+          "value": "NF.13 (six aircraft, 1956-58)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1956, Israel purchased six NF Mk.13s"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Meteor NF.13",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-001": {
+      "tree": "royal-air-force",
+      "from": "meteor-f-family",
+      "to": "meteor-nf",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The night fighters were developed from the Meteor T.7 with the F.8 fuselage and tail and F.3 wings."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Although based on the T.7 twin seater, it used the fuselage and tail of the F.8, and the longer wings of the F.3."
+        ]
+      ]
+    },
+    "rel-israeli-air-force-meteor-nf": {
+      "tree": "israeli-air-force",
+      "from": "meteor-f-family",
+      "to": "meteor-nf",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The NF.13 night fighter was derived from the Meteor family already flown by the IAF as the F.8."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A \"tropicalised\" version of the NF.11 for the Middle East was developed"
+        ],
+        [
+          "w",
+          "Although based on the T.7 twin seater, it used the fuselage and tail of the F.8"
+        ]
+      ],
+      "note": "Design derivation of the NF line from the F.8 airframe."
+    }
+  }
+}

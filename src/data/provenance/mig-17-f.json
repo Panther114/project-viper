@@ -1,0 +1,373 @@
+{
+  "id": "mig-17-f",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "the Mikoyan-Gurevich design bureau had already begun work on its replacement"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-17 and MiG-17F"
+    },
+    "role": {
+      "value": "Jet fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "In early 1953 the MiG-17F day fighter entered production."
+        ],
+        [
+          "m17",
+          "The two air forces gradually switched the MiG-17 to ground-attack duties"
+        ]
+      ],
+      "note": "Day fighter with later ground-attack use."
+    },
+    "summary": {
+      "value": "The MiG-17 was an advanced modification of the MiG-15 with a thinner, more highly swept wing. The MiG-17F, which entered production in early 1953, added the afterburning VK-1F engine and improved climb and vertical manoeuvrability. The type was widely exported and licence-built in China and Poland.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "The MiG-17 was an advanced modification of the MiG-15 aircraft"
+        ],
+        [
+          "m17",
+          "it had a new thinner and more highly swept wing and tailplane"
+        ],
+        [
+          "m17",
+          "The afterburner doubled the rate of climb and greatly improved vertical maneuvers."
+        ],
+        [
+          "m17",
+          "The MiG-17 was license-built in China as the Shenyang J-5 and in Poland as the PZL-Mielec Lim-6."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,145 km/h at 3,000 m (Mach 0.93), MiG-17F",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "1,145 km/h (711 mph; 618 kn) / M0.93 at 3,000 m (9,800 ft) with reheat"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,020 km with drop tanks (MiG-17F)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "Range: 2,020 km (1,260 mi, 1,090 nmi) at 12,000 m"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "MiG-17: 1× Klimov VK-1; MiG-17F: 1× Klimov VK-1F afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "Early versions that retained the original Soviet copy of the Rolls-Royce Nene engine, the Klimov VK-1"
+        ],
+        [
+          "m17",
+          "Powerplant: 1 × Klimov VK-1F afterburning centrifugal-flow turbojet engine"
+        ]
+      ],
+      "note": "Combined from two statements."
+    },
+    "firstFlight": {
+      "value": "1950-01-14",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "First flight | 14 January 1950 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "2 × 23 mm (0.906 in) Nudelman-Rikhter NR-23 autocannon (80 rounds per gun, 160 rounds total)"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "Hardpoints: 2 pylons with a capacity of up to 500 kg"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 37 mm N-37 cannon; 2× 23 mm NR-23 cannon; 2× 250 kg bombs or S-5 rocket pods",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "2 × 23 mm (0.906 in) Nudelman-Rikhter NR-23 autocannon (80 rounds per gun, 160 rounds total)"
+        ],
+        [
+          "m17",
+          "1 × 37 mm Nudelman N-37 autocannon (40 rounds total)"
+        ],
+        [
+          "m17",
+          "Rockets: 2 × UB-16-57 rocket pods for S-5 rockets"
+        ],
+        [
+          "m17",
+          "Bombs: 2 × 250 kg (550 lb) bombs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 7152,
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "5,467 MiG-17, 1,685 MiG-17F, 225 MiG-17P and 668 MiG-17PF were built in the USSR by 1958."
+        ]
+      ],
+      "note": "5,467 MiG-17 plus 1,685 MiG-17F built in the USSR; licence production and interceptor variants excluded."
+    },
+    "builtScope": {
+      "value": "Soviet-built MiG-17 and MiG-17F",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Albania",
+        "Algeria",
+        "Angola",
+        "Bulgaria",
+        "Burkina Faso",
+        "Cambodia",
+        "China",
+        "Republic of the Congo",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Ethiopia",
+        "Guinea",
+        "Guinea-Bissau",
+        "Hungary",
+        "Indonesia",
+        "Iraq",
+        "Madagascar",
+        "Mali",
+        "Mongolia",
+        "Morocco",
+        "Mozambique",
+        "Nigeria",
+        "North Korea",
+        "Poland",
+        "Romania",
+        "Somalia",
+        "Sri Lanka",
+        "Syria",
+        "Uganda",
+        "Vietnam",
+        "Yemen"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "Former operators\n[edit | edit source]\nAfghanistan"
+        ],
+        [
+          "m17",
+          "Afghanistan"
+        ],
+        [
+          "m17",
+          "Albania"
+        ],
+        [
+          "m17",
+          "Burkina Faso"
+        ],
+        [
+          "m17",
+          "Guinea-Bissau"
+        ],
+        [
+          "m17",
+          "Madagascar"
+        ],
+        [
+          "m17",
+          "Mongolia"
+        ],
+        [
+          "m17",
+          "Mozambique"
+        ],
+        [
+          "m17",
+          "North Yemen"
+        ],
+        [
+          "m17",
+          "Sri Lanka"
+        ],
+        [
+          "m17",
+          "Uganda"
+        ],
+        [
+          "rm17",
+          "Болгария — В 1955—56 годах ВВС Болгарии получили 12 МиГ-17, 60 МиГ-17Ф и 12 МиГ-17ПФ."
+        ],
+        [
+          "rm17",
+          "Венгрия — С 1956 года ВВС Венгрии получили 100 МиГ-17Ф"
+        ],
+        [
+          "rm17",
+          "ГДР — 16 МиГ-17Ф с 1957 года."
+        ],
+        [
+          "rm17",
+          "Египет — На вооружении ВВС Египта с марта 1957 года поступило большое количество МиГ-17Ф"
+        ],
+        [
+          "rm17",
+          "Гвинея — В 1959 году ВВС Гвинеи получили 10 МиГ-17Ф."
+        ],
+        [
+          "rm17",
+          "Камбоджа — В 1964—65 годах ВВС Камбоджи получили 12 МиГ-17Ф"
+        ],
+        [
+          "rm17",
+          "Республика Конго — Примерно два десятка кубинских МиГ-17"
+        ],
+        [
+          "rm17",
+          "Польша — Польские ВВС, начиная с 1955 года получили 80 МиГ-17Ф"
+        ],
+        [
+          "rm17",
+          "Румыния — 48 МиГ-17Ф"
+        ],
+        [
+          "rm17",
+          "Сомали — 54 МиГ-17 и МиГ-17Ф в 1967."
+        ],
+        [
+          "rm17",
+          "Сирия — Начиная с января 1957 было поставлено не менее 120 МиГ-17Ф"
+        ]
+      ],
+      "note": "Operator list of the MiG-17 family, including licence-built copies. Evaluation-only users are omitted."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-17-f": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m17",
+              "It did not enter service until October 1952"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m17",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Jet fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m17",
+              "In early 1953 the MiG-17F day fighter entered production."
+            ],
+            [
+              "m17",
+              "The two air forces gradually switched the MiG-17 to ground-attack duties"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-006": {
+      "tree": "soviet-russian",
+      "from": "mig-15-bis",
+      "to": "mig-17-f",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The MiG-17 was an advanced modification of the MiG-15."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "The MiG-17 was an advanced modification of the MiG-15 aircraft"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-17&oldid=1391019974"
+    },
+    "rm17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-17&oldid=156742243"
+    }
+  }
+}

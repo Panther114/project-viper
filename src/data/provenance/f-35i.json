@@ -1,0 +1,239 @@
+{
+  "id": "f-35i",
+  "sources": {
+    "f35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+    },
+    "f35il": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II_Israeli_procurement&oldid=1387344209"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed Martin F-35I Adir",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35I Adir (Hebrew:"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-35I aircraft including one testbed, as delivered to January 2026",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Stealth multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an F-35A with unique Israeli modifications."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-35I Adir is the Israeli version of the F-35A with Israeli electronic-warfare equipment layered over the baseline avionics. The first two aircraft landed in Israel in December 2016 and the fleet was declared operational in December 2017.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35I Adir is equipped with Israeli-made electronic warfare systems layered over the existing avionics"
+        ],
+        [
+          "f35il",
+          "On 12 December 2016, Israel received its first shipment of the F-35I Adir."
+        ],
+        [
+          "f35il",
+          "The IAF had received nine aircraft and declared the fleet operational on 6 December 2017."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an American family of single-seat, single-engine, supersonic stealth strike fighters."
+        ]
+      ],
+      "note": "Single-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.6",
+      "status": "estimated",
+      "note": "F-35A family figure; no Israeli-specific value published.",
+      "evidence": [
+        [
+          "f35",
+          "All variants have a top speed of Mach 1.6"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 2,200 km",
+      "status": "estimated",
+      "note": "F-35A figure; Israel is reported to use modifications with additional fuel tanks.",
+      "evidence": [
+        [
+          "f35",
+          ">1,200 nmi (1,400 mi; 2,200 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F135-PW-100",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an F-35A with unique Israeli modifications."
+        ],
+        [
+          "f35",
+          "Powerplant: 1 × Pratt & Whitney F135-PW-100 afterburning turbofan"
+        ]
+      ],
+      "note": "F-35A engine retained."
+    },
+    "firstFlight": {
+      "value": "2016-07",
+      "status": "estimated",
+      "evidence": [
+        [
+          "f35il",
+          "In June, the first Israeli F-35A was unveiled with Israeli Defense Minister Avigdor Liberman present."
+        ]
+      ],
+      "note": "The first Israeli aircraft was unveiled in June 2016 and flew shortly afterwards. Quote audit: firstFlight 2016-07 not in quote; quote gives June 2016 unveiling."
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an F-35A with unique Israeli modifications."
+        ],
+        [
+          "f35",
+          "the F-35 has two internal weapons bays, each with two weapons stations."
+        ]
+      ],
+      "note": "F-35A bays."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an F-35A with unique Israeli modifications."
+        ],
+        [
+          "f35",
+          "The aircraft can use six external weapons stations"
+        ]
+      ],
+      "note": "F-35A stations."
+    },
+    "loadout": {
+      "value": "25 mm GAU-22/A; AIM-120, AIM-9X; JDAM and Israeli guided weapons",
+      "status": "estimated",
+      "note": "Israeli weapon integration is only partly published.",
+      "evidence": [
+        [
+          "f35il",
+          "used to test and integrate Israeli-produced weapons"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.001-0.01 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 48,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "48 F-35I \"Adir\"s delivered as of January 2026."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "Israeli Air Force – 48 F-35I \"Adir\"s delivered"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-f-35i": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2016,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35il",
+              "On 12 December 2016, Israel received its first shipment of the F-35I Adir."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35il",
+              "The IAF has used the F-35 frequently during recent conflicts, including the 2026 Iran war"
+            ]
+          ],
+          "note": "Combat use reported in 2026."
+        },
+        "operatorRole": {
+          "value": "Multirole stealth fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "is an F-35A with unique Israeli modifications."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Israeli F-35I Adir; first two aircraft arrived 12 December 2016",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35il",
+              "On 12 December 2016, Israel received its first shipment of the F-35I Adir. Two Adirs landed in Israel"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-35I Adir",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

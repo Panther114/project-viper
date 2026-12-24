@@ -1,0 +1,254 @@
+{
+  "id": "eurofighter-ami",
+  "sources": {
+    "ec": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=1393038340"
+    },
+    "ecit": {
+      "url": "https://it.wikipedia.org/w/index.php?title=Eurofighter_Typhoon&oldid=153492911"
+    },
+    "itf16": {
+      "url": "https://it.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=153756805"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "1 or 2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Crew: 1 or 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.35 (2,495 km/h) at 11 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Maximum speed: 2,495 km/h (1,550 mph, 1,347 kn) at 11 km altitude — or Mach 2.35"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,790 km ferry with 3 drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Ferry range: 3,790 km (2,350 mi, 2,050 nmi) with 3 × drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Eurojet EJ200 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Powerplant: 2 × Eurojet EJ200 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1994-03-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "The maiden flight of the Eurofighter prototype took place in Bavaria on 27 March 1994"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "Hardpoints: Total of 13: 8 × under-wing; and 5 × under-fuselage pylon stations"
+        ]
+      ],
+      "note": "No internal weapon bay; all listed stations are external pylons."
+    },
+    "externalSlots": {
+      "value": "13",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "The Eurofighter Typhoon has 13 hardpoints for carrying armament."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-1.5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Eurofighter F-2000 Typhoon (Aeronautica Militare)",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "On 16 December 2005, the F-2000 Typhoon reached initial operational capability (IOC) with the Italian Air Force"
+        ]
+      ],
+      "note": "Manufacturer name and Italian designation combined."
+    },
+    "role": {
+      "value": "Multirole fighter / air-defence fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "F-2000 Typhoons were put into service as air defence fighters at the Grosseto Air Base"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "Designated F-2000 in Italian service, the Eurofighter first entered Italian Air Force use in March 2004, when it began replacing the F-104 ASA-M. It reached initial operational capability in December 2005 and was put into service as an air-defence fighter at Grosseto, taking up quick-reaction alert there.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ecit",
+          "nel quale il Typhoon sostituì dal 16 marzo 2004 gli F-104 ASA-M"
+        ],
+        [
+          "ec",
+          "On 16 December 2005, the F-2000 Typhoon reached initial operational capability (IOC) with the Italian Air Force"
+        ],
+        [
+          "ec",
+          "F-2000 Typhoons were put into service as air defence fighters at the Grosseto Air Base, and immediately assigned to QRA at the same base."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "loadout": {
+      "value": "27 mm BK-27 cannon; IRIS-T; AIM-120 AMRAAM; Meteor; guided bombs; Storm Shadow; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "ec",
+          "Guns: 1 × 27 mm Mauser BK-27 revolver cannon with 150 rounds"
+        ],
+        [
+          "ec",
+          "Available weapons include the AIM-120 AMRAAM and MBDA Meteor beyond visual range radar-guided missiles and the ASRAAM, IRIS-T"
+        ],
+        [
+          "ec",
+          "Phase 2/P3EA – Full Storm Shadow capability as well as Brimstone integration."
+        ]
+      ],
+      "note": "Type armament list; integration varies by tranche."
+    },
+    "built": {
+      "value": 96,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Italian Air Force – 96 ordered with 96 delivered"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Italian Air Force single- and two-seat aircraft delivered from the first order",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Italy"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ec",
+          "Italian Air Force – 96 ordered with 96 delivered"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-italian-air-force-eurofighter-ami": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2004,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ecit",
+              "nel quale il Typhoon sostituì dal 16 marzo 2004 gli F-104 ASA-M"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-2000A / TF-2000A Typhoon",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "ec",
+              "93 in operation as of August 2024"
+            ]
+          ],
+          "note": "Fleet in operation as of August 2024 with further aircraft on order."
+        },
+        "operatorRole": {
+          "value": "Air-defense / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "ec",
+              "F-2000 Typhoons were put into service as air defence fighters at the Grosseto Air Base"
+            ],
+            [
+              "ec",
+              "on 29 March 2011, Italian Air Force Eurofighter Typhoons began flying combat air patrol missions"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Italian single- and two-seat Eurofighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "ecit",
+              "96 velivoli (82 monoposto +14 biposto) ordinati e tutti consegnati"
+            ]
+          ],
+          "note": "Seat mix taken from the Italian order."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-009": {
+      "tree": "italian-air-force",
+      "from": "f-16ab",
+      "to": "eurofighter-ami",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Italy returned its leased interim F-16s once the units were covered by the Eurofighter."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "itf16",
+          "poi restituiti appena coperti i reparti italiani dal caccia Eurofighter Typhoon EF-2000"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

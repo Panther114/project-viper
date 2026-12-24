@@ -1,0 +1,242 @@
+{
+  "id": "j-16d",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-16&oldid=1389302649"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-16D: Electronic warfare variant."
+        ]
+      ],
+      "note": "Designation from the variant list.",
+      "value": "Shenyang J-16D electronic-attack aircraft"
+    },
+    "role": {
+      "value": "Electronic attack / suppression of enemy air defenses",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-16D is designed for SEAD"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-16D is the electronic warfare variant of the J-16, designed for suppression of enemy air defences. It carries wingtip electronic warfare pods and can carry external pods, while an internal electronic warfare system replaces the infrared sensor and 30 mm cannon. It reportedly first flew in December 2015 and entered combat training in 2021.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-16D: Electronic warfare variant. Equipped with wingtip EW pods; internal EW system replaces IRST and 30 mm cannon."
+        ],
+        [
+          "w",
+          "J-16D is designed for SEAD"
+        ],
+        [
+          "w",
+          "carrying various external electronic warfare pods"
+        ],
+        [
+          "w",
+          "Reportedly first flew in December 2015."
+        ],
+        [
+          "w",
+          "In 2021, Chinese Air Force began inducting J-16D in combat training."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ],
+      "note": "Variant of the two-seat J-16."
+    },
+    "speed": {
+      "value": "Mach 2.0 maximum",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "J-16 airframe figure."
+    },
+    "range": {
+      "value": "3,000 km range; 4,000 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 4,000 km"
+        ]
+      ],
+      "note": "J-16 airframe figures."
+    },
+    "engine": {
+      "value": "2× Shenyang WS-10B afterburning turbofans",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Shenyang WS-10B afterburning turbofans"
+        ]
+      ],
+      "note": "J-16 powerplant."
+    },
+    "firstFlight": {
+      "value": "2015-12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Reportedly first flew in December 2015."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Munitions on 12 external hardpoints"
+        ]
+      ],
+      "note": "Only external hardpoints are listed."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Munitions on 12 external hardpoints"
+        ],
+        [
+          "w",
+          "Equipped with wingtip EW pods"
+        ]
+      ],
+      "note": "J-16 airframe station count; wingtip stations carry electronic warfare pods."
+    },
+    "loadout": {
+      "value": "PL-10 and PL-15 air-to-air missiles; anti-radiation missiles (reported); wingtip and external electronic warfare pods; drop tanks",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "carrying various external electronic warfare pods"
+        ]
+      ],
+      "note": "Weapon fit of the J-16D is not officially documented; the list reflects public imagery and reporting."
+    },
+    "rcsEstimate": {
+      "value": "6-14 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 20,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "430 J-16, 20 J-16D as of 2026."
+        ]
+      ],
+      "note": "In-service open-source count as of 2026."
+    },
+    "builtScope": {
+      "value": "J-16D aircraft in service",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force – 430 J-16, 20 J-16D"
+        ]
+      ],
+      "note": "Only Chinese operator listed."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-16d": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2021,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 2021, Chinese Air Force began inducting J-16D in combat training."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "20 J-16D as of 2026."
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Electronic attack / suppression of enemy air defenses",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "J-16D is designed for SEAD"
+            ]
+          ],
+          "note": "Electronic warfare and SEAD variant."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-020": {
+      "tree": "plaaf",
+      "from": "j-16",
+      "to": "j-16d",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-16D is the electronic warfare variant of the J-16."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The electronic warfare version of the fighter, named J-16D"
+        ]
+      ]
+    }
+  }
+}

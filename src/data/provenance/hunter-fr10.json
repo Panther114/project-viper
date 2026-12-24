@@ -1,0 +1,239 @@
+{
+  "id": "hunter-fr10",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+    },
+    "z": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Hawker Hunter FR.10",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the closely related Hunter FR.10 tactical reconnaissance variant."
+        ]
+      ],
+      "note": "Maker name added."
+    },
+    "role": {
+      "value": "Tactical reconnaissance fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the closely related Hunter FR.10 tactical reconnaissance variant."
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "summary": {
+      "value": "The Hunter FR.10 was the tactical reconnaissance variant of the Hunter. It served alongside the FGA.9 ground-attack variant in front-line RAF squadrons, including operations from Aden in 1964, and replaced the Swift FR.5 in the reconnaissance role.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the closely related Hunter FR.10 tactical reconnaissance variant."
+        ],
+        [
+          "w",
+          "Hunter FGA.9s and FR.10s of No. 43 Squadron RAF and No. 8 Squadron RAF were used extensively"
+        ],
+        [
+          "z",
+          "was eventually replaced by the Hunter FR.10"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat Hunter airframe."
+    },
+    "speed": {
+      "value": "Mach 0.94",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 0.94"
+        ]
+      ],
+      "note": "F.6-based airframe."
+    },
+    "range": {
+      "value": "about 3,100 km ferry (F.6 figure)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,900 mi (3,100 km, 1,700 nmi) maximum external fuel"
+        ]
+      ],
+      "note": "F.6 ferry figure; FR.10 not separately stated."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Avon 207",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Rolls-Royce Avon 207 turbojet engine"
+        ]
+      ],
+      "note": "F.6 engine; FR.10 not separately stated."
+    },
+    "firstFlight": {
+      "value": "1959",
+      "status": "estimated",
+      "note": "Conversion prototypes flew in the late 1950s (usually cited 1958-1959)."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 underwing"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 underwing"
+        ]
+      ],
+      "note": "F.6 airframe stations."
+    },
+    "loadout": {
+      "value": "4× 30 mm ADEN; nose reconnaissance cameras; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4× 30 mm caliber ADEN cannon in a removable gun pack"
+        ],
+        [
+          "w",
+          "2× 100 imperial gallons (450 L; 120 US gal) drop tanks"
+        ]
+      ],
+      "note": "Nose cameras replaced the ranging radar; cannon retained."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related Hunter F.1-6/FGA.9; no public measurement.",
+      "value": "4-9 m²"
+    },
+    "built": {
+      "value": 33,
+      "status": "estimated",
+      "note": "33 F.6 conversions is the commonly published figure; not stated in the cited pages."
+    },
+    "builtScope": {
+      "value": "FR.10 aircraft (converted airframes)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the closely related Hunter FR.10 tactical reconnaissance variant."
+        ]
+      ],
+      "note": "RAF variant."
+    },
+    "name": {
+      "value": "Hunter FR.10",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Hawker Aircraft",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-hunter-fr10": {
+      "tree": "royal-air-force",
+      "column": "Strike",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The FGA.9 saw frontline use from 1960 to 1971, alongside the closely related Hunter FR.10 tactical reconnaissance variant."
+            ]
+          ],
+          "note": "FR.10 front-line use is stated alongside the FGA.9 from 1960."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The FGA.9 saw frontline use from 1960 to 1971, alongside the closely related Hunter FR.10 tactical reconnaissance variant."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Tactical fighter reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the closely related Hunter FR.10 tactical reconnaissance variant."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "Hunter FR.10",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-hunter-fr10": {
+      "tree": "royal-air-force",
+      "from": "hunter-fighter",
+      "to": "hunter-fr10",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The FR.10 was the tactical reconnaissance variant of the Hunter."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the closely related Hunter FR.10 tactical reconnaissance variant."
+        ]
+      ]
+    }
+  }
+}

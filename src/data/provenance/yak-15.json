@@ -1,0 +1,211 @@
+{
+  "id": "yak-15",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "developed by the Yakovlev design bureau (OKB)"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Yakovlev Design Bureau Yak-15"
+    },
+    "role": {
+      "value": "Jet fighter / jet conversion trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "Although nominally a fighter, it was mainly used to qualify piston-engine-experienced pilots to fly jets."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-15 was a first-generation Soviet jet fighter that used the fuselage of the Yak-3 piston fighter with a reverse-engineered German Jumo 004 engine. It was very short-ranged but easy to fly, and was mainly used to qualify piston-experienced pilots on jets.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "The main fuselage was that of Yakovlev Yak-3 piston-engine fighter modified to mount a reverse-engineered German Junkers Jumo 004 engine."
+        ],
+        [
+          "y15",
+          "and the aircraft was very short-ranged. Despite these problems, the Yak-15 proved to be very easy to fly"
+        ],
+        [
+          "y15",
+          "it was mainly used to qualify piston-engine-experienced pilots to fly jets"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y15",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "786 km/h (about Mach 0.64)",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "Maximum speed: 786 km/h (489 mph, 425 kn)"
+        ]
+      ],
+      "note": "Mach number computed at sea level; the source gives no altitude."
+    },
+    "range": {
+      "value": "510 km combat range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y15",
+          "Combat range: 510 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Klimov RD-10 turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y15",
+          "Powerplant: 1 × Klimov RD-10 turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1946-04-24",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ry15",
+          "совершил первый полёт 24 апреля 1946 года"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "Guns: 2 × 23 mm (0.91 in) Nudelman-Suranov NS-23 cannon"
+        ]
+      ],
+      "note": "No bay or external store station is listed; the armament is gun-only."
+    },
+    "externalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "Guns: 2 × 23 mm (0.91 in) Nudelman-Suranov NS-23 cannon"
+        ]
+      ],
+      "note": "No bay or external store station is listed; the armament is gun-only."
+    },
+    "loadout": {
+      "value": "2× 23 mm Nudelman-Suranov NS-23 cannon",
+      "status": "derived",
+      "evidence": [
+        [
+          "y15",
+          "Guns: 2 × 23 mm (0.91 in) Nudelman-Suranov NS-23 cannon"
+        ]
+      ],
+      "note": "Some early aircraft carried one cannon only."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 280,
+      "status": "sourced",
+      "evidence": [
+        [
+          "y15",
+          "280 aircraft were built in 1947"
+        ],
+        [
+          "ry15",
+          "В 1946—1947 годах построено 280 самолётов"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Yak-15 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "y15",
+          "Operators\n[edit | edit source]\nSoviet Union\nSoviet Air Forces"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-15": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1947,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ry15",
+              "1947 год"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ry15",
+              "Уже в начале 1950-х годов Як-15 были сняты с вооружения"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Jet fighter / jet conversion trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "y15",
+              "Although nominally a fighter, it was mainly used to qualify piston-engine-experienced pilots to fly jets."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "sources": {
+    "y15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-15&oldid=1385519879"
+    },
+    "ry15": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-15&oldid=156689262"
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "id": "f-51d-rokaf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_P-51_Mustang&oldid=1392940400"
+    },
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_P-51_Mustang_variants&oldid=1388629367"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American F-51D Mustang",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-51D in ROKAF service"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-51 was used for ground attack, fitted with rockets and bombs"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "Ten F-51D Mustangs were provided to the Republic of Korea Air Force within a month of the outbreak of the Korean War. They formed the backbone of the air force until replaced by Sabres.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Within a month of the outbreak of the Korean War, 10 F-51D Mustangs were provided"
+        ],
+        [
+          "w",
+          "They formed the backbone of the South Korean Air Force until they were replaced by Sabres."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "710 km/h (440 mph) (P-51D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 440 mph (710 km/h, 383 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,660 km with external tanks (P-51D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,650 mi (2,660 km, 1,434 nmi) with external tanks"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Packard V-1650-7 (Merlin) liquid-cooled piston engine",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Packard (Rolls-Royce) V-1650-7 Merlin"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1940-10-26",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "it first flew on 26 October 1940"
+        ]
+      ],
+      "note": "First flight of the NA-73X family prototype; no separate F-51D date is quoted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × .50 caliber (12.7mm) AN/M2 Browning machine guns"
+        ]
+      ],
+      "note": "Fixed wing guns; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2 bomb hardpoints plus rocket rails",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "on hardpoint under each wing"
+        ]
+      ],
+      "note": "One hardpoint under each wing; rocket stations in addition."
+    },
+    "loadout": {
+      "value": "6× .50 in machine guns; bombs up to 500 lb per wing; 5-inch HVAR rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × .50 caliber (12.7mm) AN/M2 Browning machine guns"
+        ],
+        [
+          "w",
+          "Bombs: 1 × 100 lb (45 kg) or 250 lb (110 kg) bomb or 500 lb (230 kg) bomb on hardpoint under each wing"
+        ],
+        [
+          "w",
+          "Rockets: 6 or 10 × 5.0 in (127 mm) T64 HVAR rockets"
+        ]
+      ]
+    },
+    "built": {
+      "value": 8200,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6,600 built at Inglewood and 1,600 built at Dallas."
+        ]
+      ],
+      "note": "6,600 built at Inglewood plus 1,600 at Dallas; all P-51D-NA/-NT production, not ROKAF deliveries."
+    },
+    "builtScope": {
+      "value": "all P-51D production; the ROKAF received 10 in July 1950 with more later",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "South Korea"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "were provided to the badly depleted Republic of Korea Air Force"
+        ]
+      ],
+      "note": "This entry covers the ROKAF aircraft only."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Estimate for a propeller-driven metal fighter; propeller returns are large. No public measurement."
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-f-51d-rokaf": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1950,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Within a month of the outbreak of the Korean War, 10 F-51D Mustangs were provided"
+            ]
+          ],
+          "note": "Provided within a month of the outbreak of the Korean War (June 1950)."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "until they were replaced by Sabres"
+            ]
+          ],
+          "note": "Replaced by the F-86."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The F-51 was used for ground attack"
+            ]
+          ],
+          "note": "Ground attack use."
+        },
+        "operatorVariant": {
+          "value": "Initial ten F-51D received under the Bout One Project",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "10 F-51D Mustangs were provided to the badly depleted Republic of Korea Air Force as a part of the Bout One Project"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-51D Mustang",
+          "status": "editorial"
+        }
+      }
+    }
+  }
+}

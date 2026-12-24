@@ -1,0 +1,328 @@
+{
+  "id": "mig-23ml-family",
+  "sources": {
+    "m23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+    },
+    "ru23": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-23&oldid=156814104"
+    },
+    "ops23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882"
+    },
+    "de23": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Mikojan-Gurewitsch_MiG-23&oldid=271590377"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-23ML, MiG-23MLA and MiG-23MLD",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The MiG-23MLD was the ultimate fighter variant of the MiG-23"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Lightened variable-geometry fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23ML (L - Lyogkiy or lightweight)"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-23ML was a considerably redesigned, lighter MiG-23 with a new engine and the Sapfir-23ML radar. The MiG-23MLA added an improved radar, and the MiG-23MLD upgrade improved manoeuvrability at high angles of attack. Soviet MLD aircraft were converted from existing ML and MLA airframes.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "A considerable redesign of the airframe was conducted, resulting in the MiG-23ML (L - Lyogkiy or lightweight)"
+        ],
+        [
+          "m23",
+          "the 'MLA' had an improved Sapfir-23MLA (N003) radar"
+        ],
+        [
+          "m23",
+          "The main focus of the upgrade was to improve maneuverability, especially during high AoA"
+        ],
+        [
+          "m23",
+          "all Soviet \"MLD\"s were former \"ML/MLA\" aircraft modified to \"MLD\" standard"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Crew: 1 sat on a Mikoyan KM-1M ejection seat"
+        ]
+      ],
+      "note": "Single-seat type; specification block is for the MiG-23MLD."
+    },
+    "speed": {
+      "value": "2,500 km/h (Mach 2.35) at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "Maximum speed: 2,500 km/h (1,600 mph, 1,300 kn) / M2.35 at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,450 km combat range; 2,360 km ferry with three 800 L tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Combat range: 1,450 km (900 mi, 780 nmi) with standard armament, no drop-tanks"
+        ],
+        [
+          "m23",
+          "Ferry range: 2,360 km (1,470 mi, 1,270 nmi) with 3x 800 L"
+        ]
+      ],
+      "note": "MiG-23MLD specification."
+    },
+    "engine": {
+      "value": "1× Khatchaturov R-35-300 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "Powerplant: 1 × Khatchaturov R-35-300 afterburning turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1975-01-21",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The MiG-23ML prototype first took flight on 21 January 1975"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "the underwing pylons could accommodate UPK-23-250 23mm gun pods"
+        ]
+      ],
+      "note": "Listed armament is carried externally or on the fixed gun; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5-6",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Hardpoints: 2 × fuselage, 2 × wing glove and 2 × wing pylons"
+        ]
+      ],
+      "note": "Listed pylons total six; five is the usual combat fit without the outer wing pylons."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-23, R-24, R-13M, R-60 and R-73 missiles; Kh-23; bombs; rockets; UPK-23-250 gun pods; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "1 × 23 mm Gryazev-Shipunov GSh-23L autocannon"
+        ],
+        [
+          "m23",
+          "8 × R-60 or 4 x R-73"
+        ],
+        [
+          "m23",
+          "2 × R-23 or R-24/24M"
+        ],
+        [
+          "m23",
+          "2 × R-13M or R-13M1"
+        ],
+        [
+          "m23",
+          "Kh-23 Grom"
+        ]
+      ],
+      "note": "MiG-23MLD armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 1306,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru23",
+          "МиГ-23МЛ, МиГ-23МЛД (1976-84 гг) — 1306 ед"
+        ]
+      ],
+      "note": "The English article states more than 1,100 MiG-23ML and derivatives for 1978-1983."
+    },
+    "builtScope": {
+      "value": "Moscow production of MiG-23ML and MiG-23MLD",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Angola",
+        "Bulgaria",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Ethiopia",
+        "Iraq",
+        "Libya",
+        "North Korea",
+        "Syria",
+        "Belarus",
+        "Ukraine",
+        "Czech Republic",
+        "Turkmenistan",
+        "Kazakhstan",
+        "Germany",
+        "Russia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "ops23",
+          "received at least 80 MiG-23MLs from the Soviet Union"
+        ],
+        [
+          "m23",
+          "8 MiG-23MLA"
+        ],
+        [
+          "ops23",
+          "232o Escuadron de Caza, San Julián (MiG-23MF, MiG-23ML"
+        ],
+        [
+          "de23",
+          "Hier waren zwei Staffeln MiG-23ML"
+        ],
+        [
+          "ops23",
+          "54 MiG-23ML Flogger-G"
+        ],
+        [
+          "m23",
+          "48 MiG-23MLDs were also ordered"
+        ],
+        [
+          "m23",
+          "50 to Syria between 1982 and 1984"
+        ],
+        [
+          "ops23",
+          "201st IAP, Minsk (MiG-23MLD"
+        ],
+        [
+          "ops23",
+          "737th VAP, Chervonoglinskoye (MiG-23M, MiG-23MLD)"
+        ],
+        [
+          "m23",
+          "MiG-23ML were retired in 1998"
+        ],
+        [
+          "ops23",
+          "VVS depot, Serdar (MiG-23M, MiG-23MLD"
+        ],
+        [
+          "ops23",
+          "Kazakhstan air force inherited several MiG-23MLD fighters"
+        ],
+        [
+          "m23",
+          "28 MiG-23MLs, 8 MiG-23UBs from East Germany"
+        ]
+      ],
+      "note": "Ethiopia, North Korea and Russia are retained from the previous list: the sources confirm MiG-23 service but no sub-variant."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-23ml-family": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "derived",
+          "evidence": [
+            [
+              "ru23",
+              "МиГ-23МЛ, МиГ-23МЛД (1976-84 гг)"
+            ]
+          ],
+          "note": "Induction taken as the first year of Moscow production."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the single-engine MiG-23s and MiG-27s were to be retired"
+            ]
+          ],
+          "note": "Russian retirement of single-engine MiG-23 types."
+        },
+        "operatorRole": {
+          "value": "Lightened variable-geometry fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "the MiG-23ML (L - Lyogkiy or lightweight)"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-011": {
+      "tree": "soviet-russian",
+      "from": "mig-23m",
+      "to": "mig-23ml-family",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-23ML was a considerably redesigned, lighter development of the earlier MiG-23 variants, improving on the MiG-23M."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "the MiG-23ML's combat effectiveness was about 20 per cent better than the MiG-23M"
+        ],
+        [
+          "m23",
+          "A considerable redesign of the airframe was conducted, resulting in the MiG-23ML"
+        ]
+      ]
+    }
+  }
+}

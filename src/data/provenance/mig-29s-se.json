@@ -1,0 +1,276 @@
+{
+  "id": "mig-29s-se",
+  "sources": {
+    "m29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29&oldid=1392614710"
+    },
+    "ops29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan_MiG-29_operators&oldid=1388551450"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-29S (Product 9.13S)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "MiG-29S (Product 9.13S) 'Fulcrum-C'"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Improved front-line air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "The MiG-29S was an update of the original 9.13 model"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-29S was an update of the 9.13 model with improved flight controls, the N019M radar and a larger payload, and was the final version built before the Soviet collapse. It could use R-77 missiles. The MiG-29SE was its export form.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "The MiG-29S was an update of the original 9.13 model"
+        ],
+        [
+          "m29",
+          "This version also included new avionics and the new Phazotron N019M radar"
+        ],
+        [
+          "m29",
+          "This was the final version of the MiG-29 produced before the collapse of the Soviet Union, and only limited numbers were produced"
+        ],
+        [
+          "m29",
+          "6 × R-77 (MiG-29S"
+        ],
+        [
+          "m29",
+          "Export variant of the 9.13S with slightly downgraded N-019ME radar"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,450 km/h (Mach 2.3) at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Maximum speed: 2,450 km/h (1,520 mph, 1,320 kn) at high altitude"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,430 km on internal fuel; 2,100 km ferry with one drop tank",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Range: 1,430 km (890 mi, 770 nmi) with maximum internal fuel"
+        ],
+        [
+          "m29",
+          "Ferry range: 2,100 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Klimov RD-33 afterburning turbofans",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Powerplant: 2 × Klimov RD-33 afterburning turbofan engines"
+        ]
+      ],
+      "note": "Family engine."
+    },
+    "firstFlight": {
+      "value": "1989",
+      "status": "estimated",
+      "note": "No dated first flight was found; the version followed the 1986 compromise of the N019 radar. Range 1984-1990."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "Hardpoints: 7 × hardpoints (6 × underwing, 1 × fuselage)"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "Hardpoints: 7 × hardpoints (6 × underwing, 1 × fuselage)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73, R-60 and R-77 missiles; up to 4,000 kg of bombs and rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "m29",
+          "6 × R-77 (MiG-29S"
+        ],
+        [
+          "m29",
+          "for carrying a larger payload of 4,000 kg"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 48,
+      "status": "estimated",
+      "note": "Only limited numbers were produced; no exact total was found. Plausible range 30-70."
+    },
+    "builtScope": {
+      "value": "MiG-29S (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Algeria",
+        "Myanmar",
+        "Peru",
+        "Yemen",
+        "Sudan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m29",
+          "This was the final version of the MiG-29 produced before the collapse of the Soviet Union"
+        ],
+        [
+          "m29",
+          "A Russian Air Force MiG-29S"
+        ],
+        [
+          "ops29",
+          "21 MiG-29Ss (operational since 1999)"
+        ],
+        [
+          "ops29",
+          "are MiG-29SM/SEs (9.13M and 9.13)"
+        ],
+        [
+          "ops29",
+          "MiG-29/MiG-29SE/MiG-29SMP (9.13/9.13SE)"
+        ],
+        [
+          "ops29",
+          "replacing SE version"
+        ],
+        [
+          "ops29",
+          "Sudan Air Force Mikoyan-Gurevich MiG-29SE"
+        ]
+      ],
+      "note": "Bangladesh, Eritrea and Malaysia were removed: their aircraft are listed as 9.12-based variants."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-29s-se": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1994,
+          "status": "estimated",
+          "note": "No dated service entry was found; production preceded the 1991 collapse and formal acceptance is uncertain. Range 1991-1994."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops29",
+              "Russia had 260 MiG-29s in inventory"
+            ]
+          ],
+          "note": "MiG-29 variants remain in Russian inventory; MiG-29S numbers are not separated."
+        },
+        "operatorRole": {
+          "value": "Improved front-line air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "The MiG-29S was an update of the original 9.13 model"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Soviet/Russian 9.13S; export MiG-29SE excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "m29",
+              "Export variant of the 9.13S"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29S",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-013": {
+      "tree": "soviet-russian",
+      "from": "mig-29-912-913",
+      "to": "mig-29s-se",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-29S was an update of the original 9.13 model."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m29",
+          "The MiG-29S was an update of the original 9.13 model"
+        ]
+      ]
+    }
+  }
+}

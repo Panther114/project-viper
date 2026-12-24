@@ -1,0 +1,264 @@
+{
+  "id": "su-15t-tm",
+  "sources": {
+    "e15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-15&oldid=1384725034"
+    },
+    "r15": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-15&oldid=152258961"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-15T and Su-15TM",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "Improved Su-15T version equipped with Taifun-M radar"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Improved all-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "Improved Su-15T version equipped with Taifun-M radar and additional aerodynamic modifications"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-15T and Su-15TM introduced the Taifun radar family. The troublesome Su-15T ceased production after 10 aircraft, and the Su-15TM followed with the improved Taifun-M radar, a new radome and additional aerodynamic changes. About 450 Su-15TM were produced between 1971 and 1975, and Ukraine kept the type in service until 1996.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "upgraded Su-15T with the Volkov Taifun"
+        ],
+        [
+          "e15",
+          "ceased production after only 10 aircraft had been built"
+        ],
+        [
+          "e15",
+          "New radome design for improving radar performances."
+        ],
+        [
+          "r15",
+          "С 1971 по 1975 год было выпущено 450 Су-15ТМ"
+        ],
+        [
+          "e15",
+          "were withdrawn from use in 1996"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r15",
+          "Экипаж: 1 пилот"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,230 km/h at altitude (about Mach 2.1); 1,300 km/h at sea level",
+      "status": "derived",
+      "evidence": [
+        [
+          "r15",
+          "на высоте: 2230 км/ч на 13 000 м"
+        ],
+        [
+          "r15",
+          "у земли: 1300 км/ч"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,380 km practical; 1,700 km ferry; combat radius 725 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r15",
+          "Практическая дальность: 1380 км"
+        ],
+        [
+          "r15",
+          "Перегоночная дальность: 1700 км"
+        ],
+        [
+          "r15",
+          "Боевой радиус: 725 км"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Tumansky R-13F-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "Powerplant: 2 × Tumansky R-13F-300 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1969",
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "Also in 1969 testing began of the upgraded Su-15T"
+        ]
+      ],
+      "note": "Year in which Su-15T testing began."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r15",
+          "Точки подвески: 6"
+        ]
+      ],
+      "note": "Weapons are carried externally."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r15",
+          "Точки подвески: 6"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "R-98M and R-60M missiles; UPK-23-250 gun pods; 2× FAB-250 bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r15",
+          "2×Р-98М и 2×Р-60М"
+        ],
+        [
+          "r15",
+          "Бомбы: 2×ФАБ-250"
+        ],
+        [
+          "e15",
+          "provision for UPK-23-250 gun pod"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "6-12 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 460,
+      "status": "derived",
+      "evidence": [
+        [
+          "e15",
+          "ceased production after only 10 aircraft had been built"
+        ],
+        [
+          "r15",
+          "С 1971 по 1975 год было выпущено 450 Су-15ТМ"
+        ]
+      ],
+      "note": "10 Su-15T plus 450 Su-15TM."
+    },
+    "builtScope": {
+      "value": "Su-15T and Su-15TM (trainers excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r15",
+          "Россия — снят с вооружения в 1994 году."
+        ],
+        [
+          "r15",
+          "Украина — после распада СССР получила около 70 Су-15ТМ"
+        ]
+      ],
+      "note": "Successor states inherited the fleet."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-15t-tm": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e15",
+              "aerodynamic modifications, in use since 1971"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r15",
+              "Россия — снят с вооружения в 1994 году."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Improved all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "e15",
+              "Improved Su-15T version equipped with Taifun-M radar"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-020": {
+      "tree": "soviet-russian",
+      "from": "su-15",
+      "to": "su-15t-tm",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Su-15T and Su-15TM were upgraded Su-15 variants with the Taifun radar family."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e15",
+          "testing began of the upgraded Su-15T with the Volkov Taifun"
+        ]
+      ]
+    }
+  }
+}

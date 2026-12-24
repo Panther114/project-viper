@@ -1,0 +1,238 @@
+{
+  "id": "mirage-iiirp",
+  "create": true,
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Dassault Mirage IIIRP and IIIRP2",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRP : Export version of the Mirage IIIR for the Pakistan Air Force"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Mirage IIIRP/RP2",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "IIIRP and IIIRP2 aircraft built for Pakistan",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Export version of the Mirage IIIR for the Pakistan Air Force"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIRP and IIIRP2 were export versions of the Mirage IIIR reconnaissance aircraft built for the Pakistan Air Force. The initial IIIRPs were ordered in 1967 and ten further IIIRP2s, able to carry an infrared linescan pod, were delivered in 1977 and 1978.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRP2 : Export version of the Mirage IIIR for the Pakistan Air Force, with provision to carry the infrared linescan pod; 10 built."
+        ],
+        [
+          "m3",
+          "In 1967, Pakistan opted to purchase an initial batch of 18 Mirage IIIEPs, 3 Mirage IIIDPs and 3 Mirage IIIRPs from France."
+        ],
+        [
+          "m3",
+          "In 1977 and 1978, an additional 10 new Mirage IIIRP2s were delivered."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather reconnaissance aircraft, with radar replaced by camera nose"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "estimated",
+      "note": "No variant-specific figure published; estimated slightly below the Mach 2.2 of the IIIE airframe."
+    },
+    "range": {
+      "value": "1,200 km combat; 3,000 km ferry",
+      "status": "estimated",
+      "note": "No variant-specific figure published; based on IIIE figures (1,200 km combat, 3,335 km ferry)."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "estimated",
+      "note": "Assumed from the IIIE airframe on which the variant is based.",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ],
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "Same airframe stations as the IIIE."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "firstFlight": {
+      "value": "1967",
+      "status": "estimated",
+      "note": "No first flight of an RP airframe documented; range 1967-1969 from the order date."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; cameras; infrared linescan pod (RP2); drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "the aircraft retained the twin DEFA cannons"
+        ],
+        [
+          "m3",
+          "with provision to carry the infrared linescan pod"
+        ]
+      ],
+      "note": "Cannon retained as on the IIIR."
+    },
+    "built": {
+      "value": 13,
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRP : Export version of the Mirage IIIR for the Pakistan Air Force; 3 built"
+        ],
+        [
+          "m3",
+          "with provision to carry the infrared linescan pod; 10 built."
+        ]
+      ],
+      "note": "3 IIIRP and 10 IIIRP2."
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Export version of the Mirage IIIR for the Pakistan Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-mirage-iiirp": {
+      "tree": "pakistan-air-force",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "5 Squadron, PAF Base Mushaf, Mirage IIIEP, IIIDP, IIIRP - (1968–2010)"
+            ]
+          ],
+          "note": "Ordered 1967; No. 5 Squadron operated IIIRPs from 1968."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "estimated",
+          "note": "PAF still flies Mirage IIIs of various configurations; the status of the RP/RP2 airframes specifically is not published.",
+          "evidence": [
+            [
+              "m5",
+              "in active service with the PAF alongside 69 Mirage IIIs of various configurations"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "Export version of the Mirage IIIR for the Pakistan Air Force"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-pakistan-air-force-mirage-iiirp": {
+      "tree": "pakistan-air-force",
+      "from": "mirage-iiie",
+      "to": "mirage-iiirp",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The reconnaissance IIIRP was built on the Mirage IIIE airframe with a camera nose."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ],
+        [
+          "m3",
+          "Export version of the Mirage IIIR for the Pakistan Air Force"
+        ]
+      ],
+      "note": "The IIIRP is the export form of the IIIR, which used the IIIE airframe."
+    }
+  }
+}

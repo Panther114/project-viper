@@ -1,0 +1,552 @@
+{
+  "id": "vampire-f-fb",
+  "sources": {
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232"
+    },
+    "s": {
+      "url": "https://en.wikipedia.org/w/index.php?title=No._7_Squadron_IAF&oldid=1389286429"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The FB.5 retained the Goblin III engine of the F.3"
+        ],
+        [
+          "v",
+          "Accordingly, in January 1952, the first Vampire FB.9s"
+        ]
+      ],
+      "note": "F.1, F.3, FB.5 and FB.9 marks.",
+      "value": "de Havilland Vampire F.1, F.3, FB.5, and FB.9"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "In 1946, the first Vampire Mk I fighters entered RAF service in the interceptor role."
+        ]
+      ],
+      "note": "Later used mainly as a fighter-bomber."
+    },
+    "summary": {
+      "value": "The de Havilland Vampire was a single-engined, twin-boom jet fighter that first flew in September 1943 and entered RAF service in 1946. The FB.5 and tropicalised FB.9 were developed for fighter-bomber work, including operations in the Malayan Emergency. The type was widely exported and licence-built, and almost 3,300 Vampires were manufactured.",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "On 20 September 1943, the first DH.100 prototype"
+        ],
+        [
+          "v",
+          "a single-engined, twin-boom aircraft"
+        ],
+        [
+          "v",
+          "In 1946, the first Vampire Mk I fighters entered RAF service in the interceptor role."
+        ],
+        [
+          "v",
+          "A number of RAF Vampires were used in active combat within the Far East during the Malayan Emergency"
+        ],
+        [
+          "v",
+          "Experience of Vampire operation in tropical climates led to the development of new models"
+        ],
+        [
+          "v",
+          "The Vampire was exported to many nations"
+        ],
+        [
+          "v",
+          "By the end of production, almost 3,300 Vampires had been manufactured, a quarter of these having been manufactured under licence abroad."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "882 km/h (FB.5)",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Maximum speed: 548 mph (882 km/h, 476 kn)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,960 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "Range: 1,220 mi (1,960 km, 1,060 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× de Havilland Goblin 1/2/3, mark-dependent",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Powerplant: 1 × de Havilland Goblin 3 centrifugal-flow turbojet engine"
+        ],
+        [
+          "v",
+          "Goblin 2 powered single-seat fighter-bomber with clipped wings"
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "firstFlight": {
+      "value": "1943-09-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "On 20 September 1943, the first DH.100 prototype"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Guns: 4 × 20 mm (0.79 in) Hispano Mk.V cannon"
+        ]
+      ],
+      "note": "Cannon only; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2 (plus rocket rails)",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "An external tank or 500 lb (227 kg) bomb could be carried under each wing"
+        ]
+      ],
+      "note": "Two wing stations plus rocket attachments."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; 8× 3-inch rockets; 2× 500 lb bombs or drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Guns: 4 × 20 mm (0.79 in) Hispano Mk.V cannon"
+        ],
+        [
+          "v",
+          "Rockets: 8 × 3-inch \"60 lb\" rockets"
+        ],
+        [
+          "v",
+          "Bombs: 2 × 500 lb (225 kg) bombs or two drop-tanks"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "4-9 m²"
+    },
+    "built": {
+      "value": 1923,
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "228 production aircraft built, including 70 for Sweden as the J 28A"
+        ],
+        [
+          "v",
+          "224 were built, 20 were exported to Norway, and 150 to Canada"
+        ],
+        [
+          "v",
+          "1123 built, including 930 for the RAF."
+        ],
+        [
+          "v",
+          "348 built, most by de Havilland, and some by Fairey."
+        ]
+      ],
+      "note": "228 (F.1) + 224 (F.3) + 1,123 (FB.5) + 348 (FB.9) = 1,923."
+    },
+    "builtScope": {
+      "value": "F.1, F.3, FB.5 and FB.9 production (other export and licence marks excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "The Vampire was used by 31 air forces."
+        ]
+      ],
+      "note": "Country list retained from the previous entry; the source gives 31 air forces.",
+      "value": [
+        "United Kingdom",
+        "Australia",
+        "Austria",
+        "Canada",
+        "Chile",
+        "Dominican Republic",
+        "Egypt",
+        "Finland",
+        "France",
+        "India",
+        "Iraq",
+        "Ireland",
+        "Italy",
+        "Japan",
+        "Jordan",
+        "Lebanon",
+        "Mexico",
+        "New Zealand",
+        "Norway",
+        "Portugal",
+        "South Africa",
+        "Sweden",
+        "Switzerland",
+        "Syria",
+        "Venezuela"
+      ]
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-vampire-f-fb": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1946,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In 1946, the first Vampire Mk I fighters entered RAF service in the interceptor role."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "the type had been generally phased out of RAF service by the end of the decade."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "A number of RAF Vampires were used in active combat within the Far East during the Malayan Emergency"
+            ]
+          ],
+          "note": "Fighter and fighter-bomber use."
+        }
+      }
+    },
+    "pl-french-air-force-vampire": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "94 ex-RAF FB.5s were transferred to the Armee de l'Air in 1949 for operational squadrons."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "The cited pages do not give a French retirement year; the type had long been replaced by the SE.535 Mistral."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "94 ex-RAF FB.5s were transferred to the Armee de l'Air in 1949 for operational squadrons."
+            ]
+          ],
+          "note": "Fighter-bomber mark."
+        },
+        "operatorVariant": {
+          "value": "Vampire F.1 / FB.5 / FB.51",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "30 ex-RAF F.1s were transferred to the Armee de l'Air in 1948 for familiarization."
+            ],
+            [
+              "v",
+              "94 ex-RAF FB.5s were transferred to the Armee de l'Air in 1949"
+            ]
+          ],
+          "note": "FB.51 is the export FB.6 variant."
+        }
+      }
+    },
+    "pl-indian-air-force-vampire-f-fb": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1948,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s",
+              "In 1948, No. 7 Squadron became the first Indian Air Force unit to be equipped with jet aircraft when it inducted the de Havilland Vampire."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "v",
+              "On 1 September 1965, during the Indo-Pakistani War, No. 45 Squadron IAF"
+            ]
+          ],
+          "note": "Long withdrawn after the 1960s. Quote audit: Retired status not in quote; quote describes 1965 combat use."
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "twelve Vampire Mk 52 fighter-bombers were successful"
+            ]
+          ],
+          "note": "Early aircraft served as day fighters."
+        },
+        "operatorVariant": {
+          "value": "IAF Vampire F.3 and Hindustan-built FB.52; NF.54 night fighter recorded separately",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "export FB.6, 546 built including 247 by Hindustan Aircraft Limited"
+            ]
+          ],
+          "note": "F.3 and licence-built FB.52."
+        }
+      }
+    },
+    "pl-italian-air-force-vampire-f-fb": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "estimated",
+          "note": "First FB.5s reached the Italian jet school in March 1950; operational FB.52 delivery is taken as 1951."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Retirement year not stated in the cited page; Vampires had left Italian front-line service by the early 1960s."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "51 imported and 150 built in Italy by Macchi and Fiat."
+            ],
+            [
+              "v",
+              "During the early 1950s, Italian Vampires were flown by the Cavallino Rampante"
+            ]
+          ],
+          "note": "Fighter-bomber mark."
+        },
+        "operatorVariant": {
+          "value": "Italian FB.52 fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "export FB.6 for Aeronautica Militare Italiana; 51 imported and 150 built in Italy"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    },
+    "pl-swedish-air-force-j28a": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1946,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In 1946, the Swedish Air Force purchased its first batch of 70 FB 1 Vampires"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In 1956, the Swedish Vampires were retired from the fighter role"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "looked for a jet-powered fighter to replace the outdated J 22 and SAAB 21"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "J 28A Vampire",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In Swedish service, the Vampire received the designation J 28A"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-swedish-air-force-j28b": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In 1949, a total of 310 of the more modern FB.50s, based on the Vampire FB.5, were procured and designated J 28B."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In 1956, the Swedish Vampires were retired from the fighter role"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "based on the Vampire FB.5, were procured and designated J 28B."
+            ]
+          ],
+          "note": "FB.5-based fighter-bomber."
+        },
+        "operatorVariant": {
+          "value": "J 28B Vampire",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "were procured and designated J 28B."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-royal-canadian-air-force-vampire-f-fb": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1948,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "first flown in Canada on 17 January 1948 where it went into service"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "In November 1956, the type was retired having been replaced in RCAF service by the Canadair Sabre."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter and fighter-interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "was selected as one of two types of operational fighters for the Royal Canadian Air Force"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "de Havilland D.H.100 Vampire F.3",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "the Vampire F.3 became the first jet fighter to enter RCAF service"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  }
+}

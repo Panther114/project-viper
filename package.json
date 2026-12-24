@@ -7,23 +7,19 @@
     "dev": "vite --host 127.0.0.1 --port 4200 --strictPort",
     "build": "tsc -b && vite build",
     "start": "node scripts/start.mjs",
-    "status:generate": "node scripts/generate-status.mjs",
     "lint": "eslint .",
     "audit": "node scripts/audit-coverage.mjs",
     "audit:details": "node scripts/audit-coverage.mjs --details",
-    "audit:nonimage": "node scripts/audit-coverage.mjs --strict-data",
-    "source:check": "node scripts/check-sources.mjs",
-    "source:apply-health": "node scripts/apply-source-health.mjs",
     "search:generate": "node scripts/build-search-index.mjs",
     "generated:check": "node scripts/check-generated-artifacts.mjs",
     "test": "node --test",
     "validate:ledgers": "node scripts/validate-ledgers.mjs",
     "validate:schema": "node scripts/validate-schema.mjs",
-    "validate:evidence": "node scripts/validate-evidence.mjs",
-    "validate:rcs": "node scripts/validate-rcs.mjs",
     "validate:images": "node scripts/validate-images.mjs",
-    "validate": "node scripts/validate-images.mjs && node scripts/validate-schema.mjs && node scripts/validate-data.mjs && node scripts/validate-evidence.mjs && node scripts/validate-relationships.mjs && node scripts/validate-ledgers.mjs && node scripts/validate-rcs.mjs && node scripts/check-generated-artifacts.mjs",
-    "preview": "vite preview --host 127.0.0.1 --port 4200 --strictPort"
+    "validate": "node scripts/validate-images.mjs && node scripts/validate-schema.mjs && node scripts/validate-data.mjs && node scripts/provenance.mjs check && node scripts/validate-relationships.mjs && node scripts/validate-ledgers.mjs && node scripts/check-generated-artifacts.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4200 --strictPort",
+    "validate:provenance": "node scripts/provenance.mjs check",
+    "sources:verify": "node scripts/provenance.mjs quotes"
   },
   "engines": {
     "node": ">=20"

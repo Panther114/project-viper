@@ -1,0 +1,290 @@
+{
+  "id": "cf-188",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_CF-18_Hornet&oldid=1386965140"
+    },
+    "h": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The McDonnell Douglas CF-18 Hornet (official military designation CF-188)"
+        ]
+      ],
+      "note": "A/B marks.",
+      "value": "McDonnell Douglas CF-188A/B Hornet (CF-18)"
+    },
+    "role": {
+      "value": "Canadian multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Type | Multirole fighter |"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The CF-188, commonly called the CF-18, is the Royal Canadian Air Force variant of the McDonnell Douglas F/A-18 Hornet, selected in 1980 to replace the CF-104, CF-101 and CF-116. Deliveries began in 1982 and 138 aircraft were supplied. Modernization and life-extension programmes are intended to keep part of the fleet in service to 2032.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "(RCAF) variant of the American McDonnell Douglas F/A-18 Hornet fighter aircraft."
+        ],
+        [
+          "w",
+          "selected as the winner of the New Fighter Aircraft Project competition to replace the CF-104 Starfighter, CF-101 Voodoo and the CF-116 Freedom Fighter. Deliveries of the CF-18 to the Canadian Armed Forces began in 1982."
+        ],
+        [
+          "w",
+          "A total of 138 CF-18s, consisting of 98 single-seat and 40 dual-seat models, were delivered."
+        ],
+        [
+          "w",
+          "This will prolong the fighter's parity and interoperability with NATO and civil aviation standards to 2032."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 or 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,300 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Ferry range: 1,800 nmi (2,100 mi, 3,300 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F404-GE-400",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × General Electric F404-GE-400 afterburning turbofan engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1982-07-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 28 July 1982 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "h",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips, 4 × under wing, and 3 × under fuselage"
+        ]
+      ],
+      "note": "All nine stations are external; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "h",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips, 4 × under wing, and 3 × under fuselage"
+        ]
+      ],
+      "note": "Station layout of the F/A-18 family."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9/AIM-9X, AIM-7, AIM-120; AGM-65; CRV7; Mk 82/83/84, Paveway, JDAM, JSOW, GBU-49; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "1 × 20 mm M61A1 Vulcan internal rotary cannon"
+        ],
+        [
+          "w",
+          "Air-to-air: AIM-9 Sidewinder, AIM-120 AMRAAM, AIM-7 Sparrow missiles"
+        ],
+        [
+          "w",
+          "Air-to-ground: AGM-65 Maverick missiles, CRV7 rockets"
+        ],
+        [
+          "w",
+          "JDAM GPS bomb guidance kits; AGM-154 JSOW glide bombs; and most commonly GBU-49 laser and GPS guided bombs."
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "1-3 m²"
+    },
+    "built": {
+      "value": 138,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "A total of 138 CF-18s, consisting of 98 single-seat and 40 dual-seat models, were delivered."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "CF-188A/B new production (ex-Australian purchases excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Canada"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "is a Royal Canadian Air Force (RCAF) variant"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    }
+  },
+  "placements": {
+    "pl-rcaf-cf-188": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1982,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The first two CF-18s were formally handed over to 410 (Operational Training Unit) Squadron at CFB Cold Lake, Alberta on 25 October 1982."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Upgrades planned to 2032; in service as of 2026-07-27."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Type | Multirole fighter |"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "CF-188A (single-seat) / CF-188B (two-seat), commonly CF-18A/B",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Canadian Forces designation is CF-188A, 98 built."
+            ],
+            [
+              "w",
+              "Canadian Forces designation is CF-188B, 40 built."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-canadian-air-force-006": {
+      "tree": "royal-canadian-air-force",
+      "from": "cf-101",
+      "to": "cf-188",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The CF-18 was selected to replace the CF-101 Voodoo."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "to replace the CF-104 Starfighter, CF-101 Voodoo and the CF-116 Freedom Fighter."
+        ]
+      ]
+    },
+    "rel-royal-canadian-air-force-007": {
+      "tree": "royal-canadian-air-force",
+      "from": "cf-104",
+      "to": "cf-188",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The CF-18 began to replace the CF-104 in 1982."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "to replace the CF-104 Starfighter, CF-101 Voodoo and the CF-116 Freedom Fighter."
+        ]
+      ]
+    },
+    "rel-royal-canadian-air-force-008": {
+      "tree": "royal-canadian-air-force",
+      "from": "cf-5",
+      "to": "cf-188",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The CF-18 competition was to replace the CF-116 among other types, although the CF-116 was later retained for training."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "CF-116 Freedom Fighter (although the decision was later made to keep the CF-116)."
+        ]
+      ],
+      "note": "The CF-116 stayed in service until 1995."
+    }
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "id": "mig-31bm-bsm",
+  "sources": {
+    "m31": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349"
+    },
+    "ru31": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-31BM and MiG-31BSM",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "MiG-31BM (Bolshaya Modernizatsiya/Big Modernization) standard"
+        ],
+        [
+          "m31",
+          "MiG-31BSM"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Modernized long-range heavy interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "this modernized variant of MiG-31B"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-31BM is a modernized MiG-31B with greater radar detection range, a new mission computer and R-37 long-range missiles, approved for Russian service after state testing in 2008. The MiG-31BSM is the corresponding upgrade of BS airframes, first contracted in 2014.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "After passing state testing in 2008, this modernized variant of MiG-31B was approved for introduction into air force of Russia"
+        ],
+        [
+          "m31",
+          "maximum detection range for air targets was increased in the upgrade to 320 km"
+        ],
+        [
+          "m31",
+          "A new long range missile R-37"
+        ],
+        [
+          "m31",
+          "An upgrade of the BS version, it is the latest modernization variant first time contracted in 2014"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Crew: 2 (pilot and weapons systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "3,000 km/h (Mach 2.83) at 21,500 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Maximum speed: 3,000 km/h (1,900 mph, 1,600 kn) / Mach 2.83 at 21,500 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km with two drop tanks; 5,400 km with one aerial refuelling; 720 km combat radius at Mach 2.35",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) with 4 × R-33E and 2 drop tanks"
+        ],
+        [
+          "m31",
+          "5,400 km (3,400 mi; 2,900 nmi) with 4 × R-33E and 2 drop tanks with one aerial refueling"
+        ],
+        [
+          "m31",
+          "720 km (450 mi; 390 nmi) at Mach 2.35"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Soloviev D-30F6 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Powerplant: 2 × Soloviev D-30F6 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2005",
+      "status": "estimated",
+      "note": "No dated first flight was found; modernisation testing ran from 1998 to state testing in 2008. Range 1998-2005."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ],
+      "note": "Fuselage missiles are carried in semi-recessed external stations; there is no weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-6-23M cannon; R-33S and R-37 long-range missiles; other air-to-air missiles; anti-radiation and anti-ship missiles (BSM and upgraded aircraft); drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "1 × 23 mm Gryazev-Shipunov GSh-6-23M rotary cannon with 260 rounds"
+        ],
+        [
+          "m31",
+          "simultaneously are engaged by long-range R-33S air-to-air missiles"
+        ],
+        [
+          "m31",
+          "A new long range missile R-37"
+        ],
+        [
+          "m31",
+          "ability to use anti-radar, anti-ship and air-to-ground missiles"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 110,
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "A total of 50 planes are modified to the MiG-31BM"
+        ],
+        [
+          "m31",
+          "first time contracted in 2014 for modernization of 60 aircraft"
+        ]
+      ],
+      "note": "Contracted conversions (50 BM plus 60 BSM), not new airframes; later contracts may raise the total to about 130."
+    },
+    "builtScope": {
+      "value": "Contracted BM and BSM conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "approved for introduction into air force of Russia"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-31bm-bsm": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2008,
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "After passing state testing in 2008, this modernized variant of MiG-31B was approved for introduction"
+            ]
+          ],
+          "note": "Year of approval for service."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru31",
+              "ВВС РФ — 99 МиГ-31БМ и около 24 МиГ-31К по состоянию на 2026 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Modernized long-range heavy interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "this modernized variant of MiG-31B"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-040": {
+      "tree": "soviet-russian",
+      "from": "mig-31b-bs",
+      "to": "mig-31bm-bsm",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-31BM and BSM are modernized versions of the MiG-31B and BS."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "this modernized variant of MiG-31B"
+        ],
+        [
+          "m31",
+          "An upgrade of the BS version"
+        ]
+      ]
+    }
+  }
+}

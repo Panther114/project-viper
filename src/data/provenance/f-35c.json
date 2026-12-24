@@ -1,0 +1,216 @@
+{
+  "id": "f-35c",
+  "sources": {
+    "f35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed Martin F-35C Lightning II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35C is the carrier-based variant of the aircraft"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-35C only; share of a combined F-35 total",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Carrier-based stealth multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35C is the carrier-based variant of the aircraft, designed for catapult-assisted take-off"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-35C is the carrier-based variant of the Lightning II, with larger folding wings, a more robust tailhook and reinforced landing gear for catapult launches and arrested recoveries. The US Navy declared it operational in February 2019.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "These include larger wings with foldable wingtips"
+        ],
+        [
+          "f35",
+          "a more robust tailhook for repeated use with carrier arrestor cables, a twin-wheel nose gear, and reinforced landing gear"
+        ],
+        [
+          "f35",
+          "The USN achieved operational status with the F-35C in Block 3F on 28 February 2019."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an American family of single-seat, single-engine, supersonic stealth strike fighters."
+        ]
+      ],
+      "note": "Single-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "All variants have a top speed of Mach 1.6 (1,220 mph; 1,960 km/h)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "More than 2,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          ">1,200 nmi (1,400 mi; 2,200 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F135-PW-400",
+      "status": "estimated",
+      "note": "The -400 sub-model is the standard carrier-variant engine designation; the fetched article does not name it.",
+      "evidence": [
+        [
+          "f35",
+          "The F135-PW-600 variant for the F-35B"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2010-06-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "and the first such F-35C, CF-1, on 6 June 2010."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "the F-35 has two internal weapons bays, each with two weapons stations."
+        ]
+      ],
+      "note": "Two bays with two stations each."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "The aircraft can use six external weapons stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "25 mm gun pod; AIM-9X, AIM-120; JDAM, Paveway, JSOW",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "Air-to-surface weapons for the outboard station include the Joint Direct Attack Munition (JDAM)"
+        ],
+        [
+          "f35",
+          "each can carry an AIM-9X or AIM-132 ASRAAM"
+        ]
+      ],
+      "note": "Gun carried externally on the C."
+    },
+    "rcsEstimate": {
+      "value": "0.001-0.01 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 150,
+      "status": "estimated",
+      "note": "No per-variant total was found. US plans are 67 USMC plus 273 USN F-35Cs and deliveries are partial; 120-180 is plausible.",
+      "evidence": [
+        [
+          "f35",
+          "67 F-35Cs for the USMC, and 273 F-35Cs for the USN."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The first USMC F-35C squadron, VMFA-314"
+        ],
+        [
+          "f35",
+          "United States Navy – 110+ delivered"
+        ]
+      ],
+      "note": "US Navy and Marine Corps only."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-35c": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2019,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "The USN achieved operational status with the F-35C in Block 3F on 28 February 2019."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Marine F-35Cs struck targets associated with the Houthi movement in Yemen"
+            ]
+          ],
+          "note": "Used in combat in 2024 and 2025."
+        },
+        "operatorRole": {
+          "value": "Carrier-based stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35C is the carrier-based variant of the aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

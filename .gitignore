@@ -60,3 +60,7 @@ docs/*
 
 # local QA screenshots / experimental outputs (not source)
 qa/
+
+# cached source pages
+.cache/
+!docs/VERIFICATION.md

@@ -1,0 +1,277 @@
+{
+  "id": "fa-18cd",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F/A-18C/D Hornet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F/A-18C is the single-seat variant and the F/A-18D is the two-seat variant."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-capable multirole strike fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "carrier-capable, multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F/A-18C/D resulted from a 1987 block upgrade of the Hornet with upgraded radar and avionics and the ability to carry new missiles such as the AIM-120 AMRAAM. The C is single-seat and the D two-seat. Production ended in 2000. The U.S. Navy retired the Hornet from active service in 2019, while the Marine Corps continues to operate C and D models.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F/A-18C and D models are the result of a block upgrade in 1987 incorporating upgraded radar, avionics, and the capacity to carry new missiles such as the AIM-120 AMRAAM"
+        ],
+        [
+          "w",
+          "The F/A-18C is the single-seat variant and the F/A-18D is the two-seat variant."
+        ],
+        [
+          "w",
+          "Production of the C- and D- models ended in 2000"
+        ],
+        [
+          "w",
+          "it was retired from active Navy service on 1 February 2019"
+        ],
+        [
+          "w",
+          "operated a fleet of 179 F/A-18C and D Hornets"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (C - pilot)/2 (D - pilot and weapon systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 at 12,192 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8, 1,034 kn (1,190 mph; 1,915 km/h) at 40,000 ft"
+        ]
+      ],
+      "note": "Figure published for the F/A-18C/D airframe."
+    },
+    "range": {
+      "value": "2,017 km clean with 2 AIM-9; 3,300 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,089 nmi (1,253 mi, 2,017 km) clean with two AIM-9s"
+        ],
+        [
+          "w",
+          "Ferry range: 1,800 nmi (2,100 mi, 3,300 km) with three external tanks"
+        ]
+      ],
+      "note": "Figures published for the F/A-18C/D airframe."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips, 4 × under wing, and 3 × under fuselage"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F404-GE-402",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × General Electric F404-GE-402 afterburning turbofan engines"
+        ]
+      ],
+      "note": "Listed powerplant of the C/D; early C/D aircraft used the F404-GE-400."
+    },
+    "firstFlight": {
+      "value": "1986-09-03",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "block upgrade in 1987"
+        ]
+      ],
+      "note": "Date retained from the database; the page dates only the 1987 block upgrade. Plausible range 1986-1987."
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-7; AIM-9; AIM-120; AGM-65; AGM-84; AGM-88 HARM; JSOW; bombs and rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "2× AIM-7 Sparrow or 2 × AIM-120 AMRAAM"
+        ],
+        [
+          "w",
+          "2 × AIM-9 Sidewinder on wingtips and"
+        ],
+        [
+          "w",
+          "4 × AGM-65 Maverick"
+        ],
+        [
+          "w",
+          "AGM-88 HARM Anti-radiation missile (ARM)"
+        ],
+        [
+          "w",
+          "4 × AGM-154 Joint Standoff Weapon (JSOW)"
+        ],
+        [
+          "w",
+          "AGM-84 Harpoon"
+        ],
+        [
+          "w",
+          "2.75 in (70 mm) Hydra 70 rockets"
+        ]
+      ]
+    },
+    "built": {
+      "value": 785,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Number built | F/A-18A/B/C/D: 1,480 |"
+        ]
+      ],
+      "note": "The source gives 1,480 for F/A-18A-D together and no C/D split; 1,480 less the estimated A/B total of about 695 gives roughly 780-800."
+    },
+    "builtScope": {
+      "value": "F/A-18C and D, all customers (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Finland",
+        "Kuwait",
+        "Malaysia",
+        "Switzerland"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Finnish Air Force ordered 64 F-18C/Ds"
+        ],
+        [
+          "w",
+          "ordered 32 F/A-18C and eight F/A-18D Hornets"
+        ],
+        [
+          "w",
+          "has eight F/A-18Ds."
+        ],
+        [
+          "w",
+          "The Swiss Air Force purchased 26 C models and eight D models"
+        ],
+        [
+          "w",
+          "operated a fleet of 179 F/A-18C and D Hornets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "1-3 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fa-18cd": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "block upgrade in 1987"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "operated a fleet of 179 F/A-18C and D Hornets, with plans to keep them operational"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-capable multirole strike fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "carrier-capable, multirole combat aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-032": {
+      "tree": "united-states",
+      "from": "fa-18ab",
+      "to": "fa-18cd",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F/A-18C/D is a 1987 block upgrade of the Hornet with upgraded radar and avionics and new missile capability."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F/A-18C and D models are the result of a block upgrade in 1987"
+        ]
+      ]
+    }
+  }
+}

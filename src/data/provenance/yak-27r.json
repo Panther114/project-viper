@@ -1,0 +1,249 @@
+{
+  "id": "yak-27r",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "Yak-27R",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Yakovlev",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Mangrove",
+        "Flashlight-C"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y27",
+          "The dedicated high-altitude photo-reconnaissance variant of the Yak-27 interceptor was named Yak-27R"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Yak-27R"
+    },
+    "role": {
+      "value": "Tactical photographic reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y27",
+          "The dedicated high-altitude photo-reconnaissance variant of the Yak-27 interceptor was named Yak-27R"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Yak-27R was a supersonic photographic reconnaissance aircraft of the Yak-27 family, which was based on the Yak-25M. A glazed nose for a navigator and cameras replaced the radar. It was intended to replace the Il-28 but had less range.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y27",
+          "The dedicated high-altitude photo-reconnaissance variant of the Yak-27 interceptor was named Yak-27R"
+        ],
+        [
+          "r27",
+          "Як-27 проектировали на основе истребителя Як-25М"
+        ],
+        [
+          "y27",
+          "The radome and radar were replaced with a glazed nose for an observer/navigator, two cameras were added"
+        ],
+        [
+          "y27",
+          "was intended to replace the subsonic Ilyushin Il-28 reconnaissance aircraft. However, despite the greater speed and altitude ceiling, it had less range."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, navigator)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r27",
+          "Экипаж два человека: лётчик и штурман."
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,285 km/h at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y27",
+          "a top speed of about 1,285 km/h (798 mph) at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,380 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y27",
+          "Range: 2,380 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Tumansky RD-9F turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y27",
+          "Powerplant: 2 × Tumansky RD-9F turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1956",
+      "status": "derived",
+      "evidence": [
+        [
+          "r27",
+          "будущий Як-27Р, с двигателем РД-9Ф, усиленным крылом и переставным стабилизатором начал испытания в 1956 году"
+        ]
+      ],
+      "note": "Year the Yak-27R prototype began testing."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y27",
+          "two cameras were added"
+        ]
+      ],
+      "note": "No weapon bay is described; the fuselage holds cameras and fuel."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Two underwing drop-tank stations are assumed."
+    },
+    "loadout": {
+      "value": "Cameras; 1× 23 mm NR-23 cannon",
+      "status": "derived",
+      "evidence": [
+        [
+          "y27",
+          "two cameras were added, and the Nudelman-Rikhter NR-23 cannon was deleted from the port-board"
+        ]
+      ],
+      "note": "The source states that the port cannon was removed, leaving one."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related Yak-25/M/K; no public measurement.",
+      "value": "8-16 m²"
+    },
+    "built": {
+      "value": 165,
+      "status": "sourced",
+      "evidence": [
+        [
+          "r27",
+          "Было изготовлено 165 самолетов"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "serial Yak-27R production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "y27",
+          "entered service with the Soviet Air Force"
+        ]
+      ],
+      "note": "No export operator is recorded."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-27r": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "derived",
+          "evidence": [
+            [
+              "y27",
+              "received first Yak-27R in May 1959"
+            ],
+            [
+              "y27",
+              "entered service with the Soviet Air Force in 1960"
+            ]
+          ],
+          "note": "First unit delivery in May 1959; the general service-entry year is given as 1960."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y27",
+              "Retired | Late 1970s (Soviet Union) |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photographic reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y27",
+              "The dedicated high-altitude photo-reconnaissance variant of the Yak-27 interceptor was named Yak-27R"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-yak-27r": {
+      "tree": "soviet-russian",
+      "from": "yak-25-m-k",
+      "to": "yak-27r",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Yak-27 family was designed on the basis of the Yak-25M interceptor, and the Yak-27R was its reconnaissance version."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "r27",
+          "Як-27 проектировали на основе истребителя Як-25М"
+        ],
+        [
+          "y27",
+          "The dedicated high-altitude photo-reconnaissance variant of the Yak-27 interceptor was named Yak-27R"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "y27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-27&oldid=1391785831"
+    },
+    "r27": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-27&oldid=154712876"
+    }
+  }
+}

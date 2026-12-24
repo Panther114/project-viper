@@ -1,0 +1,248 @@
+{
+  "id": "fj-4",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_FJ-4_Fury&oldid=1388202225"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "FJ-4 Fury",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "North American",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "North American FJ-4 / F-1E Fury",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the FJ-4 became the F-1E"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter-bomber version, powered by a 7,700 lbf"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The FJ-4 Fury was the final development of the Sabre-derived Fury line, with the general layout and engine of the FJ-3 but an entirely new, thinner wet wing and more internal fuel. Delivery began in February 1955. The type was redesignated F-1E in 1962. The separate FJ-4B ground attack version is listed as its own entry.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "shared its general layout and engine with the earlier FJ-3, but featured an entirely new wing design"
+        ],
+        [
+          "w",
+          "The new wing was \"wet\""
+        ],
+        [
+          "w",
+          "The FJ-4 had 50% more fuel capacity than the FJ-3"
+        ],
+        [
+          "w",
+          "delivery began in February 1955"
+        ],
+        [
+          "w",
+          "the FJ-4 became the F-1E"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,094 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 680 mph (1,094 km/h, 590 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,250 km with drop tanks and 2 AIM-9",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 2,020 mi (3,250 km, 1,760 nmi) with 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Wright J65-W-16A",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "powered by a 7,700 lbf (34 kN) Wright J65-W-16A turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1954-10-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first FJ-4 flew on 28 October 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "four underwing stations"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "six instead of four underwing stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; 70 mm and Zuni rockets; bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.787 in) Colt Mk 12 cannon (144 rpg, 576 rounds in total)"
+        ],
+        [
+          "w",
+          "Missiles: 4 × AIM-9 Sidewinder missiles"
+        ],
+        [
+          "w",
+          "4x LAU-10 Zuni rocket pods"
+        ],
+        [
+          "w",
+          "Bombs: up to 3,000 lb (1,400 kg) of underwing ordnance"
+        ]
+      ]
+    },
+    "built": {
+      "value": 150,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Wright J65-W-16A turbojet engine, 150 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production FJ-4; FJ-4B excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "fighter-bomber for the United States Navy and Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related FJ-3 / F-1C; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fj-4": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "delivery began in February 1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | December 1964 |"
+            ]
+          ],
+          "note": "The FJ-4 family had left service by December 1964, apart from reserve FJ-4Bs into the late 1960s."
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Single-seat fighter-bomber version, powered by a 7,700 lbf"
+            ]
+          ]
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-fj-4": {
+      "tree": "united-states",
+      "from": "f1c",
+      "to": "fj-4",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The FJ-4 kept the general layout and engine of the FJ-3 but had an entirely new wing and deeper fuselage."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "shared its general layout and engine with the earlier FJ-3, but featured an entirely new wing design"
+        ]
+      ]
+    }
+  }
+}

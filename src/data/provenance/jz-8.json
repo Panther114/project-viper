@@ -1,0 +1,233 @@
+{
+  "id": "jz-8",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-8&oldid=1392800229"
+    },
+    "mw": {
+      "url": "https://militarywatchmagazine.com/article/china-first-indigenous-fighter-j8-service"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Shenyang Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "JZ-8/JZ-8F",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Shenyang JZ-8 and JZ-8F",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "JZ-8: Reconnaissance version"
+        ],
+        [
+          "w",
+          "JZ-8F: Reconnaissance version of the J-8F"
+        ]
+      ],
+      "note": "Designations from the variant list."
+    },
+    "role": {
+      "value": "Tactical reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "JZ-8: Reconnaissance version carrying a camera pod on the center hardpoint."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The JZ-8 is a reconnaissance conversion of the J-8 carrying a camera pod on the centre hardpoint. The later JZ-8F is based on the J-8F, with the cannon replaced by an internal camera.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "JZ-8: Reconnaissance version carrying a camera pod on the center hardpoint. Converted from J-8 in the mid-1980s"
+        ],
+        [
+          "w",
+          "JZ-8F: Reconnaissance version of the J-8F with the cannon replaced by an internal camera."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Conversion of a single-seat fighter."
+    },
+    "speed": {
+      "value": "Mach 2.2 maximum",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.2"
+        ]
+      ],
+      "note": "J-8 family figure."
+    },
+    "range": {
+      "value": "about 1,000 km combat radius with drop tanks",
+      "status": "estimated",
+      "note": "No JZ-8 value is published; J-8 family figure."
+    },
+    "engine": {
+      "value": "2× WP-7B (JZ-8) or WP-13 series (JZ-8F) afterburning turbojets",
+      "status": "estimated",
+      "note": "Engines follow the donor J-8 and J-8F airframes."
+    },
+    "firstFlight": {
+      "value": "1985",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Converted from J-8 in the mid-1980s after the development of the J-8B."
+        ]
+      ],
+      "note": "Conversions date from the mid-1980s; no first flight date is published."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "with the cannon replaced by an internal camera"
+        ]
+      ],
+      "note": "The camera of the JZ-8F is internal; there is no weapon bay."
+    },
+    "externalSlots": {
+      "value": "3-7",
+      "status": "estimated",
+      "note": "Three stations on the JZ-8 (J-8 airframe) and seven on the JZ-8F (J-8F airframe)."
+    },
+    "loadout": {
+      "value": "Camera or reconnaissance pod; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "JZ-8: Reconnaissance version carrying a camera pod on the center hardpoint."
+        ],
+        [
+          "w",
+          "capacity of 3 x drop tanks"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 48,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "24 JZ-8, 24 JZ-8F"
+        ]
+      ],
+      "note": "The inventory listed 24 JZ-8 and 24 JZ-8F; total conversions may differ (plausible 40-60)."
+    },
+    "builtScope": {
+      "value": "JZ-8 and JZ-8F",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "24 JZ-8, 24 JZ-8F"
+        ]
+      ],
+      "note": "Chinese service only."
+    }
+  },
+  "placements": {
+    "pl-plaaf-jz-8": {
+      "tree": "plaaf",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1986,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Converted from J-8 in the mid-1980s"
+            ]
+          ],
+          "note": "Converted in the mid-1980s."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "mw",
+              "many remaining J-8s were first reassigned to secondary missions, particularly high-altitude reconnaissance"
+            ],
+            [
+              "mw",
+              "The last J-8s are expected to be retired by the end of 2026."
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "mw",
+              "these roles exploit"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JZ-8/JZ-8F",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-jz-8": {
+      "tree": "plaaf",
+      "from": "j-8-i-family",
+      "to": "jz-8",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The JZ-8 was converted from the J-8 to a reconnaissance aircraft; the later JZ-8F follows the J-8F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Converted from J-8 in the mid-1980s"
+        ]
+      ]
+    }
+  }
+}

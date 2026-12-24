@@ -1,0 +1,248 @@
+{
+  "id": "j-11a",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-11&oldid=1390158575"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-11A: A later improved production batch of the J-11"
+        ]
+      ],
+      "note": "Designation from the variant list.",
+      "value": "Shenyang J-11A"
+    },
+    "role": {
+      "value": "Long-range air-superiority fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the baseline variant assembled and produced by Shenyang Aircraft Corporation from complete Su-27SK kits"
+        ],
+        [
+          "w",
+          "Range: 3,530 km"
+        ]
+      ],
+      "note": "Licensed Su-27SK long-range fighter."
+    },
+    "summary": {
+      "value": "The J-11 and J-11A were assembled by Shenyang from Russian Su-27SK kits under a 1996 licence agreement, with production starting in 1997. The J-11A was a later improved batch with new cockpit displays and R-77E capability. A combined total of 104 or 105 J-11 and J-11A aircraft were produced.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "assembled and produced by Shenyang Aircraft Corporation from complete Su-27SK kits supplied by Russia under the 1996 Sino-Russian licensed-production agreement"
+        ],
+        [
+          "w",
+          "Production began in 1997."
+        ],
+        [
+          "w",
+          "J-11A: A later improved production batch of the J-11, fitted with new cockpit displays and given the capability to employ the R-77E air-to-air missile."
+        ],
+        [
+          "w",
+          "A combined total of 104 or 105 J-11s and J-11As were produced."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.35 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.35 (2,500 km/h, 1,553 mph) at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,530 km range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 3,530 km (2,190 mi, 1,910 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn/Lyulka AL-31F afterburning turbofans",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Subsystems (avionics, radars and engines) would be imported from Russia"
+        ],
+        [
+          "w",
+          "the first production batch retained the Russian-made AL-31F"
+        ]
+      ],
+      "note": "Engines were imported from Russia under the licence; the designation is the standard Su-27SK engine."
+    },
+    "firstFlight": {
+      "value": "1998",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 1998 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10: 2 under fuselage"
+        ]
+      ],
+      "note": "Only external hardpoints are listed."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10: 2 under fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77E air-to-air missiles; unguided bombs and rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× 30 mm (1.18 in) Gryazev-Shipunov GSh-30-1 cannon"
+        ],
+        [
+          "w",
+          "capability to employ the R-77E air-to-air missile"
+        ]
+      ],
+      "note": "R-27 and R-73 are the standard Su-27SK weapons; R-77E and cannon are quoted."
+    },
+    "rcsEstimate": {
+      "value": "8-15 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 105,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A combined total of 104 or 105 J-11s and J-11As were produced."
+        ]
+      ],
+      "note": "Upper figure of the stated 104 or 105."
+    },
+    "builtScope": {
+      "value": "J-11 and J-11A licence-assembled aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the agreement prohibited China from exporting its production"
+        ]
+      ],
+      "note": "The licence agreement prohibited export."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-11a": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2000,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "The first two were completed in December 1998"
+            ]
+          ],
+          "note": "Assembly began in 1997-1998 and the first airframes needed rework; induction around 2000 is an estimate. The source infobox gives 1998."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "100 J-11A, 180 J-11B and 90 J-11BS"
+            ],
+            [
+              "w",
+              "Status | In active service |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Long-range air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Range: 3,530 km"
+            ],
+            [
+              "w",
+              "J-11: The baseline variant assembled"
+            ]
+          ],
+          "note": "Su-27SK role and range."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-015": {
+      "tree": "plaaf",
+      "from": "su-27-spub",
+      "to": "j-11a",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The J-11 and J-11A were assembled at Shenyang from Russian Su-27SK kits under a 1996 licence agreement."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "assembled and produced by Shenyang Aircraft Corporation from complete Su-27SK kits supplied by Russia"
+        ]
+      ]
+    }
+  }
+}

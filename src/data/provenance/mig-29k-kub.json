@@ -1,0 +1,305 @@
+{
+  "id": "mig-29k-kub",
+  "sources": {
+    "k29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29K&oldid=1388197205"
+    },
+    "ru29k": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-29%D0%9A&oldid=155845184"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-29K, MiG-29KUB, MiG-29KR and MiG-29KUBR",
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "MiG-29KR (Product 9.41R)"
+        ],
+        [
+          "k29",
+          "MiG-29KUBR (Product 9.47R)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "for a supersonic carrier-based fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-29K programme began for the Soviet Navy, stalled after 1991 and was revived for the Indian Navy, with an enlarged folding wing, arrestor hook and corrosion protection. India received its aircraft from December 2009. Russia ordered 20 MiG-29KR and four MiG-29KUBR in 2012 for the carrier Admiral Kuznetsov.",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "The project was put on hold with the collapse of the Soviet Union"
+        ],
+        [
+          "k29",
+          "The MiG-29K programme was revived in response to the decision of the Indian Navy"
+        ],
+        [
+          "k29",
+          "The aircraft has an enlarged and folding wing, an arrestor hook and a corrosion-protected reinforced fuselage"
+        ],
+        [
+          "k29",
+          "Deliveries began in December 2009"
+        ],
+        [
+          "k29",
+          "Russian Navy – ordered 20 MiG-29KR and 4 MiG-29KUBR in 2012"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "Crew: 1"
+        ],
+        [
+          "k29",
+          "two-seat variant"
+        ]
+      ],
+      "note": "KUB and KUBR are two-seaters."
+    },
+    "speed": {
+      "value": "2,200 km/h (Mach 2+) at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "Maximum speed: 2,200 km/h (1,400 mph, 1,200 kn) / Mach 2+ at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,000 km at high altitude; 3,000 km with three drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "Range: 2,000 km (1,200 mi, 1,100 nmi) at high altitude"
+        ],
+        [
+          "k29",
+          "3,000 km (1,900 mi; 1,600 nmi) with 3 drop tanks"
+        ]
+      ],
+      "note": "Combined from the specification block."
+    },
+    "engine": {
+      "value": "2× Klimov RD-33MK afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "Powerplant: 2 × Klimov RD-33MK afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2007-01-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "The MiG-29KUB two-seat variant took its first flight on 20 January 2007"
+        ]
+      ],
+      "note": "First production-standard airframe; the Soviet 9.31 prototype flew in 1988."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "Hardpoints: 9 × including the ones on multi-lock bomb carriers"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "8-9",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "Hardpoints: 9 × including the ones on multi-lock bomb carriers"
+        ],
+        [
+          "ru29k",
+          "Точки подвески: 8 (9)"
+        ]
+      ],
+      "note": "Sources give 8, or 9 including the centerline."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-73 and RVV-AE missiles; Kh-31 and Kh-35 missiles; guided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "k29",
+          "6 x RVV-AE"
+        ],
+        [
+          "k29",
+          "4 x Kh-31A/AD"
+        ],
+        [
+          "k29",
+          "4 x Kh-35U/UE"
+        ],
+        [
+          "k29",
+          "4 x KAB-500KR TV-guided bombs"
+        ]
+      ],
+      "note": "Condensed from the armament listing."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 69,
+      "status": "derived",
+      "evidence": [
+        [
+          "k29",
+          "37 single seat K and 8 dual seat KUB purchased"
+        ],
+        [
+          "k29",
+          "ordered 20 MiG-29KR and 4 MiG-29KUBR in 2012. All the aircraft were delivered by early 2016"
+        ]
+      ],
+      "note": "45 Indian plus 24 Russian aircraft, prototypes excluded."
+    },
+    "builtScope": {
+      "value": "Production K/KUB and KR/KUBR",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India",
+        "Russia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "Primary users | Indian Navy Russian Navy"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-29k-kub": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2013,
+          "status": "derived",
+          "evidence": [
+            [
+              "ru29k",
+              "В 2012 году был заключен контракт на поставку ВМФ России 20 МиГ-29К и 4 МиГ-29КУБ к 2015 году. Первые поставки по контракту должны быть начаты в 2013"
+            ]
+          ],
+          "note": "Year of the first contracted deliveries."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "k29",
+              "22 aircraft currently in service"
+            ]
+          ],
+          "note": "Listed as in service with Russian Naval Aviation."
+        },
+        "operatorRole": {
+          "value": "Carrier-based multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "k29",
+              "An order for 20 MiG-29KR fighter-bombers"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian Naval Aviation KR/KUBR; export K/KUB excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "k29",
+              "ordered 20 MiG-29KR and 4 MiG-29KUBR"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-29KR/KUBR",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-063": {
+      "tree": "soviet-russian",
+      "from": "su-33",
+      "to": "mig-29k-kub",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The MiG-29KR and KUBR were ordered for Admiral Kuznetsov to replace the Su-33."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "four MiG-29KUBR operational trainers for operation from Admiral Kuznetsov, replacing the Sukhoi Su-33"
+        ]
+      ]
+    },
+    "rel-soviet-russian-064": {
+      "tree": "soviet-russian",
+      "from": "mig-29-912-913",
+      "to": "mig-29k-kub",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-29K originated as a carrier-based development of the MiG-29."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "k29",
+          "the Mikoyan design bureau designed a \"proof of concept\" version of the MiG-29"
+        ]
+      ]
+    }
+  }
+}

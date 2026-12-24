@@ -1,0 +1,246 @@
+{
+  "id": "iai-nesher",
+  "sources": {
+    "ne": {
+      "url": "https://en.wikipedia.org/w/index.php?title=IAI_Nesher&oldid=1375876382"
+    },
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "The Israel Aircraft Industries Nesher"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Israel Aircraft Industries Nesher"
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "is the Israeli version of the French Dassault Mirage 5 multirole fighter"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Nesher was the Israeli-built version of the Dassault Mirage 5, manufactured by IAI after the French arms embargo. Deliveries to the Israeli Air Force began in 1971 and the type fought in the 1973 Yom Kippur War. Surviving aircraft were later refurbished and sold to Argentina as the Dagger.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "Israel-built version of the Mirage 5 attack aircraft"
+        ],
+        [
+          "ne",
+          "Israel decided to proceed with the venture, but to domestically manufacture the airframes instead."
+        ],
+        [
+          "ne",
+          "During May 1971, the first Raam A was delivered to the IAF."
+        ],
+        [
+          "ne",
+          "performing well in air combat during the Yom Kippur War of 1973"
+        ],
+        [
+          "ne",
+          "the majority of the remaining Neshers were refurbished and sold to Argentina, where the type was known as the Dagger"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "Maximum speed: Mach 2.1"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,300 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "Range: 1,300 km (810 mi, 700 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "Powerplant: 1 × SNECMA Atar 9C afterburning turbojet engine"
+        ]
+      ],
+      "value": "1× SNECMA Atar 09C afterburning turbojet"
+    },
+    "firstFlight": {
+      "value": "1969-09",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "During September 1969, the first Nesher prototype performed its maiden flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "Hardpoints: 6 underwing and 1 underfuselage hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ne",
+          "Hardpoints: 6 underwing and 1 underfuselage hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 552 cannon; AIM-9D or Shafrir-2 AAMs; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "Guns: Two 30mm IAI/DEFA 552 cannon in the fuselage"
+        ],
+        [
+          "ne",
+          "Missiles: 2 x AIM-9D or Shafrir-2"
+        ]
+      ],
+      "note": "Guns, missiles and bombs are listed; rockets and tanks follow the Mirage 5 fit."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "built": {
+      "value": 61,
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "51 Nesher fighters (Nesher S) and ten Nesher two-seat trainers (Nesher T) were constructed by IAI"
+        ]
+      ],
+      "note": "51 single-seat and 10 two-seat aircraft."
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel",
+        "Argentina",
+        "South Africa"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "Israeli Air Force: 61 Retired."
+        ],
+        [
+          "ne",
+          "Argentine Air Force: 39 Daggers received"
+        ],
+        [
+          "ne",
+          "South African Air Force: 5"
+        ]
+      ],
+      "note": "South Africa is listed as receiving five aircraft."
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-iai-nesher": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ne",
+              "During May 1971, the first Raam A was delivered to the IAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ne",
+              "Retired | 1977 (Israel)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ne",
+              "is the Israeli version of the French Dassault Mirage 5 multirole fighter"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-005": {
+      "tree": "israeli-air-force",
+      "from": "mirage-iiic",
+      "to": "iai-nesher",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Nesher was IAI’s production of the Mirage 5, a derivative of the Mirage III requested by Israel as a successor to its Mirage IIICJ."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "ne",
+          "the Israeli Air Force (IAF) sought to procure an improved variant of the highly successful Dassault Mirage III fighter aircraft"
+        ],
+        [
+          "m5",
+          "It was derived from Dassault's popular Mirage III fighter"
+        ]
+      ],
+      "note": "Derivation is through the Mirage 5, not a direct rebuild of IIIC airframes."
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "id": "phantom-f3",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_Phantom_in_UK_service&oldid=1382092674"
+    },
+    "f": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "l": {
+      "url": "https://en.wikipedia.org/w/index.php?title=English_Electric_Lightning&oldid=1392998157"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "Up to 18,650 lb (8,460 kg) of weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "All stations are external; missiles sit in fuselage recesses."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "8-16 m²"
+    },
+    "fullName": {
+      "value": "McDonnell Douglas F-4J(UK) Phantom",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The new Phantoms were assigned a British designation as the F-4J(UK)."
+        ],
+        [
+          "w",
+          "The F.3 designation for the new Phantom had been discussed"
+        ]
+      ],
+      "note": "F-4J(UK); F.3 is a discussed but rejected designation."
+    },
+    "role": {
+      "value": "Air-defense interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "sought to raise an additional interceptor squadron."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The F-4J(UK) was a batch of 15 ex-US Navy F-4J Phantoms bought after 1982 to fill the air defence gap left when a Phantom squadron moved to the Falklands. They were refurbished to near F-4S standard, kept J79 engines and served with No. 74 Squadron until January 1991. The designation F.3 was discussed but not adopted, to avoid confusion with the Tornado F.3.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the government decided that the resulting gap in the UK's air defences needed to be filled"
+        ],
+        [
+          "w",
+          "The 15 F-4Js were extensively refurbished"
+        ],
+        [
+          "w",
+          "the former being fitted with the General Electric J79-10B turbojet."
+        ],
+        [
+          "w",
+          "No. 74 Squadron remained stationed at RAF Wattisham"
+        ],
+        [
+          "w",
+          "which led to the F-4J(UK) being withdrawn in January 1991."
+        ],
+        [
+          "w",
+          "this was quickly dismissed to avoid confusion with the incoming Tornado F.3."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "speed": {
+      "value": "about Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "General F-4 figure (F-4E); the J79-powered F-4J is similar."
+    },
+    "range": {
+      "value": "about 2,600 km ferry",
+      "status": "estimated",
+      "note": "No F-4J(UK) figure quoted; comparable to F-4J ferry range of about 2,600 km."
+    },
+    "engine": {
+      "value": "2× General Electric J79-10B",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the former being fitted with the General Electric J79-10B turbojet."
+        ]
+      ],
+      "note": "Two engines."
+    },
+    "firstFlight": {
+      "value": "1984-08-10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 10 August 1984"
+        ]
+      ],
+      "note": "First flight of the refurbished F-4J(UK)."
+    },
+    "loadout": {
+      "value": "AIM-9 Sidewinder; AIM-7 Sparrow or Skyflash; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Initially capable of carrying the AIM-7 Sparrow and AIM-9 Sidewinder air-to-air missiles (AAM), they were soon made compatible with the Skyflash"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "built": {
+      "value": 15,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 15 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "ex-US Navy F-4J airframes refurbished for the RAF",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "sought to raise an additional interceptor squadron."
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-phantom-f3": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1984,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The squadron was declared operational on 31 December 1984."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "which led to the F-4J(UK) being withdrawn in January 1991."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-defense interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "sought to raise an additional interceptor squadron."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  }
+}

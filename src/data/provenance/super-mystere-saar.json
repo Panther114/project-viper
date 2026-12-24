@@ -1,0 +1,235 @@
+{
+  "id": "super-mystere-saar",
+  "create": true,
+  "sources": {
+    "sm": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re&oldid=1393067187"
+    },
+    "fsm": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re_B2&oldid=242051734"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Super Mystère Sa’ar",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "IAI Sa’ar (re-engined Dassault Super Mystère B2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "these upgraded SMB2s were also known as the IAI Sa'ar"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "maker": {
+      "value": "Dassault Aviation / Israel Aircraft Industries",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "Israeli SMB2 conversions",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Sa’ar",
+        "Sambad"
+      ],
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Strike fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "In 1973, the Israeli Air Force and Honduras Air Force upgraded their Super Mystère B2s with a non-afterburning version of the Pratt & Whitney J52-P8A, extended tailpipe, and new avionics."
+        ],
+        [
+          "fsm",
+          "intercepteur, puis bombardier"
+        ]
+      ],
+      "note": "Re-engined strike version."
+    },
+    "summary": {
+      "value": "The Sa’ar was an Israeli re-engined version of the Super Mystère B2 fitted with a non-afterburning Pratt & Whitney J52 turbojet, a longer tailpipe and new avionics. Some were later sold to Honduras.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "In 1973, the Israeli Air Force and Honduras Air Force upgraded their Super Mystère B2s with a non-afterburning version of the Pratt & Whitney J52-P8A, extended tailpipe, and new avionics."
+        ],
+        [
+          "sm",
+          "these upgraded SMB2s were also known as the IAI Sa'ar"
+        ],
+        [
+          "fsm",
+          "Entre 1976 et 1977, 21 Super Mystère B2 israéliens sont revendus au Honduras"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat airframe."
+    },
+    "speed": {
+      "value": "Mach 0.98",
+      "status": "estimated",
+      "note": "No Sa’ar specification found; the non-afterburning J52 gives high subsonic to about Mach 1.0 performance."
+    },
+    "range": {
+      "value": "1,300 km ferry",
+      "status": "estimated",
+      "note": "No Sa’ar specification found; the J52 has lower fuel consumption than the Atar, so range 1,200-1,500 km is plausible."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J52-P8A turbojet (non-afterburning)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "In 1973, the Israeli Air Force and Honduras Air Force upgraded their Super Mystère B2s with a non-afterburning version of the Pratt & Whitney J52-P8A, extended tailpipe, and new avionics."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1969",
+      "status": "estimated",
+      "note": "No dated first flight found; range 1969-1973 before the conversions entered service."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "on four external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "on four external hardpoints"
+        ]
+      ],
+      "note": "Station count of the SMB2 airframe; added pylons are not documented."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; bombs; rockets; Shafrir AAMs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "Guns: 2× 30 mm (1.18 in) DEFA 552 cannons"
+        ],
+        [
+          "sm",
+          "Missiles: 2× Rafael Shafrir AAMs"
+        ]
+      ],
+      "note": "Stores as listed for the SMB2."
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "built": {
+      "value": 26,
+      "status": "estimated",
+      "note": "Number of converted Israeli aircraft not found; 21 ex-Israeli SMB2s went to Honduras. Plausible range 20-35."
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel",
+        "Honduras"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "fsm",
+          "Entre 1976 et 1977, 21 Super Mystère B2 israéliens sont revendus au Honduras"
+        ],
+        [
+          "sm",
+          "In Israeli service these upgraded SMB2s were also known as the IAI Sa'ar"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-super-mystere-saar": {
+      "tree": "israeli-air-force",
+      "column": "Strike",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "sm",
+              "In 1973, the Israeli Air Force and Honduras Air Force upgraded their Super Mystère B2s with a non-afterburning version of the Pratt & Whitney J52-P8A, extended tailpipe, and new avionics."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "fsm",
+              "Entre 1976 et 1977, 21 Super Mystère B2 israéliens sont revendus au Honduras"
+            ]
+          ],
+          "note": "Ex-Israeli aircraft were sold to Honduras from 1976."
+        },
+        "operatorRole": {
+          "value": "Strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "fsm",
+              "intercepteur, puis bombardier"
+            ]
+          ],
+          "note": "Used for attack after the Mirage took over air combat."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-super-mystere-saar": {
+      "tree": "israeli-air-force",
+      "from": "super-mystere-b2",
+      "to": "super-mystere-saar",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The Sa’ar was converted from the Super Mystère B2 by fitting the J52 engine and new avionics."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "In 1973, the Israeli Air Force and Honduras Air Force upgraded their Super Mystère B2s with a non-afterburning version of the Pratt & Whitney J52-P8A, extended tailpipe, and new avionics."
+        ]
+      ]
+    }
+  }
+}

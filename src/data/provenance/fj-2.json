@@ -1,0 +1,234 @@
+{
+  "id": "fj-2",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_FJ-2%2F-3_Fury&oldid=1353363611"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "FJ-2 Fury",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "North American",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "North American FJ-2 Fury",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The North American FJ-2 and FJ-3 Fury are a series of swept-wing and carrier-capable fighters"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-capable swept-wing day fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "swept-wing and carrier-capable fighters for the United States Navy and Marine Corps"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The FJ-2 Fury was a navalized development of the F-86E Sabre with folding wings, a longer nose landing gear and four 20 mm cannon. Production was delayed by demand for the F-86 in Korea, and the first delivery to Marine squadron VMF-122 took place in January 1954. The Navy preferred the lighter F9F Cougar for carrier use. A total of 200 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a direct development of the swept-wing North American F-86E Sabres as the FJ-2"
+        ],
+        [
+          "w",
+          "These aircraft feature folding wings, and a longer nose landing strut"
+        ],
+        [
+          "w",
+          "four 20 mm (0.8 in) Colt Mk 12 cannons"
+        ],
+        [
+          "w",
+          "it was January 1954 before the first aircraft was delivered to a United States Marine Corps squadron, VMF-122."
+        ],
+        [
+          "w",
+          "The Navy preferred the lighter F9F Cougar"
+        ],
+        [
+          "w",
+          "200 built."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,086 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 675 mph (1,086 km/h, 587 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,380 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 860 mi (1,380 km, 750 nmi) normal"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × General Electric J47-GE-2 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951-12-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first prototype to fly was actually the third aircraft ordered: Designated XFJ-2B and first flown on 27 December 1951"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4"
+        ]
+      ],
+      "note": "No weapon bay; fixed cannon."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Station count is not published on the page consulted; drop tanks and light stores on underwing stations (2-4)."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.787 in) Colt Mk 12 cannon with 150 rpg."
+        ]
+      ]
+    },
+    "built": {
+      "value": 200,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "powered by one General Electric J47-GE-2 turbojet; 200 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production FJ-2",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "fighters for the United States Navy and Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related FJ-3 / F-1C; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fj-2": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "it was January 1954 before the first aircraft was delivered to a United States Marine Corps squadron, VMF-122."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | September 1962 |"
+            ]
+          ],
+          "note": "The FJ-2/-3 series was retired by September 1962."
+        },
+        "operatorRole": {
+          "value": "Carrier-capable swept-wing day fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "swept-wing and carrier-capable fighters for the United States Navy and Marine Corps"
+            ]
+          ]
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-fj-2": {
+      "tree": "united-states",
+      "from": "f-86aef",
+      "to": "fj-2",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The FJ-2 was ordered as a direct development of the F-86E Sabre adapted for carrier use."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "a direct development of the swept-wing North American F-86E Sabres as the FJ-2"
+        ]
+      ]
+    }
+  }
+}

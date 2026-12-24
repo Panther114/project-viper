@@ -1,0 +1,369 @@
+{
+  "id": "su-35s-sk",
+  "sources": {
+    "e35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-35&oldid=1390685126"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-35S",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Su-35S is the production designator for the T-10BM design"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Air-superiority and multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "two improved derivatives of the Russian Su-27 air superiority fighter"
+        ],
+        [
+          "e35",
+          "The multi-role Su-35 can deploy air-to-air missiles"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The present Su-35 is a major redesign of the Su-27 without the canards of the earlier Su-27M that first carried the Su-35 name. It uses the Irbis-E passive electronically scanned array radar and AL-41F1S thrust-vectoring engines. Russia ordered the Su-35S in 2009, and China received the first export aircraft in December 2016.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Single-seat fighter that is a major redesign of the original Su-27."
+        ],
+        [
+          "e35",
+          "including the removal of canards and dorsal air brake as found on the Su-27M"
+        ],
+        [
+          "e35",
+          "It features the updated N035 Irbis-E radar"
+        ],
+        [
+          "e35",
+          "powered by a pair of Saturn AL-41F1S turbofan engines"
+        ],
+        [
+          "e35",
+          "the actual launch order for 48 Su-35S aircraft was placed by the Russian Defence Ministry at the 2009 MAKS Air Show"
+        ],
+        [
+          "e35",
+          "The Chinese military received the first four aircraft in December 2016."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.25 (2,400 km/h) at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Maximum speed: Mach 2.25"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,600 km at altitude; 4,500 km ferry; combat radius about 1,600 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Range: 3,600 km (2,200 mi, 1,900 nmi) at altitude"
+        ],
+        [
+          "e35",
+          "Ferry range: 4,500 km (2,800 mi, 2,400 nmi) with 2 external fuel tanks"
+        ],
+        [
+          "e35",
+          "Combat range: 1,600 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn AL-41F1S thrust-vectoring afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Powerplant: 2 × Saturn AL-41F1S afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2008-02-19",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Su-35S: 19 February 2008"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Hardpoints: 12 hardpoints"
+        ]
+      ],
+      "note": "Stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Hardpoints: 12 hardpoints, consisting of 2 wingtip rails"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73, R-74, R-77 and R-37 missiles; Kh-29, Kh-31, Kh-35 and Kh-59 missiles; guided bombs; rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Guns: 1 × internal 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "e35",
+          "12 × R-77M/P/T/-1"
+        ],
+        [
+          "e35",
+          "2 x R-37"
+        ],
+        [
+          "e35",
+          "6 × Kh-29L/TE"
+        ],
+        [
+          "e35",
+          "5 × Kh-59MK"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "4-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 179,
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "Su-35S: 155+"
+        ],
+        [
+          "e35",
+          "to buy 24 aircraft for the People's Liberation Army Air Force"
+        ]
+      ],
+      "note": "At least 155 Su-35S plus 24 aircraft for China; airframes from the undelivered Egyptian batch are excluded."
+    },
+    "builtScope": {
+      "value": "Su-35S and Chinese Su-35SK (ex-Egyptian batch excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "China",
+        "Algeria",
+        "Ethiopia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e35",
+          "110 aircraft in inventory as of December 2022"
+        ],
+        [
+          "e35",
+          "People's Liberation Army Air Force – 24 aircraft in inventory."
+        ],
+        [
+          "e35",
+          "In 2025, Algeria took delivery of Su-35 fighters"
+        ],
+        [
+          "e35",
+          "Ethiopian Air Force - 12 aircraft delivered."
+        ]
+      ],
+      "note": "Operators listed for the modern Su-35."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-35s-sk": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2014,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e35",
+              "followed by another twelve production aircraft in February 2014, ten of which were handed over to the 23rd Fighter Aviation Regiment"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "e35",
+              "110 aircraft in inventory as of December 2022"
+            ]
+          ],
+          "note": "Latest inventory figures in the source."
+        },
+        "operatorRole": {
+          "value": "Air-superiority and long-range multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e35",
+              "The multi-role Su-35 can deploy air-to-air missiles"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian Su-35S; export Su-35SK excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e35",
+              "Su-35S is the production designator for the T-10BM design for the Russian Aerospace Forces."
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-35S",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-plaaf-su-35s-sk": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2016,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e35",
+              "The Chinese military received the first four aircraft in December 2016."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e35",
+              "People's Liberation Army Air Force – 24 aircraft in inventory."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e35",
+              "two improved derivatives of the Russian Su-27 air superiority fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "24 Su-35 ordered in 2015; first four delivered in December 2016",
+          "status": "derived",
+          "evidence": [
+            [
+              "e35",
+              "contract worth $2 billion to buy 24 aircraft"
+            ],
+            [
+              "e35",
+              "The Chinese military received the first four aircraft in December 2016."
+            ]
+          ],
+          "note": "Condensed from the China section."
+        },
+        "displayName": {
+          "value": "Su-35SK",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-059": {
+      "tree": "soviet-russian",
+      "from": "su-27-spub",
+      "to": "su-35s-sk",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-35S is a deep redesign of the Su-27."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Single-seat fighter that is a major redesign of the original Su-27."
+        ]
+      ]
+    },
+    "rel-plaaf-021": {
+      "tree": "plaaf",
+      "from": "su-27-spub",
+      "to": "su-35s-sk",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Su-35 is an improved derivative and deep redesign of the Su-27 airframe."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e35",
+          "Single-seat fighter that is a major redesign of the original Su-27."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "f-15k",
+  "sources": {
+    "f15e": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107"
+    },
+    "kf15k": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=F-15K_%EC%8A%AC%EB%9E%A8_%EC%9D%B4%EA%B8%80&oldid=42492056"
+    },
+    "kf4": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=%EB%A7%A5%EB%8F%84%EB%84%90_%EB%8D%94%EA%B8%80%EB%9F%AC%EC%8A%A4_F-4_%ED%8C%AC%ED%85%80&oldid=41783043"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Boeing F-15K Slam Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "The F-15K Slam Eagle (Korean: F-15K"
+        ]
+      ],
+      "note": "Manufacturer and name combined."
+    },
+    "builtScope": {
+      "value": "First batch of 40 and second batch of 21",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Long-range multirole strike fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "is a derivative of the F-15E, operated by the Republic of Korea Air Force"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-15K Slam Eagle is the Republic of Korea Air Force derivative of the F-15E, ordered in two batches with deliveries from 2005. The first batch uses F110 engines and the second F100-PW-229 engines, and the type adds an infrared search-and-track system.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "A total of 40 aircraft were ordered, deliveries began in 2005."
+        ],
+        [
+          "f15e",
+          "This second batch differs from first batch aircraft in having Pratt & Whitney F100-PW-229 (EEP) engines"
+        ],
+        [
+          "f15e",
+          "The F-15K has several atypical features to the F-15E, such as an AAS-42 infra-red search and track system"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "is a derivative of the F-15E"
+        ],
+        [
+          "f15e",
+          "Crew: 2 (pilot and weapon systems officer)"
+        ]
+      ],
+      "note": "Two-seat F-15E derivative."
+    },
+    "speed": {
+      "value": "Mach 2.5",
+      "status": "estimated",
+      "note": "No F-15K-specific figure found; F-15E figure used.",
+      "evidence": [
+        [
+          "f15e",
+          "Maximum speed: Mach 2.5, 1,650 mph (2,655 km/h) at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 3,900 km ferry",
+      "status": "estimated",
+      "note": "F-15E ferry figure used.",
+      "evidence": [
+        [
+          "f15e",
+          "Ferry range: 2,100 nmi (2,400 mi, 3,900 km) with conformal fuel tanks and three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F110-GE-129 (batch 1); 2× Pratt & Whitney F100-PW-229 (batch 2)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "The F-15K would have two different engine types; the first batch are powered by F110-129 engines, while the second batch are powered by F100-229 engines."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2005-03",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf15k",
+          "2005년 3월 제 1호기가 첫 시험 비행에 성공했다."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ],
+      "note": "F-15E-type airframe without a weapon bay."
+    },
+    "externalSlots": {
+      "value": "17",
+      "status": "estimated",
+      "note": "Station count depends on rack configuration; 11 to 19 is plausible.",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-84H/K SLAM-ER, Taurus KEPD 350; JDAM and guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Taurus KEPD 350 (integrated on South Korean Air Force F-15Ks)"
+        ],
+        [
+          "f15e",
+          "weapons such as AGM-84K S"
+        ],
+        [
+          "f15e",
+          "2× AGM-84H/K SLAM-ER"
+        ]
+      ],
+      "note": "F-15K-specific weapons combined with F-15E armament."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 61,
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Sequentially, 40 and 21 units were delivered, of which two units crashed."
+        ]
+      ],
+      "note": "40 first-batch plus 21 second-batch aircraft."
+    },
+    "operatorCountries": {
+      "value": [
+        "South Korea"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "operated by the Republic of Korea Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-f-15k": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2005,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15e",
+              "A total of 40 aircraft were ordered, deliveries began in 2005."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15e",
+              "Republic of Korea Air Force – 59 F-15Ks in service in 2019."
+            ]
+          ],
+          "note": "Latest dated fleet figure is from 2019; upgrade plans reported in 2022."
+        },
+        "operatorRole": {
+          "value": "Long-range multirole strike fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15e",
+              "is a derivative of the F-15E, operated by the Republic of Korea Air Force"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "F-15K Slam Eagle",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-008": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-4d",
+      "to": "f-15k",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The 20 F-4Ds at Daegu were all retired on 16 June 2010 as the F-15K was received."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf4",
+          "대구 기지의 F-4D 20기는 F-15K를 인수받음에 따라 전 기체가 2010년 6월 16일자로 퇴역하였다."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "id": "su-30sm-sme",
+  "sources": {
+    "e30": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662"
+    },
+    "r30": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30SM and Su-30SME",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "SM for Serijnyi Modernizirovannyi"
+        ],
+        [
+          "e30",
+          "Myanmar Air Force – 6 Su-30SME"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Supermaneuverable multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "позволяет истребителю быть сверхманёвренным"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-30SM is a version of the thrust-vectoring Su-30MKI produced by Irkut for the Russian Aerospace Forces. It was modified to Russian requirements for radar, radio communications and identification systems and uses AL-31FP thrust-vectoring engines. The export Su-30SME was delivered to Myanmar, and Belarus, Kazakhstan and Armenia also ordered the Su-30SM family.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "specialized version of the thrust-vectoring Su-30MKI for the VKS to be produced by the Irkut Corporation"
+        ],
+        [
+          "e30",
+          "upgraded according to Russian military requirements for radar, radio communications systems"
+        ],
+        [
+          "r30",
+          "АЛ-31ФП"
+        ],
+        [
+          "e30",
+          "The Myanmar Air Force ordered six Su-30SMEs in 2018."
+        ],
+        [
+          "e30",
+          "Belarus signed a contract to purchase 12 Su-30SMs"
+        ],
+        [
+          "r30",
+          "Казахстан — 23 Су-30СМ"
+        ],
+        [
+          "r30",
+          "Армения — 4 Су-30СМ"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Crew: 2"
+        ]
+      ],
+      "note": "Two-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.75 (canard variants) to Mach 2 quoted",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "reduce the maximum speed to Mach 1.75"
+        ],
+        [
+          "r30",
+          "на высоте: 2125 км/ч (М=2)"
+        ]
+      ],
+      "note": "Canard-equipped variants are limited to Mach 1.75; Russian tables quote Mach 2."
+    },
+    "range": {
+      "value": "3,000 km at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "на высоте: 3000 км"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× AL-31FP thrust-vectoring afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "двумя двухконтурными форсированными турбореактивными двигателями с управляемым вектором тяги (УВТ) АЛ-31ФП"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2012-09-21",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "On 21 September 2012, the Su-30SM performed its maiden flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27, R-73 and R-77 missiles; Kh-31 and Kh-59 missiles; guided and unguided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "30-мм встроенная пушка ГШ-30-1"
+        ],
+        [
+          "r30",
+          "противорадиолокационных ракет Х-31П и Х-58"
+        ],
+        [
+          "e30",
+          "RVV-AE(R-77)-1/M"
+        ],
+        [
+          "e30",
+          "Kh-59M/ME"
+        ]
+      ],
+      "note": "Condensed from the family weapon list."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 170,
+      "status": "estimated",
+      "note": "No current total was found: about 130 Russian aircraft were cited for 2021, with further deliveries to Kazakhstan, Belarus, Armenia and Myanmar. Plausible range 160-200."
+    },
+    "builtScope": {
+      "value": "Su-30SM and Su-30SME delivered (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "Kazakhstan",
+        "Belarus",
+        "Armenia",
+        "Myanmar"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "около 80 Су-30СМ"
+        ],
+        [
+          "r30",
+          "Казахстан — 23 Су-30СМ"
+        ],
+        [
+          "r30",
+          "Беларусь — 4 Су-30СМ"
+        ],
+        [
+          "r30",
+          "Армения — 4 Су-30СМ"
+        ],
+        [
+          "r30",
+          "Мьянма ― 6 Су-30СМЭ"
+        ]
+      ],
+      "note": "Operators of SM and SME."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-30sm-sme": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2012,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e30",
+              "The Russian Air Force has received first two serial aircraft on 22 November 2012."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r30",
+              "около 80 Су-30СМ, и 19 Су-30М2 по состоянию на 2024 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supermaneuverable multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "r30",
+              "позволяет истребителю быть сверхманёвренным"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Russian Su-30SM; export Su-30SME excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "for the VKS to be produced by the Irkut Corporation"
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-30SM",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-053": {
+      "tree": "soviet-russian",
+      "from": "su-30-k",
+      "to": "su-30sm-sme",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the early Russian two-seat Su-30 to the Su-30SM, which derives from the export Su-30MKI line."
+      },
+      "status": "editorial"
+    }
+  }
+}

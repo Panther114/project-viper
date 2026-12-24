@@ -1,0 +1,271 @@
+{
+  "id": "mig-17-interceptors",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "a number of MiG-17P (\"Fresco B\") all-weather fighters were produced"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-17P, MiG-17PF, and MiG-17PFU"
+    },
+    "role": {
+      "value": "Radar-equipped all-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m17",
+          "The MiG-17P was the first Soviet radar-equipped interceptor to enter service"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The MiG-17P was an all-weather fighter with the RP-1 Izumrud radar, and the MiG-17PF added the afterburning VK-1F engine of the MiG-17F. The MiG-17PFU was a conversion armed with four K-5 (RS-1U) air-to-air missiles.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "all-weather fighters were produced with the RP-1 Izumrud radar"
+        ],
+        [
+          "m17",
+          "Improved MiG-17P with the VK-1F engine and rear fuselage of the MiG-17F"
+        ],
+        [
+          "rm17",
+          "МиГ-17ПФУ: МиГ-17П и МиГ-17ПФ, оснащённые РЛС РП-1У «Изумруд» и вооружённые четырьмя управляемыми ракетами РС-1УС (К-5)."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "Crew: 1"
+        ],
+        [
+          "m17",
+          "All-weather fighter variant with a VK-1A engine"
+        ]
+      ],
+      "note": "Single-seat MiG-17 airframe."
+    },
+    "speed": {
+      "value": "about Mach 0.92-0.93 (about 1,100 km/h)",
+      "status": "estimated",
+      "note": "Extrapolated from MiG-17F data; interceptor-specific figures were not found."
+    },
+    "range": {
+      "value": "1,100-1,900 km",
+      "status": "estimated",
+      "evidence": [
+        [
+          "rm17",
+          "на высоте 10000 м: 1165 км / 1735 км с ПТБ"
+        ]
+      ],
+      "note": "Base MiG-17 practical range of 1,165-1,735 km at 10,000 m, adjusted for the heavier interceptor."
+    },
+    "engine": {
+      "value": "MiG-17P: 1× Klimov VK-1A; MiG-17PF/PFU: 1× Klimov VK-1F afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "All-weather fighter variant with a VK-1A engine"
+        ],
+        [
+          "m17",
+          "Improved MiG-17P with the VK-1F engine"
+        ]
+      ],
+      "note": "Combined from the variant list."
+    },
+    "firstFlight": {
+      "value": "1952-08-08",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rm17",
+          "Постройка «СП-7» завершилась в середине июля 1952, а первый полёт состоялся 8 августа."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm17",
+          "три автоматические пушки"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "2-4",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm17",
+          "Точки подвески: 2-4"
+        ],
+        [
+          "m17",
+          "four APU-4 launch rails for K-5 air-to-air missiles"
+        ]
+      ],
+      "note": "Station count of the MiG-17 family table; four launch rails on the PFU."
+    },
+    "loadout": {
+      "value": "MiG-17P/PF: up to 3× 23 mm NR-23 cannon (some PF with 1× 37 mm and 2× 23 mm); MiG-17PFU: 4× K-5 (RS-1U) missiles",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm17",
+          "это были либо одна Н-37Д и две НР-23, либо две или три НР-23"
+        ],
+        [
+          "rm17",
+          "МиГ-17ПФУ: МиГ-17П и МиГ-17ПФ, оснащённые РЛС РП-1У «Изумруд» и вооружённые четырьмя управляемыми ракетами РС-1УС (К-5)."
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "3-7 m²"
+    },
+    "built": {
+      "value": 893,
+      "status": "derived",
+      "evidence": [
+        [
+          "m17",
+          "225 MiG-17P and 668 MiG-17PF were built in the USSR by 1958"
+        ],
+        [
+          "rm17",
+          "начали оборудовать уже выпущенные МиГ-17ПФ системой С-1-У"
+        ]
+      ],
+      "note": "225 MiG-17P plus 668 MiG-17PF built in the USSR; PFU aircraft were conversions of these."
+    },
+    "builtScope": {
+      "value": "Soviet-built MiG-17P and MiG-17PF",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Albania",
+        "Bulgaria",
+        "China",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Hungary",
+        "Poland",
+        "Romania",
+        "Vietnam"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "rm17",
+          "60 МиГ-17Ф и 12 МиГ-17ПФ"
+        ],
+        [
+          "rm17",
+          "МиГ-17, МиГ-17Ф, МиГ-17ПФ, F-5 и FT-5"
+        ],
+        [
+          "rm17",
+          "J-5A (нелицензионная копия МиГ-17ПФ"
+        ]
+      ],
+      "note": "Bulgaria, China, Egypt, Hungary, Poland, Romania and Vietnam are documented for the PF variant; Albania, Czechoslovakia and East Germany are retained without variant-specific documentation, and further export users may exist."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-17-interceptors": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "derived",
+          "evidence": [
+            [
+              "rm17",
+              "характеристики «СП-7» приемлемы для его принятия на вооружение"
+            ],
+            [
+              "m17",
+              "The MiG-17P was the first Soviet radar-equipped interceptor to enter service"
+            ]
+          ],
+          "note": "The prototype was accepted after 1952 trials; service entry of the MiG-17P is given as 1953 and is inferred."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m17",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "The Soviet Union is a historical operator of the MiG-17."
+        },
+        "operatorRole": {
+          "value": "Radar-equipped all-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m17",
+              "The MiG-17P was the first Soviet radar-equipped interceptor to enter service"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-021": {
+      "tree": "soviet-russian",
+      "from": "mig-17-f",
+      "to": "mig-17-interceptors",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-17P, PF and PFU were radar-equipped all-weather variants of the MiG-17."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m17",
+          "Improved MiG-17P with the VK-1F engine and rear fuselage of the MiG-17F"
+        ],
+        [
+          "m17",
+          "all-weather fighters were produced with the RP-1 Izumrud radar and front air intake modifications"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m17": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-17&oldid=1391019974"
+    },
+    "rm17": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-17&oldid=156742243"
+    }
+  }
+}

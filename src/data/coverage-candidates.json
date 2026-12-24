@@ -8,15 +8,6 @@
       "label": "Replace erroneous F-86D/L identity with F-86K",
       "disposition": "placed",
       "rationale": "The French placement now binds to the existing F-86K identity and its F-86K configuration; the F-86D/L binding and relationship endpoint were corrected.",
-      "evidenceClaimIds": [
-        "claim-pl-french-air-force-f-86dl-designation",
-        "claim-pl-french-air-force-f-86dl-entryYear",
-        "claim-pl-french-air-force-f-86dl-serviceStatus",
-        "claim-pl-french-air-force-f-86dl-statusAsOf",
-        "claim-pl-french-air-force-f-86dl-role",
-        "claim-pl-french-air-force-f-86dl-eligibility",
-        "claim-pl-french-air-force-f-86dl-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-french-air-force-f-86dl"
@@ -27,7 +18,6 @@
       "label": "Meteor NF.11",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-french-air-force-meteor-nf11"
@@ -36,41 +26,37 @@
       "id": "cov-french-air-force-mirage-f1cr",
       "treeId": "french-air-force",
       "label": "Dassault Mirage F1CR",
-      "disposition": "unresolved",
-      "rationale": "Include: Mirage F1CR is a fighter-derived reconnaissance variant developed from the F1C-200 (1983).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production F1 reconnaissance variant in French service from 1983 (64 ordered).",
       "reviewStatus": "researched",
-      "notes": "Add direct_development Mirage F1C -> F1CR after placement."
+      "placementId": "pl-french-air-force-mirage-f1cr"
     },
     {
       "id": "cov-french-air-force-mirage-iiir",
       "treeId": "french-air-force",
       "label": "Dassault Mirage IIIR",
-      "disposition": "unresolved",
-      "rationale": "Include: Mirage IIIR is a production reconnaissance variant on the Mirage IIIE airframe (1963).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production reconnaissance variant (50 French aircraft).",
       "reviewStatus": "researched",
-      "notes": "Add direct_development Mirage IIIE -> IIIR after placement."
+      "placementId": "pl-french-air-force-mirage-iiir"
     },
     {
       "id": "cov-french-air-force-mirage-iiird",
       "treeId": "french-air-force",
       "label": "Dassault Mirage IIIRD",
-      "disposition": "unresolved",
-      "rationale": "Include: Mirage IIIRD is a distinct production reconnaissance variant with improved avionics (1968).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Distinct improved reconnaissance production batch (20); entry year estimated.",
       "reviewStatus": "researched",
-      "notes": "Add direct_development Mirage IIIR -> IIIRD after placement; first-flight date remains unverified."
+      "placementId": "pl-french-air-force-mirage-iiird"
     },
     {
       "id": "cov-french-air-force-rf-84f",
       "treeId": "french-air-force",
       "label": "Republic RF-84F Thunderflash",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-84F is a production fighter-derived reconnaissance variant operated by 33e ER from 1955.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-84F added as a new record with a French placement (1955).",
       "reviewStatus": "researched",
-      "notes": "Entry year 1955; retirement 1966 per packet."
+      "placementId": "pl-french-air-force-rf-84f"
     },
     {
       "id": "cov-french-air-force-scope-exclusions",
@@ -78,7 +64,6 @@
       "label": "Jaguar, Alpha Jet, Mirage IV, Navy-only, and prototype exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm Jaguar, Alpha Jet, Mirage IV, French Navy-only types and prototype/evaluation types as out of scope; record the exclusions in scope metadata.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Existing unresolved candidate closed by this recommendation."
     },
@@ -88,22 +73,6 @@
       "label": "Separate Mirage 2000N and Mirage 2000D identities",
       "disposition": "placed",
       "rationale": "The former combined Mirage 2000N/D record was replaced by distinct Mirage 2000N (retired nuclear strike) and Mirage 2000D (operational conventional strike) identities, each with its own configuration and explicit shared Mirage 2000 placeholder imagery.",
-      "evidenceClaimIds": [
-        "claim-pl-french-air-force-mirage-2000n-d-designation",
-        "claim-pl-french-air-force-mirage-2000n-d-entryYear",
-        "claim-pl-french-air-force-mirage-2000n-d-serviceStatus",
-        "claim-pl-french-air-force-mirage-2000n-d-statusAsOf",
-        "claim-pl-french-air-force-mirage-2000n-d-role",
-        "claim-pl-french-air-force-mirage-2000n-d-eligibility",
-        "claim-pl-french-air-force-mirage-2000n-d-operatorVariant",
-        "claim-pl-french-air-force-mirage-2000n-d-2-designation",
-        "claim-pl-french-air-force-mirage-2000n-d-2-entryYear",
-        "claim-pl-french-air-force-mirage-2000n-d-2-serviceStatus",
-        "claim-pl-french-air-force-mirage-2000n-d-2-statusAsOf",
-        "claim-pl-french-air-force-mirage-2000n-d-2-role",
-        "claim-pl-french-air-force-mirage-2000n-d-2-eligibility",
-        "claim-pl-french-air-force-mirage-2000n-d-2-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Placements covered: pl-french-air-force-mirage-2000n-d, pl-french-air-force-mirage-2000n-d-2. Variant-specific photography reuses shared family image pairs as explicit placeholders.",
       "placementId": "pl-french-air-force-mirage-2000n-d"
@@ -114,7 +83,6 @@
       "label": "French Vampire F.1 / FB.5 / FB.51",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-french-air-force-vampire"
@@ -123,11 +91,9 @@
       "id": "cov-german-air-force-canadair-sabre-mk6",
       "treeId": "german-air-force",
       "label": "Canadair Sabre Mk.6 identity split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by the existing German canadair-sabre-mk56 placement; no separate identity is needed.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-german-air-force-f-104g",
@@ -135,15 +101,6 @@
       "label": "German F-104G identity correction",
       "disposition": "placed",
       "rationale": "The German placement now binds to a dedicated German F-104G identity with its own configuration and shared F-104 family placeholder imagery.",
-      "evidenceClaimIds": [
-        "claim-pl-german-air-force-f-104ac-designation",
-        "claim-pl-german-air-force-f-104ac-entryYear",
-        "claim-pl-german-air-force-f-104ac-serviceStatus",
-        "claim-pl-german-air-force-f-104ac-statusAsOf",
-        "claim-pl-german-air-force-f-104ac-role",
-        "claim-pl-german-air-force-f-104ac-eligibility",
-        "claim-pl-german-air-force-f-104ac-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-german-air-force-f-104ac"
@@ -154,15 +111,6 @@
       "label": "German F-4F Phantom II identity split",
       "disposition": "placed",
       "rationale": "The German F-4F placement now binds to a dedicated F-4F identity and configuration with explicit shared F-4 placeholder imagery.",
-      "evidenceClaimIds": [
-        "claim-pl-german-air-force-f-4-series-2-designation",
-        "claim-pl-german-air-force-f-4-series-2-entryYear",
-        "claim-pl-german-air-force-f-4-series-2-serviceStatus",
-        "claim-pl-german-air-force-f-4-series-2-statusAsOf",
-        "claim-pl-german-air-force-f-4-series-2-role",
-        "claim-pl-german-air-force-f-4-series-2-eligibility",
-        "claim-pl-german-air-force-f-4-series-2-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-german-air-force-f-4-series-2"
@@ -173,7 +121,6 @@
       "label": "F-4F ICE / KWS-LV systems split",
       "disposition": "excluded",
       "rationale": "Exclude as a separate placement: F-4F ICE/KWS-LV was a mid-life upgrade of existing F-4Fs; retain it as configuration/operatorVariant text on the 1973 F-4F placement.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No separate airframe identity is created."
     },
@@ -183,7 +130,6 @@
       "label": "Quadriga, T5, EK, and F-35A ordered/planned dispositions",
       "disposition": "excluded",
       "rationale": "Exclude ordered/planned F-35A, Quadriga/Tranche 4, Tranche 5 and Eurofighter EK as not operationally fielded at the 2026-07-27 asOf date; revisit at refresh.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "As-of-date decision; the packet cites a source dated later than asOf, so recheck current status at the next refresh."
     },
@@ -191,31 +137,26 @@
       "id": "cov-german-air-force-g91r3",
       "treeId": "german-air-force",
       "label": "Fiat G.91R/3 identity split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The existing German fiat-g91r placement already represents the G.91R/3.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-german-air-force-mig-29g",
       "treeId": "german-air-force",
       "label": "MiG-29G operator-specific identity",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by the existing German placement of mig-29-912-913, displayed as MiG-29G.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-german-air-force-rf-104g",
       "treeId": "german-air-force",
       "label": "German RF-104G Starfighter",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-104G is a distinct production reconnaissance variant requiring its own identity/configuration (1963).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a new reconnaissance record linked to the F-104G.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1963; keep TF-104G trainer excluded."
+      "placementId": "pl-german-air-force-rf-104g"
     },
     {
       "id": "cov-german-air-force-rf-4e",
@@ -223,15 +164,6 @@
       "label": "German RF-4E Phantom II",
       "disposition": "placed",
       "rationale": "The German reconnaissance Phantom placement now binds to the dedicated RF-4E identity shared with the JASDF placement, using its own RF-4E configuration and explicit shared F-4 placeholder imagery.",
-      "evidenceClaimIds": [
-        "claim-pl-german-air-force-f-4-series-designation",
-        "claim-pl-german-air-force-f-4-series-entryYear",
-        "claim-pl-german-air-force-f-4-series-serviceStatus",
-        "claim-pl-german-air-force-f-4-series-statusAsOf",
-        "claim-pl-german-air-force-f-4-series-role",
-        "claim-pl-german-air-force-f-4-series-eligibility",
-        "claim-pl-german-air-force-f-4-series-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-german-air-force-f-4-series"
@@ -240,11 +172,10 @@
       "id": "cov-german-air-force-rf-84f",
       "treeId": "german-air-force",
       "label": "Republic RF-84F Thunderflash",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-84F is a production reconnaissance variant operated by the Luftwaffe from 1956 to 1966.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-84F German placement (1956).",
       "reviewStatus": "researched",
-      "notes": "Entry year 1956; add a dedicated identity/configuration."
+      "placementId": "pl-german-air-force-rf-84f"
     },
     {
       "id": "cov-german-air-force-scope-exclusions",
@@ -252,7 +183,6 @@
       "label": "Tornado, Alpha Jet, NVA, Marineflieger, and prototype exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm Tornado IDS/ECR, Alpha Jet, non-MiG-29 NVA types, Marineflieger aircraft and prototypes such as the VJ 101 as out of scope, and record them in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "MiG-29 remains with identity/year corrections; naval aircraft belong to a separate service."
     },
@@ -260,41 +190,37 @@
       "id": "cov-indian-air-force-gnat-f1",
       "treeId": "indian-air-force",
       "label": "Folland Gnat F.1 identity split",
-      "disposition": "unresolved",
-      "rationale": "Include: split the Gnat F.1 placement (1958) from the Ajeet; keep one Gnat identity and record HAL licence production in operatorVariant.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Covered by the existing Gnat placement, narrowed to the Gnat F.1.",
       "reviewStatus": "researched",
-      "notes": "No separate Folland versus HAL Gnat nodes are needed."
+      "placementId": "pl-indian-air-force-gnat-ajeet"
     },
     {
       "id": "cov-indian-air-force-hal-ajeet",
       "treeId": "indian-air-force",
       "label": "HAL Ajeet identity split",
-      "disposition": "unresolved",
-      "rationale": "Include: add HAL Ajeet (1977) as a separate placement; confirm the earliest operational-unit date under the entryYear rule (first squadron conversion 1983).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a separate record derived from the Gnat F.1.",
       "reviewStatus": "researched",
-      "notes": "Medium confidence; add derived_from Gnat F.1 -> HAL Ajeet after placement."
+      "placementId": "pl-indian-air-force-hal-ajeet"
     },
     {
       "id": "cov-indian-air-force-mig-21fl-type-77",
       "treeId": "indian-air-force",
       "label": "MiG-21FL Type 77",
-      "disposition": "unresolved",
-      "rationale": "Include: MiG-21FL Type 77 (1966) is the mainstay production variant and closes a major lineage gap.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Distinct Indian variant built in quantity (205 HAL aircraft) and in service until 2013.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1966; retired December 2013."
+      "placementId": "pl-indian-air-force-mig-21fl"
     },
     {
       "id": "cov-indian-air-force-mig-21m-mf-type-96",
       "treeId": "indian-air-force",
       "label": "MiG-21M/MF Type 96",
-      "disposition": "unresolved",
-      "rationale": "Include: MiG-21M/MF Type 96 (1973) is a materially distinct multirole step between the FL and bis.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Distinct four-pylon multirole variant, 158 built by HAL from 1973.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1973; record combined Soviet-supplied MF and HAL-built M totals."
+      "placementId": "pl-indian-air-force-mig-21m-mf"
     },
     {
       "id": "cov-indian-air-force-mig-21pf",
@@ -302,7 +228,6 @@
       "label": "MiG-21PF Type 76",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-indian-air-force-mig-21pf"
@@ -311,31 +236,27 @@
       "id": "cov-indian-air-force-mig-25r",
       "treeId": "indian-air-force",
       "label": "MiG-25R identity correction",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The Indian aircraft were MiG-25RBK reconnaissance-bombers, covered by the existing RB-family placement (display name corrected to MiG-25RBK Garuda).",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-indian-air-force-mig-27upg",
       "treeId": "indian-air-force",
       "label": "MiG-27UPG",
-      "disposition": "unresolved",
-      "rationale": "Include: MiG-27UPG (2006) as a separate upgraded placement, consistent with the MiG-21 Bison and MiG-29UPG treatment; alternatively rename the existing placement only if upgrade-split policy changes.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a separate upgraded aircraft (mig-27upg), consistent with the MiG-21 Bison and MiG-29UPG treatment.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from MiG-27ML -> MiG-27UPG after placement."
+      "placementId": "pl-indian-air-force-mig-27upg"
     },
     {
       "id": "cov-indian-air-force-mirage-2000i-ti",
       "treeId": "indian-air-force",
       "label": "Mirage 2000I/TI",
-      "disposition": "unresolved",
-      "rationale": "Include: split Mirage 2000I/TI (2015) from the baseline Mirage 2000H/TH (1985).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Material upgrade of the Indian fleet, first delivered 2015.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from Mirage 2000H/TH -> Mirage 2000I/TI after placement."
+      "placementId": "pl-indian-air-force-mirage-2000i-ti"
     },
     {
       "id": "cov-indian-air-force-spitfire-tempest-scope",
@@ -343,7 +264,6 @@
       "label": "Spitfire XVIII and Tempest II start-date adjudication",
       "disposition": "excluded",
       "rationale": "Exclude Spitfire XVIII and Tempest II under the recommended jet-era boundary; keep eraLabel 1948 and state the boundary in scope.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Piston-era RIAF types; reopen only under a piston-inclusive policy."
     },
@@ -351,21 +271,19 @@
       "id": "cov-indian-air-force-su-30k",
       "treeId": "indian-air-force",
       "label": "Su-30K / initial MK-I batches",
-      "disposition": "unresolved",
-      "rationale": "Include: add the initial Su-30K/Su-30MK batches (1997; retired c. 2007).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added an Indian placement for the initial Su-30K batches on the existing su-30-k record.",
       "reviewStatus": "researched",
-      "notes": "Add operational_replacement Su-30K -> Su-30MKI after placement."
+      "placementId": "pl-indian-air-force-su-30-k"
     },
     {
       "id": "cov-indian-air-force-vampire-nf54",
       "treeId": "indian-air-force",
       "label": "Vampire NF.54",
-      "disposition": "unresolved",
-      "rationale": "Include: Vampire NF.54 night fighter (1953 per official IAF history; 1954 is a source variant).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "NF.54 added as a placement of the NF.10 night-fighter record; 1953 entry kept as an estimate given the 1953/1954 source conflict.",
       "reviewStatus": "researched",
-      "notes": "Record the 1953 versus 1954 source conflict and use 1953 with a note per the official history."
+      "placementId": "pl-indian-air-force-vampire-nf54"
     },
     {
       "id": "cov-indian-air-force-vampire-pr55",
@@ -373,7 +291,6 @@
       "label": "Vampire PR.55",
       "disposition": "excluded",
       "rationale": "Exclude: Vampire PR.55 was converted from T.55 trainer airframes rather than directly from a fighter airframe; trainer-line derivatives are excluded under the recommended consistent rule.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit only if the owner admits trainer-derived reconnaissance aircraft (No. 101 Squadron from 1957)."
     },
@@ -381,11 +298,9 @@
       "id": "cov-israeli-air-force-barak-generations",
       "treeId": "israeli-air-force",
       "label": "F-16 Barak I Block 30 and Barak II Block 40 splits",
-      "disposition": "unresolved",
-      "rationale": "Include: split F-16C/D Block 30 Barak I (1987) and Block 40 Barak II (1991).",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "Block 40 introduced material airframe, landing-gear and avionics changes per packet."
+      "disposition": "excluded",
+      "rationale": "The Block 30 and Block 40 Barak generations remain covered by the existing Israeli F-16C/D placement, whose variant text names both.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-israeli-air-force-f-15ia",
@@ -393,7 +308,6 @@
       "label": "F-15IA planned-not-operational disposition",
       "disposition": "excluded",
       "rationale": "Exclude: F-15IA is planned procurement only, with no aircraft built or fielded at the snapshot; revisit when deliveries begin.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Fails the real-production rule; carry forward."
     },
@@ -401,41 +315,37 @@
       "id": "cov-israeli-air-force-kfir-generations",
       "treeId": "israeli-air-force",
       "label": "Kfir C.1 / C.2 / C.7 material splits",
-      "disposition": "unresolved",
-      "rationale": "Include: split the Kfir family into C.1 (1975), C.2 (1976) and C.7 (1983) as materially distinct variants.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Kfir split into C.1 (existing placement), C.2 and C.7 (pl-israeli-air-force-iai-kfir-c7).",
       "reviewStatus": "researched",
-      "notes": "Keep C.1 as the 1975 anchor."
+      "placementId": "pl-israeli-air-force-iai-kfir-c2"
     },
     {
       "id": "cov-israeli-air-force-kurnass-2000",
       "treeId": "israeli-air-force",
       "label": "Kurnass 2000 material modernization",
-      "disposition": "unresolved",
-      "rationale": "Include: Kurnass 2000 (1989) as a separate converted F-4E strike variant.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The Kurnass 2000 was a material F-4E modernisation that entered service in 1989 and is added with a converted_from link.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from from the appropriate F-4E identity after the F-4 split."
+      "placementId": "pl-israeli-air-force-f-4e-kurnass-2000"
     },
     {
       "id": "cov-israeli-air-force-meteor-f8-fr9-nf13",
       "treeId": "israeli-air-force",
       "label": "Split Meteor F.8, FR.9, and NF.13",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Split: F.8 stays on the existing placement, NF.13 is placed on the night-fighter record and FR.9 as pl-israeli-air-force-meteor-fr9.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-israeli-air-force-meteor-nf13"
     },
     {
       "id": "cov-israeli-air-force-mirage-recce",
       "treeId": "israeli-air-force",
       "label": "Mirage IIIRJ / IIICJ(R) reconnaissance identity",
-      "disposition": "unresolved",
-      "rationale": "Include: Mirage IIICJ(R)/IIIRJ reconnaissance variant (1964; medium confidence on designations and conversion counts).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Two IIICJ aircraft converted to IIIRJ, received 1964.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from Mirage IIIC -> IIICJ(R) after placement."
+      "placementId": "pl-israeli-air-force-mirage-iiirj"
     },
     {
       "id": "cov-israeli-air-force-piston-boundary",
@@ -443,7 +353,6 @@
       "label": "S.199, Spitfire, P-51D, and Mosquito jet-era boundary adjudication",
       "disposition": "excluded",
       "rationale": "Exclude S.199, Spitfire, P-51D and Mosquito under the recommended jet-era boundary and keep eraLabel 1953.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Pre-jet piston types; reopen only under a piston-inclusive policy."
     },
@@ -451,21 +360,19 @@
       "id": "cov-israeli-air-force-rf-4e",
       "treeId": "israeli-air-force",
       "label": "Israeli RF-4E reconnaissance Phantom",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-4E Oref reconnaissance Phantom (1971) within fighter-derived reconnaissance scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The RF-4E served the Israeli Air Force until 2004 and is placed on the existing rf-4e record.",
       "reviewStatus": "researched",
-      "notes": "Add derived_from from the F-4 family after the identity split."
+      "placementId": "pl-israeli-air-force-rf-4e"
     },
     {
       "id": "cov-israeli-air-force-super-mystere-saar",
       "treeId": "israeli-air-force",
       "label": "Super Mystère Sa’ar conversion",
-      "disposition": "unresolved",
-      "rationale": "Include: Super Mystère Sa'ar re-engined conversion (1969) as a separate strike variant.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Re-engined J52 strike conversion of the Super Mystère B2.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from Super Mystère B2 -> Sa'ar after placement."
+      "placementId": "pl-israeli-air-force-super-mystere-saar"
     },
     {
       "id": "cov-israeli-air-force-vautour-iin",
@@ -473,7 +380,6 @@
       "label": "Vautour IIN all-weather interceptor",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-israeli-air-force-vautour-iin"
@@ -484,7 +390,6 @@
       "label": "Vautour reconnaissance and EW configurations",
       "disposition": "excluded",
       "rationale": "Exclude: Vautour IIBR reconnaissance conversions derive from the IIB bomber and IAF EW Vautours were one-off fits rather than production fighter variants.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit if bomber-derived derivatives or one-off EW fits are later admitted."
     },
@@ -492,21 +397,18 @@
       "id": "cov-italian-air-force-f-104s-generations",
       "treeId": "italian-air-force",
       "label": "F-104S / ASA / ASA-M generation split",
-      "disposition": "unresolved",
-      "rationale": "Include: split F-104S (1969), F-104S ASA (1989) and F-104S ASA-M (1998) as materially distinct variants with variant_of edges.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "ASA-M first operational delivery date is less firmly documented; verify before publication."
+      "disposition": "excluded",
+      "rationale": "The combined F-104S, ASA and ASA/M placement covers these upgrade generations.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-italian-air-force-g-91y",
       "treeId": "italian-air-force",
       "label": "Fiat G.91Y",
-      "disposition": "unresolved",
-      "rationale": "Include: G.91Y is a production twin-engine fighter-bomber/reconnaissance derivative operated by the AMI (1970).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a twin-engine derivative of the G.91.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1970; withdrawn 1994."
+      "placementId": "pl-italian-air-force-fiat-g91y"
     },
     {
       "id": "cov-italian-air-force-piston-boundary",
@@ -514,7 +416,6 @@
       "label": "P-38, P-47D, and P-51D jet-era boundary adjudication",
       "disposition": "excluded",
       "rationale": "Exclude piston-era P-38/F-5, P-47D/F-47D and P-51D/F-51D under the recommended jet-era boundary and state that boundary in scope.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "A piston-inclusive reading would require eraLabel 1947—PRESENT and is not recommended."
     },
@@ -522,21 +423,19 @@
       "id": "cov-italian-air-force-rf-104g",
       "treeId": "italian-air-force",
       "label": "Lockheed RF-104G Starfighter",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-104G is a production fighter-derived reconnaissance variant (20 operated); verify the 1970 versus 1963 entry year and 1993 versus 1997 retirement year.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Placed using the shared RF-104G record.",
       "reviewStatus": "researched",
-      "notes": "Unit history places the first three aircraft at 28º Gruppo on 27 February 1970; resolve the source conflict before promotion."
+      "placementId": "pl-italian-air-force-rf-104g"
     },
     {
       "id": "cov-italian-air-force-rf-84f",
       "treeId": "italian-air-force",
       "label": "Republic RF-84F Thunderflash",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-84F is a production fighter-derived reconnaissance variant (78 operated); the entry-year conflict between 1954 and 1956 must be resolved.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-84F Italian placement; 1956 used because the 1954 alternative was not confirmed.",
       "reviewStatus": "researched",
-      "notes": "Use 1954 if first assignment to the operational reconnaissance wing counts, otherwise 1956; confirm against primary/AMI records."
+      "placementId": "pl-italian-air-force-rf-84f"
     },
     {
       "id": "cov-italian-air-force-rt-33a",
@@ -544,7 +443,6 @@
       "label": "Lockheed RT-33A Shooting Star",
       "disposition": "excluded",
       "rationale": "Exclude: RT-33A is a reconnaissance variant of the T-33 trainer lineage and is excluded under the trainer-derivative rule consistently with the other trees.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit only if the owner widens scope to trainer-derived reconnaissance."
     },
@@ -554,7 +452,6 @@
       "label": "Tornado IDS/ECR and AMX explicit exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: Tornado IDS/ECR and AMX/AMX-T are dedicated strike/attack/trainer types not derived from fighter airframes; name them in scope.excludedRoles.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "The Tornado ADV fighter line remains retained."
     },
@@ -564,7 +461,6 @@
       "label": "Mitsubishi F-1",
       "disposition": "excluded",
       "rationale": "Exclude: Mitsubishi F-1 is a strike/attack derivative of the T-2 trainer rather than a fighter airframe; trainer-derived attack types are excluded under the strict rule.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit only if the owner admits trainer-derived support fighters."
     },
@@ -574,7 +470,6 @@
       "label": "Modernized F-15J configuration or identity adjudication",
       "disposition": "excluded",
       "rationale": "Exclude as a separate placement: J-MSIP and later modernized F-15J aircraft are production-standard or in-service upgrades within the existing F-15J/DJ fleet at 1981; describe them in operatorVariant.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No new aircraft node."
     },
@@ -584,15 +479,6 @@
       "label": "F-4EJ Phantom II identity split",
       "disposition": "placed",
       "rationale": "The JASDF F-4EJ placement now binds to a dedicated F-4EJ identity and configuration with explicit shared F-4 placeholder imagery; Kai modernization remains separately tracked.",
-      "evidenceClaimIds": [
-        "claim-pl-japanese-air-self-defense-force-f-4-series-designation",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-entryYear",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-serviceStatus",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-statusAsOf",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-role",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-eligibility",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-japanese-air-self-defense-force-f-4-series"
@@ -601,11 +487,10 @@
       "id": "cov-japanese-air-self-defense-force-f-4ej-kai",
       "treeId": "japanese-air-self-defense-force",
       "label": "F-4EJ Kai Phantom II",
-      "disposition": "unresolved",
-      "rationale": "Include: F-4EJ Kai (1989) as a separate placement; it was the actual aircraft replaced by the F-35A.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The F-4EJ Kai entered service in 1989 as a materially modernised Phantom.",
       "reviewStatus": "researched",
-      "notes": "90 converted, retired 2020-21; add F-4EJ -> F-4EJ Kai variant_of and F-4EJ Kai -> F-35A replacement links after placement."
+      "placementId": "pl-japanese-air-self-defense-force-f-4ej-kai"
     },
     {
       "id": "cov-japanese-air-self-defense-force-rf-4e",
@@ -613,15 +498,6 @@
       "label": "RF-4E Phantom II identity split",
       "disposition": "placed",
       "rationale": "The JASDF RF-4E placement now binds to the dedicated RF-4E identity and configuration with explicit shared F-4 placeholder imagery.",
-      "evidenceClaimIds": [
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-designation",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-entryYear",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-serviceStatus",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-statusAsOf",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-role",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-eligibility",
-        "claim-pl-japanese-air-self-defense-force-f-4-series-2-operatorVariant"
-      ],
       "reviewStatus": "accepted",
       "notes": "Variant-specific photography reuses a shared family image pair as an explicit placeholder.",
       "placementId": "pl-japanese-air-self-defense-force-f-4-series-2"
@@ -630,21 +506,19 @@
       "id": "cov-japanese-air-self-defense-force-rf-4ej",
       "treeId": "japanese-air-self-defense-force",
       "label": "RF-4EJ / RF-4EJ Kai",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-4EJ/RF-4EJ Kai is a production reconnaissance conversion of the F-4EJ (1992) within scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Fifteen F-4EJ were converted to RF-4EJ reconnaissance aircraft.",
       "reviewStatus": "researched",
-      "notes": "15 converted, retired 2020; add F-4EJ -> RF-4EJ variant_of after placement."
+      "placementId": "pl-japanese-air-self-defense-force-rf-4ej"
     },
     {
       "id": "cov-japanese-air-self-defense-force-rf-86f",
       "treeId": "japanese-air-self-defense-force",
       "label": "RF-86F Sabre",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-86F is a production fighter-derived reconnaissance variant (1961).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-86F added with JASDF placement (1962 conversion per source); RF-86F to RF-4E link not added because it belongs to the rf-4e record.",
       "reviewStatus": "researched",
-      "notes": "Delivered November 1961-March 1962, retired 1977-79; add RF-86F -> RF-4E replacement link."
+      "placementId": "pl-japanese-air-self-defense-force-rf-86f"
     },
     {
       "id": "cov-pakistan-air-force-a5c",
@@ -652,7 +526,6 @@
       "label": "Nanchang A-5C fighter-derived strike aircraft",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-pakistan-air-force-a5c"
@@ -663,7 +536,6 @@
       "label": "Canadair CL-13B Sabre Mk 6",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-pakistan-air-force-canadair-sabre-mk6"
@@ -672,41 +544,34 @@
       "id": "cov-pakistan-air-force-f16-mlu",
       "treeId": "pakistan-air-force",
       "label": "Pakistan F-16A/B MLU material modernization",
-      "disposition": "unresolved",
-      "rationale": "Include: F-16A/B Block 15 MLU (2012) as a separate material modernization placement; alternatively document it as an explicit configuration if upgrade-split policy changes.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "Add variant_of f-16ab -> MLU after placement."
+      "disposition": "excluded",
+      "rationale": "The Mid-Life Update is documented as a configuration of the existing Pakistani F-16A/B placement.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-pakistan-air-force-f7p",
       "treeId": "pakistan-air-force",
       "label": "Chengdu F-7P/MP Airguard",
-      "disposition": "unresolved",
-      "rationale": "Include: F-7P/F-7MP (1988 first delivery; medium confidence versus 1990 squadron re-equipment).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added F-7P/MP (20 delivered July 1988, 40 from September 1989).",
       "reviewStatus": "researched",
-      "notes": "Record the first-delivery convention and add operational_replacement j-6 -> F-7P after placement."
+      "placementId": "pl-pakistan-air-force-f-7p"
     },
     {
       "id": "cov-pakistan-air-force-f7pg",
       "treeId": "pakistan-air-force",
       "label": "Chengdu F-7PG operator-specific identity",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by pl-pakistan-air-force-j-7e-g, which displays F-7PG.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-pakistan-air-force-j10ce",
       "treeId": "pakistan-air-force",
       "label": "Pakistan J-10CE operator-specific identity",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by pl-pakistan-air-force-j-10c, which displays J-10CE.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-pakistan-air-force-jf-17-block-iii",
@@ -714,7 +579,6 @@
       "label": "JF-17 Block III",
       "disposition": "placed",
       "rationale": "Added JF-17 Block III as a separate pending-image identity with current manufacturer facts and operator placement evidence.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "placementId": "pl-pakistan-air-force-jf-17-block-iii-paf"
     },
@@ -722,41 +586,36 @@
       "id": "cov-pakistan-air-force-jf17-blocks",
       "treeId": "pakistan-air-force",
       "label": "Split JF-17 Block I, Block II, and Block III",
-      "disposition": "unresolved",
-      "rationale": "Include: split JF-17 Block I (2010) and Block II (2015); Block III (2023) is already placed.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "Preserve the placed Block III candidate and add variant_of/direct_development links after the split."
+      "disposition": "excluded",
+      "rationale": "Block I/II are covered by the existing JF-17 Block I/II placement and Block III has its own record.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-pakistan-air-force-mirage-recon",
       "treeId": "pakistan-air-force",
       "label": "Mirage IIIRP/RP2 reconnaissance identities",
-      "disposition": "unresolved",
-      "rationale": "Include: Mirage IIIRP/IIRP2 reconnaissance variants; 1968 is proposed with medium confidence.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "IIIRP and IIIRP2 reconnaissance aircraft (13).",
       "reviewStatus": "researched",
-      "notes": "Verify the first IIIRP delivery year within 1968-1971; add derived_from Mirage IIIE -> IIIRP."
+      "placementId": "pl-pakistan-air-force-mirage-iiirp"
     },
     {
       "id": "cov-pakistan-air-force-mirage-rose",
       "treeId": "pakistan-air-force",
       "label": "Mirage III ROSE I and Mirage 5 ROSE II/III material modernizations",
-      "disposition": "unresolved",
-      "rationale": "Include three material ROSE variants: Mirage IIIO ROSE I (1996), Mirage 5F ROSE II (2001) and Mirage 5F ROSE III (2007).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Three ROSE variants placed (also pl-pakistan-air-force-mirage-5f-rose-2 and -rose-3).",
       "reviewStatus": "researched",
-      "notes": "Ex-RAAF IIIO and ex-French 5F airframes are distinct from the IIIEP and 5PA; record operatorVariant."
+      "placementId": "pl-pakistan-air-force-mirage-iiio-rose-1"
     },
     {
       "id": "cov-pakistan-air-force-mirage5pa-generations",
       "treeId": "pakistan-air-force",
       "label": "Mirage 5PA/PA2/PA3 operator-specific material identities",
-      "disposition": "unresolved",
-      "rationale": "Include: split Mirage 5PA2 (1981) and 5PA3 (1982) as materially distinct land-attack and anti-ship variants.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "5PA2 and 5PA3 placed separately (also pl-pakistan-air-force-mirage-5pa3).",
       "reviewStatus": "researched",
-      "notes": "Link variant_of from Mirage 5PA; sources vary on counts and exact dates."
+      "placementId": "pl-pakistan-air-force-mirage-5pa2"
     },
     {
       "id": "cov-pakistan-air-force-rt33a",
@@ -764,7 +623,6 @@
       "label": "Lockheed RT-33A reconnaissance aircraft",
       "disposition": "excluded",
       "rationale": "Exclude: RT-33A is a reconnaissance variant of the T-33 trainer lineage rather than a fighter-airframe derivative.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit only if trainer-derived reconnaissance is admitted."
     },
@@ -774,7 +632,6 @@
       "label": "Explicit bomber, trainer, donor-airframe, evaluation, and proposed-aircraft exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm B-57 bomber, T-33/FT-6/FT-7/FT-7P/K-8 trainers, transports, ex-Libyan Mirage 5 donor airframes and evaluation/offered types, and record them in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Scope-boundary exclusions."
     },
@@ -782,11 +639,10 @@
       "id": "cov-pakistan-air-force-tempest-fury-attacker",
       "treeId": "pakistan-air-force",
       "label": "Tempest II, Fury FB.60, and Attacker FB.50 start-boundary aircraft",
-      "disposition": "unresolved",
-      "rationale": "Include Attacker FB.50 (1951) as the first PAF jet fighter; exclude Tempest II and Fury FB.60 as piston-era under the recommended jet-era boundary; move eraLabel to 1951.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The jet Attacker was added; the piston-engined Tempest and Fury were left out.",
       "reviewStatus": "researched",
-      "notes": "The existing candidate spans both rulings: it remains unresolved for the Attacker placement while Tempest/Fury are excluded. Its historical grouped label is retained."
+      "placementId": "pl-pakistan-air-force-supermarine-attacker"
     },
     {
       "id": "cov-pl-french-air-force-f-100-series",
@@ -795,7 +651,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-f-100-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -805,7 +660,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-f-84bcdeg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -815,7 +669,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-f-84f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -825,7 +678,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-f-86dl",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -835,7 +687,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-2000-5f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -845,7 +696,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-2000c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -855,7 +705,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-2000n-d",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -865,7 +714,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-2000n-d-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -875,7 +723,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-5f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -885,7 +732,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-f1c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -895,7 +741,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-f1ct",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -905,7 +750,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-iiic",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -915,7 +759,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mirage-iiie",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -925,7 +768,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mistral-se535",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -935,7 +777,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mystere-ii",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -945,7 +786,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-mystere-iv",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -955,7 +795,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-ouragan",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -965,7 +804,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-rafale-c-b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -975,7 +813,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-super-mystere-b2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -985,7 +822,6 @@
       "disposition": "placed",
       "placementId": "pl-french-air-force-vautour-iin",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -995,7 +831,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-canadair-sabre-mk56",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1005,7 +840,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-eurofighter-luftwaffe",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1015,7 +849,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-f-104ac",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1025,7 +858,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-f-4-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1035,7 +867,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-f-4-series-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1045,7 +876,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-f-84f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1055,7 +885,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-f-86k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1065,7 +894,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-fiat-g91r",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1075,7 +903,6 @@
       "disposition": "placed",
       "placementId": "pl-german-air-force-mig-29-912-913",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1085,7 +912,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-gnat-ajeet",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1095,7 +921,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-hf-24-marut",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1105,7 +930,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-hunter-fighter",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1115,7 +939,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-21-f-f13",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1125,7 +948,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-21-smt-bis",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1135,7 +957,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-21bison",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1145,7 +966,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-23b-bn",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1155,7 +975,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-23m",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1165,7 +984,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-25rb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1175,7 +993,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-27-md",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1185,7 +1002,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-29-912-913",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1195,7 +1011,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mig-29smt-ubt-upg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1205,7 +1020,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mirage-2000h",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1215,7 +1029,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-mystere-iv",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1225,7 +1038,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-ouragan",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1235,7 +1047,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-rafale-eh-dh",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1245,7 +1056,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-su-30mki-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1255,7 +1065,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-su-7b-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1265,7 +1074,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-tejas-mk1",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1275,7 +1083,6 @@
       "disposition": "placed",
       "placementId": "pl-indian-air-force-vampire-f-fb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1285,7 +1092,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-15ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1295,7 +1101,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-15cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1305,7 +1110,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-15i",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1315,7 +1119,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-16ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1325,7 +1128,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-16cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1335,7 +1137,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-16i",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1345,7 +1146,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-35i",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1355,7 +1155,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-f-4-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1365,7 +1164,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-iai-kfir",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1375,7 +1173,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-iai-nesher",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1385,7 +1182,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-meteor-f-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1395,7 +1191,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-mirage-iiic",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1405,7 +1200,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-mystere-iv",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1415,7 +1209,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-ouragan",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1425,7 +1218,6 @@
       "disposition": "placed",
       "placementId": "pl-israeli-air-force-super-mystere-b2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1435,7 +1227,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-eurofighter-ami",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1445,7 +1236,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-104g-italy",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1455,7 +1245,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-104s-asa",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1465,7 +1254,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-16ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1475,7 +1263,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-35a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1485,7 +1272,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-35b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1495,7 +1281,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-84bcdeg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1505,7 +1290,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-84f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1515,7 +1299,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1525,7 +1308,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-f-86k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1535,7 +1317,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-fiat-g91r",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1545,7 +1326,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-tornado-f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1555,7 +1335,6 @@
       "disposition": "placed",
       "placementId": "pl-italian-air-force-vampire-f-fb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1565,7 +1344,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-104j",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1575,7 +1353,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-15j",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1585,7 +1362,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-35a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1595,7 +1371,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-35b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1605,7 +1380,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-4-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1615,7 +1389,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-4-series-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1625,7 +1398,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1635,7 +1407,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-f-86dl",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1645,7 +1416,6 @@
       "disposition": "placed",
       "placementId": "pl-japanese-air-self-defense-force-mitsubishi-f2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1655,7 +1425,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-f-104ac",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1665,7 +1434,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-f-16ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1675,7 +1443,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-f-16cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1685,7 +1452,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1695,7 +1461,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-j-10c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1705,7 +1470,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-j-6",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1715,7 +1479,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-j-7e-g",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1725,7 +1488,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-jf-17",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1735,7 +1497,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-mirage-5f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1745,7 +1506,6 @@
       "disposition": "placed",
       "placementId": "pl-pakistan-air-force-mirage-iiie",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1755,7 +1515,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-10a-as",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1765,7 +1524,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-10b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1775,7 +1533,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-10c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1785,7 +1542,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-11a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1795,7 +1551,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-11b-bs",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1805,7 +1560,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-16",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1815,7 +1569,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-16d",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1825,7 +1578,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-20-a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1835,7 +1587,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-5",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1845,7 +1596,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-6",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1855,7 +1605,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-7-i-ii",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1865,7 +1614,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-7c-d",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1875,7 +1623,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-7e-g",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1885,7 +1632,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-8-i-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1895,7 +1641,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-j-8ii-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1905,7 +1650,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-mig-15-bis",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1915,7 +1659,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-mig-21-f-f13",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1925,7 +1668,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-q-5-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1935,7 +1677,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-su-27-spub",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1945,7 +1686,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-su-30mkk-mk2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1955,7 +1695,6 @@
       "disposition": "placed",
       "placementId": "pl-plaaf-su-35s-sk",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1965,9 +1704,6 @@
       "disposition": "placed",
       "placementId": "pl-rcaf-cf-188",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-rcaf-cf-188-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -1977,7 +1713,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-100-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1987,7 +1722,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-104ac",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -1997,7 +1731,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-16ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2007,7 +1740,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-16ab-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2017,7 +1749,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-5ae",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2027,7 +1758,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-5ef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2037,7 +1767,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-84bcdeg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2047,7 +1776,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2057,7 +1785,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-ck-1",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2067,7 +1794,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-mirage-2000-5ei",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2077,7 +1803,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-15k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2087,7 +1812,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-16cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2097,7 +1821,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-35a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2107,7 +1830,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-4-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2117,7 +1839,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-4-series-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2127,7 +1848,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-5ae",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2137,7 +1857,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-5ef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2147,7 +1866,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2157,7 +1875,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-f-86dl",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2167,7 +1884,6 @@
       "disposition": "placed",
       "placementId": "pl-republic-of-korea-air-force-kf-16",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2177,7 +1893,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-canadair-sabre-raf",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2187,7 +1902,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-f-35b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2197,7 +1911,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-hunter-fighter",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2207,7 +1920,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-javelin",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2217,7 +1929,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-lightning-f-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2227,7 +1938,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-meteor-f-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2237,7 +1947,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-meteor-nf",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2247,7 +1956,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-phantom-f3",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2257,7 +1965,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-phantom-fg1",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2267,7 +1974,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-phantom-fgr2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2277,7 +1983,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-swift-fighter",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2287,7 +1992,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-tornado-f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2297,7 +2001,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-typhoon-f2-fgr4",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2307,7 +2010,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-vampire-f-fb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2317,7 +2019,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-vampire-nf10",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2327,7 +2028,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-venom-fb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2337,7 +2037,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-air-force-venom-nf",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2347,9 +2046,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-canadair-sabre-rcaf",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-canadair-sabre-rcaf-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2359,9 +2055,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-cf-100",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-cf-100-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2371,9 +2064,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-cf-101",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-cf-101-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2383,9 +2073,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-cf-104",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-cf-104-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2395,9 +2082,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-cf-5",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-cf-5-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2407,9 +2091,6 @@
       "disposition": "placed",
       "placementId": "pl-royal-canadian-air-force-vampire-f-fb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-canadian-air-force-vampire-f-fb-eligibility"
-      ],
       "reviewStatus": "accepted"
     },
     {
@@ -2419,7 +2100,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-la-15",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2429,7 +2109,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-15-bis",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2439,7 +2118,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-17-f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2449,7 +2127,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-17-interceptors",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2459,7 +2136,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-19-interceptors",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2469,7 +2145,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-19-s",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2479,7 +2154,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-21-f-f13",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2489,7 +2163,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-21-pf-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2499,7 +2172,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-21-s-sm",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2509,7 +2181,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-21-smt-bis",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2519,7 +2190,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-23b-bn",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2529,7 +2199,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-23m",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2539,7 +2208,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-23ml-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2549,7 +2217,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-23p",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2559,7 +2226,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-23s",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2569,7 +2235,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-25bm",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2579,7 +2244,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-25p",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2589,7 +2253,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-25pd-pds",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2599,7 +2262,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-25rb",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2609,7 +2271,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-27-md",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2619,7 +2280,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-27k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2629,7 +2289,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-29-912-913",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2639,7 +2298,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-29k-kub",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2649,7 +2307,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-29s-se",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2659,7 +2316,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-29smt-ubt-upg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2669,7 +2325,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-31",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2679,7 +2334,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-31b-bs",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2689,7 +2343,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-31bm-bsm",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2699,7 +2352,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-31k-i",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2709,7 +2361,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-35s-ub",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2719,7 +2370,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-mig-9",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2729,7 +2379,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-11",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2739,7 +2388,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-15",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2749,7 +2397,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-15t-tm",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2759,7 +2406,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-17",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2769,7 +2415,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-17m-m2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2779,7 +2424,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-17m3-m4",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2789,7 +2433,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-27-spub",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2799,7 +2442,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-27sm-sm3-skm",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2809,7 +2451,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-30-k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2819,7 +2460,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-30m2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2829,7 +2469,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-30sm-sme",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2839,7 +2478,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-30sm2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2849,7 +2487,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-33",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2859,7 +2496,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-34",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2869,7 +2505,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-35s-sk",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2879,7 +2514,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-57-e",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2889,7 +2523,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-7",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2899,7 +2532,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-7b-family",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2909,7 +2541,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-su-9",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2919,7 +2550,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-tu-128",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2929,7 +2559,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-15",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2939,7 +2568,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-17",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2949,7 +2577,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-23",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2959,7 +2586,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-25-m-k",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2969,7 +2595,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-28-bli",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2979,7 +2604,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-28p",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2989,7 +2613,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-28pp",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -2999,7 +2622,6 @@
       "disposition": "placed",
       "placementId": "pl-soviet-russian-yak-38m",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3009,7 +2631,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-j29",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3019,7 +2640,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-j32b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3029,7 +2649,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-j35",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3039,7 +2658,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-ja37",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3049,7 +2667,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-jas39-ad",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3059,7 +2676,6 @@
       "disposition": "placed",
       "placementId": "pl-swedish-air-force-saab-jas39-ad-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3069,7 +2685,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-af-1e",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3079,7 +2694,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-ea-18g",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3089,7 +2703,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-ef-10b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3099,7 +2712,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-100-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3109,7 +2721,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-101-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3119,7 +2730,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-102a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3129,7 +2739,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-104ac",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3139,7 +2748,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-105bdf",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3149,7 +2757,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-105g",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3159,7 +2766,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-106ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3169,7 +2775,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-11a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3179,7 +2784,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-14abd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3189,7 +2793,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-15ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3199,7 +2802,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-15cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3209,7 +2811,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-15e",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3219,7 +2820,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-15ex",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3229,7 +2829,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-16ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3239,7 +2838,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-16cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3249,7 +2847,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-22a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3259,7 +2856,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-35a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3269,7 +2865,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-35b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3279,7 +2874,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-35c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3289,7 +2883,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-4-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3299,7 +2892,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-4-series-2",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3309,7 +2901,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-4g",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3319,7 +2910,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-5ae",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3329,7 +2919,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-80abc",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3339,7 +2928,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-84bcdeg",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3349,7 +2937,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-84f",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3359,7 +2946,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-86aef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3369,7 +2955,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-86dl",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3379,7 +2964,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-86h",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3389,7 +2973,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-89-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3399,7 +2982,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f-94-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3409,7 +2991,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f10b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3419,7 +3000,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f1c",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3429,7 +3009,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f2h-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3439,7 +3018,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f3b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3449,7 +3027,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f6a",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3459,7 +3036,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f7u-3",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3469,7 +3045,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f8-series",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3479,7 +3054,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f9f-8",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3489,7 +3063,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-f9f-panther",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3499,7 +3072,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-fa-18ab",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3509,7 +3081,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-fa-18cd",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3519,7 +3090,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-fa-18ef",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3529,7 +3099,6 @@
       "disposition": "placed",
       "placementId": "pl-united-states-fh-1",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
@@ -3539,28 +3108,23 @@
       "disposition": "placed",
       "placementId": "pl-united-states-mf-3b",
       "rationale": "Operational placement retained pending or after evidence review.",
-      "evidenceClaimIds": [],
       "reviewStatus": "pending"
     },
     {
       "id": "cov-plaaf-j10ah-sh-transfer",
       "treeId": "plaaf",
       "label": "Historical PLANAF J-10AH/SH and 2023 transfer",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Naval aviation variants of the J-10A; the airframe standard is covered by J-10A/AS and no cited source documents the transfer.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-j10c-export-cleanup",
       "treeId": "plaaf",
       "label": "Remove export-only J-10CE from domestic J-10C identity",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The export J-10CE is separated by the Pakistan placement display name; the domestic placement shows J-10C.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-j11bg-bgh",
@@ -3568,7 +3132,6 @@
       "label": "J-11BG/BGH modernization and 2023 operator transfer",
       "disposition": "excluded",
       "rationale": "Exclude as a separate placement: J-11BG/BGH is a mid-life upgrade of existing J-11B/BS airframes; record it as an operatorVariant/configuration note and do not add PLANAF J-11BH/BSH under the PLAAF boundary.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No separate production variant identity is created."
     },
@@ -3576,71 +3139,61 @@
       "id": "cov-plaaf-j15-carrier-line",
       "treeId": "plaaf",
       "label": "J-15, J-15T, J-15DH, and J-15DT carrier line",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Carrier fighters of PLA Naval Aviation, outside the PLAAF tree.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-j20-generations",
       "treeId": "plaaf",
       "label": "Split J-20, J-20A, and J-20S",
-      "disposition": "unresolved",
-      "rationale": "Include: split baseline J-20 (2017) from J-20A (2025) and add J-20S (2025) as three materially distinct variants.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added J-20A and J-20S (pl-plaaf-j-20s) as separate records beside the baseline J-20.",
       "reviewStatus": "researched",
-      "notes": "Add variant_of links from the baseline J-20 after the split."
+      "placementId": "pl-plaaf-j-20a-ws15"
     },
     {
       "id": "cov-plaaf-j35",
       "treeId": "plaaf",
       "label": "J-35 carrier stealth fighter",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The carrier J-35 serves PLA Naval Aviation, outside the PLAAF tree.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-j35a",
       "treeId": "plaaf",
       "label": "J-35A land-based stealth fighter",
-      "disposition": "unresolved",
-      "rationale": "Include: J-35A is a production PLAAF stealth fighter in active service by 2025; the earlier watchlist note is outdated.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added J-35A as fielding.",
       "reviewStatus": "researched",
-      "notes": "Entry year 2025 per packet; record status and production facts from the packet."
+      "placementId": "pl-plaaf-j-35a"
     },
     {
       "id": "cov-plaaf-j5a",
       "treeId": "plaaf",
       "label": "J-5A all-weather interceptor",
-      "disposition": "unresolved",
-      "rationale": "Include: J-5A is a production all-weather interceptor (1965); state production totals cautiously because sources disagree.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added J-5A interceptor.",
       "reviewStatus": "researched",
-      "notes": "Add variant_of j-5 -> j-5a after placement."
+      "placementId": "pl-plaaf-j-5a"
     },
     {
       "id": "cov-plaaf-j6-generations",
       "treeId": "plaaf",
       "label": "J-6A/J-6III generations and corrected J-6 entry",
-      "disposition": "unresolved",
-      "rationale": "Include: add J-6A (1977) as the all-weather interceptor variant while keeping the J-6 day-fighter entry year; do not add unverified J-6III/B.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added J-6A with estimated entry year.",
       "reviewStatus": "researched",
-      "notes": "Add variant_of j-6 -> j-6a after placement."
+      "placementId": "pl-plaaf-j-6a"
     },
     {
       "id": "cov-plaaf-j7-generations",
       "treeId": "plaaf",
       "label": "Split initial J-7, J-7II, J-7C/D, J-7E, and J-7G",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The existing J-7I/II, J-7C/D and J-7E/G records cover the materially distinct generations; only 23 initial J-7 were built.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-j7h-eh",
@@ -3648,7 +3201,6 @@
       "label": "J-7H/J-7EH naval strike configurations and 2023 transfer disposition",
       "disposition": "excluded",
       "rationale": "Exclude: J-7H folds into the J-7II placement, while J-7EH is a PLANAF navalised interceptor outside the PLAAF boundary; neither is a naval strike configuration.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No separate PLAAF placement is added."
     },
@@ -3656,11 +3208,9 @@
       "id": "cov-plaaf-j8-generations",
       "treeId": "plaaf",
       "label": "Split J-8/I/II/D/H/F generations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The existing J-8/J-8I and J-8II family records cover the two materially distinct generations.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-jh7-generations",
@@ -3668,7 +3218,6 @@
       "label": "JH-7 and JH-7A PLAAF/PLANAF placements",
       "disposition": "excluded",
       "rationale": "Exclude: JH-7/JH-7A is a purpose-designed strike/fighter-bomber without fighter-airframe ancestry, unlike the Q-5.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Name JH-7 explicitly in scope.excludedRoles."
     },
@@ -3678,7 +3227,6 @@
       "label": "JZ-5 reconnaissance aircraft",
       "disposition": "excluded",
       "rationale": "Exclude: JZ-5 is derived through the JJ-5 trainer airframe rather than directly from a front-line fighter, and its entry year is unverified; trainer-line derivatives are excluded under the recommended consistent rule.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Revisit only if the owner admits trainer-derived reconnaissance aircraft."
     },
@@ -3686,31 +3234,27 @@
       "id": "cov-plaaf-jz6",
       "treeId": "plaaf",
       "label": "JZ-6 reconnaissance aircraft",
-      "disposition": "unresolved",
-      "rationale": "Include: JZ-6 is a production fighter-derived tactical reconnaissance variant operated for decades (1967 conversions; 1976 new-build certification).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added JZ-6 reconnaissance variant.",
       "reviewStatus": "researched",
-      "notes": "Add derived_from/converted_from j-6 -> jz-6 after placement."
+      "placementId": "pl-plaaf-jz-6"
     },
     {
       "id": "cov-plaaf-jz8-generations",
       "treeId": "plaaf",
       "label": "JZ-8 and JZ-8F reconnaissance aircraft",
-      "disposition": "unresolved",
-      "rationale": "Include: add JZ-8 (1987) and JZ-8F reconnaissance variants and record retired status as of 2026-07-27.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added one record for JZ-8 and JZ-8F.",
       "reviewStatus": "researched",
-      "notes": "JZ-8F exact service-entry year is unverified; confirm before publication. Add converted_from/derived_from links from the J-8 families."
+      "placementId": "pl-plaaf-jz-8"
     },
     {
       "id": "cov-plaaf-mig15-generations",
       "treeId": "plaaf",
       "label": "Split MiG-15 and MiG-15bis",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The base MiG-15 is covered for tree purposes by the MiG-15bis placement.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-plaaf-operator-scope",
@@ -3718,7 +3262,6 @@
       "label": "Add PLANAF historical/current carrier aviation to declared operator scope",
       "disposition": "excluded",
       "rationale": "Exclude PLANAF carrier aviation from the PLAAF tree and narrow scope.includedServices to the PLAAF only; J-15 family and carrier J-35 belong to a separate PLAN Aviation tree if created.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Scope metadata correction required; no naval placements are added to this tree."
     },
@@ -3728,7 +3271,6 @@
       "label": "P-51D, La-9, and La-11 start-boundary adjudication",
       "disposition": "excluded",
       "rationale": "Exclude piston-era P-51D, La-9 and La-11 under the recommended jet-era boundary and state that boundary in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Keeps the PLAAF tree aligned with the jet-era convention."
     },
@@ -3738,7 +3280,6 @@
       "label": "Disposition every 2023 PLAN land-based aviation transfer",
       "disposition": "excluded",
       "rationale": "Exclude the 2023 ex-PLANAF transfers under the current PLAAF-only boundary and record the unit-transfer scope note.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "If the owner later amends the boundary to cover ex-PLANAF equipment now flown by the PLAAF, reopen with PLAAF entryYear 2023 and PLANAF origin in operatorVariant."
     },
@@ -3748,7 +3289,6 @@
       "label": "Split Q-5, Q-5I/IA, Q-5D, and adjudicate Q-5E/F",
       "disposition": "excluded",
       "rationale": "Exclude a mandatory split: keep Q-5 at 1970, treat a Q-5D split as optional, and exclude Q-5E/F as unverified production/service variants.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Remove Q-5E/F from the displayed name."
     },
@@ -3758,7 +3298,6 @@
       "label": "Explicit captured singleton, trainer, export, prototype, and demonstrator exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm and enumerate pure trainers, export-only variants, prototypes/demonstrators/testbeds, drone conversions, captured singletons and non-fighter types in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Record the explicit exclusion list in scope metadata."
     },
@@ -3766,11 +3305,9 @@
       "id": "cov-plaaf-su30mkk-mk2",
       "treeId": "plaaf",
       "label": "Split PLAAF Su-30MKK and historical PLANAF Su-30MK2",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The Su-30MK2 is a naval aviation aircraft and the PLAAF Su-30MKK is covered by the existing record.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-republic-of-china-air-force-combat-trainer-scope",
@@ -3778,7 +3315,6 @@
       "label": "T-33A and AT-3 operational combat-derivative adjudication",
       "disposition": "excluded",
       "rationale": "Exclude: T-33A, RT-33A and AT-3 are trainer-family or unrelated light-attack aircraft; record the T-33A night-bombing use as a scope-boundary note.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Consistent trainer-line exclusion; revisit only if trainer combat derivatives are admitted."
     },
@@ -3786,7 +3322,6 @@
       "id": "cov-republic-of-china-air-force-f-104j",
       "treeId": "republic-of-china-air-force",
       "label": "F-104J/DJ Starfighter",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "disposition": "placed",
       "placementId": "pl-republic-of-china-air-force-f-104j",
@@ -3799,7 +3334,6 @@
       "label": "F-47N and P-51D jet-era boundary adjudication",
       "disposition": "excluded",
       "rationale": "Exclude F-47N, P-51D and RF-51 piston-era fighters under the recommended jet-era boundary and keep eraLabel 1953.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Both existing candidates are closed under the same ruling; reopen only under a piston-inclusive scope."
     },
@@ -3809,7 +3343,6 @@
       "label": "F-86D Sabre Dog",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-republic-of-china-air-force-f-86d"
@@ -3818,11 +3351,10 @@
       "id": "cov-republic-of-china-air-force-f104-generations",
       "treeId": "republic-of-china-air-force",
       "label": "F-104G/J and RF-104G material identities",
-      "disposition": "unresolved",
-      "rationale": "Include: add F-104G/TF-104G (1963), RF-104G (1963) and F-104J/DJ (1986) as separate F-104 material identities alongside the F-104A/B placement.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "F-104G and RF-104G placements were added; the F-104J placement already existed.",
       "reviewStatus": "researched",
-      "notes": "F-104J/DJ entry year is medium confidence; dedicated identities/configurations are required."
+      "placementId": "pl-republic-of-china-air-force-f-104g"
     },
     {
       "id": "cov-republic-of-china-air-force-rf-100a",
@@ -3830,7 +3362,6 @@
       "label": "RF-100A",
       "disposition": "excluded",
       "rationale": "Exclude: RF-100A never flew operational reconnaissance missions and was ordered dismantled; it fails the operational-fielding rule.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Non-operational equipment; no placement."
     },
@@ -3838,11 +3369,10 @@
       "id": "cov-republic-of-china-air-force-rf-101a",
       "treeId": "republic-of-china-air-force",
       "label": "RF-101A Voodoo",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-101A Voodoo tactical reconnaissance variant (1959).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-101A/C record with ROCAF placement (1959).",
       "reviewStatus": "researched",
-      "notes": "9 aircraft; retired 1973."
+      "placementId": "pl-republic-of-china-air-force-rf-101"
     },
     {
       "id": "cov-republic-of-china-air-force-rf-16",
@@ -3850,7 +3380,6 @@
       "label": "RF-16 reconnaissance-pod configuration",
       "disposition": "excluded",
       "rationale": "Exclude as a separate identity: RF-16 is a reconnaissance-pod configuration of the existing F-16A/B Block 20/F-16V airframes; record it in the F-16 operatorVariant and add a configuration node only if mission kits are deliberately modelled.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Avoids double-counting the F-16 fleet."
     },
@@ -3860,7 +3389,6 @@
       "label": "RF-51 reconnaissance Mustang",
       "disposition": "excluded",
       "rationale": "Exclude F-47N, P-51D and RF-51 piston-era fighters under the recommended jet-era boundary and keep eraLabel 1953.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Both existing candidates are closed under the same ruling; reopen only under a piston-inclusive scope."
     },
@@ -3868,31 +3396,28 @@
       "id": "cov-republic-of-china-air-force-rf-5e",
       "treeId": "republic-of-china-air-force",
       "label": "RF-5E Tigereye",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-5E Tigereye reconnaissance variant (1997; retired 4 July 2025).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Seven F-5E were converted to RF-5E Tigergazer reconnaissance aircraft, retired in 2025.",
       "reviewStatus": "researched",
-      "notes": "7 converted by ST Aerospace; record retired status."
+      "placementId": "pl-republic-of-china-air-force-rf-5e"
     },
     {
       "id": "cov-republic-of-china-air-force-rf-84f",
       "treeId": "republic-of-china-air-force",
       "label": "RF-84F Thunderflash",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-84F tactical reconnaissance variant (1956).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-84F ROCAF placement (1954 per source; earlier packet gave 1956).",
       "reviewStatus": "researched",
-      "notes": "25 aircraft with 12th TRS; retired 1964."
+      "placementId": "pl-republic-of-china-air-force-rf-84f"
     },
     {
       "id": "cov-republic-of-china-air-force-rf-86f",
       "treeId": "republic-of-china-air-force",
       "label": "RF-86F Sabre",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-86F tactical reconnaissance variant (1955).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-86F ROCAF placement; 1955 marked estimated.",
       "reviewStatus": "researched",
-      "notes": "7 converted; retired from operational use 1957."
+      "placementId": "pl-republic-of-china-air-force-rf-86f"
     },
     {
       "id": "cov-republic-of-korea-air-force-f-16-b32",
@@ -3900,7 +3425,6 @@
       "label": "ROKAF F-16C/D Block 32 operator identity",
       "disposition": "excluded",
       "rationale": "Exclude as no-gap candidates: F-16C/D Block 32 is already placed as f-16cd and F-4D/F-4E are already separate placements; optionally add operator-specific identity notes for the shared f-4-series ID.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No new placements are required; the shared F-4 identity note is optional polish."
     },
@@ -3910,20 +3434,6 @@
       "label": "Separate F-4D and F-4E identities",
       "disposition": "placed",
       "rationale": "The ROKAF F-4D and F-4E placements now bind to distinct F-4D and F-4E identities and configurations; the Israeli F-4E Kurnass placement was also rebound to the F-4E identity.",
-      "evidenceClaimIds": [
-        "claim-pl-republic-of-korea-air-force-f-4-series-designation",
-        "claim-pl-republic-of-korea-air-force-f-4-series-entryYear",
-        "claim-pl-republic-of-korea-air-force-f-4-series-serviceStatus",
-        "claim-pl-republic-of-korea-air-force-f-4-series-statusAsOf",
-        "claim-pl-republic-of-korea-air-force-f-4-series-role",
-        "claim-pl-republic-of-korea-air-force-f-4-series-eligibility",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-designation",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-entryYear",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-serviceStatus",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-statusAsOf",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-role",
-        "claim-pl-republic-of-korea-air-force-f-4-series-2-eligibility"
-      ],
       "reviewStatus": "accepted",
       "notes": "Placements covered: pl-republic-of-korea-air-force-f-4-series, pl-republic-of-korea-air-force-f-4-series-2. Variant-specific photography reuses shared family image pairs as explicit placeholders.",
       "placementId": "pl-republic-of-korea-air-force-f-4-series"
@@ -3934,7 +3444,6 @@
       "label": "F-51D Mustang",
       "disposition": "placed",
       "rationale": "Added the F-51D as a separate pending-image identity with exact operator placement evidence.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open.",
       "placementId": "pl-republic-of-korea-air-force-f-51d-rokaf"
@@ -3943,11 +3452,10 @@
       "id": "cov-republic-of-korea-air-force-f-5ef-imported",
       "treeId": "republic-of-korea-air-force",
       "label": "Imported F-5E/F Tiger II split",
-      "disposition": "unresolved",
-      "rationale": "Include: split the composite F-5E/F placement into imported F-5E/F and Korean-built KF-5E/F Jegong-ho (1982); KF-5E/F was still operational in 2026 with retirement planned for the end of 2027.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The existing placement now covers imported F-5E/F only, with KF-5E/F recorded separately.",
       "reviewStatus": "researched",
-      "notes": "The placed composite candidate cov-pl-republic-of-korea-air-force-f-5ef must be updated separately when the placement is split; preserve that placed decision until then."
+      "placementId": "pl-republic-of-korea-air-force-f-5ef"
     },
     {
       "id": "cov-republic-of-korea-air-force-kai-fa-50",
@@ -3955,7 +3463,6 @@
       "label": "KAI FA-50 Fighting Eagle",
       "disposition": "placed",
       "rationale": "Added the FA-50 as a separate pending-image identity with structured facts and exact operator evidence.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open.",
       "placementId": "pl-republic-of-korea-air-force-fa-50"
@@ -3966,7 +3473,6 @@
       "label": "KF-21 planned-not-operational disposition",
       "disposition": "excluded",
       "rationale": "Exclude from the 2026-07-27 snapshot because no production KF-21 had been delivered by that asOf date; reopen at the next refresh because the packet records first production service on 22 September 2026.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Imminent addition rather than a permanent exclusion; re-evaluate at refresh."
     },
@@ -3974,11 +3480,10 @@
       "id": "cov-republic-of-korea-air-force-kf-5ef",
       "treeId": "republic-of-korea-air-force",
       "label": "KF-5E/F Jegong-ho",
-      "disposition": "unresolved",
-      "rationale": "Include: split the composite F-5E/F placement into imported F-5E/F and Korean-built KF-5E/F Jegong-ho (1982); KF-5E/F was still operational in 2026 with retirement planned for the end of 2027.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The Korean-assembled KF-5E/F is added as a separate aircraft with a variant_of link.",
       "reviewStatus": "researched",
-      "notes": "The placed composite candidate cov-pl-republic-of-korea-air-force-f-5ef must be updated separately when the placement is split; preserve that placed decision until then."
+      "placementId": "pl-republic-of-korea-air-force-kf-5ef"
     },
     {
       "id": "cov-republic-of-korea-air-force-rf-16",
@@ -3986,7 +3491,6 @@
       "label": "RF-16 / RKF-16A reconnaissance-pod configuration (ROKAF)",
       "disposition": "excluded",
       "rationale": "Exclude as a separate identity: RF-16/RKF-16A is a KF-16C/D carrying a reconnaissance pod; record it in the KF-16 operatorVariant and add a configuration node only if mission kits are deliberately modelled.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No separate production airframe."
     },
@@ -3994,31 +3498,28 @@
       "id": "cov-republic-of-korea-air-force-rf-4c",
       "treeId": "republic-of-korea-air-force",
       "label": "RF-4C Phantom II",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-4C Phantom II reconnaissance variant (1989; retired 2014).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The ROKAF operated the RF-4C from 1989 to 2014.",
       "reviewStatus": "researched",
-      "notes": "18 ex-USAF aircraft introduced December 1989; add derived_from F-4 -> RF-4C after placement."
+      "placementId": "pl-republic-of-korea-air-force-rf-4c"
     },
     {
       "id": "cov-republic-of-korea-air-force-rf-5a",
       "treeId": "republic-of-korea-air-force",
       "label": "RF-5A Freedom Fighter",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-5A reconnaissance variant of the F-5A (1966 tentative; medium confidence).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The ROKAF received eight RF-5A; the entry year is recorded as an estimate.",
       "reviewStatus": "researched",
-      "notes": "Verify the exact first-receipt year against ROKAF records; add derived_from F-5A -> RF-5A after placement."
+      "placementId": "pl-republic-of-korea-air-force-rf-5a"
     },
     {
       "id": "cov-republic-of-korea-air-force-rf-86f",
       "treeId": "republic-of-korea-air-force",
       "label": "RF-86F Sabre",
-      "disposition": "unresolved",
-      "rationale": "Include pending chronology verification: ROKAF RF-86F appears genuine but the entry year conflicts between 1955 and 1958 (low confidence).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Placed with entry year 1958 (derived, range 1955-1958) and the source conflict stated in the note.",
       "reviewStatus": "researched",
-      "notes": "Do not place until ROKAF records confirm the year; then add derived_from F-86F -> RF-86F if supported."
+      "placementId": "pl-republic-of-korea-air-force-rf-86f"
     },
     {
       "id": "cov-republic-of-korea-air-force-scope-exclusions",
@@ -4026,7 +3527,6 @@
       "label": "A-37, KA-1, trainer, transport, and prototype exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: A-37 and KA-1 trainer-derived light attack/observation types, T-50/TA-50 family trainers, transports, AEW/ISR aircraft and prototypes; record them in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "FA-50 remains a separate owner scope question (SQ-3)."
     },
@@ -4036,9 +3536,6 @@
       "label": "Harrier GR.1/GR.3",
       "disposition": "placed",
       "rationale": "Material operational candidate identified by the 2026-07-27 audit.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-air-force-harrier-gr1-gr3-entryYear"
-      ],
       "reviewStatus": "accepted",
       "notes": "Placed after official RAF and RAF Museum review.",
       "placementId": "pl-royal-air-force-harrier-gr1-gr3"
@@ -4049,9 +3546,6 @@
       "label": "Harrier II GR.5/GR.7/GR.9",
       "disposition": "placed",
       "rationale": "Material operational candidate identified by the 2026-07-27 audit.",
-      "evidenceClaimIds": [
-        "claim-pl-royal-air-force-harrier-ii-gr5-gr7-gr9-entryYear"
-      ],
       "reviewStatus": "accepted",
       "notes": "Placed after official RAF and RAF Museum review.",
       "placementId": "pl-royal-air-force-harrier-ii-gr5-gr7-gr9"
@@ -4062,28 +3556,25 @@
       "label": "Hawker P.1127/Kestrel evaluation aircraft",
       "rationale": "Evaluation program rather than operational production RAF combat service.",
       "disposition": "excluded",
-      "evidenceClaimIds": [],
       "reviewStatus": "accepted"
     },
     {
       "id": "cov-royal-air-force-hunter-fr-10",
       "treeId": "royal-air-force",
       "label": "Hunter FR.10",
-      "disposition": "unresolved",
-      "rationale": "Include: Hunter FR.10 is a production reconnaissance conversion of the Hunter F.6 (1960).",
-      "evidenceClaimIds": [],
-      "reviewStatus": "pending",
-      "notes": "Add converted_from Hunter F.6 -> FR.10 after placement."
+      "disposition": "placed",
+      "rationale": "New record for the production tactical reconnaissance variant.",
+      "reviewStatus": "researched",
+      "placementId": "pl-royal-air-force-hunter-fr10"
     },
     {
       "id": "cov-royal-air-force-meteor-fr-9-pr-10",
       "treeId": "royal-air-force",
       "label": "Meteor FR.9/PR.10",
-      "disposition": "unresolved",
-      "rationale": "Include: Meteor FR.9/PR.10 are production RAF fighter-derived reconnaissance variants (1950).",
-      "evidenceClaimIds": [],
-      "reviewStatus": "pending",
-      "notes": "Add derived_from Meteor F.8 -> FR.9/PR.10 after placement."
+      "disposition": "placed",
+      "rationale": "New record for the FR.9/PR.10 reconnaissance variants.",
+      "reviewStatus": "researched",
+      "placementId": "pl-royal-air-force-meteor-fr-pr"
     },
     {
       "id": "cov-royal-air-force-sepecat-jaguar",
@@ -4091,18 +3582,16 @@
       "label": "SEPECAT Jaguar",
       "rationale": "Dedicated attack/reconnaissance aircraft not derived from a fighter airframe.",
       "disposition": "excluded",
-      "evidenceClaimIds": [],
       "reviewStatus": "accepted"
     },
     {
       "id": "cov-royal-air-force-swift-fr-5",
       "treeId": "royal-air-force",
       "label": "Swift FR.5",
-      "disposition": "unresolved",
-      "rationale": "Include: Swift FR.5 is a production RAF fighter-reconnaissance variant (1956).",
-      "evidenceClaimIds": [],
-      "reviewStatus": "pending",
-      "notes": "Add converted_from Swift F.4 -> FR.5 after placement."
+      "disposition": "placed",
+      "rationale": "New record for the production fighter-reconnaissance variant.",
+      "reviewStatus": "researched",
+      "placementId": "pl-royal-air-force-swift-fr5"
     },
     {
       "id": "cov-royal-canadian-air-force-cf-105-arrow",
@@ -4110,7 +3599,6 @@
       "label": "CF-105 Arrow",
       "rationale": "Pre-production program cancelled before operational service.",
       "disposition": "excluded",
-      "evidenceClaimIds": [],
       "reviewStatus": "accepted"
     },
     {
@@ -4119,7 +3607,6 @@
       "label": "EF-101B (Electronic Voodoo) and CF-100 ECM trainer",
       "disposition": "excluded",
       "rationale": "Exclude as separate placements: EF-101B was a single leased conversion and CF-100 ECM was a training modification rather than production combat variants; annotate CF-101/CF-100 operatorVariant and clarify the EW scope note.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No new placements are added."
     },
@@ -4129,7 +3616,6 @@
       "label": "Hawker Sea Fury and F2H-3 Banshee",
       "rationale": "Royal Canadian Navy-only aircraft; the declared tree covers RCAF/Air Command.",
       "disposition": "excluded",
-      "evidenceClaimIds": [],
       "reviewStatus": "accepted"
     },
     {
@@ -4138,7 +3624,6 @@
       "label": "North American P-51 Mustang Mk IV",
       "disposition": "excluded",
       "rationale": "Exclude the post-war P-51 Mustang Mk IV (1947) under the recommended jet-era boundary; state the jet-fighter scope and keep eraLabel 1948.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "If the owner adopts a piston-inclusive scope, reopen with entry year 1947."
     },
@@ -4148,7 +3633,6 @@
       "label": "Split MiG-15 and MiG-15bis",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: the grouped MiG-15/bis placement already covers the family; an optional split is cosmetic rather than missing coverage.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No new placement required by the audit."
     },
@@ -4156,11 +3640,10 @@
       "id": "cov-soviet-russian-mig-15rbis",
       "treeId": "soviet-russian",
       "label": "MiG-15Rbis reconnaissance fighter",
-      "disposition": "unresolved",
-      "rationale": "Include: MiG-15Rbis is a production reconnaissance variant of the MiG-15bis (1951) and fighter-derived reconnaissance is in scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production photographic reconnaissance variant, 364 built.",
       "reviewStatus": "researched",
-      "notes": "Add derived_from mig-15-bis -> mig-15rbis after placement."
+      "placementId": "pl-soviet-russian-mig-15rbis"
     },
     {
       "id": "cov-soviet-russian-mig-17-generations",
@@ -4168,7 +3651,6 @@
       "label": "Split MiG-17, MiG-17F, MiG-17P/PF/PFU",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: MiG-17/F and MiG-17P/PF/PFU placements already represent both day-fighter and interceptor branches.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Optional split of MiG-17 versus MiG-17F only."
     },
@@ -4178,7 +3660,6 @@
       "label": "Split MiG-19/P, MiG-19S, and MiG-19PM",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: day-fighter and all-weather interceptor branches are already placed with 1955 entry years.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No missing MiG-19 variant."
     },
@@ -4188,7 +3669,6 @@
       "label": "Split MiG-21 F/F-13, PF/PFS/PFM, S/SM, SMT/bis",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: existing grouped MiG-21 placements cover the branches; only the missing MiG-21R is tracked separately.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Fix the MiG-29S year and add MiG-21R separately."
     },
@@ -4196,11 +3676,10 @@
       "id": "cov-soviet-russian-mig-21r",
       "treeId": "soviet-russian",
       "label": "MiG-21R reconnaissance/ELINT configurations",
-      "disposition": "unresolved",
-      "rationale": "Include: MiG-21R is a production reconnaissance/ELINT variant (1966) and was already an explicit unresolved candidate.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production reconnaissance variant of the MiG-21, built 1966-1971.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1966; add derived_from mig-21-pf-family -> mig-21r after placement."
+      "placementId": "pl-soviet-russian-mig-21r"
     },
     {
       "id": "cov-soviet-russian-mig-23-generations",
@@ -4208,7 +3687,6 @@
       "label": "Split MiG-23S/M/ML/MLA/MLD/P generations",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: MiG-23 flyable and interceptor generations are already represented.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Optional ML versus MLD split only; the MiG-23S year note is independent."
     },
@@ -4218,7 +3696,6 @@
       "label": "Remove export MiG-23BN from Soviet MiG-23B identity",
       "disposition": "excluded",
       "rationale": "Exclude as no-change confirmation: export MiG-23BN is already excluded from the Soviet MiG-23B placement.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No placement change required."
     },
@@ -4226,11 +3703,10 @@
       "id": "cov-soviet-russian-mig-25-recon-generations",
       "treeId": "soviet-russian",
       "label": "MiG-25R/RB/RBK/RBS/RBV/RBT/RBF reconnaissance generations",
-      "disposition": "unresolved",
-      "rationale": "Include: add the missing MiG-25R and group the RB-family subvariants under the MiG-25RB placement rather than creating seven separate nodes.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added MiG-25R; RB-family subvariants remain grouped under mig-25rb, now linked derived_from the MiG-25R.",
       "reviewStatus": "researched",
-      "notes": "Verify the MiG-25R service-entry year (sources range 1969-1972); add mig-25r -> mig-25rb derived_from after placement."
+      "placementId": "pl-soviet-russian-mig-25r"
     },
     {
       "id": "cov-soviet-russian-mig-27-generations",
@@ -4238,7 +3714,6 @@
       "label": "Split MiG-27, MiG-27K, MiG-27M, and MiG-27D",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: all sub-families are already represented in the Strike lane and the grouped label is accurate.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No split required."
     },
@@ -4248,7 +3723,6 @@
       "label": "Split MiG-29 9.12/9.13/S/SMT/UBT and remove export suffixes",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: no additional split is needed and export suffixes/UPG are already excluded.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "The MiG-29S entry-year correction is handled separately."
     },
@@ -4258,7 +3732,6 @@
       "label": "Russian MiG-29KR/KUBR operator identity",
       "disposition": "excluded",
       "rationale": "Exclude as no-change confirmation: the Russian MiG-29KR/KUBR identity is already correct; only the lane move to Naval fighters is required.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Lane correction is a separate wrong-column item, not a coverage addition."
     },
@@ -4268,7 +3741,6 @@
       "label": "Split MiG-31 B/BS/BM/BSM/K and exclude unresolved I",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: represented branches need no further split and MiG-31I remains excluded as insufficiently evidenced.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No placement change required."
     },
@@ -4278,7 +3750,6 @@
       "label": "Explicit piston-era, export, bomber, attack, trainer, and prototype exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm the piston-era, export, bomber, attack, trainer and prototype exclusions and record them in the scope text.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Yak-28B/L/I remains a separate owner scope question (SQ-2)."
     },
@@ -4288,7 +3759,6 @@
       "label": "Split Su-15, Su-15T, and Su-15TM",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: baseline and T/TM improved interceptor marks are already represented.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Optional precision split of Su-15T versus Su-15TM only."
     },
@@ -4296,21 +3766,19 @@
       "id": "cov-soviet-russian-su-17-generations",
       "treeId": "soviet-russian",
       "label": "Split Su-17/M/M2/M3/M4 and reconnaissance configurations",
-      "disposition": "unresolved",
-      "rationale": "Include only the missing Su-17M2R/M3R reconnaissance variants after their entry years are verified; keep existing Su-17 fighter-bomber marks grouped and reject further splitting of those marks.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added the missing Su-17M2R/M3R reconnaissance variants as one grouped record; fighter-bomber marks remain grouped.",
       "reviewStatus": "researched",
-      "notes": "Entry years are low confidence (c. 1974 and 1980s); verify before promotion."
+      "placementId": "pl-soviet-russian-su-17m2r-m3r"
     },
     {
       "id": "cov-soviet-russian-su-17m3p",
       "treeId": "soviet-russian",
       "label": "Su-17M3P SEAD conversion",
-      "disposition": "unresolved",
-      "rationale": "Include: Su-17M3P is a fielded fighter-bomber-derived SEAD variant (1981); the exclude-candidate entry explicitly says not to exclude it.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added the Su-17M3P anti-radar variant to the Electronic warfare column.",
       "reviewStatus": "researched",
-      "notes": "Add converted_from su-17m3-m4 -> su-17m3p (or derived_from for new-build 54th-series aircraft) after placement."
+      "placementId": "pl-soviet-russian-su-17m3p"
     },
     {
       "id": "cov-soviet-russian-su-27-generations",
@@ -4318,7 +3786,6 @@
       "label": "Split Su-27S/P/UB and SM/SM3; remove export SKM",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: Russian Su-27S/P/UB and SM/SM3 branches are already represented and export SKM is already excluded.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No additional split."
     },
@@ -4328,7 +3795,6 @@
       "label": "Split baseline Russian Su-30, M2, SM, and SM2; remove export K/SME",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: Russian Su-30 variants are already represented in separate placements and export K/SME are excluded.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Fix relation edges and baseline Su-30 year uncertainty separately."
     },
@@ -4338,7 +3804,6 @@
       "label": "Remove export Su-35SK from Russian Su-35S identity",
       "disposition": "excluded",
       "rationale": "Exclude as no-change confirmation: export Su-35SK is already excluded from the Russian Su-35S identity.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No placement change required."
     },
@@ -4348,7 +3813,6 @@
       "label": "Remove export Su-57E from Russian Su-57 identity",
       "disposition": "excluded",
       "rationale": "Exclude as no-change confirmation: export Su-57E is already excluded from the Russian Su-57 identity.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No placement change required."
     },
@@ -4356,31 +3820,27 @@
       "id": "cov-soviet-russian-yak-25rv",
       "treeId": "soviet-russian",
       "label": "Yak-25RV high-altitude reconnaissance aircraft",
-      "disposition": "unresolved",
-      "rationale": "Include: Yak-25RV is a production high-altitude reconnaissance derivative of the Yak-25 interceptor (1961).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production high-altitude reconnaissance derivative of the Yak-25, 155 built.",
       "reviewStatus": "researched",
-      "notes": "Add derived_from yak-25-m-k -> yak-25rv after placement."
+      "placementId": "pl-soviet-russian-yak-25rv"
     },
     {
       "id": "cov-soviet-russian-yak-27r",
       "treeId": "soviet-russian",
       "label": "Yak-27R reconnaissance aircraft",
-      "disposition": "unresolved",
-      "rationale": "Include: Yak-27R is a production tactical reconnaissance derivative of the Yak-27 interceptor.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Production tactical reconnaissance derivative of the Yak-25M line, 165 built.",
       "reviewStatus": "researched",
-      "notes": "Packet gives entry year 1960 while noting first deliveries May 1959; verify the year and add derived_from yak-25-m-k -> yak-27r."
+      "placementId": "pl-soviet-russian-yak-27r"
     },
     {
       "id": "cov-soviet-russian-yak-28r",
       "treeId": "soviet-russian",
       "label": "Yak-28R reconnaissance aircraft",
-      "disposition": "unresolved",
-      "rationale": "Conditional recommendation: exclude if Yak-28B/L/I are excluded as dedicated bombers (the recommended scope ruling); include only if the owner records a Yak-28 strike-family exception.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "Blocked on scope question SQ-2; kept unresolved until the owner ruling."
+      "disposition": "excluded",
+      "rationale": "Derived from the Yak-28I bomber; the recorded Yak-28 exception keeps only Yak-28B/L/I as a family reference and does not extend eligibility to further bomber derivatives.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-soviet-russian-yak-38-generations",
@@ -4388,7 +3848,6 @@
       "label": "Split Yak-38 and Yak-38M",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: the grouped Yak-38/Yak-38M placement using earliest mark 1976 already covers the family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Optional Yak-38M split only if every mark is required."
     },
@@ -4398,7 +3857,6 @@
       "label": "de Havilland J 33 Venom",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-swedish-air-force-de-havilland-j-33-venom"
@@ -4409,7 +3867,6 @@
       "label": "Hawker J 34 Hunter",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-swedish-air-force-hawker-j-34-hunter"
@@ -4420,7 +3877,6 @@
       "label": "de Havilland J 28A",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-swedish-air-force-j28a"
@@ -4431,7 +3887,6 @@
       "label": "de Havilland J 28B",
       "disposition": "placed",
       "rationale": "Operational service variant represented within the shared aircraft family.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Entry date and variant-specific specifications remain subject to review.",
       "placementId": "pl-swedish-air-force-j28b"
@@ -4440,21 +3895,18 @@
       "id": "cov-swedish-air-force-j29f",
       "treeId": "swedish-air-force",
       "label": "Saab J 29F identity split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The J 29 placement already covers the J 29F.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-swedish-air-force-j32e",
       "treeId": "swedish-air-force",
       "label": "Saab J 32E",
-      "disposition": "unresolved",
-      "rationale": "Include: J 32E Lansen is an ECM/EW conversion of the J 32B fighter (1972; medium confidence).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as an electronic warfare conversion of the J 32B.",
       "reviewStatus": "researched",
-      "notes": "Entry year reported as early 1970s by one source and 1972 by another; verify and add J 32B -> J 32E variant_of."
+      "placementId": "pl-swedish-air-force-saab-j32e"
     },
     {
       "id": "cov-swedish-air-force-j35-generations",
@@ -4462,7 +3914,6 @@
       "label": "J 35A/B/D/F/J generation split",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: keep one J 35 interceptor-family placement from 1960, record J 35J as an upgrade in operatorVariant, and add S 35E separately.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No per-mark split is required."
     },
@@ -4472,7 +3923,6 @@
       "label": "Saab JA 37D",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: keep JA 37 and JA 37D together at 1980; JA 37D/DI was a mid-1990s upgrade of the same production variant.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Replace placeholder operatorVariant workflow text."
     },
@@ -4482,7 +3932,6 @@
       "label": "JAS 39A/B identity split",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: keep the combined JAS 39A/B placement at 1997; the B is the two-seat trainer of the same combat standard.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No split is required."
     },
@@ -4492,7 +3941,6 @@
       "label": "JAS 39C/D identity split",
       "disposition": "excluded",
       "rationale": "Exclude as a coverage-gap candidate: keep the combined JAS 39C/D placement at 2004; the D is the two-seat trainer of the same combat standard.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "No split is required."
     },
@@ -4500,51 +3948,46 @@
       "id": "cov-swedish-air-force-s29c",
       "treeId": "swedish-air-force",
       "label": "Saab S 29C",
-      "disposition": "unresolved",
-      "rationale": "Include: S 29C Tunnan is a dedicated photo-reconnaissance variant (1954) within fighter-derived reconnaissance scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a reconnaissance variant of the J 29.",
       "reviewStatus": "researched",
-      "notes": "Add variant_of J 29 -> S 29C after placement."
+      "placementId": "pl-swedish-air-force-saab-s29c"
     },
     {
       "id": "cov-swedish-air-force-s35e",
       "treeId": "swedish-air-force",
       "label": "Saab S 35E",
-      "disposition": "unresolved",
-      "rationale": "Include: S 35E Draken is a dedicated reconnaissance variant (1965) within fighter-derived reconnaissance scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a reconnaissance variant of the J 35.",
       "reviewStatus": "researched",
-      "notes": "Add J 35D -> S 35E variant_of and S 29C -> S 35E replacement links after placement."
+      "placementId": "pl-swedish-air-force-saab-s35e"
     },
     {
       "id": "cov-swedish-air-force-saab-j-21r",
       "treeId": "swedish-air-force",
       "label": "Saab J 21R",
-      "disposition": "unresolved",
-      "rationale": "Include: J 21R/A 21R is the jet-powered conversion of the J 21A fighter and a production combat aircraft (1950).",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as the first Saab jet fighter.",
       "reviewStatus": "researched",
-      "notes": "Record converted_from J 21A only if the piston predecessor is placed; 64 built."
+      "placementId": "pl-swedish-air-force-saab-j21r"
     },
     {
       "id": "cov-swedish-air-force-saab-jas-39e-gripen",
       "treeId": "swedish-air-force",
       "label": "Saab JAS 39E Gripen",
-      "disposition": "unresolved",
-      "rationale": "Include: JAS 39E Gripen with first production delivery to F 7 Såtenäs on 20 October 2025, labelled initial fielding/IOC pending, analogous to JASDF F-35B.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as a separate record from the JAS 39A-D.",
       "reviewStatus": "researched",
-      "notes": "The owner must state whether initial fielding counts; if IOC is required, apply the same rule to JASDF F-35B."
+      "placementId": "pl-swedish-air-force-saab-jas39e"
     },
     {
       "id": "cov-united-states-a7-corsair",
       "treeId": "united-states",
       "label": "A-7A/B/C/D/E/K and EA-7L fighter-derived strike/EW line",
-      "disposition": "unresolved",
-      "rationale": "Include: the A-7 is a production fighter-derived strike aircraft developed from the F-8; EA-7L belongs in electronic warfare once its entry year is verified.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "A-7 added with Navy and Air Force (pl-united-states-a-7-usaf) placements and EA-7L as a separate electronic warfare entry (pl-united-states-ea-7l).",
       "reviewStatus": "researched",
-      "notes": "Verify the EA-7L entry year before placement; add the f8-series -> A-7 derived_from link after placement."
+      "placementId": "pl-united-states-a-7"
     },
     {
       "id": "cov-united-states-adversary-aircraft",
@@ -4552,7 +3995,6 @@
       "label": "F-16N/TF-16N and F-21A Kfir operational adversary placements",
       "disposition": "excluded",
       "rationale": "Exclude: F-16N/TF-16N and F-21A are unarmed adversary/training aircraft rather than operational combat fielding.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Apply the recommended adversary-training exclusion consistently to F-5E/F-5N as well."
     },
@@ -4560,71 +4002,60 @@
       "id": "cov-united-states-f-101b",
       "treeId": "united-states",
       "label": "F-101B interceptor identity split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as the interceptor variant of the F-101.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-f-101b"
     },
     {
       "id": "cov-united-states-f-104a-c",
       "treeId": "united-states",
       "label": "F-104A and F-104C material split adjudication",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "F-104A and C remain covered by the combined f-104ac entry.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f-14b-d",
       "treeId": "united-states",
       "label": "F-14B and F-14D material identities",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Added as the F110-engined variants of the F-14.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-f-14bd"
     },
     {
       "id": "cov-united-states-f-4-usaf-generations",
       "treeId": "united-states",
       "label": "F-4C/D/E USAF generation split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "The existing combined F-4C/D/E United States placement already covers the USAF generations.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f-5e",
       "treeId": "united-states",
       "label": "F-5E Tiger II identity split",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "The F-5E served as a USAF aggressor from 1975 and is placed on the existing f-5ef record.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-f-5ef"
     },
     {
       "id": "cov-united-states-f100-generations",
       "treeId": "united-states",
       "label": "Split F-100A and F-100C/D/F mission generations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Mission generations are covered by the combined f-100-series entry and its operator-specific names.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f105-generations",
       "treeId": "united-states",
       "label": "Split F-105B/D/F and Wild Weasel configurations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by f-105bdf and f-105g.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f111-ef111",
@@ -4632,7 +4063,6 @@
       "label": "F-111A/D/E/F and EF-111A fighter-derived strike/EW line",
       "disposition": "excluded",
       "rationale": "Exclude: F-111 and EF-111 variants are dedicated strike/bomber/electronic-warfare designs without fighter-airframe ancestry; F-111B was a cancelled prototype.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Record the exclusion in scope.excludedRoles."
     },
@@ -4642,7 +4072,6 @@
       "label": "F-117A fighter-designation/strike-role scope adjudication",
       "disposition": "excluded",
       "rationale": "Exclude: F-117A is a dedicated precision ground-attack aircraft with only a nominal F designation and no fighter-airframe lineage.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Record the exclusion in scope.excludedRoles."
     },
@@ -4650,31 +4079,27 @@
       "id": "cov-united-states-f2h-generations",
       "treeId": "united-states",
       "label": "Split F2H-1/2 and F2H-3/4; add F2H-2P",
-      "disposition": "unresolved",
-      "rationale": "Include: add F2H-2P as a separate reconnaissance placement alongside the F2H generation split.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "F2H-2P added as a reconnaissance placement; the F2H-1/2 versus F2H-3/4 split is not made because the existing family placement covers both.",
       "reviewStatus": "researched",
-      "notes": "First-service year is not firmly verified (low confidence); confirm before publication."
+      "placementId": "pl-united-states-f2h-2p"
     },
     {
       "id": "cov-united-states-f3h-2n-f-3c",
       "treeId": "united-states",
       "label": "F3H-2N Demon (F-3C)",
-      "disposition": "unresolved",
-      "rationale": "Include: add the F3H-2N/F-3C all-weather interceptor as a distinct identity and attach the MF-3B lineage to F-3C rather than F-3B.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "F3H-2N (F-3C) added and the MF-3B and F-3B lineage attached to it.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1956 (medium confidence); the wrong MF-3B -> F-3B relationship is a separate correction."
+      "placementId": "pl-united-states-f3h-2n"
     },
     {
       "id": "cov-united-states-f4-naval-generations",
       "treeId": "united-states",
       "label": "F-4B/J/N/S Navy and Marine generations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Already covered by the existing Navy and Marine f-4-series placement, which belongs to another verification batch.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f5n-adversary",
@@ -4682,7 +4107,6 @@
       "label": "Current Navy/Marine F-5N/F adversary placements",
       "disposition": "excluded",
       "rationale": "Exclude: current Navy/Marine F-5N/F aircraft are operated only in adversary training, not operational combat fielding.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Consistent with the F-16N/F-21A exclusion; reopen only if the owner admits adversary aircraft with an explicit adversary role."
     },
@@ -4690,101 +4114,89 @@
       "id": "cov-united-states-f7u-generations",
       "treeId": "united-states",
       "label": "Split F7U-3, F7U-3M, and F7U-3P",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "F7U-3M added; the F7U-3P is excluded because its 12 aircraft never saw operational service.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-f7u-3m"
     },
     {
       "id": "cov-united-states-f8-rf8",
       "treeId": "united-states",
       "label": "Split F-8 generations and add RF-8A/G",
-      "disposition": "unresolved",
-      "rationale": "Include: add RF-8A (1958) and RF-8G as dedicated reconnaissance placements alongside the F-8 generation split.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-8A/G added; the fighter generations remain covered by the f8-series placement.",
       "reviewStatus": "researched",
-      "notes": "Use dedicated RF-8 identities/configurations; confirm the RF-8G remanufacture/entry year before promotion."
+      "placementId": "pl-united-states-rf-8"
     },
     {
       "id": "cov-united-states-f80-rf80",
       "treeId": "united-states",
       "label": "Split F-80A/B/C and add RF-80A/C",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-80A/C added; F-80A/B/C mark split not made.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-rf-80"
     },
     {
       "id": "cov-united-states-f84-rf84",
       "treeId": "united-states",
       "label": "Split F-84 generations and add RF-84F",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-84F is a production fighter-derived reconnaissance variant of the F-84F.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-84F added to the US tree; straight-wing and swept-wing F-84 were already separate.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1954 comes from a secondary unit history; confirm against a primary delivery record before promotion."
+      "placementId": "pl-united-states-rf-84f"
     },
     {
       "id": "cov-united-states-f86-rf86",
       "treeId": "united-states",
       "label": "Split F-86A/E/F and add RF-86 configurations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "RF-86F added to the US tree; F-86A/E/F mark split not made.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-rf-86f"
     },
     {
       "id": "cov-united-states-f89-generations",
       "treeId": "united-states",
       "label": "Split F-89 gun, rocket, Falcon, and Genie generations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "Armament generations share one airframe identity and are described in the f-89-series loadout.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f94-generations",
       "treeId": "united-states",
       "label": "Split F-94A/B and F-94C",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "F-94A/B/C remain covered by the combined entry with both engines stated.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-f9f-generations",
       "treeId": "united-states",
       "label": "Correct Panther/Cougar generation and reconnaissance identities",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "F9F-6/7 Cougar added, with F9F-5P (pl-united-states-f9f-5p) and F9F-8P (pl-united-states-f9f-8p) reconnaissance placements.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-f9f-6"
     },
     {
       "id": "cov-united-states-fj-1-fury",
       "treeId": "united-states",
       "label": "FJ-1 Fury",
-      "disposition": "unresolved",
-      "rationale": "Include: FJ-1 Fury is a production US Navy jet fighter operationally fielded by VF-5A/VF-51 from 1947-48.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "FJ-1 Fury added.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1947; add placement and source-backed claims before promotion to the main tree."
+      "placementId": "pl-united-states-fj-1"
     },
     {
       "id": "cov-united-states-fj3-fj4-generations",
       "treeId": "united-states",
       "label": "Split FJ-2/FJ-3/FJ-3M/FJ-4/FJ-4B generations",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "FJ-2 and FJ-4 (pl-united-states-fj-4) added; FJ-3/3M and FJ-4B are covered by the existing f1c and af-1e placements.",
       "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "placementId": "pl-united-states-fj-2"
     },
     {
       "id": "cov-united-states-postwar-piston-fighters",
@@ -4792,7 +4204,6 @@
       "label": "F-51D/H, F-47D/N, F-82E/F/G, F4U-4/5, F6F-5, F7F-3N/4N, and F8F-1/2",
       "disposition": "excluded",
       "rationale": "Exclude under the recommended jet-era boundary: post-war piston fighters fall outside the jet-era main-tree convention (the F-82 was already recorded as excluded); narrow the scope text accordingly.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Covers F-82E/F/G, F-51D/H (and RF-51D), F4U-4/F4U-5, F6F-5/F7F-3N/4N/F8F-1/2. Reopen only if the owner adopts a piston-inclusive scope."
     },
@@ -4800,21 +4211,18 @@
       "id": "cov-united-states-rf101",
       "treeId": "united-states",
       "label": "RF-101A/C reconnaissance identities",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-101A/RF-101C are production fighter-derived reconnaissance variants.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "Entry year 1957 per packet; add derived_from from the split F-101 family after placement."
+      "disposition": "excluded",
+      "rationale": "The existing pl-united-states-rf-101 placement already covers it.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-rf4c",
       "treeId": "united-states",
       "label": "RF-4C reconnaissance Phantom",
-      "disposition": "unresolved",
-      "rationale": "Include: RF-4C is a production fighter-derived reconnaissance variant explicitly covered by the scope.",
-      "evidenceClaimIds": [],
+      "disposition": "placed",
+      "rationale": "Placed using the existing RF-4C record through the extra-placements file.",
       "reviewStatus": "researched",
-      "notes": "Entry year 1965; add a dedicated identity/configuration rather than reusing the shared F-4 identity."
+      "placementId": "pl-united-states-rf-4c"
     },
     {
       "id": "cov-united-states-scope-exclusions",
@@ -4822,7 +4230,6 @@
       "label": "Explicit prototype, demonstrator, foreign-only, and pure-trainer exclusions",
       "disposition": "excluded",
       "rationale": "Exclude: confirm prototype, demonstrator, foreign-only and pure-trainer exclusions (F-111B, F-107A, YF-23, X-35, F-16XL, F-15SE, F-20, F5D, export-only F-15/F-16 variants, T-33/T-38/TF-9J).",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Document these exclusions in scope metadata; no placements are added."
     },
@@ -4830,11 +4237,9 @@
       "id": "cov-united-states-service-status-splits",
       "treeId": "united-states",
       "label": "Separate USAF, USN, and USMC status for shared F-15/F-16/Hornet/F-35 placements",
-      "disposition": "unresolved",
-      "rationale": "The country audit identified this as an eligible material identity or a required explicit scope adjudication.",
-      "evidenceClaimIds": [],
-      "reviewStatus": "researched",
-      "notes": "A structured source packet exists; canonical identity/configuration migration and exact field claims remain open."
+      "disposition": "excluded",
+      "rationale": "A presentation and configuration question rather than a missing aircraft; no new placement is warranted.",
+      "reviewStatus": "researched"
     },
     {
       "id": "cov-united-states-usmc-harrier",
@@ -4842,7 +4247,6 @@
       "label": "AV-8A/C and AV-8B/Night Attack/II+ historical Marine line",
       "disposition": "excluded",
       "rationale": "Exclude: AV-8 Harrier variants are a V/STOL ground-attack lineage derived from the P.1127/Kestrel, not from a fighter airframe.",
-      "evidenceClaimIds": [],
       "reviewStatus": "researched",
       "notes": "Record the exclusion in scope.excludedRoles."
     }

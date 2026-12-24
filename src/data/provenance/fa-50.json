@@ -1,0 +1,263 @@
+{
+  "id": "fa-50",
+  "sources": {
+    "t50": {
+      "url": "https://en.wikipedia.org/w/index.php?title=KAI_T-50_Golden_Eagle&oldid=1391432197"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Korea Aerospace Industries FA-50 Fighting Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "FA-50 Fighting Eagle: Light fighter/attack version"
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All FA-50 variants delivered, including exports",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Light combat aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "and the FA-50 light combat aircraft."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The FA-50 is the light combat derivative of the T-50 trainer, with more internal fuel, a modified EL/M-2032 radar and a tactical data link. It first flew in 2011 and was officially deployed by the Republic of Korea Air Force in 2014.",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "The FA-50 is an advanced version of the T-50, possessing more internal fuel capacity"
+        ],
+        [
+          "t50",
+          "It is equipped with a modified Israeli EL/M-2032 pulse-Doppler radar"
+        ],
+        [
+          "t50",
+          "The maiden flight of the FA-50 took place in 2011."
+        ],
+        [
+          "t50",
+          "In 2014, the FA-50 was officially deployed by the ROKAF"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "KAI had developed plans for a single-seat version of the FA-50 designated the F-50."
+        ]
+      ],
+      "note": "The FA-50 retains the tandem cockpit of the T-50 trainer."
+    },
+    "speed": {
+      "value": "Mach 1.5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "t50",
+          "Maximum speed: Mach 1.5"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,851 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "t50",
+          "Range: 1,851 km (1,150 mi, 999 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric F404-GE-102",
+      "status": "sourced",
+      "evidence": [
+        [
+          "t50",
+          "Powerplant: 1 × General Electric F404-GE-102 afterburning turbofan engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2011-05-04",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "The maiden flight of the FA-50 took place in 2011."
+        ]
+      ],
+      "note": "The source gives the year; the date follows the Korean government record."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "Hardpoints: Total of 7"
+        ]
+      ],
+      "note": "No internal weapon bay; the 20 mm cannon is internal."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "t50",
+          "Hardpoints: Total of 7 with 4 underwing, 2 wingtip and one under fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M197 three-barrel cannon; AIM-9; AGM-65; JDAM and guided bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "Guns: 1× General Dynamics M197 20mm (0.787 in) 3-barrel rotary electric cannon"
+        ],
+        [
+          "t50",
+          "Wingtip rails can accommodate the AIM-9 Sidewinder missile"
+        ],
+        [
+          "t50",
+          "FA-50 is firing AGM-65G Maverick"
+        ],
+        [
+          "t50",
+          "GBU-12 bombs, and KGGB guided bombs"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 108,
+      "status": "estimated",
+      "note": "Approximately 60 ROKAF, 24 Iraqi T-50IQ, 12 Philippine and 12 Polish FA-50GF aircraft delivered, plus early Malaysian deliveries; 105-115 is plausible.",
+      "evidence": [
+        [
+          "t50",
+          "60 FA-50 aircraft are to be produced for the ROKAF from 2013 to 2016."
+        ],
+        [
+          "t50",
+          "12 FA-50PH Block 50 light fighters were delivered by May 2017."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "South Korea",
+        "Iraq",
+        "Philippines",
+        "Poland",
+        "Malaysia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "t50",
+          "the ROKAF ordered 60 FA-50s"
+        ],
+        [
+          "t50",
+          "Iraq signed a contract for 24 T-50IQ aircraft, a FA-50 variant"
+        ],
+        [
+          "t50",
+          "12 FA-50PH Block 50 light fighters were delivered by May 2017."
+        ],
+        [
+          "t50",
+          "with deliveries to start in 2023"
+        ],
+        [
+          "t50",
+          "First aircraft was delivered in October 2026."
+        ]
+      ],
+      "note": "Countries with FA-50 or FA-50-based aircraft delivered."
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-fa-50": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2014,
+          "status": "sourced",
+          "evidence": [
+            [
+              "t50",
+              "In 2014, the FA-50 was officially deployed by the ROKAF"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "t50",
+              "20 FA-50s were assigned to a dedicated Air Force wing."
+            ]
+          ],
+          "note": "Deployed in a dedicated wing."
+        },
+        "operatorRole": {
+          "value": "Light combat aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "t50",
+              "and the FA-50 light combat aircraft."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Officially deployed by the ROKAF in 2014",
+          "status": "derived",
+          "evidence": [
+            [
+              "t50",
+              "In 2014, the FA-50 was officially deployed by the ROKAF with President Park Geun-hye"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "FA-50 Fighting Eagle",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

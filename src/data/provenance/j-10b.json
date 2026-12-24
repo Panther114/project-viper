@@ -1,0 +1,240 @@
+{
+  "id": "j-10b",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10B: An upgraded J-10, initially identified as \"Super-10\"."
+        ]
+      ],
+      "note": "Designation from the variant list.",
+      "value": "Chengdu J-10B Vigorous Dragon"
+    },
+    "role": {
+      "value": "Advanced multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10B: An upgraded J-10"
+        ]
+      ],
+      "note": "Upgraded form of a multirole fighter."
+    },
+    "summary": {
+      "value": "The J-10B is an upgraded J-10 with a diverterless supersonic inlet, a longer nose radome, an infrared search-and-track sensor with laser rangefinder, and a new electronic warfare pod on the fin. It flew no later than December 2008.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It features a lighter and stealthier diverterless supersonic inlet, a longer nose radome"
+        ],
+        [
+          "w",
+          "an electro-optic targeting sensor (IRST, and laser rangefinder,) and a new electronic warning or countermeasures pod atop the vertical stabiliser"
+        ],
+        [
+          "w",
+          "The aircraft's first flight occurred no later than December 2008."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10B: An upgraded J-10"
+        ],
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "The J-10B is the single-seat development of the single-seat J-10A."
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,850 km range; 2,950 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,850 km (1,150 mi, 1,000 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 2,950 km"
+        ]
+      ],
+      "note": "Figures are given for the J-10 type specification and applied to this variant."
+    },
+    "engine": {
+      "value": "1× Saturn AL-31FN M1 afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The aircraft is powered by the AL-31FN M1"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2008-12",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The aircraft's first flight occurred no later than December 2008."
+        ]
+      ],
+      "note": "Latest possible date of the first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total (6 × under-wing, 2 × under-intake and 3 × under-fuselage)"
+        ]
+      ],
+      "note": "The hardpoint listing covers external stations only."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm cannon; PL-8 and PL-12 air-to-air missiles; KD-88 and anti-radiation missiles; guided and unguided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× Gryazev-Shipunov GSh-23"
+        ],
+        [
+          "w",
+          "A J-10B carrying PL-8 and PL-12 air-to-air missiles"
+        ],
+        [
+          "w",
+          "KD-88 standoff land attack missile"
+        ]
+      ],
+      "note": "Condensed from the type armament list, excluding weapons marked as J-10C only."
+    },
+    "rcsEstimate": {
+      "value": "2-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 55,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "55 J-10B"
+        ]
+      ],
+      "note": "Aircraft in PLAAF service as of 2023; taken as the production total of the short run."
+    },
+    "builtScope": {
+      "value": "PLAAF J-10B airframes",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "55 J-10B"
+        ]
+      ],
+      "note": "Single operator of this standard."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-10b": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2014,
+          "status": "estimated",
+          "note": "No cited page states the induction date; open-source reporting places service entry in 2014-2015."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "55 J-10B"
+            ],
+            [
+              "w",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Advanced multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "J-10B: An upgraded J-10"
+            ]
+          ],
+          "note": "Upgraded form of a multirole fighter."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-013": {
+      "tree": "plaaf",
+      "from": "j-10a-as",
+      "to": "j-10b",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-10B is an upgraded J-10 with a diverterless inlet, infrared search-and-track sensor and revised electronic warfare equipment."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-10B: An upgraded J-10, initially identified as \"Super-10\". It features a lighter and stealthier diverterless supersonic inlet"
+        ]
+      ]
+    }
+  }
+}

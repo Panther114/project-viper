@@ -1,0 +1,383 @@
+{
+  "id": "f-100-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-100_Super_Sabre&oldid=1392518657"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The North American F-100 Super Sabre is an American supersonic jet fighter aircraft designed and produced by the aircraft manufacturer North American Aviation."
+        ]
+      ],
+      "value": "North American Aviation F-100A/C/D/F Super Sabre"
+    },
+    "role": {
+      "value": "Supersonic fighter / fighter-bomber / trainer",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the F-100C was developed, followed by the more capable F-100D. Several other models were developed, including the two-seat F-100F supersonic trainer."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-100 Super Sabre was the first U.S. Air Force fighter capable of supersonic speed in level flight and entered service in 1954. The F-100C and F-100D developed the day fighter into fighter-bombers, and the two-seat F-100F served as a trainer and, in Vietnam, as a fast forward air control and Wild Weasel aircraft. The type was exported to NATO air forces and the Republic of China.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "it was the first United States Air Force (USAF) fighter capable of supersonic speed in level flight."
+        ],
+        [
+          "w",
+          "On 27 September 1954, the F-100A officially entered USAF service"
+        ],
+        [
+          "w",
+          "The F-100 was also the first Wild Weasel air defense suppression aircraft"
+        ],
+        [
+          "w",
+          "two-seat F-100F model, which served as a \"fast FAC\""
+        ],
+        [
+          "w",
+          "The F‑100 was exported to several overseas operators, including NATO air forces and the Republic of China Air Force."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ],
+        [
+          "w",
+          "Two-seat training version, armament decreased from four to two cannon."
+        ]
+      ],
+      "note": "Single-seat A/C/D; two-seat F."
+    },
+    "speed": {
+      "value": "Mach 1.4 (F-100D, at altitude)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.4"
+        ]
+      ],
+      "note": "Maximum speed of the F-100D as listed; earlier variants were slower."
+    },
+    "range": {
+      "value": "3,211 km (F-100D, with range fuel)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,995 mi (3,211 km, 1,734 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J57-P-21/21A (F-100C/D/F)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J57-P-21/21A afterburning turbojet engine"
+        ],
+        [
+          "w",
+          "The uprated J57-P-21 engine boosted performance"
+        ]
+      ],
+      "note": "F-100A early aircraft used the J57-P-7; the listed engine is the later standard."
+    },
+    "firstFlight": {
+      "value": "1953-05-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The first, YF-100A, performed its maiden flight on 25 May 1953"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6 with a capacity of 7,040 lb (3,190 kg)"
+        ]
+      ],
+      "note": "No weapon bay; the armament list comprises fixed cannon and external hardpoints."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 6 with a capacity of 7,040 lb (3,190 kg)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M39 cannons; AIM-9 Sidewinder; AGM-12 Bullpup; 70 mm rockets; conventional and nuclear bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4× 20 mm (0.787 in) M39A1 revolver cannon"
+        ],
+        [
+          "w",
+          "4× AIM-9 Sidewinder or"
+        ],
+        [
+          "w",
+          "2× AGM-12 Bullpup or"
+        ],
+        [
+          "w",
+          "Bombs: Conventional bombs or Mark 7, Mk 28, Mk 38, or Mk 43 nuclear bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 2294,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 2,294"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all F-100 variants, including prototypes",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Denmark",
+        "France",
+        "Taiwan",
+        "Turkey"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Armée de l'Air was the first non-US air force to receive the F-100 Super Sabre."
+        ],
+        [
+          "w",
+          "Flyvevåbnet operated a total of 72 aircraft."
+        ],
+        [
+          "w",
+          "Taiwan took delivery of 119 F-100As"
+        ],
+        [
+          "w",
+          "The Türk Hava Kuvvetleri received 206 F-100C, D and F Super Sabres."
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "4-9 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-100-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 27 September 1954, the F-100A officially entered USAF service"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "with the last F-100 retiring in 1979"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic fighter / fighter-bomber / trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the F-100C was developed, followed by the more capable F-100D."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-french-air-force-f-100-series": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The first aircraft arrived in France on 1 May 1958."
+            ]
+          ],
+          "note": "First arrival in France."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The F-100 was the main fighter-bomber operated by the French Air Force during the 1960s until the type was replaced"
+            ]
+          ],
+          "note": "The type was replaced in French service during or after the 1960s; it is no longer in service."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The F-100 was the main fighter-bomber operated by the French Air Force"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "85 F-100D and 15 F-100F supplied to France (first arrival 1 May 1958)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "A total of 100 aircraft (85 F-100Ds and 15 F-100Fs) were supplied to France"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-100D/F",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-100-series": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "estimated",
+          "note": "No page consulted dates the first Taiwanese F-100A combat unit; 1959 is retained from the database, after the 1958 F-100F conversion trainers. Plausible range 1959-1960."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "1988, Republic of China Air Force"
+            ]
+          ],
+          "note": "Last Taiwanese F-100 retirement listed."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Taiwan took delivery of 119 F-100As"
+            ]
+          ],
+          "note": "Role assigned from the type and fleet use."
+        },
+        "operatorVariant": {
+          "value": "119 F-100A, 14 F-100F and 4 RF-100A delivered",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Taiwan took delivery of 119 F-100As, 4 RF-100As, and 14 F-100Fs"
+            ]
+          ],
+          "note": "Delivery figures."
+        },
+        "displayName": {
+          "value": "F-100A Super Sabre",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-009": {
+      "tree": "united-states",
+      "from": "f-86aef",
+      "to": "f-100-series",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F-100 was conceived as a higher-performance successor to the F-86 and was initially designated Sabre 45."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F-100 was envisioned during the late 1940s as a higher-performance successor to the F-86 Sabre air-superiority fighter. Initially referred to as the Sabre 45"
+        ]
+      ]
+    },
+    "rel-french-air-force-014": {
+      "tree": "french-air-force",
+      "from": "f-84f",
+      "to": "f-100-series",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-100 followed the F-84F as a French fighter-bomber generation."
+      },
+      "status": "editorial"
+    },
+    "rel-republic-of-china-air-force-002": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-86aef",
+      "to": "f-100-series",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-100 represents the supersonic generation that followed the F-86 in Republic of China Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

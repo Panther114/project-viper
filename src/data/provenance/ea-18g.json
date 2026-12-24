@@ -1,0 +1,243 @@
+{
+  "id": "ea-18g",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Boeing_EA-18G_Growler&oldid=1392387203"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Boeing EA-18G Growler",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Boeing EA-18G Growler is an American carrier-based electronic-warfare aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based electronic attack aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Boeing EA-18G Growler is an American carrier-based electronic-warfare aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The EA-18G Growler is a carrier-based electronic warfare version of the two-seat F/A-18F Super Hornet. It replaced the EA-6B Prowler in the U.S. Navy and entered service in late 2009. The Royal Australian Air Force also operates the type. It carries AN/ALQ-218 receiver pods and jamming pods, and can employ AGM-88 HARM and AIM-120 AMRAAM missiles.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "a specialized version of the two-seat Boeing F/A-18F Super Hornet. The EA-18G replaced the Northrop Grumman EA-6B Prowlers"
+        ],
+        [
+          "w",
+          "entered operational service with the US Navy in late 2009"
+        ],
+        [
+          "w",
+          "Australia has also purchased 13 EA-18Gs"
+        ],
+        [
+          "w",
+          "have been replaced with AN/ALQ-218 detection pods"
+        ],
+        [
+          "w",
+          "AIM-120 AMRAAM missiles for self-protection at the two conformal fuselage stations and AGM-88 HARM missiles"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 at 12,190 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,346 km (clean with 2 AIM-9); 3,330 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,275 nmi (1,458 mi, 2,346 km)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,800 nmi (2,070 mi, 3,330 km)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "2× General Electric F414-GE-400",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × General Electric F414-GE-400 turbofans"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2006-08-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "before making its maiden flight at St. Louis on 15 August 2006"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 6 under-wing and 3 under-fuselage"
+        ]
+      ],
+      "note": "No weapon bay; all stations are external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 6 under-wing and 3 under-fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-120 AMRAAM; AGM-88 HARM; AIM-9X (Australia); AN/ALQ-99 and ALQ-249 Next Generation Jammer pods",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "AIM-120 AMRAAM missiles for self-protection at the two conformal fuselage stations and AGM-88 HARM missiles"
+        ],
+        [
+          "w",
+          "Australian EA-18Gs will also be equipped with the AIM-9X Sidewinder missile."
+        ],
+        [
+          "w",
+          "successfully used the ALQ-249 NGJ"
+        ],
+        [
+          "w",
+          "EDO Corporation AN/ALQ-99 Airborne Integrated Jamming System"
+        ]
+      ]
+    },
+    "built": {
+      "value": 172,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 172 as of October 2021"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "EA-18G production as of October 2021",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Primary users | United States Navy Royal Australian Air Force"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "1-3 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-ea-18g": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2009,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "entered operational service with the US Navy in late 2009"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Status | In service |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based electronic attack aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Boeing EA-18G Growler is an American carrier-based electronic-warfare aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-042": {
+      "tree": "united-states",
+      "from": "fa-18ef",
+      "to": "ea-18g",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The EA-18G is a specialized electronic warfare version of the two-seat F/A-18F Super Hornet."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "a specialized version of the two-seat Boeing F/A-18F Super Hornet"
+        ]
+      ]
+    }
+  }
+}

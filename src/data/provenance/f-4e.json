@@ -1,0 +1,314 @@
+{
+  "id": "f-4e",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-4E Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "USAF version with an integral M61 Vulcan cannon"
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All F-4E aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter / strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "the USAF emphasized both an air-to-air and an air-to-ground fighter-bomber role."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4E added an internal M61 cannon and was the most numerous Phantom variant. It served the Israeli Air Force as the Kurnass from 1969 to 2004 and the Republic of Korea Air Force from 1977 to 2024.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "The most numerous Phantom variant; 1,370 built."
+        ],
+        [
+          "f4",
+          "F-4E introduced an internal M61 Vulcan cannon."
+        ],
+        [
+          "f4",
+          "F-4E 1969 to 2004"
+        ],
+        [
+          "f4",
+          "F-4E 1977 to 2024"
+        ],
+        [
+          "f4",
+          "nicknamed \"Kurnass\""
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.23 (F-4E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,699 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ],
+      "note": "F-4E specification."
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "F-4E-family engine."
+    },
+    "firstFlight": {
+      "value": "1965-08-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "First flight 1 August 1965."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-7, AIM-9; AGM-65; bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "E-model has a 20 mm (0.787 in) M61A1 Vulcan cannon mounted internally"
+        ],
+        [
+          "f4",
+          "4× AIM-7 Sparrow in fuselage recesses"
+        ],
+        [
+          "f4",
+          "6× AGM-65 Maverick"
+        ]
+      ],
+      "note": "F-4E armament."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 1370,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "The most numerous Phantom variant; 1,370 built."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia",
+        "Egypt",
+        "Germany",
+        "Greece",
+        "Iran",
+        "Israel",
+        "South Korea",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "F-4E 1967 to 1991"
+        ],
+        [
+          "f4x",
+          "the first of 24 new F-4Es arrived"
+        ],
+        [
+          "f4",
+          "Egyptian F-4Es were retired in 2020"
+        ],
+        [
+          "f4",
+          "F-4E 1978 to 1992"
+        ],
+        [
+          "f4",
+          "Hellenic Air Force signed a contract for 36 brand new F-4E Phantoms"
+        ],
+        [
+          "f4",
+          "U.S. delivered 225 F-4D, F-4E, and RF-4E Phantoms to Iran"
+        ],
+        [
+          "f4",
+          "F-4E 1969 to 2004"
+        ],
+        [
+          "f4",
+          "F-4E 1977 to 2024"
+        ],
+        [
+          "f4",
+          "The Turkish Air Force (TAF) received 40 F-4Es in 1974"
+        ]
+      ],
+      "note": "Operators of the F-4E."
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-f-4-series": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4E 1969 to 2004"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4E 1969 to 2004"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / strike",
+          "status": "estimated",
+          "note": "Israeli employment in both air combat and strike is widely reported; the quoted sentence states only that the aircraft saw extensive combat.",
+          "evidence": [
+            [
+              "f4",
+              "Israeli Phantoms saw extensive combat"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-4E Kurnass",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-4-series-2": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1977,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4E 1977 to 2024"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4E 1977 to 2024"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "supersonic jet interceptor and fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "F-4E Phantom II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

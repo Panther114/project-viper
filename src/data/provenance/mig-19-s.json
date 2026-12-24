@@ -1,0 +1,326 @@
+{
+  "id": "mig-19-s",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "the Mikoyan-Gurevich (MiG) design bureau (also known as OKB-155) began work on a new fighter aircraft"
+        ]
+      ],
+      "note": "Design bureau and type name combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-19 and MiG-19S"
+    },
+    "role": {
+      "value": "Supersonic day fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "the daylight escort fighter was developed from the SM-2 and SM-9 into the MiG-19 and MiG-19S"
+        ]
+      ],
+      "note": "The MiG-19S is the daylight fighter version."
+    },
+    "summary": {
+      "value": "The MiG-19 was designed to reach supersonic speed in level flight and was powered by two AM-9B (RD-9B) engines. The MiG-19S, the main production version, introduced an all-moving tailplane and improved armament of three 30 mm cannon. Its greatest weakness was a very short range.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "and capable of reaching supersonic speeds in level flight"
+        ],
+        [
+          "m19",
+          "the MiG-19S, which also featured an improved armament"
+        ],
+        [
+          "m19",
+          "however, the MiG-19's greatest fault was its extremely short range"
+        ],
+        [
+          "m19",
+          "Guns: 3 × 30 mm Nudelman-Rikhter NR-30 autocannon"
+        ],
+        [
+          "m19",
+          "Powerplant: 2 × Tumansky RD-9B afterburning turbojet engines"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,452 km/h at 10,000 m (Mach 1.35)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "Maximum speed: 1,452 km/h (902 mph, 784 kn) at 10,000 m"
+        ],
+        [
+          "m19",
+          "Maximum speed: Mach 1.35"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,390 km; 2,200 km ferry with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "Range: 1,390 km"
+        ],
+        [
+          "m19",
+          "Ferry range: 2,200 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Tumansky RD-9B afterburning turbojets; late MiG-19SF: 2× RD-9BF-1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "Powerplant: 2 × Tumansky RD-9B afterburning turbojet engines"
+        ],
+        [
+          "m19",
+          "Late production MiG-19S powered by the same uprated RD-9BF-1 engines"
+        ]
+      ],
+      "note": "Combined from two statements."
+    },
+    "firstFlight": {
+      "value": "1954-01-05",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "the SM-2B became the SM-9, first flying in this form on 5 January 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "Guns: 3 × 30 mm Nudelman-Rikhter NR-30 autocannon"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "Hardpoints: 4 pylons in total, 2 for drop fuel tanks only, 2 for weapons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "MiG-19: 3× 23 mm NR-23 cannon; MiG-19S: 3× 30 mm NR-30 cannon; rocket pods, FAB-250 bombs, drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm19",
+          "Первый серийный вариант. Вооружение: три 23-мм пушки НР-23."
+        ],
+        [
+          "m19",
+          "Guns: 3 × 30 mm Nudelman-Rikhter NR-30 autocannon"
+        ],
+        [
+          "m19",
+          "Rockets: 2 × 32-round ORO-57K rocket pods"
+        ],
+        [
+          "m19",
+          "Bombs: 2 × FAB-250"
+        ]
+      ],
+      "note": "Combined from two sources."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "3-7 m²"
+    },
+    "built": {
+      "value": 1700,
+      "status": "estimated",
+      "evidence": [
+        [
+          "m19",
+          "Number built | 2,172 (excluding production in Czechoslovakia and China) |"
+        ],
+        [
+          "rm19",
+          "построено 2120 истребителей"
+        ]
+      ],
+      "note": "Range about 1,650-2,250. English Wikipedia gives 2,172 Soviet-built MiG-19 of all variants including the roughly 460 interceptors; Russian Wikipedia gives 2,120 MiG-19S alone. The sources conflict."
+    },
+    "builtScope": {
+      "value": "Soviet-built MiG-19 and MiG-19S",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Albania",
+        "Bulgaria",
+        "China",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Hungary",
+        "Indonesia",
+        "Iraq",
+        "North Korea",
+        "Poland",
+        "Romania",
+        "Syria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "This only includes Soviet-built MiG-19s."
+        ],
+        [
+          "m19",
+          "Afghanistan"
+        ],
+        [
+          "m19",
+          "Albania"
+        ],
+        [
+          "m19",
+          "Cuba"
+        ],
+        [
+          "m19",
+          "East Germany"
+        ],
+        [
+          "m19",
+          "Hungary"
+        ],
+        [
+          "m19",
+          "Indonesia"
+        ],
+        [
+          "m19",
+          "Iraq"
+        ],
+        [
+          "m19",
+          "Poland"
+        ],
+        [
+          "m19",
+          "Romania"
+        ],
+        [
+          "m19",
+          "North Korea received an unknown number of MiG-19S from the Soviet Union"
+        ],
+        [
+          "rm19",
+          "не менее 40 в Сирию"
+        ]
+      ],
+      "note": "Users of Soviet-built aircraft; users of only the Chinese J-6/F-6 (for example Pakistan and Vietnam) are omitted."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-19-s": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m19",
+              "Deliveries of the new fighter to the Soviet Air Forces (VVS) began in June 1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m19",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m19",
+              "the daylight escort fighter was developed from the SM-2 and SM-9 into the MiG-19 and MiG-19S"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-007": {
+      "tree": "soviet-russian",
+      "from": "mig-17-f",
+      "to": "mig-19-s",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The MiG-19 was developed from the MiG-17 line, starting with an SM-1 testbed converted from a MiG-17 prototype."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m19",
+          "OKB-155 was authorised on 20 April 1951 to convert one of the prototype MiG-17s"
+        ],
+        [
+          "m19",
+          "While the SM-1 was a test bed, the SM-2 (or I-360) was intended as the required supersonic escort fighter"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m19": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-19&oldid=1388868342"
+    },
+    "rm19": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-19&oldid=156403858"
+    }
+  }
+}

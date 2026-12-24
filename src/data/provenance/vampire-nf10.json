@@ -1,0 +1,276 @@
+{
+  "id": "vampire-nf10",
+  "sources": {
+    "v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Vampire&oldid=1390382232"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "De Havilland initiated a private venture night fighter, the DH.113, intended for export"
+        ]
+      ],
+      "note": "DH.113 RAF designation NF.10.",
+      "value": "de Havilland Vampire NF.10"
+    },
+    "role": {
+      "value": "Night fighter / all-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Goblin-powered two-seat night fighter version for RAF"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The Vampire NF.10 was a two-seat night fighter developed from a private-venture export design, with a cockpit based on that of the Mosquito night fighter and an AI Mk X radar in a lengthened nose. It served with three RAF squadrons from 1951 to 1954 until the Venom replaced it. Refurbished examples were later supplied to India.",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "De Havilland initiated a private venture night fighter, the DH.113, intended for export"
+        ],
+        [
+          "v",
+          "fitting a two-seat cockpit closely based on that of the Mosquito night fighter and a lengthened nose that accommodated an AI Mk X radar."
+        ],
+        [
+          "v",
+          "The Vampire NF.10 served from 1951 to 1954 with three squadrons (23, 25, and 151)"
+        ],
+        [
+          "v",
+          "After its replacement by the de Havilland Venom"
+        ],
+        [
+          "v",
+          "India bought 30 refurbished NF.10s."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "fitting a two-seat cockpit closely based on that of the Mosquito night fighter"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "speed": {
+      "value": "Mach 0.72",
+      "status": "estimated",
+      "note": "No NF.10 specification in the source; commonly about Mach 0.72 (about 865 km/h)."
+    },
+    "range": {
+      "value": "1,180 km",
+      "status": "estimated",
+      "note": "No NF.10 specification in the source; commonly about 1,200 km."
+    },
+    "engine": {
+      "value": "1× de Havilland Goblin 3 turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Powerplant: 1 × de Havilland Goblin 3 centrifugal-flow turbojet engine"
+        ],
+        [
+          "v",
+          "Goblin-powered two-seat night fighter version for RAF"
+        ]
+      ],
+      "note": "Goblin 3 per the FB.5 specification; NF.10 is Goblin powered."
+    },
+    "firstFlight": {
+      "value": "1949",
+      "status": "estimated",
+      "note": "The DH.113 prototype is usually dated to August 1949; not stated in the source."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay on the airframe."
+    },
+    "externalSlots": {
+      "value": "0-2",
+      "status": "estimated",
+      "note": "Drop-tank stations under the wings; count not stated."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; drop tanks",
+      "status": "estimated",
+      "note": "Four 20 mm Hispano cannon as on the single-seat variants; not stated for the NF.10 in the source."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "5-10 m²"
+    },
+    "built": {
+      "value": 78,
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Goblin-powered two-seat night fighter version for RAF; 81 built including 3 prototypes."
+        ]
+      ],
+      "note": "81 less 3 prototypes = 78."
+    },
+    "builtScope": {
+      "value": "production NF.10 (prototypes excluded); NF.54 are refurbished or export examples",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom",
+        "Italy",
+        "India"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "Italian Air Force bought 14, and India bought 30 refurbished NF.10s."
+        ]
+      ],
+      "note": "Plus the United Kingdom."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-vampire-nf10": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "v",
+              "The Vampire NF.10 served from 1951 to 1954 with three squadrons"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "The Vampire NF.10 served from 1951 to 1954"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Night fighter / all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "Goblin-powered two-seat night fighter version for RAF"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    },
+    "pl-indian-air-force-vampire-nf54": {
+      "tree": "indian-air-force",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "estimated",
+          "note": "The official IAF history is reported to date induction to 1953 and other accounts to 1954; 1953 is used and neither is quoted here."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "v",
+              "No. 37 Squadron IAF flew a number of Vampire NF54 night reconnaissance missions over Goa during the 1961 Annexation of Goa"
+            ]
+          ],
+          "note": "Long withdrawn from service. Quote audit: Retired status not in quote; quote describes 1961 operations."
+        },
+        "operatorRole": {
+          "value": "Night fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "NF.54"
+            ]
+          ],
+          "note": "Export night-fighter version."
+        },
+        "operatorVariant": {
+          "value": "NF.54 (30 refurbished NF.10s)",
+          "status": "derived",
+          "evidence": [
+            [
+              "v",
+              "India bought 30 refurbished NF.10s."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "displayName": {
+          "value": "Vampire NF.54",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-002": {
+      "tree": "royal-air-force",
+      "from": "vampire-f-fb",
+      "to": "vampire-nf10",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The NF.10 was a two-seat night-fighter development of the Vampire design."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "v",
+          "De Havilland initiated a private venture night fighter, the DH.113, intended for export"
+        ]
+      ]
+    },
+    "rel-indian-air-force-vampire-nf10": {
+      "tree": "indian-air-force",
+      "from": "vampire-f-fb",
+      "to": "vampire-nf10",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The NF.54 was a two-seat night-fighter version of the Vampire flown alongside the single-seat fighter-bombers."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "v",
+          "export NF.10."
+        ],
+        [
+          "v",
+          "De Havilland initiated a private venture night fighter, the DH.113"
+        ]
+      ],
+      "note": "DH.113 design derived from the DH.100 Vampire."
+    }
+  }
+}

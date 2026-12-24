@@ -1,0 +1,528 @@
+{
+  "id": "rf-84f",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-84F_Thunderstreak&oldid=1386073520"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "RF-84F",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Republic Aviation",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Republic RF-84F Thunderflash",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The RF-84F Thunderflash is a variant of the F-84F that was designed for the photo reconnaissance mission."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Tactical photo reconnaissance aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "designed for the photo reconnaissance mission"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The RF-84F Thunderflash was the photo reconnaissance version of the F-84F, with wing-root air intakes that freed the nose for cameras. It entered U.S. Air Force service in 1954 and was supplied to numerous allied air forces; the Hellenic Air Force withdrew the last examples in 1991.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "designed for the photo reconnaissance mission"
+        ],
+        [
+          "w",
+          "it permitted the placement of cameras in the nose"
+        ],
+        [
+          "w",
+          "delaying its entry to service until March 1954"
+        ],
+        [
+          "w",
+          "The final operator of the RF-84F was the Hellenic Air Force, which withdrew its last aircraft in 1991."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "F-84F single-seat airframe."
+    },
+    "speed": {
+      "value": "About 1,100 km/h at sea level",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 695 mph (1,119 km/h, 604 kn) at sea level"
+        ]
+      ],
+      "note": "Taken from the F-84F specification; no separate reconnaissance figure found."
+    },
+    "range": {
+      "value": "About 1,300 km combat radius",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Range: 810 mi (1,304 km, 704 nmi) combat radius with two droptanks"
+        ]
+      ],
+      "note": "Taken from the F-84F specification; no separate reconnaissance figure found."
+    },
+    "engine": {
+      "value": "1× Wright J65 turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wright J65-W-3 turbojet"
+        ]
+      ],
+      "note": "Engine of the F-84F family."
+    },
+    "firstFlight": {
+      "value": "1952-02",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The first YRF-84F was completed in February 1952."
+        ]
+      ],
+      "note": "Completion of the first YRF-84F; the first flight date is not separately stated."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "No weapon bay; the nose holds cameras."
+    },
+    "externalSlots": {
+      "value": "2 (drop tanks)",
+      "status": "estimated",
+      "note": "Station count not documented; drop tanks assumed. Plausible range 2-4."
+    },
+    "loadout": {
+      "value": "Cameras; machine guns in the wing-root intakes",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "could carry up to fifteen cameras"
+        ],
+        [
+          "w",
+          "the lower part of each air intake accommodated a machine gun"
+        ]
+      ],
+      "note": "Gun count retained as unspecified."
+    },
+    "built": {
+      "value": 715,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Reconnaissance version of the F-84F with intakes relocated to the wing-roots, 715 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all RF-84F production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Belgium",
+        "Denmark",
+        "France",
+        "Germany",
+        "Greece",
+        "Italy",
+        "Netherlands",
+        "Norway",
+        "Taiwan",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "34 x RF-84F operated from 1955."
+        ],
+        [
+          "w",
+          "Royal Danish Air Force - 23× RF-84F received"
+        ],
+        [
+          "w",
+          "88 RF-84Fs received from 1955."
+        ],
+        [
+          "w",
+          "108 RF-84Fs received"
+        ],
+        [
+          "w",
+          "78 RF-84F Thunderflash"
+        ],
+        [
+          "w",
+          "24× RF-84F 1955–1970"
+        ],
+        [
+          "w",
+          "Royal Norwegian Air Force (35× RF-84F"
+        ],
+        [
+          "w",
+          "About 25 RF-84Fs operated from 1954."
+        ],
+        [
+          "w",
+          "The final operator of the RF-84F was the Hellenic Air Force"
+        ],
+        [
+          "w",
+          "Turkish Air Force, and for a brief period"
+        ]
+      ],
+      "note": "Operator sections; Turkey from the Turkish museum and operator list."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-84F; no public measurement.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-rf-84f": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "delaying its entry to service until March 1954"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The last RF-84F was withdrawn by the ANG in 1971."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "designed for the photo reconnaissance mission"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-84F Thunderflash",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-french-air-force-rf-84f": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "88 RF-84Fs received from 1955."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Packet date of about 1966 not re-verified; the type is long out of service."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "designed for the photo reconnaissance mission"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "88 RF-84F received from 1955",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "88 RF-84Fs received from 1955."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-84F Thunderflash",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-german-air-force-rf-84f": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In service from 1956 to 1966."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In service from 1956 to 1966."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "designed for the photo reconnaissance mission"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "108 RF-84F received",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "108 RF-84Fs received"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-84F Thunderflash",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-italian-air-force-rf-84f": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "78 RF-84F Thunderflash from 1956 until 1974"
+            ]
+          ],
+          "note": "Operator list gives 1956; an alternative 1954 first assignment was not confirmed."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "from 1956 until 1974"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "designed for the photo reconnaissance mission"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "78 RF-84F operated",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "78 RF-84F Thunderflash"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-84F Thunderflash",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    },
+    "pl-republic-of-china-air-force-rf-84f": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "About 25 RF-84Fs operated from 1954."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Retirement about 1964 recorded in project research notes; not verified in a consulted page."
+        },
+        "operatorRole": {
+          "value": "Tactical photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "designed for the photo reconnaissance mission"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "About 25 RF-84F",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "About 25 RF-84Fs operated from 1954."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "RF-84F Thunderflash",
+          "status": "editorial"
+        }
+      },
+      "column": "Reconnaissance"
+    }
+  },
+  "relationships": {
+    "rel-united-states-rf-84f": {
+      "tree": "united-states",
+      "from": "f-84f",
+      "to": "rf-84f",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The RF-84F Thunderflash is a variant of the F-84F"
+        ]
+      ]
+    },
+    "rel-french-air-force-rf-84f": {
+      "tree": "french-air-force",
+      "from": "f-84f",
+      "to": "rf-84f",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The RF-84F Thunderflash is a variant of the F-84F"
+        ]
+      ]
+    },
+    "rel-german-air-force-rf-84f": {
+      "tree": "german-air-force",
+      "from": "f-84f",
+      "to": "rf-84f",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The RF-84F Thunderflash is a variant of the F-84F"
+        ]
+      ]
+    },
+    "rel-italian-air-force-rf-84f": {
+      "tree": "italian-air-force",
+      "from": "f-84f",
+      "to": "rf-84f",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The RF-84F was the photo reconnaissance variant of the F-84F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The RF-84F Thunderflash is a variant of the F-84F"
+        ]
+      ]
+    },
+    "rel-republic-of-china-air-force-rf-84f": {
+      "tree": "republic-of-china-air-force",
+      "from": "f-84bcdeg",
+      "to": "rf-84f",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The RF-84F followed the F-84G as a later Republic type in Republic of China Air Force service."
+      },
+      "status": "editorial"
+    }
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "id": "f-11a",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-11_Tiger&oldid=1390625174"
+    },
+    "c": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Grumman F11F-1 / F-11A Tiger",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter version for the U.S. Navy, redesignated F-11A in 1962."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "is a supersonic, single-seat carrier-based fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-11A was the 1962 designation of the Grumman F11F-1 Tiger, a single-seat supersonic carrier fighter. It entered U.S. Navy service in 1956 and was withdrawn from carrier operations by 1961, its performance being inferior to that of the F-8 Crusader. It continued in advanced training into the late 1960s, and the Blue Angels flew it from 1957 to 1969. A total of 199 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "redesignated F-11A in 1962. 199 built"
+        ],
+        [
+          "w",
+          "The Tiger entered service with the U.S. Navy during 1956"
+        ],
+        [
+          "w",
+          "By 1961, the Tiger had been permanently withdrawn from carrier operations."
+        ],
+        [
+          "w",
+          "due to its performance being inferior to the competing Vought F-8 Crusader"
+        ],
+        [
+          "w",
+          "through to the late 1960s"
+        ],
+        [
+          "w",
+          "the Blue Angels performed in the aircraft between 1957 and 1969"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.1 at 11,000 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 631 kn (726 mph, 1,169 km/h) / M1.1 at 35,000 ft (11,000 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,060 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,110 nmi (1,280 mi, 2,060 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Wright J65-W-18",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wright J65-W-18 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1954-07-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 30 July 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 with a capacity of"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; rocket packs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (.79 in) Colt Mk 12 cannon, 125 rounds per gun"
+        ],
+        [
+          "w",
+          "Missiles: AIM-9 Sidewinder"
+        ],
+        [
+          "w",
+          "Rockets: Aero 6A or Aero 7A \"Rocket Package\""
+        ]
+      ]
+    },
+    "built": {
+      "value": 199,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 199 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F11F-1/F-11A production; two F11F-1F Super Tigers excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Primary user | United States Navy |"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-11a": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Tiger entered service with the U.S. Navy during 1956"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "1969 (Blue Angels)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is a supersonic, single-seat carrier-based fighter aircraft"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F11F-1 Tiger (later F-11A)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f-11a": {
+      "tree": "united-states",
+      "from": "f9f-8",
+      "to": "f-11a",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "F9F-8 Cougars were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "c",
+          "F9F-8s were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+        ]
+      ]
+    }
+  }
+}

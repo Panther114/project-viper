@@ -1,0 +1,223 @@
+{
+  "id": "j-6a",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Shenyang Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-6A",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Shenyang J-6A",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Shenyang J-6A – Production of the J-6 restarted"
+        ]
+      ],
+      "note": "Designation from the variant list."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Similar to MiG-19PF, an all-weather radar-equipped interceptor with two NR-30 30mm cannon."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-6A is an all-weather, radar-equipped interceptor variant of the J-6, similar to the Soviet MiG-19PF and armed with two 30 mm cannon. It was exported as the F-6A.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Similar to MiG-19PF, an all-weather radar-equipped interceptor with two NR-30 30mm cannon. Exported as the F-6A."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (JJ-6 trainer"
+        ]
+      ],
+      "note": "Single-seat interceptor derived from the single-seat J-6."
+    },
+    "speed": {
+      "value": "about 1,500 km/h",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,540 km/h"
+        ]
+      ],
+      "note": "J-6 family figure; the radar version is assumed slightly slower."
+    },
+    "range": {
+      "value": "about 1,400 km; 2,200 km ferry",
+      "status": "estimated",
+      "note": "Family figures of the J-6; no J-6A value is published."
+    },
+    "engine": {
+      "value": "2× Wopen WP-6 series afterburning turbojets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Wopen WP-6A afterburning turbojet engines"
+        ]
+      ],
+      "note": "J-6 family powerplant."
+    },
+    "firstFlight": {
+      "value": "1958-12-17",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The maiden flight was made by Wang Shuhuai on 17 December 1958."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Up to 250 kg (550 lb) of unguided bombs or rocket pods"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "air-to-air missiles on 4 underwing pylons"
+        ]
+      ],
+      "note": "J-6 family station count."
+    },
+    "loadout": {
+      "value": "2× 30 mm cannon; PL-2 air-to-air missiles on upgraded aircraft; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an all-weather radar-equipped interceptor with two NR-30 30mm cannon"
+        ],
+        [
+          "w",
+          "J-6A aircraft upgraded to carry two PL-2"
+        ]
+      ],
+      "note": "Cannon from the variant entry; missiles from the upgraded J-6A entry."
+    },
+    "rcsEstimate": {
+      "value": "3-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 150,
+      "status": "estimated",
+      "note": "The variant list states only around 100 early aircraft and gives no total for later J-6A production; plausible range 100-300."
+    },
+    "builtScope": {
+      "value": "J-6A all-weather interceptors",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Exported as the F-6A."
+        ]
+      ],
+      "note": "Chinese service only is documented here; export recipients of the F-6A are not confirmed."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-6a": {
+      "tree": "plaaf",
+      "column": "Interceptors",
+      "fields": {
+        "entryYear": {
+          "value": 1975,
+          "status": "estimated",
+          "note": "No cited page gives an induction year for the radar-equipped production aircraft; the upgraded J-6A flew with PL-2 missiles in December 1975. Plausible range 1960-1977."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | Late 1990s (China)"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "all-weather radar-equipped interceptor"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J-6A",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-j-6a": {
+      "tree": "plaaf",
+      "from": "j-6",
+      "to": "j-6a",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-6A is the radar-equipped all-weather interceptor variant of the J-6."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Similar to MiG-19PF, an all-weather radar-equipped interceptor"
+        ],
+        [
+          "w",
+          "Shenyang J-6 – (a.k.a. Type 59"
+        ]
+      ],
+      "note": "Both belong to the J-6 family listed on the page."
+    }
+  }
+}

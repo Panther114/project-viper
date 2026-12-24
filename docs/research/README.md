@@ -1,8 +1,9 @@
 # Aircraft research snapshot
 
 The December 2026 review packets preserve proposed changes and source URLs.
-They are historical inputs. Current values and review states are maintained in
-`src/data/`. A proposal or an accessible URL does not establish a fact.
+They are historical inputs. Current values, statuses and evidence are maintained in
+`src/data/provenance/` (see [VERIFICATION.md](../VERIFICATION.md)). A proposal or an
+accessible URL does not establish a fact.
 
 | File | Contents |
 | --- | --- |
@@ -19,5 +20,3 @@ from a linked endpoint, ignoring spaces and punctuation. Of 318 references,
 match and 178 could not be assessed. This method misses translated names,
 documents and alternative designations. A match cannot verify succession or
 development. No claim was accepted through this check.
-
-The roster merge can be previewed with `node scripts/review-roster.cjs`.

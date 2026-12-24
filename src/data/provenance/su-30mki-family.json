@@ -1,0 +1,296 @@
+{
+  "id": "su-30mki-family",
+  "sources": {
+    "emki": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30MKI&oldid=1391506653"
+    },
+    "e30": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662"
+    },
+    "r30": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30MKI, Su-30MKA, and Su-30MKM",
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "The Sukhoi Su-30MKI (NATO reporting name: Flanker-H)"
+        ],
+        [
+          "emki",
+          "Sukhoi Su-30MKA"
+        ],
+        [
+          "emki",
+          "Sukhoi Su-30MKM"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Two-seat multirole air-superiority fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "two-seater, twinjet multirole air superiority fighter"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Su-30MKI is a two-seat multirole fighter developed by Sukhoi and built under licence by Hindustan Aeronautics for the Indian Air Force. It adds canards and thrust-vectoring AL-31FP engines and carries the N011M Bars phased-array radar. Algeria operates the closely related Su-30MKA and Malaysia the Su-30MKM, which has its own avionics fit.",
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "built under licence by India's Hindustan Aeronautics Limited (HAL) for the Indian Air Force"
+        ],
+        [
+          "emki",
+          "Su-30MKI's canards and thrust vectoring nozzles are two prominent features over the basic MK variant."
+        ],
+        [
+          "emki",
+          "The forward-facing NIIP N011M Bars (Panther) is a powerful integrated passive electronically scanned array (PESA) radar."
+        ],
+        [
+          "e30",
+          "A version of the Su-30MKI sold to Algeria."
+        ],
+        [
+          "e30",
+          "the MKM is a highly specialized version for Royal Malaysian Air Force"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.0 (2,120 km/h) at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Maximum speed: 2,120 km/h (1,320 mph, 1,140 kn) / Mach 2.0 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km at high altitude; 8,000 km ferry with two refuellings",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) at high altitude"
+        ],
+        [
+          "emki",
+          "Ferry range: 8,000 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Lyulka AL-31FP thrust-vectoring afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Powerplant: 2 × Lyulka AL-31FP afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1997-07-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Su-30МК: 1 July 1997"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "Hardpoints: 12 hardpoints"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "emki",
+          "Hardpoints: 12 hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-77 and Astra air-to-air missiles; Kh-31A and Kh-59 missiles; BrahMos-A on Indian aircraft; guided bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "Guns: 1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "emki",
+          "10 × R-77"
+        ],
+        [
+          "emki",
+          "10 × Astra Mk-1"
+        ],
+        [
+          "emki",
+          "6 × Kh-31A"
+        ],
+        [
+          "emki",
+          "1 × BrahMos"
+        ]
+      ],
+      "note": "Condensed from the Indian specification."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 348,
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "As of 2024, the IAF has received a total of 272 units of Su-30MKI"
+        ],
+        [
+          "r30",
+          "28 поставлено в 2009, ещё 16 в 2012 году и 14 в 2017 году."
+        ],
+        [
+          "r30",
+          "Малайзия — 18 Су-30МКМ"
+        ]
+      ],
+      "note": "272 Indian MKI + 58 Algerian MKA (28+16+14) + 18 Malaysian MKM."
+    },
+    "builtScope": {
+      "value": "Su-30MKI, MKA and MKM delivered",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India",
+        "Algeria",
+        "Malaysia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "emki",
+          "for the Indian Air Force"
+        ],
+        [
+          "r30",
+          "Алжир — 59 Су-30МКА"
+        ],
+        [
+          "r30",
+          "Малайзия — 18 Су-30МКМ"
+        ]
+      ],
+      "note": "Operators of the three variants."
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-su-30mki-family": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2002,
+          "status": "sourced",
+          "evidence": [
+            [
+              "emki",
+              "The first Russian-made Su-30MKI variant was accepted into the Indian Air Force in 2002"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r30",
+              "Индия — 262 Су-30МКИ по состоянию на 2024 год."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole / air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "emki",
+              "multirole air superiority fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Indian Su-30MKI",
+          "status": "derived",
+          "evidence": [
+            [
+              "emki",
+              "The Sukhoi Su-30MKI (NATO reporting name: Flanker-H)"
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-30MKI",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-su-30mki-family": {
+      "tree": "indian-air-force",
+      "from": "su-30-k",
+      "to": "su-30mki-family",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "India returned its interim Su-30K fighters to Russia in 2007 in exchange for Su-30MKI aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "but were returned to Russia in 2007 in exchange for 18 full-fledged Su-30MKI fighters"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "fh-1",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_FH_Phantom&oldid=1371951888"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell FH-1 Phantom",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The McDonnell FH Phantom is a twinjet, straight-wing, carrier-based fighter aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Type | Carrier-based fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The FH-1 Phantom was a twinjet, straight-wing carrier fighter and in 1946 the first purely jet-powered aircraft to land on an American aircraft carrier. The first production aircraft reached a U.S. Navy squadron in 1947. It was soon relegated to secondary duties after the arrival of the F2H Banshee.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the Phantom was the first purely jet-powered aircraft to land on an American aircraft carrier in 1946"
+        ],
+        [
+          "w",
+          "The first Phantoms were delivered to USN fighter squadron VF-17A (later redesignated VF-171) in August 1947"
+        ],
+        [
+          "w",
+          "The arrival of the Banshee in the late 1940s led to the Phantom being promptly relegated to secondary duties"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "813 km/h (505 mph) at 9,100 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 505 mph (813 km/h, 439 kn) at 30,000 ft (9,100 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,110 km; 2,300 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 690 mi (1,110 km, 600 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,400 mi (2,300 km, 1,200 nmi) with external belly tank."
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Westinghouse J30-WE-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Westinghouse J30-WE-20"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1945-01-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the first flight on 26 January 1945"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × .50 in (12.7 mm) machine guns"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8 (rocket stations) plus a belly tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Rockets: 8 × 5 in (127 mm) High Velocity Aircraft Rockets"
+        ]
+      ],
+      "note": "Eight rocket positions."
+    },
+    "loadout": {
+      "value": "4× .50 in machine guns; 8× 5-inch HVAR rockets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × .50 in (12.7 mm) machine guns"
+        ],
+        [
+          "w",
+          "Rockets: 8 × 5 in (127 mm) High Velocity Aircraft Rockets"
+        ]
+      ]
+    },
+    "built": {
+      "value": 60,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "production version with 1,600 lbf (7.1 kN) Westinghouse J30-WE-20 engines (originally designated FD-1). 60 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production FH-1 (FD-1); two XFD-1 prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Primary users | United States Navy United States Marine Corps"
+        ]
+      ],
+      "note": "Navy and Marine Corps only."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fh-1": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1947,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "were delivered to USN fighter squadron VF-17A (later redesignated VF-171) in August 1947"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "July 1954 (USNR)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "carrier-based fighter aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

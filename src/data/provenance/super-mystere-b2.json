@@ -1,0 +1,304 @@
+{
+  "id": "super-mystere-b2",
+  "sources": {
+    "sm": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re&oldid=1393067187"
+    },
+    "fsm": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Super_Myst%C3%A8re_B2&oldid=242051734"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "As the Super Mystère B2, sometimes known as the SMB2, the aircraft entered production in 1957."
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Super Mystère B2"
+    },
+    "role": {
+      "value": "Supersonic interceptor / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "fsm",
+          "est un avion de chasse, intercepteur, puis bombardier français produit par Dassault"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Super Mystère B2 was a supersonic development of the Mystère line powered by the afterburning SNECMA Atar 101G. Dassault delivered 178 production aircraft between 1957 and 1959. French units flew it from 1958 to 1977, Israel used it in the 1967 and 1973 wars, and Honduras later operated ex-Israeli aircraft.",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "The production version differed from the prototype by having a more powerful SNECMA Atar 101G engine."
+        ],
+        [
+          "fsm",
+          "La commande de série est ultérieurement portée à 220, puis ramenée à 178 appareils livrés entre 1957 et 1959."
+        ],
+        [
+          "fsm",
+          "Premier avion supersonique en palier mis en service dans l'Armée de l'Air française"
+        ],
+        [
+          "sm",
+          "The aircraft saw action in the 1967 Six-Day War and the 1973 Yom Kippur War"
+        ],
+        [
+          "sm",
+          "In 1976, Honduras bought 12 complete Super Mystère airframes from Israel."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.12 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Maximum speed: Mach 1.12"
+        ]
+      ]
+    },
+    "range": {
+      "value": "870 km combat; 1,175 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Combat range: 870 km (540 mi, 470 nmi)"
+        ],
+        [
+          "sm",
+          "Ferry range: 1,175 km (730 mi, 634 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 101G-2 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Powerplant: 1 × SNECMA Atar 101G-2 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1956-05-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "fsm",
+          "Le SMB2 01 effectue un premier vol de 40 minutes à Melun-Villaroche, le 15 mai 1956"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "sm",
+          "on four external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "on four external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 552 cannon; Shafrir AAMs (Israel); SNEB rocket pods; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Guns: 2× 30 mm (1.18 in) DEFA 552 cannons"
+        ],
+        [
+          "sm",
+          "Missiles: 2× Rafael Shafrir AAMs"
+        ],
+        [
+          "sm",
+          "Matra rocket pods with 18× SNEB 68 mm rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "built": {
+      "value": 178,
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Number built | 178 |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Israel",
+        "Honduras"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "sm",
+          "Primary users | French Air Force Israeli Air Force"
+        ],
+        [
+          "sm",
+          "In 1976, Honduras bought 12 complete Super Mystère airframes from Israel."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-super-mystere-b2": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "sm",
+              "The SMB2 was assigned to three fighter wings (5th, 10th and 12th) starting in May 1958."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sm",
+              "In November 1977, the last SMB2 of the 1/12 Cambrésis fighter squadron made its last flight"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic day fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "fsm",
+              "est un avion de chasse, intercepteur, puis bombardier français produit par Dassault"
+            ]
+          ],
+          "note": "Interceptor, later bomber."
+        },
+        "operatorVariant": {
+          "value": "French SMB2",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fsm",
+              "154 appareils seulement sont livrés à l’Armée de l’Air"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-israeli-air-force-super-mystere-b2": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "sm",
+              "The Israeli Air Force acquired 24 Super Mystères in 1958."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "fsm",
+              "Entre 1976 et 1977, 21 Super Mystère B2 israéliens sont revendus au Honduras"
+            ]
+          ],
+          "note": "Surviving aircraft were converted to Sa'ar and 21 were sold to Honduras in 1976-1977."
+        },
+        "operatorRole": {
+          "value": "Supersonic day interceptor / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "sm",
+              "regarded as good match for the MiG-19 operated by opponents in air-to-air combat"
+            ],
+            [
+              "fsm",
+              "intercepteur, puis bombardier"
+            ]
+          ],
+          "note": "Used in air combat and strike."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-005": {
+      "tree": "french-air-force",
+      "from": "mystere-iv",
+      "to": "super-mystere-b2",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Super Mystère B2 was a supersonic development of the Mystère line."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "fsm",
+          "Il est issu de l'aboutissement d’une longue lignée de chasseurs issus de la formule du Dassault Ouragan."
+        ]
+      ]
+    },
+    "rel-israeli-air-force-003": {
+      "tree": "israeli-air-force",
+      "from": "mystere-iv",
+      "to": "super-mystere-b2",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mystère IVA to the supersonic Super Mystère B2."
+      },
+      "status": "editorial"
+    }
+  }
+}

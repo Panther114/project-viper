@@ -1,0 +1,293 @@
+{
+  "id": "saab-j35",
+  "sources": {
+    "s35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=1391185766"
+    },
+    "sv35": {
+      "url": "https://sv.wikipedia.org/w/index.php?title=Saab_35_Draken&oldid=59999283"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab J 35 Draken",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "The Saab 35 Draken"
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "Supersonic interceptor / fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "is a Swedish fighter-interceptor developed and manufactured by Svenska Aeroplan Aktiebolaget (SAAB)"
+        ],
+        [
+          "s35",
+          "The Draken functioned as an effective supersonic fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The double-delta Draken was a Swedish supersonic fighter-interceptor that entered frontline service in March 1960. Successive variants brought improved radar and missiles, ending with the J 35J upgrade of the late 1980s. Austria was the last country to operate the Draken in active military service.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "is a Swedish fighter-interceptor developed and manufactured"
+        ],
+        [
+          "s35",
+          "6 March 1960 (frontline service)"
+        ],
+        [
+          "s35",
+          "The last of these was the J 35J version, which was produced during the late 1980s"
+        ],
+        [
+          "s35",
+          "Austria was the last country to have the Draken in active military service."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.3 (2,450 km/h) at 11,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "Maximum speed: 2,450 km/h (1,520 mph, 1,320 kn) at 11,000 m (36,000 ft)"
+        ],
+        [
+          "s35",
+          "Maximum speed: Mach 2.3"
+        ]
+      ],
+      "note": "Figure of the late-model data table."
+    },
+    "range": {
+      "value": "2,750 km ferry with external tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "Ferry range: 2,750 km (1,710 mi, 1,480 nmi) with external drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM6B or RM6C afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "single Svenska Flygmotor RM6B/C turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1955-10-25",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "On 25 October 1955, the first of these prototypes"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "nine hardpoints, eight under the wings and one on the belly"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "s35",
+          "the J 35A had nine hardpoints, eight under the wings and one on the belly"
+        ]
+      ],
+      "note": "J 35A station count; later variants differ."
+    },
+    "loadout": {
+      "value": "30 mm ADEN cannon; Rb 24, Rb 27 and Rb 28 air-to-air missiles; rockets; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "Guns: 1× or 2× 30 mm akan m/55 ADEN cannon"
+        ],
+        [
+          "s35",
+          "Missiles: rb 24, rb 27 and rb 28 air-to-air missiles"
+        ],
+        [
+          "s35",
+          "75 mm air-to-ground rocket pods"
+        ],
+        [
+          "s35",
+          "or drop tanks on the bottom two hardpoints"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 651,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "A total of 651 Drakens were manufactured by Saab."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All Draken production, including reconnaissance, trainer and export versions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden",
+        "Denmark",
+        "Finland",
+        "Austria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "sv35",
+          "Draken exporterades även till Danmark, Finland och Österrike."
+        ]
+      ],
+      "note": "Sweden and the export operators."
+    },
+    "aliases": {
+      "value": [
+        "Draken",
+        "J 35F",
+        "J 35J"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-j35": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s35",
+              "6 March 1960 (frontline service)"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J 35A/B/D/F/J Draken",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sv35",
+              "I aktiv tjänst | 1960 – 1999 (i Sverige; till 2005 i Österrike)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s35",
+              "the type was designed and intended as an interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "J 35A/B/D/F/J interceptors; J 35J was a 1987-1991 upgrade of J 35F2 aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "s35",
+              "the Swedish government decided to modify 67 J 35F2s to the J 35J standard"
+            ],
+            [
+              "s35",
+              "The modification took place between 1987 and 1991."
+            ]
+          ],
+          "note": "Variant summary."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-002": {
+      "tree": "swedish-air-force",
+      "from": "saab-j29",
+      "to": "saab-j35",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Draken was developed as the future replacement for the J 29 Tunnan day fighter."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "as the Swedish Air Force future replacement for the then also in development Saab 29 Tunnan day fighter and Saab 32B Lansen all-weather fighter"
+        ]
+      ]
+    },
+    "rel-swedish-air-force-003": {
+      "tree": "swedish-air-force",
+      "from": "saab-j32b",
+      "to": "saab-j35",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Draken was developed as the future replacement for the J 32B Lansen all-weather fighter."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s35",
+          "as the Swedish Air Force future replacement for the then also in development Saab 29 Tunnan day fighter and Saab 32B Lansen all-weather fighter"
+        ]
+      ]
+    }
+  }
+}

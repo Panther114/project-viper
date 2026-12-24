@@ -1,0 +1,305 @@
+{
+  "id": "mirage-f1c",
+  "sources": {
+    "f1": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "development of what would become the Mirage F1"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage F1C and F1B"
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "to meet its requirement for an all-weather interceptor aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage F1 replaced the delta wing of the Mirage III with a shoulder-mounted swept wing, which more than halved the required runway length. It first flew on 23 December 1966, and deliveries to the French Air Force began in May 1973. The F1C was the interceptor version and the F1B its two-seat trainer. The last French Mirage F1s were retired in June 2014.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "The Mirage F1 used a shoulder-mounted swept wing, instead of the Delta wing of the Mirage III, which resulted in a more than 50% reduction in required runway lengths"
+        ],
+        [
+          "f1",
+          "On 23 December 1966, the first prototype conducted its maiden flight."
+        ],
+        [
+          "f1",
+          "During May 1973, the first deliveries to the French Air Force took place"
+        ],
+        [
+          "f1",
+          "the first production Mirage F1C was equipped with a Thomson-CSF Cyrano IV radar system"
+        ],
+        [
+          "f1",
+          "Mirage F1Bs, a two-seat operational conversion trainer"
+        ],
+        [
+          "f1",
+          "were retired from operational service on 13 June 2014"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F1B: 2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Crew: 1"
+        ],
+        [
+          "f1",
+          "a two-seat operational conversion trainer"
+        ]
+      ],
+      "note": "Single-seat fighter and two-seat trainer."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "425 km combat with 14 bombs; 3,300 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Combat range: 425 km (264 mi, 229 nmi) hi-lo-hi"
+        ],
+        [
+          "f1",
+          "Ferry range: 3,300 km (2,100 mi, 1,800 nmi) with maximum external fuel"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 9K-50 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Powerplant: 1 × SNECMA Atar 9K-50 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "On 23 December 1966, the first prototype conducted its maiden flight."
+        ]
+      ],
+      "value": "1966-12-23"
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "One centreline, four underwing and two wingtip pylons."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 553 cannon; Super 530F/R.530 and Magic/Sidewinder AAMs; bombs; AM39 Exocet and AS-30L on suitably equipped aircraft; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Guns: 2× 30 mm (1.18 in) DEFA 553 cannons"
+        ],
+        [
+          "f1",
+          "2× AIM-9 Sidewinders OR Matra R550 Magics on wingtip pylons, 2× R.530 or Super 530Fs underwing, 1× AM-39 Exocet anti-ship missile, 2× AS-30L laser-guided missiles"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, conventional swept wing and untreated intakes."
+    },
+    "builtScope": {
+      "value": "All Mirage F1 variants and customers",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 726,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Number built | 726 |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Ecuador",
+        "Gabon",
+        "Greece",
+        "Iran",
+        "Iraq",
+        "Jordan",
+        "Kuwait",
+        "Libya",
+        "Morocco",
+        "Qatar",
+        "South Africa",
+        "Spain"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "French Air Force received 246 aircraft."
+        ],
+        [
+          "f1",
+          "Ecuador received 16 F1JAs"
+        ],
+        [
+          "f1",
+          "Greece operated 40 Dassault Mirage F1CG"
+        ],
+        [
+          "f1",
+          "Iraqi Air Force received 106 F1EQ"
+        ],
+        [
+          "f1",
+          "Kuwait ordered 33 Mirage F1s"
+        ],
+        [
+          "f1",
+          "Libya procured 16 Mirage F1ED"
+        ],
+        [
+          "f1",
+          "Moroccan Mirage F1s"
+        ],
+        [
+          "f1",
+          "Ex-Qatar Mirage F1s"
+        ],
+        [
+          "f1",
+          "Mirage F1CZ : Export version of the Mirage F1C for South Africa."
+        ],
+        [
+          "f1",
+          "Spain decided to strengthen its Air Force and bought 15 Mirage F1C"
+        ],
+        [
+          "f1",
+          "Mirage F1CJ : Export version of the Mirage F1C for Jordan."
+        ],
+        [
+          "f1",
+          "Gabon"
+        ]
+      ],
+      "note": "Gabon, Iran and Jordan appear in the operator and variant lists."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-f1c": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "During May 1973, the first deliveries to the French Air Force took place"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "The French Air Force's last Mirage F1 fighters were retired from operational service on 13 June 2014."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "to meet its requirement for an all-weather interceptor aircraft"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French all-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "Mirage F1C : Production interceptor version for the French Air Force"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-010": {
+      "tree": "french-air-force",
+      "from": "mirage-iiic",
+      "to": "mirage-f1c",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the delta-winged Mirage IIIC to the swept-wing Mirage F1C interceptor."
+      },
+      "status": "editorial"
+    }
+  }
+}

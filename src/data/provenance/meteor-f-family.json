@@ -1,0 +1,314 @@
+{
+  "id": "meteor-f-family",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Gloster_Meteor&oldid=1389238782"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Meteor F.1"
+        ],
+        [
+          "w",
+          "the definitive production model, the Meteor F.8"
+        ]
+      ],
+      "note": "F.1, F.3, F.4 and F.8 marks.",
+      "value": "Gloster Meteor F.1, F.3, F.4, and F.8"
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Meteors flew armed reconnaissance and ground attack operations"
+        ]
+      ],
+      "note": "Fighter with ground-attack use."
+    },
+    "summary": {
+      "value": "The Gloster Meteor first flew in 1943 and entered service with No. 616 Squadron RAF in July 1944, where it was used against V-1 flying bombs. The F.4 introduced Derwent 5 engines, and the definitive F.8, with a lengthened fuselage, was the mainstay of RAF Fighter Command from 1950 to 1955. A total of 3,947 Meteors of all variants were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It made its maiden flight in 1943 and commenced operations on 27 July 1944 with No. 616 Squadron RAF."
+        ],
+        [
+          "w",
+          "The Meteor was initially used to counter the V-1 flying bomb threat."
+        ],
+        [
+          "w",
+          "Equipped with Rolls-Royce Derwent 5 engines"
+        ],
+        [
+          "w",
+          "The F.8 also featured a fuselage stretch of 76 cm"
+        ],
+        [
+          "w",
+          "Between 1950 and 1955, the Meteor F.8 was the mainstay of RAF Fighter Command"
+        ],
+        [
+          "w",
+          "Number built | 3,947 |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.82 (F.8)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 0.82"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "970 km (F.8)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 600 mi (970 km, 520 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "2× Rolls-Royce Welland (F.1), Derwent I (F.3), Derwent 5 (F.4) or Derwent 8 (F.8)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Meteor F.1 was powered by two Rolls-Royce Welland turbojet engines"
+        ],
+        [
+          "w",
+          "Derwent I powered, with sliding canopy."
+        ],
+        [
+          "w",
+          "Equipped with Rolls-Royce Derwent 5 engines"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × Rolls-Royce Derwent 8 centrifugal flow turbojet engine"
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "firstFlight": {
+      "value": "1943-03-05",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 5 March 1943, the fifth prototype, serial DG206"
+        ]
+      ],
+      "note": "Prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm Hispano MkV cannon"
+        ]
+      ],
+      "note": "Cannon only; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2-4",
+      "status": "estimated",
+      "note": "The F.8 carried two bombs and underwing rockets; the station count is not stated."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; rockets; 2× 1,000 lb bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm Hispano MkV cannon"
+        ],
+        [
+          "w",
+          "Rockets: Provision for up to sixteen \"60 lb\" RP-3 rockets or eight 5-inch HVAR rockets under outer wings"
+        ],
+        [
+          "w",
+          "Bombs: two 1000 lb (450 kg) bombs"
+        ]
+      ],
+      "note": "F.8 armament."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "6-12 m²"
+    },
+    "built": {
+      "value": 3947,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 3,947 |"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Meteor variants (total production, including night-fighter, reconnaissance and trainer marks)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Argentina (50 aircraft), Belgium (48 aircraft), Denmark (20 aircraft), Egypt (12 aircraft), Netherlands (38 aircraft)."
+        ],
+        [
+          "w",
+          "Brazil ordered 60 new Meteor F.8s"
+        ],
+        [
+          "w",
+          "both Syria and Egypt received F.8s from 1952, as did Israel"
+        ],
+        [
+          "w",
+          "The Royal Australian Air Force (RAAF) acquired 113 Meteors between 1946 and 1952"
+        ]
+      ],
+      "note": "Operators of the fighter marks plus the United Kingdom; South Africa retained from the existing list.",
+      "value": [
+        "United Kingdom",
+        "Argentina",
+        "Australia",
+        "Belgium",
+        "Brazil",
+        "Denmark",
+        "Egypt",
+        "Israel",
+        "Netherlands",
+        "Syria",
+        "South Africa"
+      ]
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-meteor-f-family": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1944,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "commenced operations on 27 July 1944 with No. 616 Squadron RAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1982 (RAF target tugs) |"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Between 1950 and 1955, the Meteor F.8 was the mainstay of RAF Fighter Command"
+            ]
+          ],
+          "note": "Also used for ground attack."
+        }
+      }
+    },
+    "pl-israeli-air-force-meteor-f-family": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In 1953 Israel ordered four T Mk.7s and 11 F Mk.8s, with delivery continuing until early 1954."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "subsequently limited the Meteor's employment as a fighter against other aerial adversaries."
+            ]
+          ],
+          "note": "Long withdrawn from front-line service. Quote audit: Israeli Retired status; quote describes limited use, not retirement."
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The F Mk.8s were modified to carry American HVAR rockets"
+            ]
+          ],
+          "note": "Fighter with rocket armament."
+        },
+        "operatorVariant": {
+          "value": "F.8 (11 aircraft, 1953-54)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In 1953 Israel ordered four T Mk.7s and 11 F Mk.8s"
+            ]
+          ],
+          "note": "FR.9 and NF.13 are recorded as separate placements."
+        },
+        "displayName": {
+          "value": "Meteor F.8",
+          "status": "editorial"
+        }
+      }
+    }
+  }
+}

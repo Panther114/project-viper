@@ -1,0 +1,360 @@
+{
+  "id": "su-7b-family",
+  "sources": {
+    "e7": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-7&oldid=1384724939"
+    },
+    "r7": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-7&oldid=156288707"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-7B, Su-7BM, and Su-7BKL",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "The Su-7B and its variants"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Supersonic fighter-bomber / tactical nuclear strike",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "became the main Soviet fighter-bomber and ground-attack"
+        ],
+        [
+          "e7",
+          "capable of carrying tactical nuclear bombs"
+        ]
+      ],
+      "note": "Combined from the quoted statements."
+    },
+    "summary": {
+      "value": "The Su-7B series was the ground-attack development of the Su-7 and became the main Soviet fighter-bomber of the 1960s. The Su-7BM introduced an upgraded engine and fuel system, and the Su-7BKL added rough-field capability. A very short combat radius and the need for long runways limited the usefulness of the type, which was replaced in Soviet service by the Su-17 and MiG-27.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "tasked Sukhoi with developing a ground-attack variant of the Su-7"
+        ],
+        [
+          "e7",
+          "Upgraded AL-7F-1 engine, upgraded fuel system"
+        ],
+        [
+          "e7",
+          "Rough field-capable variant with skids"
+        ],
+        [
+          "e7",
+          "the very short combat radius and need for long runways limited the Su-7's operational usefulness"
+        ],
+        [
+          "e7",
+          "the Su-7s remaining in Soviet service were replaced by Su-17s and MiG-27s"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,120 km/h at altitude (Su-7B)",
+      "status": "derived",
+      "evidence": [
+        [
+          "r7",
+          "Максимальная скорость: 2120 км/ч"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,130 km on internal fuel (Su-7B); about 1,650 km for later versions",
+      "status": "derived",
+      "evidence": [
+        [
+          "r7",
+          "без ПТБ: 1130 км"
+        ],
+        [
+          "e7",
+          "Range: 1,650 km"
+        ]
+      ],
+      "note": "Su-7B figure from the Russian table; later figure from the English specification."
+    },
+    "engine": {
+      "value": "1× Lyulka AL-7F-1 series afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r7",
+          "с форсажной камерой АЛ7Ф-1-100"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1959-03",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r7",
+          "Первый полёт на С-22 был выполнен в марте 1959 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "stations for 2,000 kg (4,400 lb) of disposable stores"
+        ]
+      ],
+      "note": "External stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "4-6",
+      "status": "derived",
+      "evidence": [
+        [
+          "r7",
+          "Точки подвески: 6"
+        ]
+      ],
+      "note": "The Su-7B specification lists six stations; early aircraft carried fewer."
+    },
+    "loadout": {
+      "value": "2× 30 mm NR-30 cannon; bombs including a nuclear bomb; S-3K, S-5 and S-24 rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r7",
+          "Неуправляемые ракеты: С-3К или С-5 или С-24"
+        ],
+        [
+          "r7",
+          "Бомбы: 2 × 500 кг или 4 × 250 кг или 1 × РДС-4"
+        ]
+      ],
+      "note": "Combined from the specification lists."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 988,
+      "status": "derived",
+      "evidence": [
+        [
+          "e7",
+          "Manufactured 1960–1962 with 431 built."
+        ],
+        [
+          "e7",
+          "Manufactured 1963–1965 with 290 built."
+        ],
+        [
+          "e7",
+          "Manufactured 1965–1972 with 267 built."
+        ]
+      ],
+      "note": "431 Su-7B + 290 Su-7BM + 267 Su-7BKL."
+    },
+    "builtScope": {
+      "value": "Su-7B, Su-7BM and Su-7BKL (Su-7BMK exports and trainers excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Algeria",
+        "Czechoslovakia",
+        "Egypt",
+        "India",
+        "Iraq",
+        "North Korea",
+        "Poland",
+        "Syria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "r7",
+          "Афганистан — в начале 1970-х годов Афганистан получил 24 истребителя-бомбардировщика Су-7БМК"
+        ],
+        [
+          "e7",
+          "Algerian Air Force – 40 Su-7BMK."
+        ],
+        [
+          "e7",
+          "the Czechoslovak Air Force was the first foreign operator of the Su-7 in 1963"
+        ],
+        [
+          "r7",
+          "Египет — первая партия из 14 Су-7БМК"
+        ],
+        [
+          "e7",
+          "140 were delivered in 1968, equipping six squadrons"
+        ],
+        [
+          "e7",
+          "The first contract for up to 34 Su-7BMK was signed in 1965"
+        ],
+        [
+          "r7",
+          "КНДР — в конце 1960-х годов ВВС КНДР получили 25 Су-7БМК и Су-7УМК"
+        ],
+        [
+          "e7",
+          "Polish Air Force – operated 6 Su-7BM"
+        ],
+        [
+          "r7",
+          "ВВС Сирии получили 25 Су-7БМК и Су-7УМК"
+        ]
+      ],
+      "note": "Includes operators of the export Su-7BMK shown in the Indian placement."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-7b-family": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "sourced",
+          "evidence": [
+            [
+              "r7",
+              "получившим Су-7Б в июне 1960 года"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "r7",
+              "Снят с вооружения в 1986 году и заменён на Су-17 и МиГ-27."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic fighter-bomber / tactical nuclear strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "e7",
+              "became the main Soviet fighter-bomber and ground-attack"
+            ],
+            [
+              "e7",
+              "capable of carrying tactical nuclear bombs"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-su-7b-family": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e7",
+              "140 were delivered in 1968, equipping six squadrons."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e7",
+              "The last aircraft were retired in 1986."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "e7",
+              "the Su-7 extensively in the 1971 war with Pakistan"
+            ],
+            [
+              "e7",
+              "undertook the bulk of the daytime attack missions"
+            ]
+          ],
+          "note": "Role wording condensed from combat use."
+        },
+        "operatorVariant": {
+          "value": "IAF Su-7BMK export fighter-bomber (140 delivered, plus attrition replacements); Su-7U trainers excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e7",
+              "140 were delivered in 1968, equipping six squadrons. An additional 14 attrition replacements were provided."
+            ],
+            [
+              "e7",
+              "Indian Su-7BMKs shot down"
+            ]
+          ],
+          "note": "Condensed from the operator entry."
+        },
+        "displayName": {
+          "value": "Su-7BMK",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-016": {
+      "tree": "soviet-russian",
+      "from": "su-7",
+      "to": "su-7b-family",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-7B fighter-bomber was developed as a ground-attack variant of the Su-7 fighter."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e7",
+          "tasked Sukhoi with developing a ground-attack variant of the Su-7"
+        ]
+      ]
+    }
+  }
+}

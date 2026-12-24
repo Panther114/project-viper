@@ -1,0 +1,231 @@
+{
+  "id": "f1c",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_FJ-2%2F-3_Fury&oldid=1353363611"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American FJ-3 / F-1C Fury",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "FJ-3 Fury (after 1962 F-1C)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter-bomber version, powered by the more powerful"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The FJ-3 Fury, redesignated F-1C in 1962, was a swept-wing carrier fighter-bomber derived from the F-86 Sabre family and powered by the Wright J65 engine. It joined the fleet in May 1955 and served the U.S. Navy and Marine Corps. The J65 suffered lubrication and turbine blade failures. A total of 194 aircraft were converted to FJ-3M standard with AIM-9 Sidewinder capability.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "FJ-3 Fury (after 1962 F-1C)"
+        ],
+        [
+          "w",
+          "version powered by the Wright J65"
+        ],
+        [
+          "w",
+          "the FJ-3 joined the fleet in May 1955"
+        ],
+        [
+          "w",
+          "including failures of its lubrication system"
+        ],
+        [
+          "w",
+          "194 FJ-3 converted to this standard."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Single-seat fighter-bomber version, powered by the more powerful"
+        ]
+      ],
+      "note": "Single-seat version."
+    },
+    "speed": {
+      "value": "about 1,100 km/h (Mach 0.89) at sea level",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 675 mph (1,086 km/h, 587 kn) at sea level"
+        ]
+      ],
+      "note": "Performance for the FJ-3 is not published on the page consulted; the FJ-2 is listed at 1,086 km/h and the FJ-3 had more thrust. Plausible range 1,090-1,115 km/h."
+    },
+    "range": {
+      "value": "about 1,600 km normal; up to about 2,800 km ferry with drop tanks",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Range: 860 mi (1,380 km, 750 nmi) normal"
+        ]
+      ],
+      "note": "No FJ-3 range on the page consulted; the FJ-2 normal range is 1,380 km. Plausible normal range 1,400-1,900 km."
+    },
+    "engine": {
+      "value": "1× Wright J65-W-2 or J65-W-4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Wright J65-W-2 or 7,650 lbf (34,028.90 N) J65-W-4 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1953-07-03",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the first true production FJ-3 flew on 3 July 1953"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4"
+        ]
+      ],
+      "note": "No weapon bay; fixed cannon and underwing stores."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Station count for the FJ-3 is not published on the page consulted; the FJ-3 carried drop tanks, bombs, rockets and up to two Sidewinders on 4 underwing stations is the usual figure."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; bombs and rockets; AIM-9 Sidewinder (FJ-3M)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.787 in) Colt Mk 12 cannon"
+        ],
+        [
+          "w",
+          "with the ability to carry AIM-9 Sidewinder air-to-air missiles"
+        ]
+      ],
+      "note": "Underwing stores for the fighter-bomber role; Sidewinder limited to the FJ-3M conversions."
+    },
+    "built": {
+      "value": 538,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J65-W-4 turbojet engine; 538 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "FJ-3 production; FJ-3M aircraft were conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "swept-wing and carrier-capable fighters for the United States Navy and Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f1c": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the FJ-3 joined the fleet in May 1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | September 1962 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Single-seat fighter-bomber version, powered by the more powerful"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "FJ-3 Fury (later F-1C)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f1c": {
+      "tree": "united-states",
+      "from": "fj-2",
+      "to": "f1c",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The FJ-3 was developed from the FJ-2 with the Wright J65 engine in place of the J47."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the development was planned of a version powered by the Wright J65"
+        ]
+      ]
+    }
+  }
+}

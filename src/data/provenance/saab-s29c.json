@@ -1,0 +1,204 @@
+{
+  "id": "saab-s29c",
+  "create": true,
+  "sources": {
+    "s29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=1384849473"
+    },
+    "sv29": {
+      "url": "https://sv.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=59830423"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab S 29C Tunnan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Saab S 29C Tunnan at Swedish Air Force Museum"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Photo reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "S 29C (early) – unarmed photo reconnaissance"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The S 29C was the unarmed photo-reconnaissance version of the Tunnan, based on the J 29B and fitted with five cameras in a modified nose. A total of 76 were built between 1954 and 1956.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "S 29C (early) – unarmed photo reconnaissance, 76 built from 1954 through 1956; based on the Saab 29B, with 5 cameras mounted in a modified nose"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "based on the Saab 29B"
+        ]
+      ],
+      "note": "Single-seat airframe shared with the J 29B."
+    },
+    "speed": {
+      "value": "About 1,050 km/h",
+      "status": "estimated",
+      "note": "J 29 family figure; the S 29C did not receive the afterburner."
+    },
+    "range": {
+      "value": "About 1,100 km",
+      "status": "estimated",
+      "note": "J 29 family figure; no reconnaissance-specific value was found."
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM2 turbojet (no afterburner)",
+      "status": "derived",
+      "evidence": [
+        [
+          "sv29",
+          "Denna modifiering kom inte S 29C tillgodo."
+        ]
+      ],
+      "note": "The afterburner modification was not applied to the S 29C."
+    },
+    "firstFlight": {
+      "value": "1953",
+      "status": "estimated",
+      "note": "Within 1953-1954, ahead of production from 1954."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "(no armament was carried)"
+        ]
+      ],
+      "note": "Unarmed; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Drop-tank stations of the parent airframe."
+    },
+    "loadout": {
+      "value": "Unarmed; five cameras in a modified nose",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "with 5 cameras mounted in a modified nose (no armament was carried)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-7 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 76,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "76 built from 1954 through 1956"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All S 29C",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "sv29",
+          "spaningsversionen S 29C i 76 exemplar"
+        ]
+      ],
+      "note": "Swedish wings only are listed for the S 29C."
+    },
+    "name": {
+      "value": "S 29C Tunnan",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Saab",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-s29c": {
+      "tree": "swedish-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "sv29",
+              "1954–1970"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sv29",
+              "1954–1970"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Photo reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s29",
+              "S 29C (early) – unarmed photo reconnaissance"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-saab-s29c": {
+      "tree": "swedish-air-force",
+      "from": "saab-j29",
+      "to": "saab-s29c",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The S 29C was a reconnaissance variant based on the J 29B."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "based on the Saab 29B, with 5 cameras mounted in a modified nose"
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "id": "f-80abc",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_P-80_Shooting_Star&oldid=1387901903"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed F-80 Shooting Star",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Lockheed P-80 Shooting Star is an early jet fighter that was designed and built by Lockheed."
+        ],
+        [
+          "w",
+          "the latter assigning it the designation F-80"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F-80 flew both air-to-air"
+        ]
+      ],
+      "note": "Korean War use both air-to-air and air-to-ground."
+    },
+    "summary": {
+      "value": "The F-80 Shooting Star was the first jet aircraft used operationally by the United States Army Air Forces. It saw combat in Korea, where the straight-wing type was slower than the MiG-15 and was soon replaced in the air superiority role by the F-86. A total of 1,714 single-seat F-80 and RF-80 aircraft were built.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was the first jet aircraft to be used operationally by the United States Army Air Forces"
+        ],
+        [
+          "w",
+          "F-80s were soon replaced in the air superiority role"
+        ],
+        [
+          "w",
+          "the speed of the straight-wing F-80s was inferior to the 668 mph"
+        ],
+        [
+          "w",
+          "A total of 1,714 single-seat F-80A, F-80B, F-80C, and RF-80s was manufactured"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.76 (F-80C at sea level, 956 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 594 mph (956 km/h, 516 kn) at sea level"
+        ],
+        [
+          "w",
+          "Maximum speed: Mach 0.76"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,328 km; 2,220 km ferry (F-80C)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 825 mi (1,328 km, 717 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,380 mi (2,220 km, 1,200 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Allison J33-A-35 (F-80C)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J33-A-35 centrifugal compressor turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1944-01-08",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "it first flew on 8 January 1944"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × 0.50 in (12.7mm) M3 Browning machine guns"
+        ]
+      ],
+      "note": "No weapon bay; armament is fixed guns and underwing stores."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Rockets: 8 × 127 mm (5.00 in) HVAR unguided rockets"
+        ]
+      ],
+      "note": "Eight rocket positions; bombs share underwing stations."
+    },
+    "loadout": {
+      "value": "6× .50 in machine guns; 8× HVAR rockets; 2× 1,000 lb bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × 0.50 in (12.7mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Rockets: 8 × 127 mm (5.00 in) HVAR unguided rockets"
+        ],
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (450 kg) bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 1562,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "A total of 1,714 single-seat F-80A, F-80B, F-80C, and RF-80s was manufactured"
+        ],
+        [
+          "w",
+          "152 block 15-LO; operational photo reconnaissance aircraft."
+        ]
+      ],
+      "note": "1,714 single-seat F-80 and RF-80 less the 152 new-build FP-80A photo aircraft."
+    },
+    "builtScope": {
+      "value": "single-seat F-80A/B/C; new-build photo-reconnaissance aircraft excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Colombia",
+        "Ecuador",
+        "Uruguay",
+        "Brazil",
+        "Chile",
+        "Peru"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "around 30 F-80Cs delivered from 1958 on"
+        ],
+        [
+          "w",
+          "25 F-80Cs delivered starting in 1958"
+        ],
+        [
+          "w",
+          "49-0433 – Museu Aeroespacial in Rio de Janeiro, Brazil."
+        ],
+        [
+          "w",
+          "A Peruvian F-80C preserved in a Lima park"
+        ]
+      ],
+      "note": "Operator sections list each country."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "2-5 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-80abc": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1945,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "The Shooting Star began to enter service in late 1944 with 12 preproduction YP-80As"
+            ]
+          ],
+          "note": "Squadron service from 1945 after preproduction deliveries in late 1944. Quote audit: Entry 1945 conflicts with quoted late-1944 service entry."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "1959; 67 years ago (1959) (United States)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The F-80 flew both air-to-air"
+            ]
+          ],
+          "note": "Role condensed."
+        }
+      }
+    }
+  }
+}

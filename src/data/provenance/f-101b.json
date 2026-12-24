@@ -1,0 +1,251 @@
+{
+  "id": "f-101b",
+  "create": true,
+  "sources": {
+    "f101": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell F-101B Voodoo",
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "McDonnell F-101B Voodoo"
+        ]
+      ],
+      "note": "Maker and designation combined."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "led to demands for an interim interceptor aircraft design, a role that was eventually won by the F-101B Voodoo"
+        ]
+      ],
+      "note": "Interim interceptor role."
+    },
+    "summary": {
+      "value": "The F-101B was the two-seat interceptor version of the Voodoo, with a large nose radar and a rotating weapons bay. It entered service in January 1959, and 479 had been delivered when production ended in 1961. Canada was the only foreign customer.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "a second crew member to operate it, and a new weapons bay using a rotating door"
+        ],
+        [
+          "f101",
+          "It was first deployed into service on 5 January 1959"
+        ],
+        [
+          "f101",
+          "with a total of 479 being delivered by the end of production in 1961"
+        ],
+        [
+          "f101",
+          "The only foreign customer for the F-101B was Canada"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.72 (1,825 km/h) at 11,000 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "Maximum speed: 1,134 mph (1,825 km/h, 985 kn) at 35,000 ft (11,000 m)"
+        ],
+        [
+          "f101",
+          "Maximum speed: Mach 1.72"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,450 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "Range: 1,520 mi (2,450 km, 1,320 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney J57-P-55 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "Powerplant: 2 × Pratt & Whitney J57-P-55 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1957-03-27",
+      "status": "estimated",
+      "note": "Commonly published first flight; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "carried four AIM-4 Falcon air-to-air missiles instead, arranged two apiece on a rotating pallet in the fuselage weapons bay"
+        ]
+      ],
+      "note": "Four missile positions on the rotating weapons-bay door."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "plus 2 x optional 450 US gal (370 imp gal; 1,700 L) drop-tanks"
+        ]
+      ],
+      "note": "Two optional drop tanks."
+    },
+    "loadout": {
+      "value": "AIM-4 Falcon missiles; AIR-2 Genie rockets; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "Missiles: 4 (originally 6) × AIM-4 Falcon or 2 × AIR-2 Genie nuclear rockets"
+        ],
+        [
+          "f101",
+          "drop-tanks"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "8-15 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 479,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "with a total of 479 being delivered by the end of production in 1961"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All F-101B-family interceptors, including aircraft for Canada; also counted in the combined F-101 entry",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Canada"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f101",
+          "The only foreign customer for the F-101B was Canada"
+        ],
+        [
+          "f101",
+          "It was first deployed into service on 5 January 1959, with the 60th Fighter-Interceptor Squadron"
+        ]
+      ]
+    },
+    "name": {
+      "value": "F-101B Voodoo",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-101b": {
+      "tree": "united-states",
+      "column": "Interceptors",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f101",
+              "It was first deployed into service on 5 January 1959"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-101B Voodoo",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f101",
+              "serving until 1982"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "f101",
+              "Most of these were delivered to the Air Defense Command (ADC) beginning in January 1959."
+            ]
+          ],
+          "note": "Air Defense Command use."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-f-101b": {
+      "tree": "united-states",
+      "from": "f-101-series",
+      "to": "f-101b",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F-101B was the two-seat interceptor variant of the F-101 Voodoo."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f101",
+          "The F-101B was produced in greater numbers than the F-101A and F-101C"
+        ],
+        [
+          "f101",
+          "This role required extensive modifications"
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

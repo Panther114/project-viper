@@ -1,0 +1,257 @@
+{
+  "id": "mirage-2000d",
+  "sources": {
+    "m2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+    },
+    "nd": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000N%2F2000D&oldid=1390389275"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "conventional attack variant designated Mirage 2000D"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage 2000D"
+    },
+    "role": {
+      "value": "Conventional strike aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "The Mirage 2000D is a dedicated conventional attack variant developed from the Mirage 2000N."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage 2000D is the two-seat conventional attack variant derived from the Mirage 2000N. It entered service in April 1995 and 86 were built. Fifty aircraft received a mid-life upgrade to keep the type in use until 2035.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Closely derived from the Mirage 2000N is a dedicated conventional attack variant designated Mirage 2000D."
+        ],
+        [
+          "m2",
+          "service introduction followed in April 1995"
+        ],
+        [
+          "m2",
+          "Seventy-five Mirage 2000Ns and eighty-six Mirage 2000Ds were manufactured, respectively."
+        ],
+        [
+          "m2",
+          "received its 50th (of 50) upgraded Mirage 2000D RMV fighter"
+        ],
+        [
+          "m2",
+          "a large modernization effort began to keep them operational until 2035"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.4",
+      "status": "derived",
+      "evidence": [
+        [
+          "nd",
+          "Maximum speed: Mach 1,4"
+        ]
+      ],
+      "note": "Figure from the 2000N/2000D specification table."
+    },
+    "range": {
+      "value": "1,480 km combat; 3,340 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "nd",
+          "Combat range: 1,480 km (920 mi, 800 nmi)"
+        ],
+        [
+          "nd",
+          "Ferry range: 3,340 km (2,080 mi, 1,800 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA M53-P2 afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "nd",
+          "Powerplant: 1 × SNECMA M53-P2 afterburning turbofan engine"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "nd",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "nd",
+          "Hardpoints: 4× under-wing, 4× under fuselage, 1× centerline"
+        ]
+      ],
+      "note": "No internal weapon bay; all listed stations are external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "nd",
+          "Hardpoints: 4× under-wing, 4× under fuselage, 1× centerline"
+        ]
+      ],
+      "note": "Four underwing, four under-fuselage and one centreline station."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and the composite content and intake treatment of a fourth-generation fighter."
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Initial flight of the Mirage 2000D prototype, a modified Mirage 2000N prototype, was on 19 February 1991."
+        ]
+      ],
+      "value": "1991-02-19"
+    },
+    "loadout": {
+      "value": "SCALP-EG and Apache cruise missiles; AASM and laser-guided bombs; Magic or MICA AAMs; Damocles targeting pod; gun pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "nd",
+          "introduces support for conventional attack missiles such as the Apache and Scalp missiles, as well as the AASM weapons"
+        ],
+        [
+          "nd",
+          "Damoclès laser targeting pod"
+        ],
+        [
+          "nd",
+          "up to 2× 30 mm CC630 gun pods"
+        ],
+        [
+          "m2",
+          "along with allowing use of MICA missiles in the place of Magic missiles"
+        ]
+      ]
+    },
+    "built": {
+      "value": 86,
+      "status": "derived",
+      "evidence": [
+        [
+          "m2",
+          "Seventy-five Mirage 2000Ns and eighty-six Mirage 2000Ds were manufactured, respectively."
+        ]
+      ],
+      "note": "Stated in words in the source."
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "This force comprises 65 Mirage 2000D fighters"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-2000n-d-2": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1995,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "service introduction followed in April 1995"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "This force comprises 65 Mirage 2000D fighters"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Conventional strike",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "The Mirage 2000D is a dedicated conventional attack variant"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French conventional strike variant",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "dedicated conventional attack variant designated Mirage 2000D"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-mirage-2000d": {
+      "tree": "french-air-force",
+      "from": "mirage-2000n",
+      "to": "mirage-2000d",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Mirage 2000D was closely derived from the Mirage 2000N."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m2",
+          "Closely derived from the Mirage 2000N is a dedicated conventional attack variant designated Mirage 2000D."
+        ]
+      ]
+    },
+    "progress-pl-french-air-force-mirage-2000n-d-2": {
+      "tree": "french-air-force",
+      "remove": true,
+      "note": "Duplicates the sourced 2000N to 2000D derivation link."
+    }
+  }
+}

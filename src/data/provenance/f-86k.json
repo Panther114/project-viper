@@ -1,0 +1,349 @@
+{
+  "id": "f-86k",
+  "sources": {
+    "sab": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86D_Sabre&oldid=1376943621"
+    },
+    "de86": {
+      "url": "https://de.wikipedia.org/w/index.php?title=North_American_F-86&oldid=273319791"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American / Fiat F-86K Sabre",
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "120 were built by North American, 221 were assembled by Fiat."
+        ]
+      ],
+      "note": "Designer and European assembler combined."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sab",
+          "the F-86D was specifically developed as an all-weather interceptor"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-86K was the NATO export version of the radar-equipped F-86D, with the rocket tray replaced by four 20 mm M24A1 cannon. North American built 120 and Fiat assembled 221. Operators included West Germany, France, Italy, the Netherlands, Norway, Venezuela and Honduras.",
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "NATO version of F-86D; MG-4 fire control system; four 20 mm M24A1 cannon with 132 rounds per gun; APG-37 radar. 120 were built by North American, 221 were assembled by Fiat."
+        ],
+        [
+          "sab",
+          "Basic version of F-86D intended for export with rocket tray replaced by four 20 mm cannon"
+        ],
+        [
+          "sab",
+          "Acquired six Venezuelan F-86Ks in 1970."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "sab",
+          "Crew: one"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 0.93 (1,151 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "Maximum speed: 715 mph (1,151 km/h, 621 kn)"
+        ],
+        [
+          "sab",
+          "Maximum speed: Mach .93"
+        ]
+      ],
+      "note": "F-86D performance table; the K has the same airframe class."
+    },
+    "range": {
+      "value": "About 1,050 km",
+      "status": "estimated",
+      "note": "Published F-86K range figures vary; the F-86D table gives 531 km."
+    },
+    "engine": {
+      "value": "1× General Electric J47-GE-17B afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "Powerplant: 1 × General Electric J47-GE-17B"
+        ]
+      ],
+      "note": "Engine of the F-86D table from which the K derives."
+    },
+    "firstFlight": {
+      "value": "1954-07-15",
+      "status": "estimated",
+      "note": "Commonly published first flight of the YF-86K; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "rocket tray replaced by four 20 mm cannon"
+        ]
+      ],
+      "note": "The rocket tray was deleted in favour of cannon."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Underwing stations for drop tanks; missile rails added on some aircraft."
+    },
+    "loadout": {
+      "value": "4× 20 mm M24A1 cannon; AIM-9 Sidewinder on some operators' aircraft; drop tanks",
+      "status": "estimated",
+      "note": "Cannon armament is documented; Sidewinder fit varies by operator."
+    },
+    "rcsEstimate": {
+      "value": "3-7 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 341,
+      "status": "derived",
+      "evidence": [
+        [
+          "de86",
+          "Serienversion der YF-86K, 120 gebaut. Bei Fiat wurden 221 weitere F-86K gebaut"
+        ],
+        [
+          "sab",
+          "120 were built by North American, 221 were assembled by Fiat."
+        ]
+      ],
+      "note": "120 North American plus 221 Fiat-assembled aircraft."
+    },
+    "builtScope": {
+      "value": "All production F-86K",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Germany",
+        "Honduras",
+        "Italy",
+        "Netherlands",
+        "Norway",
+        "Venezuela"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "sab",
+          "Fiat built 62 F-86Ks for France"
+        ],
+        [
+          "sab",
+          "Acquired 88 U.S. F-86Ks"
+        ],
+        [
+          "sab",
+          "Acquired six Venezuelan F-86Ks in 1970."
+        ],
+        [
+          "sab",
+          "Fiat produced 121 F-86Ks for Italy"
+        ],
+        [
+          "sab",
+          "Acquired 57 U.S.-built and six Fiat-built F-86K Sabres"
+        ],
+        [
+          "sab",
+          "Acquired 60 U.S.-built F-86K Sabres, 1955–1956, and four Italian-assembled Fiat K-models."
+        ],
+        [
+          "sab",
+          "Acquired 79 Fiat-built F-86Ks from West Germany in 1965"
+        ]
+      ],
+      "note": "Operator list; Turkey removed because no source consulted shows F-86K service there."
+    },
+    "aliases": {
+      "value": [
+        "Sabre K",
+        "Fiat F-86K"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-french-air-force-f-86dl": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "derived",
+          "evidence": [
+            [
+              "sab",
+              "Fiat built 62 F-86Ks for France (1956-1957)"
+            ]
+          ],
+          "note": "Fiat deliveries 1956-1957; one German summary dates French service from 1955."
+        },
+        "displayName": {
+          "value": "F-86K Sabre",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de86",
+              "60 F-86K, von 1955–1962"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sab",
+              "the F-86D was specifically developed as an all-weather interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "sab",
+              "Fiat built 62 F-86Ks for France"
+            ]
+          ],
+          "note": "Designation summary."
+        }
+      }
+    },
+    "pl-german-air-force-f-86k": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1960,
+          "status": "derived",
+          "evidence": [
+            [
+              "de86",
+              "Fliegerhorst Leipheim, Oktober 1960 bis April 1961, F-86K im Jagdgeschwader 75"
+            ]
+          ],
+          "note": "First operational wing JG 75 from October 1960; aircraft were delivered into storage earlier."
+        },
+        "displayName": {
+          "value": "F-86K Sabre",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de86",
+              "Fliegerhorst Neuburg, Mai 1961 bis Dezember 1965, F-86K im Jagdgeschwader 74"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de86",
+              "F-86K, die als Allwetterjäger dienten"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "West German all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "de86",
+              "F-86K, die als Allwetterjäger dienten"
+            ]
+          ],
+          "note": "Designation summary."
+        }
+      }
+    },
+    "pl-italian-air-force-f-86k": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "de86",
+              "93 F-86K, 1955–1973"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-86K Sabre",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de86",
+              "93 F-86K, 1955–1973"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sab",
+              "the F-86D was specifically developed as an all-weather interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Fiat-assembled and U.S.-built all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "sab",
+              "Fiat produced 121 F-86Ks for Italy, 1955-1958. Also, 120 U.S. F-86Ks were acquired."
+            ]
+          ],
+          "note": "Italy received both Fiat and U.S. aircraft."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

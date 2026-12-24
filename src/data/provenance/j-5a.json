@@ -1,0 +1,239 @@
+{
+  "id": "j-5a",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-5&oldid=1380443128"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Shenyang Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-5A",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Shenyang J-5A",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Shenyang J-5A - licence production of the radar-equipped Mig-17PF."
+        ]
+      ],
+      "note": "Designation from the variant list."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Plans were obtained in 1961 for the MiG-17PF interceptor and production began"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-5A was the licence-built version of the radar-equipped MiG-17PF interceptor. Plans were obtained in 1961, the first J-5A did not fly until 1964, and production ended in 1969 with over 300 built.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Shenyang J-5A - licence production of the radar-equipped Mig-17PF. The total production figure for this variant was over 300."
+        ],
+        [
+          "w",
+          "Plans were obtained in 1961 for the MiG-17PF interceptor"
+        ],
+        [
+          "w",
+          "the first J-5A did not fly until 1964"
+        ],
+        [
+          "w",
+          "production ended in 1969"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,145 km/h maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "1,145 km/h (711 mph; 618 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,424 km, 1,730 km with drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,424 km (885 mi, 769 nmi) with drop tanks at 10,000 m (33,000 ft): 1,730 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Wopen WP-5 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Wopen WP-5 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1964",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the first J-5A did not fly until 1964"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 3 x Type 23-1 23 mm (0.906 in) aircraft cannon"
+        ]
+      ],
+      "note": "The quoted armament description lists guns and external stores only; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "estimated",
+      "note": "Two underwing stations, as on the MiG-17PF; not stated on the cited page."
+    },
+    "loadout": {
+      "value": "3× 23 mm Type 23-1 cannon; bombs or drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 3 x Type 23-1 23 mm"
+        ]
+      ],
+      "note": "Cannon from the specification; stores assumed from the MiG-17PF."
+    },
+    "rcsEstimate": {
+      "value": "3-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 300,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The total production figure for this variant was over 300."
+        ]
+      ],
+      "note": "The source says over 300; plausible range 300-340."
+    },
+    "builtScope": {
+      "value": "J-5A production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-5As were still in service with the PLAAF"
+        ]
+      ],
+      "note": "Chinese service is documented; export use of the J-5A is not confirmed."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-5a": {
+      "tree": "plaaf",
+      "column": "Interceptors",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "the first J-5A did not fly until 1964"
+            ]
+          ],
+          "note": "The first J-5A flew in 1964 and production ran to 1969; induction about 1965."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1992 (China) |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted statements."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "radar-equipped Mig-17PF"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J-5A",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-j-5a": {
+      "tree": "plaaf",
+      "from": "j-5",
+      "to": "j-5a",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-5A is the radar-equipped interceptor counterpart of the J-5 in the licence-built MiG-17 family."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Shenyang J-5A - licence production of the radar-equipped Mig-17PF."
+        ],
+        [
+          "w",
+          "Shenyang J-5 - (Jianjiji-5 - fighter)"
+        ]
+      ],
+      "note": "Both are variants of the same licence-production family."
+    }
+  }
+}

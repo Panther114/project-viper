@@ -1,0 +1,251 @@
+{
+  "id": "f-4d",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-4D Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "F-4C with updated avionics, AN/APQ-109 radar."
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All F-4D aircraft (ROKAF aircraft were ex-USAF)",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "F-4C with updated avionics"
+        ],
+        [
+          "f4x",
+          "F-4D"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4D was an improved F-4C for the US Air Force with updated avionics and the APQ-109 radar. The Republic of Korea Air Force received used USAF F-4Ds from 1969 and retired its last ones in 2010.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "F-4C with updated avionics, AN/APQ-109 radar."
+        ],
+        [
+          "f4",
+          "The Republic of Korea Air Force received its first batch of used USAF F-4D Phantoms in 1969"
+        ],
+        [
+          "f4",
+          "F-4D 1969 to 2010"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-15",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-15 engines with provision for cartridge start"
+        ],
+        [
+          "f4v",
+          "F-4C with updated avionics"
+        ]
+      ],
+      "note": "F-4C/D engines."
+    },
+    "firstFlight": {
+      "value": "1965-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "First flight June 1965."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "AIM-4, AIM-7, AIM-9; bombs; no internal gun",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "USAF-tailored F-4Ds initially arrived in June 1967 equipped with AIM-4 Falcons."
+        ],
+        [
+          "f4",
+          "F-4E introduced an internal M61 Vulcan cannon."
+        ]
+      ],
+      "note": "Cannon only on the F-4E."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 825,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "825 built."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "South Korea",
+        "Iran"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "F-4D 1965 to 1992"
+        ],
+        [
+          "f4",
+          "F-4D 1969 to 2010"
+        ],
+        [
+          "f4",
+          "U.S. delivered 225 F-4D, F-4E, and RF-4E Phantoms to Iran"
+        ]
+      ],
+      "note": "Operators of the F-4D."
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-f-4-series": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4D 1969 to 2010"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4D 1969 to 2010"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "supersonic jet interceptor and fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "F-4D Phantom II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-003": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-86dl",
+      "to": "f-4d",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Phantom following the F-86D in the ROKAF fighter and interceptor lane."
+      },
+      "status": "editorial"
+    }
+  }
+}

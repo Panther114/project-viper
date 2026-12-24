@@ -1,0 +1,403 @@
+{
+  "id": "f-5ae",
+  "sources": {
+    "f5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F-5A/B Freedom Fighter",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Northrop F-5A/B Freedom Fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "The F-5 entered service with the USAF"
+        ]
+      ],
+      "note": "Maker and designations combined."
+    },
+    "builtScope": {
+      "value": "F-5A/B/C/D combined",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Light supersonic fighter and ground-support aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "with the F-5 generally rated as being as capable a ground-attacker as the F-100"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-5A/B Freedom Fighter was a compact, inexpensive supersonic light fighter developed by Northrop for allied air forces. It first flew in July 1959 and was widely exported; the USAF evaluated it in combat in Vietnam under the Skoshi Tiger programme.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "effective low-cost fighters to American allies"
+        ],
+        [
+          "f5",
+          "F-5A: 30 July 1959"
+        ],
+        [
+          "f5",
+          "In October 1965, the USAF began a five-month combat evaluation of the F-5A titled Skoshi Tiger."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-5A); 2 (F-5B)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Two-seat trainer version."
+        ],
+        [
+          "f5",
+          "Crew: 1"
+        ]
+      ],
+      "note": "The F-5B is the two-seat trainer."
+    },
+    "speed": {
+      "value": "About Mach 1.4",
+      "status": "estimated",
+      "note": "Commonly published F-5A maximum speed; the fetched article gives only F-5E performance."
+    },
+    "range": {
+      "value": "About 2,500 km ferry",
+      "status": "estimated",
+      "note": "No F-5A range is given in the fetched article; 2,200-2,600 km ferry is plausible."
+    },
+    "engine": {
+      "value": "2× General Electric J85-GE-13",
+      "status": "estimated",
+      "note": "Commonly published F-5A engine; not stated in the fetched article."
+    },
+    "firstFlight": {
+      "value": "1959-07-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "F-5A: 30 July 1959"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "The F-5 carries all stores externally."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "Station layout taken from the F-5E specification."
+    },
+    "loadout": {
+      "value": "2× 20 mm M39; AIM-9; bombs; rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "which, unlike the F-5B that did not mount a gun"
+        ],
+        [
+          "f5",
+          "2× AIM-9 Sidewinder air-to-air missile on wingtips"
+        ]
+      ],
+      "note": "F-5A armament; guns omitted on the F-5B."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 1204,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "A/B/C/D: 1,204"
+        ]
+      ],
+      "note": "The quoted total also covers the F-5C/D."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Taiwan",
+        "South Korea",
+        "Greece",
+        "Iran",
+        "Morocco",
+        "Norway",
+        "Philippines",
+        "Spain",
+        "Netherlands",
+        "Turkey",
+        "Saudi Arabia",
+        "Thailand",
+        "Ethiopia",
+        "Libya",
+        "Vietnam",
+        "South Vietnam"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "In October 1965, the USAF began a five-month combat evaluation of the F-5A"
+        ],
+        [
+          "f5",
+          "received its first batch of seven F-5As and two F-5Bs"
+        ],
+        [
+          "f5",
+          "purchased F-5A/Bs in 1965"
+        ],
+        [
+          "f5",
+          "Hellenic Air Force received the first 55 F-5As in 1965."
+        ],
+        [
+          "f5",
+          "Iran received its first 11 F-5As and two F-5Bs"
+        ],
+        [
+          "f5",
+          "The Royal Moroccan Air Force received 22 F-5As"
+        ],
+        [
+          "f5",
+          "received a total of 108 F-5A, F-5B and RF-5A"
+        ],
+        [
+          "f5",
+          "Philippine Air Force received 19 F-5A"
+        ],
+        [
+          "f5",
+          "Initially, 70 fighters version A and B were delivered."
+        ],
+        [
+          "f5",
+          "received 75 Canadair-built NF-5A"
+        ],
+        [
+          "f5",
+          "the F-5A/B models served as light fighter-bombers"
+        ],
+        [
+          "f5",
+          "received a total of 20 F-5Bs"
+        ],
+        [
+          "f5",
+          "30 F-5A/B/C and 15 F-5E/F retired."
+        ],
+        [
+          "f5",
+          "it has operated the A, B, and E variants."
+        ],
+        [
+          "f5",
+          "Royal Libyan Air Force to 1969. 10 F-5s."
+        ],
+        [
+          "f5",
+          "10 RF-5A and 15 F-5B trainers"
+        ]
+      ],
+      "note": "Operators of Northrop-designated F-5A/B including NF-5 and Spanish-built aircraft; Canadair CF-5 operators are recorded under cf-5."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-5ae": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "In October 1965, the USAF began a five-month combat evaluation of the F-5A"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "the surviving aircraft of the 10th Fighter Squadron, Commando, were transferred to the Republic of Vietnam Air Force"
+            ]
+          ],
+          "note": "Aircraft were passed to South Vietnam in 1967."
+        },
+        "operatorRole": {
+          "value": "Light fighter in combat evaluation",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "In October 1965, the USAF began a five-month combat evaluation of the F-5A"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-5C Skoshi Tiger combat evaluation in Vietnam",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "were redesignated F-5C"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-5A/C Freedom Fighter",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-5ae": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "received its first batch of seven F-5As and two F-5Bs under the US Military Assistance Program in 1965."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "f5",
+              "All F-5Es were retired in November 2023, with the remaining F-5Fs and RF-5E Tigergazers retired in July 2025."
+            ]
+          ],
+          "note": "The F-5A/B were succeeded by later F-5E/F deliveries and loans. Quote audit: Retirement quote concerns F-5E/F, not F-5A/B."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "received its first batch of seven F-5As and two F-5Bs"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-5A/B; first ROCAF deliveries in 1965",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "received its first batch of seven F-5As and two F-5Bs under the US Military Assistance Program in 1965."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-5A/B Freedom Fighter",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-5ae": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "purchased F-5A/Bs in 1965"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "The last Freedom Fighter retired in 2005"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "The F-5E/Fs and KF-5E/Fs were to be replaced by FA-50s"
+            ],
+            [
+              "f5",
+              "purchased F-5A/Bs in 1965"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "F-5A/B Freedom Fighter",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-002": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-86aef",
+      "to": "f-5ae",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Supersonic light fighter following the subsonic F-86 in the ROKAF multirole lane."
+      },
+      "status": "editorial"
+    }
+  }
+}

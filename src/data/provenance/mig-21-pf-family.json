@@ -1,0 +1,346 @@
+{
+  "id": "mig-21-pf-family",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-21PF, MiG-21PFS, and MiG-21PFM"
+    },
+    "role": {
+      "value": "All-weather radar interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m21v",
+          "Production version of the all-weather interceptor."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The MiG-21PF was a radar-equipped all-weather interceptor development of the MiG-21. The PFS added blown flaps for better field performance, and the PFM brought an upgraded radar and, on later aircraft, a GSh-23 gun pod and the Kh-66 air-to-surface missile.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Production version of the all-weather interceptor. These were powered by the R11F2-300 turbojet"
+        ],
+        [
+          "m21v",
+          "externally identical to the MiG-21PF but with blown flaps"
+        ],
+        [
+          "m21v",
+          "The production version of the Ye-7M was a modernised MiG-21PF, with an upgraded RP-21M radar"
+        ],
+        [
+          "m21v",
+          "later-production PFMs reintroduced cannon armament"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "Mach 2.05 at altitude (MiG-21PFM)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Maximum speed: Mach 2.05"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,670 km (MiG-21PFM)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Range: 1,670 km (1,037 mi, 901 nmi)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "MiG-21PF: 1× Tumansky R-11F2-300; PFS and PFM: 1× R-11F2S-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "These were powered by the R11F2-300 turbojet"
+        ],
+        [
+          "r21",
+          "двигатели, получившие название Р-11-Ф2С-300"
+        ],
+        [
+          "m21v",
+          "Powerplant: 1 × Tumanskiy R11F2S-300"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "firstFlight": {
+      "value": "1961",
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "Серийно выпускался с 1961 года"
+        ]
+      ],
+      "note": "Series production began in 1961; an exact first-flight date of the PF was not verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "подвески пушечного контейнера ГП-9 с двухствольной 23-мм пушкой ГШ-23Л на центральном пилоне"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "3",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Все предыдущие модификации имели только 2 подкрыльевых пилона."
+        ],
+        [
+          "r21",
+          "подвески пушечного контейнера ГП-9 с двухствольной 23-мм пушкой ГШ-23Л на центральном пилоне"
+        ]
+      ],
+      "note": "Two underwing pylons and one centreline station."
+    },
+    "loadout": {
+      "value": "K-13 (R-3S) and RS-2US missiles; Kh-66 (PFM after 1968); GP-9 pod with 23 mm GSh-23 (PFM); bombs, rockets, drop tank",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "to allow use of the RS-2US (aka K-5MS) beam-riding AAM in addition to the IR-seeking K-13"
+        ],
+        [
+          "m21v",
+          "MiG-21PFM aircraft built after 1968 could carry the Kh-66 air-to-surface missile"
+        ],
+        [
+          "m21v",
+          "carry a GSh-23 cannon and 200 rounds in an underbelly pod"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 1700,
+      "status": "estimated",
+      "note": "No production total for PF, PFS and PFM was found; about 1,500-2,000 is assumed."
+    },
+    "builtScope": {
+      "value": "MiG-21PF, PFS and PFM (excluding the FL)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Bulgaria",
+        "Cuba",
+        "Czechoslovakia",
+        "East Germany",
+        "Egypt",
+        "Hungary",
+        "Iraq",
+        "North Korea",
+        "Poland",
+        "Romania",
+        "Syria",
+        "Vietnam",
+        "India",
+        "Yugoslavia",
+        "Mongolia",
+        "Laos"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "в том числе МиГ-21ПФС (изд. 94А) и МиГ-21ПФМ (изд. 94А)"
+        ],
+        [
+          "r21",
+          "первые из 24 перехватчиков МиГ-21ПФ"
+        ],
+        [
+          "r21",
+          "в 1964—1965 годах МиГ-21ПФ (84 истребителя"
+        ],
+        [
+          "m21v",
+          "Version of MiG-21PF tailored to a Vietnamese requirement."
+        ],
+        [
+          "r21",
+          "МиГ-21ПФМ/МФ/бис"
+        ],
+        [
+          "r21",
+          "36 МиГ-21ПФМ (L-13) в 1968 году"
+        ]
+      ],
+      "note": "Afghanistan, Hungary, Poland, Vietnam, Iraq and Yugoslavia are documented; the others are retained without variant-specific documentation."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-21-pf-family": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "derived",
+          "evidence": [
+            [
+              "r21",
+              "Серийно выпускался с 1961 года"
+            ]
+          ],
+          "note": "Series production began in 1961; service entry is placed in the following year."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "The Soviet Air Forces are listed as a historical user."
+        },
+        "operatorRole": {
+          "value": "All-weather radar interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "Production version of the all-weather interceptor."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-indian-air-force-mig-21pf": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "estimated",
+          "note": "Indian Air Force receipt of the Type 76 is placed in 1964-1965; an exact year was not verified."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "Indian Air Force – retired from operational service on 26 September 2025"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "Production version of the all-weather interceptor."
+            ]
+          ],
+          "note": "Role of the PF variant."
+        },
+        "operatorVariant": {
+          "value": "MiG-21PF (Type 76)",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "MiG-21PF (1961; Izdeliye 76; NATO \"Fishbed-D\")"
+            ]
+          ],
+          "note": "Type number is the Soviet product code."
+        },
+        "displayName": {
+          "value": "MiG-21PF (Type 76)",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-024": {
+      "tree": "soviet-russian",
+      "from": "mig-19-interceptors",
+      "to": "mig-21-pf-family",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression between successive Mikoyan-Gurevich all-weather interceptors."
+      },
+      "status": "editorial"
+    },
+    "rel-soviet-russian-025": {
+      "tree": "soviet-russian",
+      "from": "mig-21-f-f13",
+      "to": "mig-21-pf-family",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-21PF resulted from continued development of the MiG-21F-13 missile programme as an all-weather interceptor."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m21v",
+          "The development continued, however, eventually resulting in the MiG-21PF."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

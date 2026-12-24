@@ -1,0 +1,320 @@
+{
+  "id": "mig-31",
+  "sources": {
+    "m31": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349"
+    },
+    "ru31": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-31",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "The Mikoyan MiG-31 (Russian: Микоян МиГ-31; NATO reporting name: Foxhound) is a supersonic interceptor aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Long-range heavy interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "is a supersonic interceptor aircraft developed for the Soviet Air Forces"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-31 is a two-seat supersonic interceptor developed to replace the MiG-25, on which it is based. It was among the first aircraft with a phased-array radar and carries four R-33 missiles under the fuselage. It entered service in 1981, and 349 baseline aircraft were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "It serves as the replacement for the MiG-25 \"Foxbat\", which it is based on"
+        ],
+        [
+          "m31",
+          "The MiG-31 was among the first aircraft with a phased-array radar"
+        ],
+        [
+          "m31",
+          "four R-33 air-to-air missiles (NATO codename AA-9 'Amos') carried under the belly"
+        ],
+        [
+          "m31",
+          "The MiG-31 entered operational service with the Soviet Air Defence Forces (PVO) in 1981"
+        ],
+        [
+          "m31",
+          "519 MiG-31s including 349 \"baseline models\""
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Crew: 2 (pilot and weapons systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "3,000 km/h (Mach 2.83) at 21,500 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Maximum speed: 3,000 km/h (1,900 mph, 1,600 kn) / Mach 2.83 at 21,500 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km with two drop tanks; 5,400 km with one aerial refuelling; 720 km combat radius at Mach 2.35",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) with 4 × R-33E and 2 drop tanks"
+        ],
+        [
+          "m31",
+          "5,400 km (3,400 mi; 2,900 nmi) with 4 × R-33E and 2 drop tanks with one aerial refueling"
+        ],
+        [
+          "m31",
+          "720 km (450 mi; 390 nmi) at Mach 2.35"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Soloviev D-30F6 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Powerplant: 2 × Soloviev D-30F6 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1975-09-16",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "First flight | 16 September 1975"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ],
+      "note": "Fuselage missiles are carried in semi-recessed external stations; there is no weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-6-23M cannon; R-33, R-40 and R-60 missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "1 × 23 mm Gryazev-Shipunov GSh-6-23M rotary cannon with 260 rounds"
+        ],
+        [
+          "m31",
+          "four R-33 air-to-air missiles"
+        ],
+        [
+          "ru31",
+          "2 УР средней дальности Р-40Т"
+        ],
+        [
+          "ru31",
+          "4 УР малой дальности Р-60"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 349,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "519 MiG-31s including 349 \"baseline models\""
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "Baseline MiG-31 (Izdeliye 01)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Kazakhstan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "developed for the Soviet Air Forces"
+        ],
+        [
+          "m31",
+          "It continues operation with the Russian Aerospace Forces"
+        ],
+        [
+          "m31",
+          "Kazakhstan inherited its MiG-31s from the Soviet Union"
+        ]
+      ],
+      "note": "Combined from service statements."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-31": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m31",
+              "entered operational service with the Soviet Air Defence Forces (PVO) in 1981"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "It continues operation with the Russian Aerospace Forces"
+            ]
+          ],
+          "note": "Type-level statement."
+        },
+        "operatorRole": {
+          "value": "Long-range heavy interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "is a supersonic interceptor aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-034": {
+      "tree": "soviet-russian",
+      "from": "mig-23p",
+      "to": "mig-31",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive PVO interceptor types."
+      },
+      "status": "editorial"
+    },
+    "rel-soviet-russian-035": {
+      "tree": "soviet-russian",
+      "from": "mig-25pd-pds",
+      "to": "mig-31",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The MiG-31 serves as the replacement for the MiG-25."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "It serves as the replacement for the MiG-25 \"Foxbat\""
+        ]
+      ]
+    },
+    "rel-soviet-russian-036": {
+      "tree": "soviet-russian",
+      "from": "mig-25p",
+      "to": "mig-31",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-31 is based on the MiG-25."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "the replacement for the MiG-25 \"Foxbat\", which it is based on"
+        ]
+      ]
+    },
+    "rel-soviet-russian-037": {
+      "tree": "soviet-russian",
+      "from": "su-15t-tm",
+      "to": "mig-31",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The MiG-31 succeeded the Su-15 in PVO units."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru31",
+          "В частях ПВО МиГ-31 пришли на смену Су-15 и Ту-128"
+        ]
+      ]
+    },
+    "rel-soviet-russian-038": {
+      "tree": "soviet-russian",
+      "from": "tu-128",
+      "to": "mig-31",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The MiG-31 replaced the Tu-128 interceptor."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru31",
+          "МиГ-31 заменил перехватчик Ту-128"
+        ]
+      ]
+    }
+  }
+}

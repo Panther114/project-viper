@@ -1,0 +1,259 @@
+{
+  "id": "rf-4ej",
+  "create": true,
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "jf4": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-4_(%E6%88%A6%E9%97%98%E6%A9%9F)&oldid=111569706"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "RF-4EJ Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Modified Japanese F-4EJ to operate reconnaissance equipment."
+        ]
+      ],
+      "note": "Designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-4EJ converted to reconnaissance aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Modified Japanese F-4EJ to operate reconnaissance equipment."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The RF-4EJ is a reconnaissance conversion of the Japanese F-4EJ that carries its sensors in pods and keeps the M61 cannon. Fifteen aircraft were converted, and the type served until 2020.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Unlike RF-4E, M61 Vulcan is mounted in the nose. Fifteen converted."
+        ],
+        [
+          "jf4",
+          "RF-4EJでは偵察機器をセンターラインポッドに搭載して運用するため"
+        ],
+        [
+          "f4",
+          "RF-4EJ 1992 to 2020"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "Engines unchanged from the F-4EJ."
+    },
+    "firstFlight": {
+      "value": "1992-02-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "jf4",
+          "試改修1号機（87-6406）は1992年（平成4年）2月4日に初飛行した。"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; reconnaissance pods",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "M61 Vulcan is mounted in the nose."
+        ],
+        [
+          "jf4",
+          "偵察機器をセンターラインポッドに搭載して運用する"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 15,
+      "status": "sourced",
+      "evidence": [
+        [
+          "jf4",
+          "計15機改修"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Japan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "RF-4EJ 1992 to 2020"
+        ]
+      ]
+    },
+    "name": {
+      "value": "RF-4EJ",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell Douglas / Mitsubishi",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-japanese-air-self-defense-force-rf-4ej": {
+      "tree": "japanese-air-self-defense-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1992,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4EJ 1992 to 2020"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4EJ 1992 to 2020"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4v",
+              "Modified Japanese F-4EJ to operate reconnaissance equipment."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-4EJ converted for reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "15 F-4EJ and F-4EJ Kai were converted to reconnaissance aircraft designated RF-4EJ."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "RF-4EJ Phantom II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-japanese-air-self-defense-force-rf-4ej": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-4ej",
+      "to": "rf-4ej",
+      "value": {
+        "type": "converted_from",
+        "rationale": "RF-4EJ reconnaissance aircraft were converted from F-4EJ airframes."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "15 F-4EJ and F-4EJ Kai were converted to reconnaissance aircraft designated RF-4EJ."
+        ]
+      ]
+    }
+  }
+}

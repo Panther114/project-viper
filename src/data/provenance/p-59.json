@@ -1,0 +1,183 @@
+{
+  "id": "p-59",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Bell_P-59_Airacomet&oldid=1380767539"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Bell P-59A and P-59B Airacomet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Bell P-59 Airacomet is a single-seat, twin jet-engined, fighter aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Fighter / jet familiarization trainer",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the P-59 was best suited as a training aircraft to familiarize pilots with jet-engine aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The P-59 Airacomet was the first jet aircraft produced in the United States. Its performance fell far short of expectations and it was judged best suited to familiarizing pilots with jet aircraft. Bell completed 50 production P-59A and P-59B aircraft.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was the first jet produced in the United States."
+        ],
+        [
+          "w",
+          "The performance was greatly hampered by the insufficient thrust"
+        ],
+        [
+          "w",
+          "the P-59 was best suited as a training aircraft"
+        ],
+        [
+          "w",
+          "Bell eventually completed 50 production Airacomets, 20 P-59As and 30 P-59Bs"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "665 km/h (413 mph) at 9,100 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 413 mph (665 km/h, 359 kn) at 30,000 ft (9,100 m)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "604 km; 1,530 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 375 mi (604 km, 326 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 950 mi (1,530 km, 830 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J31-GE-5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × General Electric J31-GE-5 centrifugal-flow turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1942-10-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 1 October 1942"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The armament was located in the nose of the aircraft"
+        ]
+      ],
+      "note": "Nose guns only."
+    },
+    "externalSlots": {
+      "value": "2 (underwing stores)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "2 x 1000lbs (450kg)"
+        ]
+      ],
+      "note": "Two bombs or drop tanks."
+    },
+    "loadout": {
+      "value": "1× 37 mm M10 cannon; 3× .50 in machine guns; rockets; bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "1 × 37 mm M10 autocannon with 44 rounds of ammunition"
+        ],
+        [
+          "w",
+          "3 × .50 cal AN/M2 Browning heavy machine guns"
+        ],
+        [
+          "w",
+          "8 x 60lbs (27kg)"
+        ],
+        [
+          "w",
+          "2 x 1000lbs (450kg)"
+        ]
+      ]
+    },
+    "built": {
+      "value": 50,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Bell eventually completed 50 production Airacomets, 20 P-59As and 30 P-59Bs"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production P-59A and P-59B; prototypes and service-test aircraft excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The P-59Bs were assigned to the 412th Fighter Group"
+        ]
+      ],
+      "note": "U.S. Army Air Forces; single aircraft evaluated by others are excluded."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-6 m²"
+    }
+  },
+  "placements": {}
+}

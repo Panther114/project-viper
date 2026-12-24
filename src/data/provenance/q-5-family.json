@@ -1,0 +1,331 @@
+{
+  "id": "q-5-family",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Nanchang_Q-5&oldid=1386068511"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Nanchang Q-5 (Chinese"
+        ]
+      ],
+      "value": "Nanchang Q-5 Fantan family"
+    },
+    "role": {
+      "value": "Close-air-support and tactical-strike aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "ground-attack aircraft based on the Shenyang J-6. The aircraft is primarily used for close air support."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Q-5 is a single-seat, twin-engine ground-attack aircraft based on the J-6, with a longer, area-ruled fuselage and, on early versions, an internal weapons bay. The Q-5I of 1983 replaced the bay with additional fuel and added underwing pylons. The PLAAF retired the type in 2017.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-seat, twin jet engine ground-attack aircraft based on the Shenyang J-6"
+        ],
+        [
+          "w",
+          "had a longer fuselage, area ruled to reduce transonic drag"
+        ],
+        [
+          "w",
+          "added a fuel tank instead of the internal weapons bay"
+        ],
+        [
+          "w",
+          "two additional underwing pylons"
+        ],
+        [
+          "w",
+          "the aircraft continued in service until its retirement in 2017"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.12 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.12 at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,000 km range",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 2,000 km (1,200 mi, 1,100 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Liming WP-6A afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Liming Wopen-6A afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1965-07-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 4 July 1965 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "1 weapons bay on early variants",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "in addition to the weapons bay"
+        ],
+        [
+          "w",
+          "instead of the internal weapons bay"
+        ]
+      ]
+    },
+    "externalSlots": {
+      "value": "6-10",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 10 (4× under-fuselage, 6× under-wing)"
+        ]
+      ],
+      "note": "Six pylon positions plus tandem fuselage pairs on early aircraft; ten on the Q-5 specification."
+    },
+    "loadout": {
+      "value": "2× 23 mm Type 23-2K cannon; unguided rockets; bombs including laser-guided bombs; PL-2, PL-5 and PL-7 air-to-air missiles; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× Norinco Type 23-2K 23 mm"
+        ],
+        [
+          "w",
+          "Missiles: PL-2, PL-5, PL-7 air-to-air missiles"
+        ],
+        [
+          "w",
+          "LS-500J laser-gui"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 1300,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 1,300 (approx.)"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Q-5 and A-5 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China",
+        "Bangladesh",
+        "Myanmar",
+        "North Korea",
+        "Pakistan",
+        "Sudan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Myanmar Air Force − Received 24 A-5C"
+        ],
+        [
+          "w",
+          "Sudanese Air Force − 20 A-5C"
+        ],
+        [
+          "w",
+          "Bangladesh Air Force − Operated 21 A-5C"
+        ],
+        [
+          "w",
+          "Export designation for version of the Q-5 to North Korea"
+        ],
+        [
+          "w",
+          "Pakistan Air Force − 58 delivered"
+        ]
+      ],
+      "note": "Operators listed on the page."
+    }
+  },
+  "placements": {
+    "pl-plaaf-q-5-family": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "| 1970 |"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Kept in service until 2017"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-derived attack aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "ground-attack aircraft based on the Shenyang J-6"
+            ]
+          ],
+          "note": "Attack aircraft based on a fighter."
+        },
+        "operatorVariant": {
+          "value": "Q-5 family; the last 120 Q-5C/D/E left service in 2017",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "it was estimated that 120 Q-5C/D/E were in service prior to their retirement"
+            ],
+            [
+              "w",
+              "Kept in service until 2017"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "Q-5 family",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-a5c": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "No. 7 Squadron Bandits operated A-5C from 1983"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "No. 16 Squadron Black Panthers operated A-5C from 1983 until April 2011"
+            ]
+          ],
+          "note": "Last listed squadron stopped operating the type in April 2011."
+        },
+        "operatorRole": {
+          "value": "Tactical strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "ground-attack aircraft based on the Shenyang J-6"
+            ],
+            [
+              "w",
+              "Pakistan Air Force − 58 delivered"
+            ]
+          ],
+          "note": "Ground-attack aircraft in PAF service."
+        },
+        "operatorVariant": {
+          "value": "A-5C Fantan",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "No. 26 Squadron Black Spiders operated A-5C from 1984"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "A-5C Fantan",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-004": {
+      "tree": "plaaf",
+      "from": "j-6",
+      "to": "q-5-family",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Q-5 is a ground-attack aircraft based on the J-6 with a longer, area-ruled fuselage."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "ground-attack aircraft based on the Shenyang J-6"
+        ]
+      ]
+    }
+  }
+}

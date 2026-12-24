@@ -1,0 +1,272 @@
+{
+  "id": "f-104g-italy",
+  "sources": {
+    "f104": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_F-104_Starfighter&oldid=1390345929"
+    },
+    "ja104": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910"
+    },
+    "ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002"
+    },
+    "de104": {
+      "url": "https://de.wikipedia.org/w/index.php?title=Lockheed_F-104&oldid=273261944"
+    },
+    "it51": {
+      "url": "https://it.wikipedia.org/w/index.php?title=51%C2%BA_Stormo&oldid=150930522"
+    }
+  },
+  "fields": {
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "The F-104G was the most-produced version of the F-104 family, a multi-role fighter-bomber"
+        ]
+      ],
+      "note": "Single-seat fighter-bomber version; the TF-104G trainer is excluded."
+    },
+    "speed": {
+      "value": "Mach 2.0 (2,459 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Maximum speed: 1,528 mph (2,459 km/h, 1,328 kn)"
+        ],
+        [
+          "f104",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,620 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Ferry range: 1,630 mi (2,620 km, 1,420 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-GE-11A afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "ゼネラル・エレクトリック J79-GE-11A"
+        ],
+        [
+          "f104",
+          "Powerplant: 1 × General Electric J79 afterburning turbojet"
+        ]
+      ],
+      "note": "Variant designation of the J79 is taken from the German engine entry."
+    },
+    "firstFlight": {
+      "value": "1960-10-05",
+      "status": "estimated",
+      "note": "First F-104G flight date as commonly published; not confirmed on the pages consulted."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ],
+      "note": "No weapon bay; the cannon is internal."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Hardpoints: 7 with a capacity of 4,000 lb (1,800 kg)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan cannon; AIM-9 Sidewinder; bombs, rockets and drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "Guns: 1 × 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon, 725 rounds"
+        ],
+        [
+          "f104",
+          "Missiles: 4 × AIM-9 Sidewinder"
+        ],
+        [
+          "f104",
+          "Other: Bombs, rockets, or other stores"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "fullName": {
+      "value": "Lockheed F-104G Starfighter (Italian Air Force)",
+      "status": "derived",
+      "evidence": [
+        [
+          "ops",
+          "Italy initially received a total of 105 F-104G"
+        ]
+      ],
+      "note": "Name with operator qualifier."
+    },
+    "role": {
+      "value": "Multirole fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f104",
+          "The F-104G was the most-produced version of the F-104 family, a multi-role fighter-bomber"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Italian Air Force received 105 F-104G, operational from March 1963, alongside RF-104G reconnaissance and TF-104G trainer versions. Fiat built Italian Starfighters under licence, and the type served with both interceptor and fighter-bomber squadrons.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ops",
+          "Italy initially received a total of 105 F-104G, 24 TF-104G and 20 RF-104Gs, becoming operational in March 1963."
+        ],
+        [
+          "ops",
+          "the first Fiat/Aeritalia-built example flew two years later on 5 October 1962"
+        ],
+        [
+          "ops",
+          "23° Gruppo (Interception)"
+        ],
+        [
+          "ops",
+          "102° Gruppo (Fighter/Bomber)"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "built": {
+      "value": 105,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ops",
+          "Italy initially received a total of 105 F-104G"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-104G single-seat aircraft received by the Italian Air Force; RF-104G, TF-104G and F-104S excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Italy"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ops",
+          "Italy initially received a total of 105 F-104G"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-italian-air-force-f-104g-italy": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1963,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ops",
+              "becoming operational in March 1963"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-104G Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "de104",
+              "105 F-104G und 20 RF-104G, die in Italien in Lizenz gebaut und bis 1993 ausgemustert wurden"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops",
+              "23° Gruppo (Interception)"
+            ],
+            [
+              "ops",
+              "102° Gruppo (Fighter/Bomber)"
+            ]
+          ],
+          "note": "Summarises the squadron assignments."
+        },
+        "operatorVariant": {
+          "value": "Italian F-104G fighter and fighter-bomber configurations",
+          "status": "derived",
+          "evidence": [
+            [
+              "ops",
+              "18° Gruppo (Interception & Fighter/Bomber)"
+            ]
+          ],
+          "note": "Summarises the squadron assignments."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-005": {
+      "tree": "italian-air-force",
+      "from": "f-86k",
+      "to": "f-104g-italy",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The 51st wing moved from F-86K Sabres, with a brief G.91R interval, to the F-104G in September 1963."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "it51",
+          "i North American F-86K Sabre e, per un breve periodo, anche i Fiat G.91R."
+        ],
+        [
+          "it51",
+          "Nel settembre 1963 fu la volta dei Lockheed F-104G Starfighter."
+        ]
+      ],
+      "note": "Relationship inferred from the quoted statements."
+    }
+  }
+}

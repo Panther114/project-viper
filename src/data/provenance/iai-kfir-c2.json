@@ -1,0 +1,264 @@
+{
+  "id": "iai-kfir-c2",
+  "create": true,
+  "sources": {
+    "kf": {
+      "url": "https://en.wikipedia.org/w/index.php?title=IAI_Kfir&oldid=1390746566"
+    },
+    "hk": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9B%D7%A4%D7%99%D7%A8_(%D7%9E%D7%98%D7%95%D7%A1)&oldid=44179146"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Israel Aircraft Industries Kfir C.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.2: An improved Kfir that featured many aerodynamic improvements."
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Kfir C.2",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Israel Aircraft Industries",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "C.2 and TC.2 aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "is an Israeli all-weather multirole combat aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Kfir C.2 was an improved Kfir with large fixed canards, dogtooth wing leading edges and nose strakes. It formed most of the Israeli Kfir fleet and was exported to Colombia, Ecuador and Sri Lanka from ex-Israeli stocks.",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.2: An improved Kfir that featured many aerodynamic improvements. Changes included \"dogtoothed\" leading edges on the wings, fences on the nose, and large fixed canards on the air intakes."
+        ],
+        [
+          "hk",
+          "הם היוו את רוב מטוסי הכפיר ששירתו בחיל האוויר"
+        ],
+        [
+          "kf",
+          "As of 2006, the IAI Kfir has been exported to Colombia, Ecuador, and Sri Lanka."
+        ],
+        [
+          "kf",
+          "12 ex-IAF Kfir C.2s and one TC.2"
+        ],
+        [
+          "kf",
+          "ten refurbished and new ex-IAF Kfir C.2s"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.3 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Maximum speed: Mach 2.3"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,000 km combat radius (attack)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Combat range: 1,000 or 670 km (620 or 420 mi, 540 or 360 nmi) Depends on if in attack or interceptor configuration"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× General Electric J79-J1E afterburning turbojet (IAI-built)",
+      "status": "estimated",
+      "note": "Engine as published for the Kfir family; no C.2-specific specification table was found.",
+      "evidence": [
+        [
+          "kf",
+          "Israeli license-built version of the General Electric J79 turbojet engine (J79-J1E)"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1974",
+      "status": "estimated",
+      "note": "No dated C.2 first flight found; the range 1974-1976 lies between the 1973 prototype and service entry."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "9,390 kg (20,701 lb) of payload on nine external hardpoints"
+        ],
+        [
+          "kf",
+          "2 more hardpoints under the air intakes"
+        ]
+      ],
+      "note": "The C.7 has nine external stations and added two over earlier marks."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA 553 cannon; Sidewinder or Python AAMs; guided and unguided bombs; rockets; reconnaissance pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Guns: 2× Rafael-built 30 mm (1.18 in) DEFA 553 cannon with 140 rpg"
+        ],
+        [
+          "kf",
+          "Missiles: 4× AIM-9 Sidewinders or Python-series AAMs"
+        ],
+        [
+          "kf",
+          "including bombs such as the Mark 80 series, Paveway series of LGBs"
+        ],
+        [
+          "kf",
+          "Rockets: FFAR and Zuni unguided air-to-ground rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "built": {
+      "value": 150,
+      "status": "estimated",
+      "note": "French Wikipedia gives 212 Kfirs in total, including 27 C.1; most of the remaining airframes were C.2 or TC.2. Plausible range 130-185."
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel",
+        "Colombia",
+        "Ecuador",
+        "Sri Lanka"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "kf",
+          "Israeli Air Force"
+        ],
+        [
+          "kf",
+          "12 ex-IAF Kfir C.2s and one TC.2"
+        ],
+        [
+          "kf",
+          "ten refurbished and new ex-IAF Kfir C.2s"
+        ],
+        [
+          "kf",
+          "The Sri Lanka Air Force (SLAF) acquired six Kfir C.2s"
+        ]
+      ],
+      "note": "Operators of C.2 airframes."
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-iai-kfir-c2": {
+      "tree": "israeli-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "estimated",
+          "note": "No dated source found for the first C.2 delivery; the C.2 was in combat use by 1979, so the range is 1976-1977.",
+          "evidence": [
+            [
+              "kf",
+              "when a Kfir C.2 (piloted"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "hk",
+              "1975–1996 (כ־21 שנים)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "kf",
+              "is an Israeli all-weather multirole combat aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-iai-kfir-c2": {
+      "tree": "israeli-air-force",
+      "from": "iai-kfir",
+      "to": "iai-kfir-c2",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The Kfir C.2 was an aerodynamically improved version of the Kfir with fixed canards."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "kf",
+          "Kfir C.2: An improved Kfir that featured many aerodynamic improvements."
+        ]
+      ]
+    }
+  }
+}

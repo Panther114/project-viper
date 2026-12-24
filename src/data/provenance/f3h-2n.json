@@ -1,0 +1,251 @@
+{
+  "id": "f3h-2n",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "F3H-2N Demon",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "McDonnell",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "McDonnell F3H-2N / F-3C Demon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F3H-2N became the F-3C"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based all-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "All-weather fighter powered by 9,500 lbf"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F3H-2N Demon, redesignated F-3C in 1962, was the J71-powered all-weather carrier fighter of the Demon family. It was armed with four 20 mm cannon and could carry AIM-9 Sidewinder missiles. The Demon entered operational service in March 1956 and complemented day fighters as an all-weather, missile-armed interceptor until its withdrawal in 1964.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F3H-2N became the F-3C"
+        ],
+        [
+          "w",
+          "Allison J71-A-2 engine and equipped to carry AIM-9 Sidewinder air-to-air missiles"
+        ],
+        [
+          "w",
+          "The F3H-2N's standard armament was four 20 mm (.79 in) Colt Mk 12 cannons."
+        ],
+        [
+          "w",
+          "On 7 March 1956, the Demon was introduced to operational service."
+        ],
+        [
+          "w",
+          "as an all-weather, missile-armed interceptor. The Demon was withdrawn in 1964"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,152 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 716 mph (1,152 km/h, 622 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,200 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,370 mi (2,200 km, 1,190 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Allison J71-A-2E",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J71-A-2E afterburning turbojet engine"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6,000 lb (2,700 kg) of external stores"
+        ]
+      ],
+      "note": "No weapon bay; armament is cannon and external stores."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Demon was flown as the U.S. Navy's front-line fighter up until 1962"
+        ]
+      ],
+      "note": "The page records U.S. Navy front-line service only and no export."
+    },
+    "firstFlight": {
+      "value": "1955",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "On 7 August 1951, the XF3H-1 performed its maiden flight"
+        ]
+      ],
+      "note": "No page consulted dates the first flight of this mark; the XF3H-1 flew on 7 August 1951 and F3H-2 deliveries began before the March 1956 deployment. Plausible range 1955-1956."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "6,000 lb (2,700 kg) of external stores"
+        ]
+      ],
+      "note": "Station count is not published on the page consulted; underwing and fuselage stations for missiles, bombs, rockets and tanks. Plausible range 4-8."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; external stores",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F3H-2N's standard armament was four 20 mm (.79 in) Colt Mk 12 cannons."
+        ],
+        [
+          "w",
+          "equipped to carry AIM-9 Sidewinder air-to-air missiles"
+        ]
+      ]
+    },
+    "built": {
+      "value": 142,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "519 Demons were constructed"
+        ],
+        [
+          "w",
+          "J40-WE-22 engine. 58 built."
+        ]
+      ],
+      "note": "The page's variant list gives 239 for the F3H-2N, which is inconsistent with its total of 519 (58 F3H-1N, 80 F3H-2M and 239 F3H-2 leave about 142). Plausible range 140-142."
+    },
+    "builtScope": {
+      "value": "F3H-2N",
+      "status": "editorial"
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related F-3B; no public measurement.",
+      "value": "5-11 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f3h-2n": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "On 7 March 1956, the Demon was introduced to operational service."
+            ]
+          ],
+          "note": "Entry of the Demon into operational service; the F3H-2N was one of the initial J71 marks."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During September 1964, the final Demon-equipped squadron"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based all-weather interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "All-weather fighter powered by 9,500 lbf"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F3H-2N Demon (later F-3C)",
+          "status": "editorial"
+        }
+      },
+      "column": "Naval fighters"
+    }
+  },
+  "relationships": {
+    "rel-united-states-f3h-2n": {
+      "tree": "united-states",
+      "from": "f2h-series",
+      "to": "f3h-2n",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The Demon was developed to meet a Navy requirement for a swept wing fighter to succeed the F2H Banshee."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "requirement for a high-performance swept wing naval fighter to succeed the F2H Banshee"
+        ]
+      ]
+    }
+  }
+}

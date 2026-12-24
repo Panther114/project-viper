@@ -1,0 +1,246 @@
+{
+  "id": "mig-23p",
+  "sources": {
+    "m23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+    },
+    "ru23": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-23&oldid=156814104"
+    },
+    "ops23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_MiG-23_operators&oldid=1387813882"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-23P",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "MiG-23P (\"Flogger-L\", Model 23-14, Izdyelie 6)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "PVO point-defense interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "This was a specialized air-defense interceptor variant developed for the PVO Strany"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-23P was an air-defense interceptor version of the MiG-23ML developed for the PVO. It had the same airframe and powerplant, with the Sapfir-23P radar and a datalink that allowed ground stations to steer the aircraft to its target. It was never exported and served until 1998.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "The MiG-23P (P - Perekhvatchik or interceptor) had the same airframe and powerplant as the MiG-23ML"
+        ],
+        [
+          "m23",
+          "Its radar was the improved Sapfir-23P (N006)"
+        ],
+        [
+          "m23",
+          "enabled ground-controlled interception (GCI) ground stations to steer the aircraft towards the target"
+        ],
+        [
+          "m23",
+          "but was never exported"
+        ],
+        [
+          "m23",
+          "the last MiG-23P units operating until 1998"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Crew: 1 sat on a Mikoyan KM-1M ejection seat"
+        ]
+      ],
+      "note": "Single-seat type; specification block is for the MiG-23MLD."
+    },
+    "speed": {
+      "value": "2,500 km/h (Mach 2.35) at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "had the same airframe and powerplant as the MiG-23ML"
+        ],
+        [
+          "m23",
+          "Maximum speed: 2,500 km/h (1,600 mph, 1,300 kn) / M2.35 at altitude"
+        ]
+      ],
+      "note": "Figure taken from the MiG-23ML/MLD family, which shares airframe and engine."
+    },
+    "range": {
+      "value": "1,900 km clean; about 2,360 km ferry",
+      "status": "estimated",
+      "note": "No MiG-23P figure was found; values are those of the MiG-23MLD, which shares airframe and engine."
+    },
+    "engine": {
+      "value": "1× Khatchaturov R-35-300 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "had the same airframe and powerplant as the MiG-23ML"
+        ],
+        [
+          "m23",
+          "Powerplant: 1 × Khatchaturov R-35-300 afterburning turbojet"
+        ]
+      ],
+      "note": "Same powerplant as the MiG-23ML."
+    },
+    "firstFlight": {
+      "value": "1977",
+      "status": "estimated",
+      "note": "No dated first flight was found; estimated as the year before production began in 1978. Range 1976-1977."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "This was a specialized air-defense interceptor variant"
+        ]
+      ],
+      "note": "Listed armament is carried externally or on the fixed gun; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Estimated from the family arrangement (centerline, two fuselage, two wing glove)."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-23/R-24, R-13M and R-60 missiles; drop tanks",
+      "status": "estimated",
+      "note": "Assumed to follow the MiG-23ML air-to-air fit; no MiG-23P armament list was found."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 321,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru23",
+          "МиГ-23П (1978-83 гг) — 321 ед"
+        ]
+      ],
+      "note": "Sources conflict: the English article states around 500 built 1978-1981."
+    },
+    "builtScope": {
+      "value": "Moscow MiG-23P production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Turkmenistan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "but was never exported"
+        ],
+        [
+          "ops23",
+          "55th IAP PVO, Nebit-Dag (MiG-23P, MiG-23UB)"
+        ],
+        [
+          "m23",
+          "The last model to serve was the MiG-23P air-defense variant"
+        ]
+      ],
+      "note": "Turkmenistan added as a Soviet successor operator."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-23p": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1978,
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "around 500 manufactured between 1978 and 1981"
+            ]
+          ],
+          "note": "Induction taken as the first year of production."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m23",
+              "The last model to serve was the MiG-23P air-defense variant: it was retired on 1 May 1998"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "PVO point-defense interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "specialized air-defense interceptor variant developed for the PVO Strany"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-026": {
+      "tree": "soviet-russian",
+      "from": "mig-21-pf-family",
+      "to": "mig-23p",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive Mikoyan single-engine interceptor generations."
+      },
+      "status": "editorial"
+    },
+    "rel-soviet-russian-033": {
+      "tree": "soviet-russian",
+      "from": "mig-23ml-family",
+      "to": "mig-23p",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-23P used the airframe and powerplant of the MiG-23ML with interceptor avionics."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "had the same airframe and powerplant as the MiG-23ML"
+        ]
+      ]
+    }
+  }
+}

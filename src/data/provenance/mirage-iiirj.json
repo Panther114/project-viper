@@ -1,0 +1,210 @@
+{
+  "id": "mirage-iiirj",
+  "create": true,
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "fm3": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Dassault Mirage IIIRJ",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRJ : Single-seat all-weather reconnaissance aircraft of the Israeli Air Force."
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Mirage IIIRJ",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "IIICJ airframes converted to IIIRJ",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Mirage IIICJ(R)"
+      ],
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Photo-reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather reconnaissance aircraft of the Israeli Air Force."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIRJ was the Israeli photo-reconnaissance version of the Mirage III. Two Mirage IIICJ fighters were converted, and two IIIRJ aircraft were received in March 1964.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Two Mirage IIICJs converted into reconnaissance aircraft."
+        ],
+        [
+          "m3",
+          "Two Mirage IIIRJ single-seat photo-reconnaissance aircraft, received in March 1964."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Two Mirage IIIRJ single-seat photo-reconnaissance aircraft"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "estimated",
+      "note": "No variant figure published; based on the IIIC airframe."
+    },
+    "range": {
+      "value": "1,200 km combat",
+      "status": "estimated",
+      "note": "No variant figure published; based on Mirage III figures."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09B afterburning turbojet",
+      "status": "estimated",
+      "note": "Assumed from the converted IIICJ airframes.",
+      "evidence": [
+        [
+          "m3",
+          "with an Atar 09B turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1964",
+      "status": "estimated",
+      "note": "No first flight date found; aircraft were received in March 1964."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Assumed equal to the donor IIIC airframe after outboard pylons; early aircraft had three."
+    },
+    "loadout": {
+      "value": "Reconnaissance cameras; drop tanks",
+      "status": "estimated",
+      "note": "Camera fit and armament of the converted aircraft are not documented."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "built": {
+      "value": 2,
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Two Mirage IIICJs converted into reconnaissance aircraft."
+        ]
+      ],
+      "note": "Two converted aircraft."
+    },
+    "operatorCountries": {
+      "value": [
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "reconnaissance aircraft of the Israeli Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-israeli-air-force-mirage-iiirj": {
+      "tree": "israeli-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "Two Mirage IIIRJ single-seat photo-reconnaissance aircraft, received in March 1964."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "fm3",
+              "Les Mirage III israéliens sont retirés du service au début des années 1980."
+            ]
+          ],
+          "note": "Israeli Mirage III retired in the early 1980s."
+        },
+        "operatorRole": {
+          "value": "Photo-reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "Two Mirage IIIRJ single-seat photo-reconnaissance aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-mirage-iiirj": {
+      "tree": "israeli-air-force",
+      "from": "mirage-iiic",
+      "to": "mirage-iiirj",
+      "value": {
+        "type": "converted_from",
+        "rationale": "Two Mirage IIICJ fighters were converted into reconnaissance aircraft."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Two Mirage IIICJs converted into reconnaissance aircraft."
+        ]
+      ]
+    }
+  }
+}

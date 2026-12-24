@@ -1,0 +1,364 @@
+{
+  "id": "mig-21-smt-bis",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan Design Bureau MiG-21SMT and MiG-21bis"
+    },
+    "role": {
+      "value": "Late-generation tactical fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "The ultimate development of the MiG-21"
+        ]
+      ],
+      "note": "Condensed from variant descriptions."
+    },
+    "summary": {
+      "value": "The MiG-21SMT was a development of the SM with increased fuel in a larger spine, which made it unpopular because it was harder to fly. The MiG-21bis, fitted with the R-25-300 engine and many other improvements, was the ultimate development of the MiG-21 and was also assembled in India.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "A development of the MiG-21SM with increased fuel capacity. This variant is easily spotted thanks to its larger spine, which made it unpopular with pilots as it was much harder to fly."
+        ],
+        [
+          "m21v",
+          "The ultimate development of the MiG-21, fitted with the Tumanskiy R25-300 turbojet engine"
+        ],
+        [
+          "m21v",
+          "This variant was manufactured under licence by HAL in India from 1980 to 1987."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "Mach 2.05 at 13,000 m (MiG-21bis)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,225 km internal fuel; 1,470 km with drop tank (MiG-21bis)",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "без ПТБ: 1225 км"
+        ],
+        [
+          "r21",
+          "с ПТБ: 1470 км"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "MiG-21SMT: 1× Tumansky R-13F-300; MiG-21bis: 1× Tumansky R-25-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "с увеличенным запасом топлива и более мощным двигателем Р-13Ф-300"
+        ],
+        [
+          "m21v",
+          "fitted with the Tumanskiy R25-300 turbojet engine"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "firstFlight": {
+      "value": "1971",
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21СМТ выпускался в 1971—1973 годах на Горьковском авиазаводе. Всего был выпущен 281 истребитель."
+        ]
+      ],
+      "note": "Year of the SMT; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Пушечное: 23-мм встроенная пушка ГШ-23Л"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r21",
+          "Точки подвески: 5 (четыре под крылом и одна под фюзеляжем)"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-3S, R-3R, R-13M and R-60 missiles; Kh-66; rockets; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r21",
+          "Пушечное: 23-мм встроенная пушка ГШ-23Л (боезапас — 200 снарядов)"
+        ],
+        [
+          "r21",
+          "«воздух-воздух»: Р-3С, Р-3Р, Р-13М, Р-13М1, Р-60, Р-60М"
+        ],
+        [
+          "r21",
+          "«воздух-поверхность»: Х-66"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 2519,
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21СМТ выпускался в 1971—1973 годах на Горьковском авиазаводе. Всего был выпущен 281 истребитель."
+        ],
+        [
+          "r21",
+          "МиГ-21бис выпускался с 1972 по 1985 годы на Горьковском авиазаводе № 21; всего было выпущено 2013 экземпляров."
+        ],
+        [
+          "m21",
+          "(of which 225 were bis)"
+        ]
+      ],
+      "note": "281 SMT plus 2,013 Soviet-built bis plus 225 Indian-built bis; Indian aircraft assembled from kits may partly overlap the Soviet figure."
+    },
+    "builtScope": {
+      "value": "MiG-21SMT and MiG-21bis",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Afghanistan",
+        "Angola",
+        "Azerbaijan",
+        "Bulgaria",
+        "Croatia",
+        "Cuba",
+        "Finland",
+        "Hungary",
+        "India",
+        "Iraq",
+        "Libya",
+        "North Korea",
+        "Poland",
+        "Serbia",
+        "Sri Lanka",
+        "Syria",
+        "Vietnam",
+        "Yemen",
+        "Republic of the Congo",
+        "East Germany",
+        "Burkina Faso",
+        "Madagascar",
+        "Mozambique",
+        "Cambodia",
+        "Ethiopia",
+        "Uganda",
+        "Zambia",
+        "Mali"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "26 МиГ-21бис поставлено в 1977—1998 г."
+        ],
+        [
+          "r21",
+          "50 МиГ-21бис (изд. 75А и 75Б)"
+        ],
+        [
+          "r21",
+          "Болгария — 10 МиГ-21бис"
+        ],
+        [
+          "r21",
+          "4 МиГ-21бисD"
+        ],
+        [
+          "m21v",
+          "variant was manufactured under licence by HAL in India"
+        ]
+      ],
+      "note": "Finland, Afghanistan, Bulgaria, Iraq, Croatia and India are documented; the remaining entries are retained from the earlier list without variant-specific documentation."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-21-smt-bis": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "derived",
+          "evidence": [
+            [
+              "r21",
+              "МиГ-21СМТ выпускался в 1971—1973 годах на Горьковском авиазаводе. Всего был выпущен 281 истребитель."
+            ]
+          ],
+          "note": "Year series production of the earliest covered mark (SMT) began."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "The Soviet Air Forces are listed as a historical user."
+        },
+        "operatorRole": {
+          "value": "Late-generation tactical fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "The ultimate development of the MiG-21"
+            ]
+          ],
+          "note": "Condensed from variant descriptions."
+        }
+      }
+    },
+    "pl-indian-air-force-mig-21-smt-bis": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1977,
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "A total of 75 were built in 1977 from CKD kits"
+            ]
+          ],
+          "note": "First Indian-assembled MiG-21bis were built in 1977."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21",
+              "Indian Air Force – retired from operational service on 26 September 2025"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Late-generation tactical fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "The last variant to be produced by HAL was the MiG-21bis."
+            ]
+          ],
+          "note": "Condensed from variant descriptions."
+        },
+        "operatorVariant": {
+          "value": "MiG-21bis (Type 75)",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "MiG-21bis (1972; Izdeliye 75; NATO \"Fishbed-L/N\")"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "MiG-21bis",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-043": {
+      "tree": "soviet-russian",
+      "from": "mig-21-s-sm",
+      "to": "mig-21-smt-bis",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The MiG-21SMT was a development of the MiG-21SM with increased fuel capacity, and the MiG-21bis followed it."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m21v",
+          "A development of the MiG-21SM with increased fuel capacity."
+        ]
+      ]
+    },
+    "rel-indian-air-force-007": {
+      "tree": "indian-air-force",
+      "from": "mig-21m-mf",
+      "to": "mig-21-smt-bis",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression of Hindustan Aeronautics MiG-21 production from the M to the bis."
+      },
+      "status": "editorial"
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

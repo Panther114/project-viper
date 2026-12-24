@@ -1,0 +1,349 @@
+{
+  "id": "mirage-iiic",
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "fm3": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "The first major production model, the Mirage IIIC"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage IIIC"
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather interceptor-fighter aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIC was the first major production model of the Mirage III, a single-seat interceptor with an Atar 09B turbojet, two 30 mm cannon and air-to-air missiles. The French Air Force obtained 95, with deliveries from July 1961. Export versions included the IIICJ for Israel and the IIICZ for South Africa.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "The first major production model, the Mirage IIIC, first flew in October 1960."
+        ],
+        [
+          "m3",
+          "The Mirage IIIC was a single-seat interceptor, with an Atar 09B turbojet engine"
+        ],
+        [
+          "m3",
+          "A total of 95 Mirage IIICs were obtained by the French Air Force (Armée de l'Air, AdA), with initial operational deliveries in July 1961."
+        ],
+        [
+          "m3",
+          "their principal variant being the Mirage IIICJ, and South Africa, the bulk of their fleet being the Mirage IIICZ"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Single-seat all-weather interceptor-fighter aircraft"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Maximum speed: Mach 2.2"
+        ]
+      ],
+      "note": "Figure published for the family (IIIE table)."
+    },
+    "range": {
+      "value": "1,200 km combat; 3,335 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Combat range: 1,200 km (750 mi, 650 nmi)"
+        ],
+        [
+          "m3",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi)"
+        ]
+      ],
+      "note": "Figures are published for the IIIE; the IIIC carried less internal fuel."
+    },
+    "engine": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "with an Atar 09B turbojet engine"
+        ]
+      ],
+      "value": "1× SNECMA Atar 09B afterburning turbojet"
+    },
+    "firstFlight": {
+      "value": "1960-10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "the Mirage IIIC, first flew in October 1960"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Early production Mirage IIICs had three stores pylons"
+        ],
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "Early aircraft had three pylons; outboard pylons were added later, matching the five of the IIIE."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; R.511, AA.20 or R.530 AAM; 2× AIM-9 Sidewinder; optional rocket motor in place of cannon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "The Mirage IIIC was armed with two 30 mm (1.181 in) cannons, as well as a single Matra R.511, Nord AA.20 or Matra R530 air-to-air missile under the fuselage and two AIM-9 Sidewinder missiles under the wings."
+        ],
+        [
+          "m3",
+          "which could be supplemented by fitting an auxiliary rocket motor in the rear fuselage if the cannons were removed"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "builtScope": {
+      "value": "French IIIC, Israeli IIICJ, South African IIICZ and one Swiss IIICS",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 184,
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "95 were built for the French Air Force."
+        ],
+        [
+          "m3",
+          "72 delivered between 1962 and 1964."
+        ],
+        [
+          "m3",
+          "16 supplied between December 1962 and March 1964."
+        ],
+        [
+          "m3",
+          "Mirage IIICS : Mirage IIIC supplied to Swiss Air Force in 1962 for evaluation and test purposes. One built."
+        ]
+      ],
+      "note": "95 French IIIC, 72 IIICJ, 16 IIICZ and 1 IIICS."
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Israel",
+        "South Africa",
+        "Switzerland",
+        "Argentina"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "95 were built for the French Air Force."
+        ],
+        [
+          "m3",
+          "Mirage IIICJ : Mirage IIIC for the Israeli Air Force"
+        ],
+        [
+          "m3",
+          "Mirage IIICZ : Mirage IIIC for the South African Air Force."
+        ],
+        [
+          "m3",
+          "Mirage IIIC supplied to Swiss Air Force"
+        ],
+        [
+          "m3",
+          "19 later sold to Argentina"
+        ]
+      ],
+      "note": "Argentina received ex-Israeli IIICJ aircraft."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-iiic": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "with initial operational deliveries in July 1961"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "The Mirage IIIC remained in service with the AdA until 1988."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "The Mirage IIIC was a single-seat interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French interceptor variant",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "95 were built for the French Air Force."
+            ]
+          ]
+        }
+      }
+    },
+    "pl-israeli-air-force-mirage-iiic": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "70 Mirage IIICJ single-seat fighters, received between April 1962 and July 1964."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "fm3",
+              "Les Mirage III israéliens sont retirés du service au début des années 1980."
+            ]
+          ],
+          "note": "Aircraft were sold to Argentina from 1982."
+        },
+        "operatorRole": {
+          "value": "All-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m3",
+              "Mirage IIICJ : Mirage IIIC for the Israeli Air Force, fitted with simpler electronics"
+            ],
+            [
+              "m3",
+              "Single-seat all-weather interceptor-fighter aircraft"
+            ]
+          ],
+          "note": "IIICJ is the Israeli version of the all-weather interceptor, with simpler electronics."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-006": {
+      "tree": "french-air-force",
+      "from": "super-mystere-b2",
+      "to": "mirage-iiic",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Super Mystère B2 to the Mach 2 Mirage IIIC in the French fighter fleet."
+      },
+      "status": "editorial"
+    },
+    "rel-french-air-force-007": {
+      "tree": "french-air-force",
+      "from": "vautour-iin",
+      "to": "mirage-iiic",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Vautour IIN to the Mirage IIIC in the French interceptor role."
+      },
+      "status": "editorial"
+    },
+    "rel-french-air-force-008": {
+      "tree": "french-air-force",
+      "from": "f-86k",
+      "to": "mirage-iiic",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the F-86K to the Mirage IIIC in the French all-weather interceptor role."
+      },
+      "status": "editorial"
+    },
+    "rel-israeli-air-force-004": {
+      "tree": "israeli-air-force",
+      "from": "super-mystere-b2",
+      "to": "mirage-iiic",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Super Mystère B2 to the Mirage IIICJ in the Israeli fighter fleet."
+      },
+      "status": "editorial"
+    }
+  }
+}

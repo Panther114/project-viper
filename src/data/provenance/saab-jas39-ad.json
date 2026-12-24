@@ -1,0 +1,344 @@
+{
+  "id": "saab-jas39-ad",
+  "sources": {
+    "s39": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_JAS_39_Gripen&oldid=1392419744"
+    },
+    "sv39": {
+      "url": "https://sv.wikipedia.org/w/index.php?title=Saab_39_Gripen&oldid=59999285"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab JAS 39A/B/C/D Gripen",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "conversion of the A and B series aircraft to the \"export\" C and D series"
+        ]
+      ],
+      "note": "First and second production generations combined."
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "an aircraft for fighter, attack, and reconnaissance"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Gripen was developed as a single-engine aircraft for fighter, attack and reconnaissance missions. The JAS 39 entered service with F 7 in November 1997. The C and D series added NATO compatibility and in-flight refuelling.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "an aircraft for fighter, attack, and reconnaissance"
+        ],
+        [
+          "s39",
+          "The JAS 39 entered service with the Skaraborg Wing (F 7) on 1 November 1997."
+        ],
+        [
+          "s39",
+          "conversion of the A and B series aircraft to the \"export\" C and D series, which developed the Gripen for compatibility"
+        ],
+        [
+          "s39",
+          "This batch of Gripens was equipped for in-flight refuelling"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Crew: 1 JAS 39C / 2 JAS 39D"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 (2,100 km/h) at 15,240 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Maximum speed: Mach 2 (2,100 km/h; 1,300 mph; 1,100 kn) at 15240 m (50,000 ft)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,200 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Ferry range: 3,200 km (2,000 mi, 1,700 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Volvo RM12 afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Powerplant: 1 × Volvo RM12 afterburning turbofan engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1988-12-09",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "First flight | 9 December 1988 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s39",
+          "Hardpoints: 8 (two hardpoints under fuselage, two under each wing, and one on each wing tip"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "Hardpoints: 8 (two hardpoints under fuselage, two under each wing, and one on each wing tip"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "27 mm BK-27 cannon; IRIS-T, Sidewinder, AMRAAM and Meteor missiles; RBS 15; Maverick; reconnaissance pod",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "beyond the aircraft's single 27 mm Mauser BK-27 cannon"
+        ],
+        [
+          "s39",
+          "6 × IRIS-T (Rb.98) or AIM-9 Sidewinder (Rb.74) or A-Darter"
+        ],
+        [
+          "s39",
+          "4 × MBDA Meteor (Rb.101), AIM-120 AMRAAM (Rb.99)"
+        ],
+        [
+          "s39",
+          "air-to-ground missiles such as the AGM-65 Maverick, and anti-ship missiles such as the RBS-15"
+        ],
+        [
+          "s39",
+          "FLIR/ECM/LD/Recon pod"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-1.5 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 239,
+      "status": "derived",
+      "evidence": [
+        [
+          "sv39",
+          "Totalt kom 204 flygplan av Saab 39 Gripen att beställas, varav 201 levererats"
+        ],
+        [
+          "s39",
+          "procurement of 26 Gripens (C/D standard)"
+        ],
+        [
+          "s39",
+          "12 Gripens sold to Thailand."
+        ]
+      ],
+      "note": "201 Swedish deliveries (A to D) plus 26 South African and 12 Thai aircraft; Czech and Hungarian aircraft came from Swedish stock. Plausible range 235-245."
+    },
+    "builtScope": {
+      "value": "New-built JAS 39A-D; JAS 39E/F listed separately",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden",
+        "Czech Republic",
+        "Hungary",
+        "South Africa",
+        "Thailand"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "28 Gripens leased to the Czech Republic and Hungary."
+        ],
+        [
+          "s39",
+          "12 Gripens sold to Thailand."
+        ],
+        [
+          "s39",
+          "procurement of 26 Gripens (C/D standard)"
+        ],
+        [
+          "s39",
+          "entered service with the Skaraborg Wing"
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "Gripen A",
+        "Gripen C",
+        "JAS 39C/D"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-jas39-ad": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1997,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s39",
+              "The JAS 39 entered service with the Skaraborg Wing (F 7) on 1 November 1997."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JAS 39A/B Gripen",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "sv39",
+              "Den 13 december 2012 gjordes den absolut sista flygningen med JAS 39 version A/B i det svenska flygvapnet"
+            ]
+          ],
+          "note": "Last Swedish A/B flight in December 2012. Quote audit: Retired status covers only A/B; C/D remain in Swedish service."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "an aircraft for fighter, attack, and reconnaissance"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Swedish first-generation single- and two-seat Gripen",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "Batch II consisted of 96 one-seat JAS 39As and 14 two-seat JAS 39Bs."
+            ]
+          ],
+          "note": "Batch summary."
+        }
+      }
+    },
+    "pl-swedish-air-force-saab-jas39-ad-2": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2002,
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "Variant was first deliveried on 6 September 2002."
+            ]
+          ],
+          "note": "First JAS 39C delivery."
+        },
+        "displayName": {
+          "value": "JAS 39C/D Gripen",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "sv39",
+              "flygvapnet använder nu uteslutande version C/D"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "an aircraft for fighter, attack, and reconnaissance"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Swedish internationally interoperable C/D standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "s39",
+              "which developed the Gripen for compatibility"
+            ]
+          ],
+          "note": "Variant summary."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-swedish-air-force-005": {
+      "tree": "swedish-air-force",
+      "from": "saab-ja37",
+      "to": "saab-jas39-ad",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The JAS 39 was developed to replace the Draken and Viggen in the Swedish Air Force."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s39",
+          "to replace the Saab 35 Draken and 37 Viggen in the Swedish Air Force"
+        ]
+      ],
+      "toPlacementId": "pl-swedish-air-force-saab-jas39-ad"
+    }
+  }
+}

@@ -13,14 +13,8 @@ import {
 import { type Aircraft, type Category } from './data'
 import {
   flagImageUrl,
+  flagged,
   formatBuilt,
-  formatCrew,
-  formatEngines,
-  formatRanges,
-  formatRcs,
-  formatSpeeds,
-  formatStations,
-  formatWeapons,
   operatorFlags,
 } from './fleet-facts'
 import type { Relationship } from './relationships'
@@ -790,7 +784,7 @@ function DetailDrawer({
         {item.operatorVariant && (
           <div>
             <dt>Service variant</dt>
-            <dd>{item.operatorVariant}</dd>
+            <dd>{flagged(item, 'operatorVariant', item.operatorVariant)}</dd>
           </div>
         )}
         <div>
@@ -802,11 +796,11 @@ function DetailDrawer({
         </div>
         <div>
           <dt>Operator role</dt>
-          <dd>{conciseMetric('Role', item.operatorRole)}</dd>
+          <dd>{flagged(item, 'operatorRole', conciseMetric('Role', item.operatorRole))}</dd>
         </div>
         <div>
           <dt>First flight</dt>
-          <dd>{conciseMetric('First flight', item.firstFlight)}</dd>
+          <dd>{flagged(item, 'firstFlight', conciseMetric('First flight', item.firstFlight))}</dd>
         </div>
         <div>
           <dt>Manufacturer</dt>
@@ -994,24 +988,31 @@ function BlueprintPlaceholder({ item }: { item: Aircraft }) {
   )
 }
 
+function sourceLabel(url: string) {
+  const { hostname, pathname, searchParams } = new URL(url)
+  const page = searchParams.get('title') ?? decodeURIComponent(pathname.split('/').filter(Boolean).pop() ?? '')
+  return `${hostname.replace(/^www\./, '')}: ${page.replace(/[_-]+/g, ' ')}`
+}
+
 function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) {
   /** Unified 8×2 matrix (16 cells). Operators + airframes built are curated facts. */
   const details: [string, string][] = [
     ['Manufacturer', item.maker],
     ['Designation', item.name],
-    ['Status', item.statusAsOf ? `${item.operatorStatus} · as of ${item.statusAsOf}` : item.operatorStatus],
-    ['Role', item.operatorRole],
-    ['First flight', item.firstFlight],
-    ['Maximum speed', formatSpeeds(item)],
-    ['Range', formatRanges(item)],
-    ['Crew', formatCrew(item)],
-    ['Internal stations', formatStations(item, 'internal')],
-    ['External stations', formatStations(item, 'external')],
-    ['Estimated RCS range', formatRcs(item)],
-    ['Engine', formatEngines(item)],
+    ['Status', flagged(item, 'operatorStatus', item.statusAsOf ? `${item.operatorStatus} · as of ${item.statusAsOf}` : item.operatorStatus)],
+    ['Role', flagged(item, 'operatorRole', item.operatorRole)],
+    ['Entered service', flagged(item, 'entryYear', String(item.entryYear))],
+    ['First flight', flagged(item, 'firstFlight', item.firstFlight)],
+    ['Maximum speed', flagged(item, 'speed', item.speed)],
+    ['Range', flagged(item, 'range', item.range)],
+    ['Crew', flagged(item, 'crew', item.crew)],
+    ['Internal stations', flagged(item, 'internalSlots', item.internalSlots)],
+    ['External stations', flagged(item, 'externalSlots', item.externalSlots)],
+    ['Estimated RCS range', flagged(item, 'rcsEstimate', item.rcsEstimate)],
+    ['Engine', flagged(item, 'engine', item.engine)],
     ['Operators', ''],
     ['Recorded airframes', formatBuilt(item)],
-    ['Loadout', formatWeapons(item)],
+    ['Loadout', flagged(item, 'loadout', item.loadout)],
     ['Aliases', item.aliases?.join(' · ') || 'None'],
   ]
 
@@ -1036,10 +1037,10 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
             </span>
           </div>
           <h1>{item.fullName}</h1>
-          <p className="record-lead">{item.summary}</p>
+          <p className="record-lead">{flagged(item, 'summary', item.summary)}</p>
           {item.operatorVariant && (
             <p className="record-aliases">
-              <span>Service variant</span> {item.operatorVariant}
+              <span>Service variant</span> {flagged(item, 'operatorVariant', item.operatorVariant)}
             </p>
           )}
           {item.aliases && item.aliases.length > 0 && (
@@ -1056,7 +1057,10 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
           <div key={label} className={label === 'Operators' ? 'detail-operators' : undefined}>
             <span>{label}</span>
             {label === 'Operators' ? (
-              <OperatorFlags item={item} />
+              <>
+                <OperatorFlags item={item} />
+                {item.flags.operatorCountries && <em>({item.flags.operatorCountries === 'estimated' ? 'estimate' : 'derived'})</em>}
+              </>
             ) : (
               <strong>{value}</strong>
             )}
@@ -1064,11 +1068,24 @@ function AircraftPage({ item, onBack }: { item: Aircraft; onBack: () => void }) 
         ))}
       </section>
       <p className="record-data-note">
-        Provisional values describe the aircraft family and may vary by service variant.
-        Illustrations may show a related variant. Radar cross-section estimates depend on aspect,
-        frequency band, aircraft configuration and external stores. Recorded-airframe totals may describe new production, operator acquisitions, or
-        conversions when the public record does not separate them.
+        Values marked "estimate" lack adequate public documentation and are not established facts.
+        Values marked "derived" are calculated or inferred from cited statements.
+        Illustrations may show a related variant.
       </p>
+      {item.sourceUrls.length > 0 && (
+        <section className="record-sources" aria-label="Sources">
+          <h2>Sources</h2>
+          <ul>
+            {item.sourceUrls.map((url) => (
+              <li key={url}>
+                <a href={url} target="_blank" rel="noreferrer">
+                  {sourceLabel(url)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
     </main>
   )

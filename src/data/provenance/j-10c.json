@@ -1,0 +1,342 @@
+{
+  "id": "j-10c",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10C: An upgraded version of J-10B"
+        ],
+        [
+          "w",
+          "J-10CE: Export version of J-10C."
+        ]
+      ],
+      "note": "Designation combined from the variant list.",
+      "value": "Chengdu J-10C and J-10CE Vigorous Dragon"
+    },
+    "role": {
+      "value": "Advanced multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10C: An upgraded version of J-10B"
+        ]
+      ],
+      "note": "Upgraded form of a multirole fighter."
+    },
+    "summary": {
+      "value": "The J-10C is an upgraded J-10B with an indigenous AESA fire-control radar, the PL-10 and PL-15 air-to-air missiles and the WS-10B engine. It first flew in December 2013 and entered combat service in April 2018. The J-10CE export version entered Pakistani service in 2022.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-10C: An upgraded version of J-10B, it is equipped with an indigenous AESA fire-control radar"
+        ],
+        [
+          "w",
+          "PL-10, WS-10B engine and PL-15 air-to-air missiles"
+        ],
+        [
+          "w",
+          "The J-10C made its first flight in December 2013."
+        ],
+        [
+          "w",
+          "The J-10C entered combat service in April 2018."
+        ],
+        [
+          "w",
+          "J-10CE: Export version of J-10C."
+        ],
+        [
+          "w",
+          "On 4 March 2022, the first batch of 6 J-10CEs for the Pakistan Air Force (PAF) landed"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,850 km range; 2,950 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,850 km (1,150 mi, 1,000 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 2,950 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Shenyang WS-10B or Saturn AL-31FN afterburning turbofan",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × WS-10B afterburning turbofan engines"
+        ],
+        [
+          "w",
+          "WS-10B-powered aircraft were in service by November 2021."
+        ],
+        [
+          "w",
+          "production of the aircraft went ahead with the Salyut AL-31FN as a substitute"
+        ]
+      ],
+      "note": "WS-10B aircraft in service from 2021; earlier aircraft used the AL-31FN."
+    },
+    "firstFlight": {
+      "value": "2013-12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-10C made its first flight in December 2013."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total (6 × under-wing, 2 × under-intake and 3 × under-fuselage)"
+        ]
+      ],
+      "note": "The hardpoint listing covers external stations only."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm cannon; PL-10, PL-12 and PL-15 air-to-air missiles; KD-88, anti-ship and anti-radiation missiles; guided and unguided bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× Gryazev-Shipunov GSh-23"
+        ],
+        [
+          "w",
+          "PL-15 BVR air-to-air missile (J-10C)"
+        ],
+        [
+          "w",
+          "KD-88 standoff land attack missile"
+        ],
+        [
+          "w",
+          "Up to 3 external fuel drop-tanks"
+        ]
+      ],
+      "note": "Condensed from the type armament list."
+    },
+    "rcsEstimate": {
+      "value": "1.5-4 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 300,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "220 J-10C"
+        ],
+        [
+          "w",
+          "Pakistan Air Force: 20 J-10CE (plus 16 on order)"
+        ]
+      ],
+      "note": "220 J-10C in PLAAF service in 2023 and 20 J-10CE in Pakistan by May 2025, with production continuing; plausible range 260-350."
+    },
+    "operatorCountries": {
+      "value": [
+        "Uzbekistan",
+        "Pakistan",
+        "China"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "At least six aircraft are in service as of August 2026."
+        ],
+        [
+          "w",
+          "Pakistan Air Force: 20 J-10CE"
+        ],
+        [
+          "w",
+          "220 J-10C"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-10c": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2018,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The J-10C entered combat service in April 2018."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "220 J-10C"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "single-engine, multirole combat aircraft"
+            ]
+          ],
+          "note": "Role of the J-10 type."
+        },
+        "operatorVariant": {
+          "value": "J-10C in domestic service",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The J-10C entered combat service in April 2018."
+            ]
+          ],
+          "note": "Domestic standard entered service with the PLAAF."
+        },
+        "displayName": {
+          "value": "J-10C",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-j-10c": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2022,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 4 March 2022, the first batch of 6 J-10CEs for the Pakistan Air Force (PAF) landed"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Pakistan Air Force: 20 J-10CE (plus 16 on order)"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Multirole / air-defence fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "single-engine, multirole combat aircraft"
+            ],
+            [
+              "w",
+              "PAF J-10CEs deployed against the Indian Air Force"
+            ]
+          ],
+          "note": "Multirole type used in air combat by the PAF."
+        },
+        "operatorVariant": {
+          "value": "J-10CE export aircraft of No. 15 Squadron",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "They were officially inducted into the PAF's No. 15 Squadron"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J-10CE",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-014": {
+      "tree": "plaaf",
+      "from": "j-10b",
+      "to": "j-10c",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-10C is an upgraded J-10B with an indigenous AESA radar, PL-10 and PL-15 missiles and the WS-10B engine."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "J-10C: An upgraded version of J-10B"
+        ]
+      ]
+    }
+  }
+}

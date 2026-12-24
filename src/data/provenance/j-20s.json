@@ -1,0 +1,230 @@
+{
+  "id": "j-20s",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Chengdu Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-20S",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Chengdu J-20S Mighty Dragon",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The twin-seat variant of the J-20 is designated J-20S."
+        ]
+      ],
+      "note": "Designation of the twin-seat variant."
+    },
+    "role": {
+      "value": "Two-seat stealth multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the J-20S is a multi-role aircraft designed for air superiority, precision strikes against ground and maritime targets"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-20S is the twin-seat variant of the J-20, officially announced in November 2024. It is a multirole aircraft intended for air superiority, precision strike, airborne early warning and control, electronic warfare and manned-unmanned teaming.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the Aviation Industry Corporation of China (AVIC) officially announced the twin-seat variant of the J-20, designated the J-20S"
+        ],
+        [
+          "w",
+          "designed for air superiority, precision strikes against ground and maritime targets, airborne early warning and control (AEW&C), electronic warfare, and manned-unmanned teaming (MUM-T) operations"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The twin-seat variant of the J-20 is designated J-20S."
+        ]
+      ],
+      "note": "Twin-seat variant."
+    },
+    "speed": {
+      "value": "Mach 2.0 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.0, 2,130 km/h (1,320 mph) at altitude"
+        ]
+      ],
+      "note": "J-20 family figure; no variant-specific value is published."
+    },
+    "range": {
+      "value": "about 5,000 km with external tanks",
+      "status": "estimated",
+      "note": "No variant-specific figure is published; the J-20 quotes 5,500 km and the second seat is assumed to reduce fuel."
+    },
+    "engine": {
+      "value": "2× Shenyang WS-10C afterburning turbofans",
+      "status": "estimated",
+      "note": "The engine of production J-20S aircraft is not officially stated; a 2021 depiction showed WS-10C."
+    },
+    "firstFlight": {
+      "value": "2021",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Between November 2021 and March 2025, five separate J-20S prototypes were built for flight testing."
+        ]
+      ],
+      "note": "A J-20S prototype was seen taxiing in October 2021 and five prototypes were built between November 2021 and March 2025; the exact first flight date is not published."
+    },
+    "internalSlots": {
+      "value": "3 bays",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The main weapon bay is capable of housing"
+        ],
+        [
+          "w",
+          "while the two smaller lateral weapon bays behind the air inlets are intended for short-range AAMs (PL-10)"
+        ]
+      ],
+      "note": "One main bay and two lateral short-range missile bays."
+    },
+    "externalSlots": {
+      "value": "4 optional wing hardpoints (non-stealth carriage or fuel tanks)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The wings include four hardpoints for auxiliary fuel tanks"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "PL-10 short-range and PL-15 long-range air-to-air missiles; precision-guided bombs; external tanks or missiles when signature is not critical",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "(PGM; LS-6/50, LS-6/100, FT-7, CM-506 kg, etc.)"
+        ],
+        [
+          "w",
+          "intended for short-range AAMs (PL-10)"
+        ],
+        [
+          "w",
+          "The J-20 can carry eight PL-15 missiles externally"
+        ]
+      ],
+      "note": "Condensed from the armament description."
+    },
+    "rcsEstimate": {
+      "value": "0.01-0.3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 20,
+      "status": "estimated",
+      "note": "No production figure is published; a plausible range is 10-40 aircraft by mid-2026."
+    },
+    "builtScope": {
+      "value": "J-20S production aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "developed by China's Chengdu Aircraft Corporation between 2011 and 2018 for the People's Liberation Army Air Force"
+        ]
+      ],
+      "note": "Developed for and operated only by the Chinese air force."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-20s": {
+      "tree": "plaaf",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 2025,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "3 September 2025 (J-20A/J-20S)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "had made their maiden debut as part of the PLAAF arsenal"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted service statements."
+        },
+        "operatorRole": {
+          "value": "Two-seat stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the J-20S is a multi-role aircraft"
+            ]
+          ],
+          "note": "Multirole mission set."
+        },
+        "displayName": {
+          "value": "J-20S",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-j-20s": {
+      "tree": "plaaf",
+      "from": "j-20-a",
+      "to": "j-20s",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-20S is the twin-seat variant of the J-20."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The twin-seat variant of the J-20 is designated J-20S."
+        ]
+      ]
+    }
+  }
+}

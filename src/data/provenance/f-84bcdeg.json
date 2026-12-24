@@ -1,0 +1,414 @@
+{
+  "id": "f-84bcdeg",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-84_Thunderjet&oldid=1391094994"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Republic F-84 Thunderjet (B/C/D/E/G)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Many of the 4,450 F-84s produced served with NATO nations"
+        ]
+      ],
+      "note": "Name composed from designation and popular name."
+    },
+    "role": {
+      "value": "Fighter-bomber / strike aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Thunderjet became the USAF's primary strike aircraft during the Korean War"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The straight-wing F-84 Thunderjet was the primary U.S. Air Force strike aircraft during the Korean War. Early B and C models suffered serious structural and engine problems, and the D, E and G models brought improvements. The F-84G added aerial refuelling and nuclear delivery and was supplied in large numbers to NATO air forces.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Thunderjet became the USAF's primary strike aircraft during the Korean War"
+        ],
+        [
+          "w",
+          "none of the F-84B or F-84C aircraft could be considered operational"
+        ],
+        [
+          "w",
+          "The F-84G was the first fighter with built-in aerial refueling capability and the first single-seat aircraft capable of carrying a nuclear bomb."
+        ],
+        [
+          "w",
+          "ordered in large numbers to build-up NATO air forces"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,001 km/h (622 mph) at sea level (F-84G)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 622 mph (1,001 km/h, 541 kn) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,080 km on internal fuel; 3,200 km ferry (F-84G)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 670 mi (1,080 km, 580 nmi) using internal fuel"
+        ],
+        [
+          "w",
+          "Ferry range: 2,000 mi (3,200 km, 1,700 nmi) with external tanks"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× Allison J35-A-29 (F-84G)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Allison J35-A-29 turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1946-02-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 28 February 1946, the F-84 performed its maiden flight."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × .50 in (12.7 mm) M3 Browning machine guns"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "Station count not stated in the consulted page; bombs, rockets and tanks used wing stations. Plausible range 4-8 including rocket positions."
+    },
+    "loadout": {
+      "value": "6× .50 in M3 machine guns; up to 32 5-inch rockets; 4,000 lb of bombs including one Mark 7 nuclear bomb (F-84G)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 × .50 in (12.7 mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Rockets: Up to 32 5-inch rockets"
+        ],
+        [
+          "w",
+          "Bombs: 4,000 lb (1,800 kg) bombs, including 1 × Mark 7 nuclear bomb"
+        ]
+      ]
+    },
+    "built": {
+      "value": 4439,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "First production version, J35-A-15 engine; 226 built."
+        ],
+        [
+          "w",
+          "improved fuel, hydraulic and electrical systems; 191 built."
+        ],
+        [
+          "w",
+          "fins added to the wingtip fuel tanks; 154 built."
+        ],
+        [
+          "w",
+          "843 built."
+        ],
+        [
+          "w",
+          "A total of 3,025 were built"
+        ]
+      ],
+      "note": "226 B + 191 C + 154 D + 843 E + 3,025 G; test aircraft excluded."
+    },
+    "builtScope": {
+      "value": "F-84B, C, D, E and G production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Belgium",
+        "Denmark",
+        "France",
+        "Greece",
+        "Italy",
+        "Netherlands",
+        "Norway",
+        "Portugal",
+        "Taiwan",
+        "Thailand",
+        "Turkey",
+        "Yugoslavia",
+        "Iran"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "French Air Force received about 140 F-84E and F-84Gs."
+        ],
+        [
+          "w",
+          "Italian Air Force operated 254 F-84Gs."
+        ],
+        [
+          "w",
+          "Republic of China Air Force operated F-84Gs from 1953 until 1964."
+        ],
+        [
+          "w",
+          "Imperial Iranian Air Force operated 34 F-84Gs"
+        ],
+        [
+          "w",
+          "Yugoslav Air Force operated 219 F-84Gs"
+        ],
+        [
+          "w",
+          "Danish Air Force operated 240 F-84Gs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-84bcdeg": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1947,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Although it entered service in 1947"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 1964 (USAF)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber / strike aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The Thunderjet became the USAF's primary strike aircraft"
+            ]
+          ],
+          "note": "Role condensed."
+        }
+      }
+    },
+    "pl-french-air-force-f-84bcdeg": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "F84 E&G Thunderjet French Air Force 1951–1955"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "F84 E&G Thunderjet French Air Force 1951–1955"
+            ]
+          ],
+          "note": "French use listed to 1955."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "ordered in large numbers to build-up NATO air forces"
+            ]
+          ],
+          "note": "Type role applied to French service."
+        },
+        "operatorVariant": {
+          "value": "About 140 F-84E and F-84G received",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "French Air Force received about 140 F-84E and F-84Gs."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-84E/G Thunderjet",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-italian-air-force-f-84bcdeg": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1952,
+          "status": "estimated",
+          "note": "Year not stated in the consulted page; F-84G production ran from 1951 to 1953. Plausible range 1952-1953."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "Thunderjets were superseded by the F-84F in Italy; no dated source consulted."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "ordered in large numbers to build-up NATO air forces"
+            ]
+          ],
+          "note": "Type role applied to Italian service."
+        },
+        "operatorVariant": {
+          "value": "254 F-84G operated",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Italian Air Force operated 254 F-84Gs."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-84G Thunderjet",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-84bcdeg": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "operating surplus F-84G Thunderjets acquired from the USAF in 1953"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Republic of China Air Force operated F-84Gs from 1953 until 1964."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "serving in both ground-attack and interceptor roles"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F-84G Thunderjet",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Republic of China Air Force (ROCAF) began operating surplus F-84G Thunderjets"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-84G Thunderjet",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-italian-air-force-001": {
+      "tree": "italian-air-force",
+      "from": "vampire-f-fb",
+      "to": "f-84bcdeg",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "The F-84G represents the next jet fighter-bomber generation after the Vampire in Italian service."
+      },
+      "status": "editorial"
+    }
+  }
+}

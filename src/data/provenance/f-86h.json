@@ -1,0 +1,231 @@
+{
+  "id": "f-86h",
+  "sources": {
+    "m": {
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/198071/north-american-f-86h-sabre/"
+    },
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=North_American_F-86_Sabre&oldid=1393028230"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "North American F-86H Sabre",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "North American F-86H Sabre"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "Primarily a fighter-bomber, the F-86H was larger and heavier than its predecessors"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-86H was a fighter-bomber version of the Sabre, larger and heavier than earlier models and drawing on combat experience with the F-86A, E and F. More than 450 were produced between late 1953 and August 1955. It was never used in combat.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "represented the practical application of knowledge gained"
+        ],
+        [
+          "m",
+          "Primarily a fighter-bomber, the F-86H was larger and heavier than its predecessors"
+        ],
+        [
+          "m",
+          "produced from late 1953 to August 1955, North American produced more than 450 F-86Hs"
+        ],
+        [
+          "m",
+          "Although never used in combat"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat Sabre airframe."
+    },
+    "speed": {
+      "value": "693 mph (1,115 km/h)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Maximum speed: 693 mph"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "About 1,690 km (1,050 miles)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Range: 1,050 miles"
+        ]
+      ],
+      "note": "Converted from miles."
+    },
+    "engine": {
+      "value": "1× General Electric J73-GE-3E",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "Engine: General Electric J73-GE-3E of 9,070 lbs. thrust"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1953",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m",
+          "produced from late 1953 to August 1955"
+        ]
+      ],
+      "note": "Production began late in 1953; the first-flight date (commonly given as 30 April 1953) was not found in the consulted pages."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Armament: Four M-39 20mm cannon or six .50-cal. machine guns"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "payload on four external hardpoints"
+        ]
+      ],
+      "note": "Sabre hardpoint count applied; not stated separately for the H. Quote audit: F-86H externalSlots 4 not stated; quote is for A/E/F."
+    },
+    "loadout": {
+      "value": "4× 20 mm M39 cannon or 6× .50 in machine guns; 5-inch rockets; bombs; nuclear weapon",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "Armament: Four M-39 20mm cannon or six .50-cal. machine guns; eight 5-in. rockets, 2,000 lbs. of bombs, or nuclear weapon"
+        ]
+      ]
+    },
+    "built": {
+      "value": 473,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Production model, 473 built"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-86H production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "it provided the U.S. Air Force with a formidable fighter-bomber aircraft"
+        ]
+      ],
+      "note": "Only U.S. Air Force and Air National Guard use is documented."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-86h": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "estimated",
+          "evidence": [
+            [
+              "m",
+              "produced from late 1953 to August 1955"
+            ]
+          ],
+          "note": "Production ran from late 1953. Quote audit: Entry 1954 not in quote; quote gives production 1953-1955."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m",
+              "until the advent of the supersonic F-100"
+            ]
+          ],
+          "note": "Museum describes past service replaced by later types."
+        },
+        "operatorRole": {
+          "value": "Fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m",
+              "Primarily a fighter-bomber"
+            ]
+          ],
+          "note": "Role from the museum description."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-015": {
+      "tree": "united-states",
+      "from": "f-86aef",
+      "to": "f-86h",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The F-86H was a larger fighter-bomber development of the Sabre that applied lessons from the F-86A, E and F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "represented the practical application of knowledge gained from the thousands of combat missions flown by the earlier F-86A, E and F variants"
+        ]
+      ]
+    }
+  }
+}

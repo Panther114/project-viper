@@ -1,0 +1,205 @@
+{
+  "id": "jz-6",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Shenyang_J-6&oldid=1388244619"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Shenyang Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "JZ-6",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Shenyang JZ-6",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Shenyang JZ-6 – (Jianjiji Zhenchaji – reconnaissance fighter)"
+        ]
+      ],
+      "note": "Designation from the variant list."
+    },
+    "role": {
+      "value": "Tactical reconnaissance fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Dedicated reconnaissance version with fuselage camera pack replacing cannon."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The JZ-6 is the dedicated reconnaissance version of the J-6, with a fuselage camera pack replacing cannon. It was exported as the FR-6.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Dedicated reconnaissance version with fuselage camera pack replacing cannon."
+        ],
+        [
+          "w",
+          "Exported as the Shenyang FR-6."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1 (JJ-6 trainer"
+        ]
+      ],
+      "note": "Single-seat reconnaissance version."
+    },
+    "speed": {
+      "value": "about 1,500 km/h",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,540 km/h"
+        ]
+      ],
+      "note": "J-6 family figure."
+    },
+    "range": {
+      "value": "about 1,400 km; 2,200 km ferry",
+      "status": "estimated",
+      "note": "Family figures of the J-6; no JZ-6 value is published."
+    },
+    "engine": {
+      "value": "2× Wopen WP-6 series afterburning turbojets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Wopen WP-6A afterburning turbojet engines"
+        ]
+      ],
+      "note": "J-6 family powerplant."
+    },
+    "firstFlight": {
+      "value": "1967",
+      "status": "estimated",
+      "note": "Conversion date of the first reconnaissance aircraft is not published on the cited page; about 1967."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "Camera pack in the fuselage; no weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "J-6 airframe stations, used mainly for fuel tanks."
+    },
+    "loadout": {
+      "value": "Fuselage camera pack; reduced cannon armament; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "fuselage camera pack replacing cannon"
+        ]
+      ],
+      "note": "Condensed from the variant entry."
+    },
+    "rcsEstimate": {
+      "value": "3-5 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 100,
+      "status": "estimated",
+      "note": "No production figure is published; plausible range 50-200 including conversions."
+    },
+    "builtScope": {
+      "value": "JZ-6 reconnaissance aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "PLAAF 3rd Reconnaissance Regiment"
+        ]
+      ],
+      "note": "Chinese service is documented; FR-6 export recipients are not listed."
+    }
+  },
+  "placements": {
+    "pl-plaaf-jz-6": {
+      "tree": "plaaf",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1967,
+          "status": "estimated",
+          "note": "Early reconnaissance conversions are reported from 1967; not confirmed by the cited page."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the last regiment to actively fly the JZ-6"
+            ],
+            [
+              "w",
+              "Retired | Late 1990s (China)"
+            ]
+          ],
+          "note": "The last regiment flew the type in 2006 and the J-6 family had left Chinese service by about 2010."
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Dedicated reconnaissance version"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "JZ-6",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-jz-6": {
+      "tree": "plaaf",
+      "from": "j-6",
+      "to": "jz-6",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The JZ-6 is a dedicated reconnaissance version of the J-6 with a camera pack replacing cannon."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Dedicated reconnaissance version with fuselage camera pack replacing cannon."
+        ]
+      ]
+    }
+  }
+}

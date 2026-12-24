@@ -1,0 +1,243 @@
+{
+  "id": "su-34",
+  "sources": {
+    "e34": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-34&oldid=1392946060"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-34",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "The Sukhoi Su-34 (Russian: Сухой Су-34; NATO reporting name: Fullback)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Twin-seat fighter-bomber / strike aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "all-weather supersonic medium-range fighter-bomber/strike aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-34 is a twin-seat fighter-bomber based on the Su-27, with a wider armoured cockpit and side-by-side seating. It was designed primarily for tactical attack against ground and naval targets and was conceived as a replacement for the Su-24. It entered service in 2014, and the modernized Su-34M has been delivered since 2022.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "Based on the Sukhoi Su-27 Flanker air superiority fighter, the Su-34 has a wider, armoured cockpit with side-by-side seating"
+        ],
+        [
+          "e34",
+          "designed primarily for tactical deployment against ground and naval targets"
+        ],
+        [
+          "e34",
+          "to replace the swing-wing Su-24"
+        ],
+        [
+          "e34",
+          "it entered service in 2014"
+        ],
+        [
+          "e34",
+          "These were the first aircraft built under the new \"Su-34M\" standard."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Crew: 2 (side by side seating)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.8 (1,900 km/h) at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Maximum speed: 1,900 km/h (1,200 mph, 1,000 kn) (Mach 1.8) at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "Combat radius 1,100 km with 12,000 kg load; 4,500 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "Combat range: 1,100 km (680 mi, 590 nmi)"
+        ],
+        [
+          "e34",
+          "Ferry range: 4,500 km"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "2× Saturn AL-31FM1 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Powerplant: 2 × Saturn AL-31FM1 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1990-04-13",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "First flight | 13 April 1990"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "Hardpoints: 12 × on wing and fuselage"
+        ]
+      ],
+      "note": "Stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "12",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Hardpoints: 12 × on wing and fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; air-to-air, air-to-surface, anti-ship and anti-radiation missiles; guided and unguided bombs; rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "e34",
+          "Guns: 1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon"
+        ],
+        [
+          "e34",
+          "flying combat missions while armed with air-to-air missiles"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 212,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Number built | 212"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Su-34 reported built, including Su-34M",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "Algeria"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "the Russian Aerospace Forces"
+        ],
+        [
+          "e34",
+          "the arrival of four Su-34MEs to the Algerian Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-34": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2014,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e34",
+              "the aircraft entered service in early 2014"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "e34",
+              "Russia had about 140 Su-34s in action as of late October 2026"
+            ]
+          ],
+          "note": "Current fleet estimate reported for late 2026."
+        },
+        "operatorRole": {
+          "value": "Long-range tactical strike fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "e34",
+              "all-weather supersonic medium-range fighter-bomber/strike aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-057": {
+      "tree": "soviet-russian",
+      "from": "su-27-spub",
+      "to": "su-34",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-34 was developed on the basis of the Su-27 family."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e34",
+          "Based on the Sukhoi Su-27 Flanker air superiority fighter"
+        ]
+      ]
+    }
+  }
+}

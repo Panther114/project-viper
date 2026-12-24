@@ -1,0 +1,227 @@
+{
+  "id": "mig-15rbis",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "MiG-15Rbis",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan-Gurevich",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "MiG-15bisR",
+        "SR"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-15Rbis",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ]
+      ],
+      "note": "Design bureau and type name combined."
+    },
+    "role": {
+      "value": "Photographic reconnaissance fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The MiG-15Rbis was a reconnaissance version of the MiG-15bis in which a camera replaced the 37 mm cannon and one of the two 23 mm cannon. It could carry two 600-litre drop tanks, and 364 aircraft were built in 1951 and 1952.",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ],
+        [
+          "rm15",
+          "Мог нести два подвесных топливных бака по 600 л. В 1951—1952 годах было изготовлено 364 самолёта."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "MiG-15bis modified for armed reconnaissance"
+        ],
+        [
+          "m15",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat MiG-15bis airframe."
+    },
+    "speed": {
+      "value": "about 1,076 km/h at sea level (Mach 0.87)",
+      "status": "estimated",
+      "note": "MiG-15bis figure; no separate reconnaissance-variant performance was found."
+    },
+    "range": {
+      "value": "about 2,500 km ferry with drop tanks",
+      "status": "estimated",
+      "note": "Based on the MiG-15bis ferry range with two 600-litre tanks."
+    },
+    "engine": {
+      "value": "1× Klimov VK-1 turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m15",
+          "Powerplant: 1 × Klimov VK-1 centrifugal-flow turbojet"
+        ]
+      ],
+      "note": "Engine of the MiG-15bis base airframe."
+    },
+    "firstFlight": {
+      "value": "1951",
+      "status": "estimated",
+      "note": "No first-flight date was found; production began in 1951 and an SR-1 prototype preceded it."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm15",
+          "Мог нести два подвесных топливных бака по 600 л"
+        ]
+      ],
+      "note": "Two drop tanks."
+    },
+    "loadout": {
+      "value": "1× 23 mm NR-23 cannon; reconnaissance camera; 2× 600 L drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ],
+        [
+          "rm15",
+          "Мог нести два подвесных топливных бака по 600 л"
+        ]
+      ],
+      "note": "Gun fit follows from removal of the 37 mm and one 23 mm cannon."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related MiG-15/bis; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 364,
+      "status": "sourced",
+      "evidence": [
+        [
+          "rm15",
+          "В 1951—1952 годах было изготовлено 364 самолёта"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "MiG-15Rbis production 1951-1952",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "estimated",
+      "note": "Soviet service is certain; possible export operators are not documented in the sources consulted."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-15rbis": {
+      "tree": "soviet-russian",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "derived",
+          "evidence": [
+            [
+              "rm15",
+              "В 1951—1952 годах было изготовлено 364 самолёта"
+            ]
+          ],
+          "note": "First year of series production; delivery date assumed to be the same year."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "evidence": [
+            [
+              "m15",
+              "Former operators\n[edit | edit source]\nAfghanistan"
+            ]
+          ],
+          "note": "The Soviet Union is a former MiG-15 operator; no variant-specific withdrawal date was found."
+        },
+        "operatorRole": {
+          "value": "Photographic reconnaissance fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rm15",
+              "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-mig-15rbis": {
+      "tree": "soviet-russian",
+      "from": "mig-15-bis",
+      "to": "mig-15rbis",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-15Rbis reconnaissance aircraft was based on the MiG-15bis."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "rm15",
+          "МиГ-15Рбис (СР) — самолёт-разведчик на базе МиГ-15бис с фотокамерой АФАБ-40 на месте пушек Н-37 и одной из двух НР-23"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "rm15": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-15&oldid=156415339"
+    },
+    "m15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-15&oldid=1391019961"
+    }
+  }
+}

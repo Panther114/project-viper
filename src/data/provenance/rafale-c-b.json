@@ -1,0 +1,289 @@
+{
+  "id": "rafale-c-b",
+  "sources": {
+    "rf": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=1392817817"
+    },
+    "m2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=1390207126"
+    },
+    "fr": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=242309585"
+    },
+    "fm2": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_2000&oldid=241854280"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "the Air Force required two variants: the single-seat Rafale C (chasseur, meaning \"fighter\") and the Rafale B (biplace, \"two-seater\")"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Rafale C and B"
+    },
+    "role": {
+      "value": "Omnirole multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "multirole fighter aircraft designed and built by Dassault Aviation"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Rafale is a French twin-engine canard-delta multirole fighter. The single-seat C and two-seat B serve the French Air and Space Force for air defence, precision attack and nuclear strike with the ASMP-A missile. The first Rafale C flew in May 1991 and the type became operational with the Air Force in June 2006.",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "French twin-engine, canard delta wing, multirole fighter aircraft"
+        ],
+        [
+          "rf",
+          "the single-seat Rafale C (chasseur, meaning \"fighter\") and the Rafale B (biplace, \"two-seater\")"
+        ],
+        [
+          "rf",
+          "ASMP-A nuclear missile"
+        ],
+        [
+          "rf",
+          "Rafale C: 19 May 1991"
+        ],
+        [
+          "m2",
+          "which became operational with the French Air Force in June 2006"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (B: 2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "Crew: 1 or 2"
+        ]
+      ],
+      "note": "Single-seat C and two-seat B."
+    },
+    "speed": {
+      "value": "Mach 1.8 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Maximum speed: 1,912 km/h (1,188 mph, 1,032 kn) / Mach 1.8 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,056 km combat; 3,700 km ferry with 3 tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Combat range: 1,056 km (656 mi, 570 nmi) hi-lo-hi"
+        ],
+        [
+          "rf",
+          "Ferry range: 3,700 km (2,300 mi, 2,000 nmi) with 3 drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× SNECMA M88-2 afterburning turbofans (M88-4E available from 2010)",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "The Rafale is fitted with two Snecma M88 engines"
+        ],
+        [
+          "rf",
+          "In May 2010, a Rafale flew for the first time with the M88-4E engine"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "Hardpoints: 14 External hardpoints for Air and Space Force versions (Rafale B/C)"
+        ]
+      ],
+      "note": "No internal weapon bay; all stations are external."
+    },
+    "externalSlots": {
+      "value": "14",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Hardpoints: 14 External hardpoints for Air and Space Force versions (Rafale B/C)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-2 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the reduced-signature shaping and materials of the design."
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Rafale C: 19 May 1991"
+        ]
+      ],
+      "value": "1991-05-19"
+    },
+    "loadout": {
+      "value": "1× 30 mm GIAT 30/M791 cannon; MICA, Meteor; SCALP-EG; AASM; laser-guided bombs; AM39 Exocet; ASMP-A; targeting and reconnaissance pods; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Guns: 1× 30 mm (1.2 in) GIAT 30/M791 autocannon"
+        ],
+        [
+          "rf",
+          "ASMP-A nuclear missile"
+        ],
+        [
+          "rf",
+          "Thales TALIOS multi-function targeting pod"
+        ],
+        [
+          "rf",
+          "AASM-Hammer (SBU-38/54/64)"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "French Air Force Rafale B and C",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 153,
+      "status": "estimated",
+      "note": "Only dated official count found: 58 B and 48 C (106) delivered by 31 December 2018; later deliveries continue. Plausible range 120-170 including airframes later transferred.",
+      "evidence": [
+        [
+          "fr",
+          "58 biplaces et 48 monoplaces pour l'Armée de l'air"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Croatia",
+        "Greece"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "multirole fighter aircraft designed and built by Dassault Aviation"
+        ],
+        [
+          "rf",
+          "On 2 October 2023, Croatia received the first of twelve Rafales"
+        ],
+        [
+          "rf",
+          "12 used F3-R aircraft formerly used by the Armée de l'Air"
+        ]
+      ],
+      "note": "Croatia and Greece received ex-French aircraft."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-rafale-c-b": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2006,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m2",
+              "which became operational with the French Air Force in June 2006"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "rf",
+              "Manufactured | 1986–present"
+            ]
+          ],
+          "note": "Still being produced and flown."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rf",
+              "multirole fighter aircraft designed and built by Dassault Aviation"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French single- and two-seat land-based variants",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rf",
+              "the single-seat Rafale C (chasseur, meaning \"fighter\") and the Rafale B (biplace, \"two-seater\")"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-022": {
+      "tree": "french-air-force",
+      "from": "mirage-2000n",
+      "to": "rafale-c-b",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Rafale replaced the Mirage 2000N in the French nuclear strike role."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "fm2",
+          "désormais remplacée par le Rafale dans ce rôle"
+        ]
+      ]
+    },
+    "rel-french-air-force-023": {
+      "tree": "french-air-force",
+      "from": "mirage-2000c",
+      "to": "rafale-c-b",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mirage 2000C to the next-generation Rafale."
+      },
+      "status": "editorial"
+    }
+  }
+}

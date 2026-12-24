@@ -6,9 +6,6 @@ const library = JSON.parse(
 const treeCatalog = JSON.parse(
   await readFile(new URL('../src/data/tech-trees.json', import.meta.url), 'utf8'),
 )
-const research = JSON.parse(
-  await readFile(new URL('../src/data/aircraft-research.json', import.meta.url), 'utf8'),
-)
 
 const required = [
   'id',
@@ -32,7 +29,7 @@ const required = [
   'operatorCountries',
   'images',
   'configurations',
-  'facts',
+  'builtScope',
 ]
 const forbiddenIdentityFields = [
   'year',
@@ -44,18 +41,12 @@ const forbiddenIdentityFields = [
   'configs',
 ]
 
-if (library.schemaVersion !== 4) {
+if (library.schemaVersion !== 5) {
   throw new Error(`Unsupported aircraft library schema: ${library.schemaVersion}`)
 }
 if (!Array.isArray(library.aircraft) || !library.aircraft.length) {
   throw new Error('Unified aircraft library records are missing')
 }
-if (research.schemaVersion !== 2) {
-  throw new Error(`Unsupported aircraft research schema: ${research.schemaVersion}`)
-}
-if (!Array.isArray(research.sources)) throw new Error('Aircraft research sources are missing')
-if (!Array.isArray(research.claims)) throw new Error('Aircraft research claims are missing')
-
 const ids = new Set()
 const validIdentityStatuses = new Set(['Operational', 'Retired'])
 for (const [index, record] of library.aircraft.entries()) {
@@ -121,65 +112,6 @@ for (const [index, record] of library.aircraft.entries()) {
   }
 }
 
-const sourceIds = new Set()
-for (const [index, source] of research.sources.entries()) {
-  if (
-    typeof source.id !== 'string' ||
-    !source.id ||
-    typeof source.title !== 'string' ||
-    !source.title ||
-    typeof source.url !== 'string' ||
-    !/^https:\/\//.test(source.url)
-  ) {
-    throw new Error(`Research source ${index} is incomplete or does not use HTTPS`)
-  }
-  if (sourceIds.has(source.id)) throw new Error(`Duplicate research source id: ${source.id}`)
-  sourceIds.add(source.id)
-}
-const claimKeys = new Set()
-const claimIds = new Set()
-const validConfidence = new Set(['high', 'medium', 'low'])
-const placementIdSet = new Set(
-  treeCatalog.trees.flatMap((tree) => tree.placements.map((placement) => placement.id)),
-)
-const configurationIdSet = new Set(
-  library.aircraft.flatMap((aircraft) =>
-    aircraft.configurations.map((configuration) => configuration.id),
-  ),
-)
-for (const claim of research.claims) {
-  if (typeof claim.id !== 'string' || !claim.id) {
-    throw new Error(`Invalid research claim id: ${claim.id}`)
-  }
-  if (claimIds.has(claim.id)) throw new Error(`Duplicate research claim id: ${claim.id}`)
-  claimIds.add(claim.id)
-  const validSubject =
-    (claim.subject.kind === 'identity' && ids.has(claim.subject.id)) ||
-    (claim.subject.kind === 'placement' && placementIdSet.has(claim.subject.id)) ||
-    (claim.subject.kind === 'configuration' && configurationIdSet.has(claim.subject.id)) ||
-    (claim.subject.kind === 'scope' &&
-      treeCatalog.trees.some((tree) => tree.id === claim.subject.id)) ||
-    claim.subject.kind === 'relationship' ||
-    claim.subject.kind === 'quantity'
-  if (!validSubject) {
-    throw new Error(
-      `${claim.id} references unknown ${claim.subject.kind}: ${claim.subject.id}`,
-    )
-  }
-  if (!sourceIds.has(claim.sourceId)) {
-    throw new Error(`${claim.id} references unknown source: ${claim.sourceId}`)
-  }
-  if (typeof claim.path !== 'string' || !claim.path || !('value' in claim)) {
-    throw new Error(`${claim.id} is missing its path or value`)
-  }
-  const claimKey = `${claim.subject.kind}|${claim.subject.id}|${claim.path}|${claim.sourceId}|${JSON.stringify(claim.value)}`
-  if (claimKeys.has(claimKey)) throw new Error(`Duplicate research claim: ${claimKey}`)
-  claimKeys.add(claimKey)
-  if (!validConfidence.has(claim.confidence)) {
-    throw new Error(`${claim.id}.confidence must be one of: ${[...validConfidence].join(', ')}`)
-  }
-}
-
 if (![1, 2].includes(treeCatalog.schemaVersion)) {
   throw new Error(`Unsupported tech-tree schema: ${treeCatalog.schemaVersion}`)
 }
@@ -204,8 +136,7 @@ for (const tree of treeCatalog.trees) {
     !Array.isArray(tree.scope.includedServices) ||
     !tree.scope.includedServices.length ||
     !Array.isArray(tree.scope.includedRoles) ||
-    !Array.isArray(tree.scope.excludedRoles) ||
-    !Array.isArray(tree.scope.rosterSourceIds)
+    !Array.isArray(tree.scope.excludedRoles)
   ) {
     throw new Error(`${tree.id}.scope is incomplete`)
   }
@@ -232,7 +163,6 @@ for (const tree of treeCatalog.trees) {
     'operatorRole',
     'operatorVariant',
     'configurationIds',
-    'sourceIds',
   ])
   for (const placement of tree.placements) {
     const unknown = Object.keys(placement).filter((key) => !placementKeys.has(key))
@@ -295,19 +225,6 @@ for (const tree of treeCatalog.trees) {
     }
     if (placement.operatorVariant !== undefined && (typeof placement.operatorVariant !== 'string' || !placement.operatorVariant.trim())) {
       throw new Error(`${tree.id}/${placement.aircraftId}.operatorVariant must be a non-empty string`)
-    }
-    if (placement.sourceIds !== undefined) {
-      if (!Array.isArray(placement.sourceIds) || !placement.sourceIds.length) {
-        throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds must be a non-empty array`)
-      }
-      for (const sourceId of placement.sourceIds) {
-        if (typeof sourceId !== 'string' || !sourceIds.has(sourceId)) {
-          throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds references unknown source: ${sourceId}`)
-        }
-      }
-      if (new Set(placement.sourceIds).size !== placement.sourceIds.length) {
-        throw new Error(`${tree.id}/${placement.aircraftId}.sourceIds contains duplicates`)
-      }
     }
     placementCount += 1
   }

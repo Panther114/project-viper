@@ -1,0 +1,293 @@
+{
+  "id": "f-104j",
+  "sources": {
+    "zh104": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=F-104%E6%98%9F%E5%BC%8F%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=93284207"
+    },
+    "ja104": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-104_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111512910"
+    },
+    "ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Lockheed_F-104_Starfighter_operators&oldid=1392998002"
+    },
+    "roc": {
+      "url": "https://www.916-starfighter.de/F-104_RoCAF_serials.htm"
+    },
+    "ja86": {
+      "url": "https://ja.wikipedia.org/w/index.php?title=F-86_(%E8%88%AA%E7%A9%BA%E6%A9%9F)&oldid=111682632"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed / Mitsubishi F-104J Starfighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "zh104",
+          "其餘全部由三菱重工"
+        ]
+      ],
+      "note": "Designer and licence builder combined."
+    },
+    "role": {
+      "value": "All-weather interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ja104",
+          "日本での要撃任務用途にあわせて火器管制装置などを改良したF-104J"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-104J was a version of the F-104G adapted in Japan for interception, without the ground-attack capability. Mitsubishi built most of the aircraft under licence; JASDF operated 210 F-104J and 20 F-104DJ from 1962 to 1986. Taiwan later received former Japanese aircraft, with the first batch delivered in July 1987.",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "航空自衛隊は、G型を基に日本での要撃任務用途にあわせて火器管制装置などを改良したF-104J"
+        ],
+        [
+          "ops",
+          "The JASDF operated 210 F-104J air-superiority fighters and 20 dual-control trainer F-104DJs."
+        ],
+        [
+          "roc",
+          "The first batch of 17 F-104J was delivered in July 1987."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-104J); 2 (F-104DJ)",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "複座の練習機F-104DJ"
+        ]
+      ],
+      "note": "DJ is the two-seat trainer."
+    },
+    "speed": {
+      "value": "Mach 2.0",
+      "status": "estimated",
+      "note": "F-104 family figure; no F-104J-specific performance table was found."
+    },
+    "range": {
+      "value": "About 3,000 km ferry",
+      "status": "estimated",
+      "note": "Published Japanese figures range from roughly 2,900 to 3,150 km; not confirmed on the pages consulted."
+    },
+    "engine": {
+      "value": "1× Ishikawajima-Harima J79-IHI-11A afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "zh104",
+          "發動機由奇異公司授權石川島播磨重工業生產的J79-IHI-11A"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1961-06-30",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ja104",
+          "J型1号機は1961年（昭和36年）6月30日に米国で初飛行"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ja104",
+          "武装はJM61 20mmバルカン砲とAIM-9B/Eサイドワインダー"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Sources give five to seven stations for Starfighters from the F-104C onward."
+    },
+    "loadout": {
+      "value": "20 mm JM61 cannon; AIM-9B/E Sidewinder; 2.75 in rockets; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ja104",
+          "武装はJM61 20mmバルカン砲とAIM-9B/Eサイドワインダー空対空ミサイル、2.75in Mk4 FFAR空対空ロケット弾を装備できる。"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 230,
+      "status": "derived",
+      "evidence": [
+        [
+          "ops",
+          "The JASDF operated 210 F-104J air-superiority fighters and 20 dual-control trainer F-104DJs."
+        ]
+      ],
+      "note": "210 F-104J plus 20 F-104DJ."
+    },
+    "builtScope": {
+      "value": "F-104J and F-104DJ built for Japan",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Japan",
+        "Taiwan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "ops",
+          "The JASDF operated 210 F-104J"
+        ],
+        [
+          "roc",
+          "F-104J ex JASDF: 31"
+        ]
+      ],
+      "note": "Original operator and second-hand recipient."
+    }
+  },
+  "placements": {
+    "pl-japanese-air-self-defense-force-f-104j": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ops",
+              "they served from October 1962 to 1986"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-104J/DJ Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ops",
+              "they served from October 1962 to 1986"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ja104",
+              "日本での要撃任務用途"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "F-104J single-seat interceptor and F-104DJ conversion trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "ja104",
+              "F-104J、および複座の練習機F-104DJ"
+            ]
+          ],
+          "note": "Variant summary."
+        }
+      }
+    },
+    "pl-republic-of-china-air-force-f-104j": {
+      "tree": "republic-of-china-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "sourced",
+          "evidence": [
+            [
+              "roc",
+              "The first batch of 17 F-104J was delivered in July 1987."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-104J/DJ Starfighter",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "zh104",
+              "不到10年就全數除役"
+            ]
+          ],
+          "note": "The ex-Japanese aircraft were withdrawn within ten years."
+        },
+        "operatorRole": {
+          "value": "Interceptor",
+          "status": "estimated",
+          "note": "Role assumed from the airframe configuration; no ROCAF-specific role statement was found."
+        },
+        "operatorVariant": {
+          "value": "F-104J/DJ Starfighter (ex-JASDF)",
+          "status": "derived",
+          "evidence": [
+            [
+              "roc",
+              "31 F-104J and 6 F-104DJ (all ex-JASDF) as attrition replacements."
+            ]
+          ],
+          "note": "Source designation."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-japanese-air-self-defense-force-001": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-86aef",
+      "to": "f-104j",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "Once the F-104J entered service from 1962, F-86F squadrons began to be disbanded."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "ja86",
+          "1962年（昭和37年）から後継の主力戦闘機F-104Jが配備後は、F-86F飛行隊の解散が始まり"
+        ]
+      ]
+    },
+    "rel-japanese-air-self-defense-force-002": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-86dl",
+      "to": "f-104j",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression of Japanese interceptor generations from the F-86D to the F-104J."
+      },
+      "status": "editorial"
+    }
+  }
+}

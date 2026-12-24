@@ -1,0 +1,241 @@
+{
+  "id": "j-20a-ws15",
+  "create": true,
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Chengdu Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-20A",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Chengdu J-20A Mighty Dragon",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the single-seat upgraded J-20A variant"
+        ]
+      ],
+      "note": "Designation of the improved single-seat variant."
+    },
+    "role": {
+      "value": "Stealth air-superiority / multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-20 is designed as an air superiority fighter with precision strike capability."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-20A is an improved single-seat J-20 with a raised cockpit, enlarged spine, reshaped nose and intakes optimised for WS-15 engines. It was presented as part of the air force inventory on 3 September 2025.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It's an improved J-20 variant with a slightly raised cockpit, enlarged spine, reshaped nosecone, and modified engine intakes optimized for the WS-15 engines."
+        ],
+        [
+          "w",
+          "On 3 September 2025, Chinese state media China Daily announced that the single-seat upgraded J-20A variant and twin-seat J-20S had made their maiden debut as part of the PLAAF arsenal."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the single-seat upgraded J-20A variant"
+        ]
+      ],
+      "note": "Single-seat variant."
+    },
+    "speed": {
+      "value": "Mach 2.0 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.0, 2,130 km/h (1,320 mph) at altitude"
+        ]
+      ],
+      "note": "J-20 family figure; no variant-specific value is published."
+    },
+    "range": {
+      "value": "5,500 km range with two external fuel tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 5,500 km (3,400 mi, 3,000 nmi) with 2 external fuel tanks"
+        ]
+      ],
+      "note": "J-20 family figure; no variant-specific value is published."
+    },
+    "engine": {
+      "value": "2× Shenyang WS-15 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Shenyang WS-15 afterburning turbofan"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2022-12",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "In December 2022, the prototype \"2051\" in yellow premier coat took flight."
+        ]
+      ],
+      "note": "First flight of the redesigned prototype 2051; a WS-15 powered serial aircraft reportedly flew on 27 December 2025."
+    },
+    "internalSlots": {
+      "value": "3 bays",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The main weapon bay is capable of housing"
+        ],
+        [
+          "w",
+          "while the two smaller lateral weapon bays behind the air inlets are intended for short-range AAMs (PL-10)"
+        ]
+      ],
+      "note": "One main bay and two lateral short-range missile bays."
+    },
+    "externalSlots": {
+      "value": "4 optional wing hardpoints (non-stealth carriage or fuel tanks)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The wings include four hardpoints for auxiliary fuel tanks"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "PL-10 short-range and PL-15 long-range air-to-air missiles; precision-guided bombs; external tanks or missiles when signature is not critical",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "(PGM; LS-6/50, LS-6/100, FT-7, CM-506 kg, etc.)"
+        ],
+        [
+          "w",
+          "intended for short-range AAMs (PL-10)"
+        ],
+        [
+          "w",
+          "The J-20 can carry eight PL-15 missiles externally"
+        ]
+      ],
+      "note": "Condensed from the armament description."
+    },
+    "rcsEstimate": {
+      "value": "0.01-0.2 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 30,
+      "status": "estimated",
+      "note": "No production figure is published; a plausible range is 10-60 aircraft by mid-2026."
+    },
+    "builtScope": {
+      "value": "J-20A production aircraft",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "developed by China's Chengdu Aircraft Corporation between 2011 and 2018 for the People's Liberation Army Air Force"
+        ]
+      ],
+      "note": "Developed for and operated only by the Chinese air force."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-20a-ws15": {
+      "tree": "plaaf",
+      "column": "Fighters",
+      "fields": {
+        "entryYear": {
+          "value": 2025,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "3 September 2025 (J-20A/J-20S)"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "had made their maiden debut as part of the PLAAF arsenal"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted service statements."
+        },
+        "operatorRole": {
+          "value": "Stealth air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The J-20 is designed as an air superiority fighter"
+            ]
+          ],
+          "note": "Primary role of the J-20 design."
+        },
+        "displayName": {
+          "value": "J-20A",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-j-20a-ws15": {
+      "tree": "plaaf",
+      "from": "j-20-a",
+      "to": "j-20a-ws15",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The J-20A is an improved J-20 variant optimised for the WS-15 engine."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It's an improved J-20 variant"
+        ]
+      ]
+    }
+  }
+}

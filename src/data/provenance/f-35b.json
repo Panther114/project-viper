@@ -1,0 +1,388 @@
+{
+  "id": "f-35b",
+  "sources": {
+    "f35": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Lockheed_Martin_F-35_Lightning_II&oldid=1392651561"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Lockheed Martin F-35B Lightning II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35B is the short take-off and vertical landing (STOVL) variant"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-35B only; share of a combined F-35 total",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "STOVL stealth multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "The F-35B is the short take-off and vertical landing (STOVL) variant"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-35B is the short take-off and vertical landing variant of the Lightning II, using a shaft-driven lift fan at the cost of about a third of the F-35A fuel volume. The US Marine Corps declared initial capability in July 2015. It is limited to 7 g.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "the B sacrifices about a third of the A variant's fuel volume to accommodate the shaft-driven lift fan"
+        ],
+        [
+          "f35",
+          "The USMC declared Initial Operational Capability (IOC) for the F-35B in the Block 2B configuration on 31 July 2015"
+        ],
+        [
+          "f35",
+          "This variant is limited to 7 g."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "is an American family of single-seat, single-engine, supersonic stealth strike fighters."
+        ]
+      ],
+      "note": "Single-seat family."
+    },
+    "speed": {
+      "value": "Mach 1.6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "All variants have a top speed of Mach 1.6 (1,220 mph; 1,960 km/h)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "More than 1,700 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          ">900 nmi (1,000 mi; 1,700 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney F135-PW-600 with Rolls-Royce LiftSystem",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "The F135-PW-600 variant for the F-35B incorporates the Shaft-Driven Lift Fan (SDLF) to allow STOVL operations."
+        ],
+        [
+          "f35",
+          "also known as the Rolls-Royce LiftSystem"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2008-06-11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "The first F-35B, BF-1, first flew on 11 June 2008"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "the F-35 has two internal weapons bays, each with two weapons stations."
+        ]
+      ],
+      "note": "Two bays with two stations each."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "The aircraft can use six external weapons stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "25 mm gun pod; AIM-9X, AIM-120; JDAM, Paveway, SDB",
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "or 1,500 lb (680 kg) for the F-35B"
+        ],
+        [
+          "f35",
+          "Air-to-surface weapons for the outboard station include the Joint Direct Attack Munition (JDAM)"
+        ]
+      ],
+      "note": "Gun carried externally on the B; bay limits are lower than on the A."
+    },
+    "rcsEstimate": {
+      "value": "0.001-0.01 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 255,
+      "status": "estimated",
+      "note": "No per-variant total was found. More than 1,420 F-35s had been built by December 2026; 220-300 F-35B is plausible.",
+      "evidence": [
+        [
+          "f35",
+          "Number built | 1,420+ as of 1 December 2026"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Italy",
+        "Japan",
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f35",
+          "United States Marine Corps – 112 F-35B/Cs delivered"
+        ],
+        [
+          "f35",
+          "Italian Air Force – 24 F-35As and 8 F-35Bs delivered"
+        ],
+        [
+          "f35",
+          "the first three Japanese F-35B's landed at Nyutabaru Air Base."
+        ],
+        [
+          "f35",
+          "48 F-35Bs received, of which 47 are operational"
+        ]
+      ],
+      "note": "Countries with delivered F-35B aircraft."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-35b": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 2015,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "The USMC declared Initial Operational Capability (IOC) for the F-35B in the Block 2B configuration on 31 July 2015"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "USMC F-35Bs participated in their first Red Flag exercise in July 2016"
+            ]
+          ],
+          "note": "Combat employment reported."
+        },
+        "operatorRole": {
+          "value": "STOVL stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35B is the short take-off and vertical landing (STOVL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-royal-air-force-f-35b": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2018,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "First four RAF F-35Bs on a delivery flight to RAF Marham, June 2018"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "48 F-35Bs received, of which 47 are operational"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "STOVL stealth multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35B is the short take-off and vertical landing (STOVL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-italian-air-force-f-35b": {
+      "tree": "italian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2020,
+          "status": "estimated",
+          "note": "The first Italian F-35B was delivered before 2019 to the United States for training; arrival of an Italian Air Force aircraft for national service around 2020 is plausible.",
+          "evidence": [
+            [
+              "f35",
+              "with 2 F-35As and the one F-35B being stationed in the US for training"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Italian Air Force – 24 F-35As and 8 F-35Bs delivered as of April 2025"
+            ]
+          ],
+          "note": "Aircraft delivered to the Italian Air Force."
+        },
+        "operatorRole": {
+          "value": "STOVL multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "The F-35B is the short take-off and vertical landing (STOVL) variant"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Italian Air Force STOVL F-35B allocation",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "of 75 F-35As and 20 F-35Bs ordered for the Italian Air Force."
+            ]
+          ],
+          "note": "Order split between services."
+        },
+        "displayName": {
+          "value": "F-35B Lightning II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-japanese-air-self-defense-force-f-35b": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 2025,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f35",
+              "On August 7, 2025, the first three Japanese F-35B's landed at Nyutabaru Air Base."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Fielding / training",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "Four more are to arrive by March 2026."
+            ]
+          ],
+          "note": "First aircraft arrived in August 2025 and deliveries continued into 2026."
+        },
+        "operatorRole": {
+          "value": "STOVL multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "It plans to use the latter variant to equip Japan's Izumo-class multi-purpose destroyers."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "JASDF STOVL aircraft in fielding",
+          "status": "derived",
+          "evidence": [
+            [
+              "f35",
+              "the first three Japanese F-35B's landed at Nyutabaru Air Base."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "F-35B Lightning II",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-harrier-to-f35b": {
+      "tree": "royal-air-force",
+      "from": "harrier-ii-gr5-gr7-gr9",
+      "to": "f-35b",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "Lightning in British service replaced the Harrier GR9 retired in 2010."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f35",
+          "it has replaced the Harrier GR9, retired in 2010, and Tornado GR4"
+        ]
+      ]
+    }
+  }
+}

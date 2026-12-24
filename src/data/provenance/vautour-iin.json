@@ -1,0 +1,271 @@
+{
+  "id": "vautour-iin",
+  "sources": {
+    "va": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sud_Aviation_Vautour&oldid=1388016142"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "va",
+          "The Sud-Ouest Aviation (SNCASO) S.O. 4050 Vautour (French for vulture) is a French jet-powered multirole aircraft."
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Sud-Ouest SO.4050 Vautour IIN"
+    },
+    "role": {
+      "value": "All-weather night interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "IIN: Two-seat, all-weather interceptor"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Vautour IIN was the two-seat, radar-equipped all-weather interceptor version of the SNCASO Vautour II family, armed with cannon and air-to-air missiles. Seventy were built, 63 for France and seven for Israel. The type entered French service in 1958.",
+      "status": "derived",
+      "evidence": [
+        [
+          "va",
+          "IIN: Two-seat, all-weather interceptor with DRAC-25A"
+        ],
+        [
+          "va",
+          "armed with cannon, air-to-air missiles, and (theoretically) unguided rockets"
+        ],
+        [
+          "va",
+          "IIN: 70 (63 for France, 7 for Israel)"
+        ],
+        [
+          "va",
+          "During 1958, the aircraft entered service with the AdA"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "va",
+          "pilot and co-pilot in tandem seats"
+        ]
+      ],
+      "note": "Pilot and second crew member in tandem."
+    },
+    "speed": {
+      "value": "Mach 0.9 (1,106 km/h at sea level)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "Maximum speed: Mach 0.9"
+        ],
+        [
+          "va",
+          "Maximum speed: 1,106 km/h (687 mph, 597 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "5,400 km maximum (family figure)",
+      "status": "derived",
+      "evidence": [
+        [
+          "va",
+          "Range: 5,400 km (3,400 mi, 2,900 nmi)"
+        ]
+      ],
+      "note": "The published figure is not IIN-specific."
+    },
+    "engine": {
+      "value": "2× SNECMA Atar 101E-3 turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "Powerplant: 2 × SNECMA Atar 101E-3 turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "First flew on 16 October 1952."
+        ]
+      ],
+      "value": "1952-10-16"
+    },
+    "internalSlots": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "va",
+          "Internal weapons bay: Maximum of 2,725 kg"
+        ]
+      ],
+      "note": "Internal weapons bay of the family, usable for rockets or fuel."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "Hardpoints: Four underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 30 mm DEFA cannon; air-to-air missiles; rockets; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "Guns: 4 × 30 mm DEFA cannon"
+        ],
+        [
+          "va",
+          "armed with cannon, air-to-air missiles, and (theoretically) unguided rockets"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-10 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "built": {
+      "value": 70,
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "IIN: 70 (63 for France, 7 for Israel)"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France",
+        "Israel"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "va",
+          "IIN: 70 (63 for France, 7 for Israel)"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-vautour-iin": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "During 1958, the aircraft entered service with the AdA"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "While the final French aircraft being retired from frontline service during 1979"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather night interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "IIN: Two-seat, all-weather interceptor"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "French Vautour IIN all-weather night interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "30e Escadre de Chasse Tout Temps operated the Vautour IIN"
+            ]
+          ]
+        }
+      }
+    },
+    "pl-israeli-air-force-vautour-iin": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1958,
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "operating the type between May 1958 and April 1972"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "operating the type between May 1958 and April 1972"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Night interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "va",
+              "119 Squadron based at Tel-Nof operated eight Vautour IINs."
+            ],
+            [
+              "va",
+              "IIN: Two-seat, all-weather interceptor"
+            ]
+          ],
+          "note": "119 Squadron flew the IIN."
+        },
+        "operatorVariant": {
+          "value": "Vautour IIN",
+          "status": "sourced",
+          "evidence": [
+            [
+              "va",
+              "operated eight Vautour IINs"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

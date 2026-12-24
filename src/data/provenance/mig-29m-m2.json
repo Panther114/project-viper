@@ -1,0 +1,197 @@
+{
+  "id": "mig-29m-m2",
+  "sources": {
+    "mm29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-29M&oldid=1390622752"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-29M and MiG-29M2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Effectively continued under the designation 'MiG-29M2'"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Advanced land-based multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "is a Russian multirole fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-29M is a redesigned multirole development of the MiG-29 with an inflight-refuelling probe and increased internal fuel. Egypt ordered 46 MiG-29M/M2 in April 2015, and Algeria later procured the type, with deliveries from October 2020.",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "is a Russian multirole fighter"
+        ],
+        [
+          "mm29",
+          "The redesigned airframe also significantly increased internal fuel capacity"
+        ],
+        [
+          "mm29",
+          "Egypt signed a contract for 46 MiG-29M/M2 in April 2015"
+        ],
+        [
+          "mm29",
+          "Deliveries started in October 2020"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Crew: 1 or 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,100 km/h (Mach 2.25) at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Maximum speed: 2,100 km/h (1,300 mph, 1,100 kn) / M2.25 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,000 km; 3,000 km ferry with three drop tanks (M2: 1,700 km and 2,700 km)",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "Range: 2,000 km (1,200 mi, 1,100 nmi)"
+        ],
+        [
+          "mm29",
+          "Ferry range: 3,000 km (1,900 mi, 1,600 nmi) with 3x drop tanks"
+        ],
+        [
+          "mm29",
+          "1,700 km (1,100 mi; 920 nmi) for MiG-29M2"
+        ],
+        [
+          "mm29",
+          "2,700 km (1,700 mi; 1,500 nmi) for MiG-29M2"
+        ]
+      ],
+      "note": "Combined from the specification block."
+    },
+    "engine": {
+      "value": "2× Klimov RD-33MK afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Powerplant: 2 × Klimov RD-33MK afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2011-12-24",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "First flight | 24 December 2011"
+        ]
+      ],
+      "note": "Date given for the production-standard aircraft; the 9.15 prototypes flew in the 1980s."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "Hardpoints: 9 × hardpoints (8 × underwing, 1 × fuselage)"
+        ]
+      ],
+      "note": "All stores stations are external."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Hardpoints: 9 × hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; air-to-air and air-to-surface guided missiles; guided bombs; rockets; targeting pod; drop tanks; up to 5,500 kg of stores",
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "1 × 30 mm Gryazev-Shipunov GSh-30-1 autocannon with 150 rounds"
+        ],
+        [
+          "mm29",
+          "with a capacity of up to 5,500 kg"
+        ],
+        [
+          "mm29",
+          "T220/e targeting pod"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "value": "2-6 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 60,
+      "status": "derived",
+      "evidence": [
+        [
+          "mm29",
+          "Egyptian Air Force – 46 MiG-29M/M2s ordered in 2015, all delivered"
+        ],
+        [
+          "mm29",
+          "Algeria procured 14 MiG-29M/M2 fighters"
+        ]
+      ],
+      "note": "46 Egyptian plus 14 Algerian aircraft; another listing gives 25 Algerian, so the range is 60-71."
+    },
+    "builtScope": {
+      "value": "Production MiG-29M/M2 for Egypt and Algeria",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Egypt",
+        "Algeria"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "mm29",
+          "Primary users | Egyptian Air Force Algerian Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {},
+  "relationships": {}
+}

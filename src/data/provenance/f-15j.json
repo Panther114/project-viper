@@ -1,0 +1,277 @@
+{
+  "id": "f-15j",
+  "sources": {
+    "f15j": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mitsubishi_F-15J&oldid=1390400985"
+    },
+    "f15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mitsubishi F-15J/DJ Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "The Mitsubishi F-15J/DJ Eagle is a twin-engine, all-weather air superiority fighter"
+        ]
+      ],
+      "note": "Designation and name as given."
+    },
+    "builtScope": {
+      "value": "F-15J and F-15DJ",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Air-superiority fighter / interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "all-weather air superiority fighter based on the McDonnell Douglas F-15 Eagle"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-15J is the Japanese licence-built Eagle produced by Mitsubishi, essentially the F-15C/D with domestic electronic-warfare and radar-warning equipment. Deliveries to the JASDF conversion unit began in 1981, and the fleet has been upgraded under the MSIP programme.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "The F-15J was produced under license by Mitsubishi Heavy Industries"
+        ],
+        [
+          "f15j",
+          "F-15J/DJs are identical to F-15C/Ds aside from the ECM, radar warning system, and nuclear equipment."
+        ],
+        [
+          "f15j",
+          "the first F-15J/DJ aircraft were sent to 202nd Tactical Fighter Squadron"
+        ],
+        [
+          "f15j",
+          "in 1987 began upgrading the F-15J/DJs"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-15J) or 2 (F-15DJ)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "Crew: 1"
+        ],
+        [
+          "f15j",
+          "Two-seat training version for the Japan Air Self-Defense Force."
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.5 at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "Maximum speed: 2,650 km/h (1,650 mph, 1,430 kn) / M2.5+ at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "About 4,600 km ferry",
+      "status": "estimated",
+      "note": "No range is given in the F-15J article. F-15C/D figures are 3,971 km with three tanks and 5,600 km with conformal tanks, so 4,000-4,800 km is plausible.",
+      "evidence": [
+        [
+          "f15",
+          "Range: 2,144 nmi (2,467 mi, 3,971 km) with three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney / IHI F100-220 (or -100)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "Powerplant: 2 × Pratt & Whitney F100-220 (or −100)The engine is a Pratt & Whitney F100 built under licence by IHI Corporation"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1980-06-04",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "First flight | 4 June 1980 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "Hardpoints: 10 , with provisions to carry combinations of:"
+        ]
+      ],
+      "note": "No internal weapon bay."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "Hardpoints: 10 , with provisions to carry combinations of:"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61 Vulcan; AAM-3, AAM-4, AAM-5, AIM-7 and AIM-9; bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15j",
+          "Guns: 1× 20 mm M61 Vulcan 940 shells."
+        ],
+        [
+          "f15j",
+          "Mitsubishi AAM-5"
+        ],
+        [
+          "f15j",
+          "AIM-7 Sparrow"
+        ]
+      ],
+      "note": "Condensed from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "10-15 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 213,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "Number built | 213 |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Japan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "Primary user | Japan Air Self-Defense Force |"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-japanese-air-self-defense-force-f-15j": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1981,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15j",
+              "In the latter period of 1981, the first F-15J/DJ aircraft were sent to 202nd Tactical Fighter Squadron"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "Japan Air Self-Defense Force operates 155 Mitsubishi F-15J and 44 F-15DJ fighters"
+            ]
+          ],
+          "note": "Current fleet figures are reported."
+        },
+        "operatorRole": {
+          "value": "Air-superiority interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15j",
+              "all-weather air superiority fighter based on the McDonnell Douglas F-15 Eagle"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Mitsubishi-built single-seat and two-seat JASDF variants",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15j",
+              "139 built under license in Japan by Mitsubishi Heavy Industries in 1981–97, two built in St. Louis."
+            ]
+          ],
+          "note": "A few airframes were built in St. Louis."
+        },
+        "displayName": {
+          "value": "F-15J/DJ Eagle",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-japanese-air-self-defense-force-004": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-4ej",
+      "to": "f-15j",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-15 was selected in 1975 to replace the F-104J/DJ and F-4EJ."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "candidates for the replacement of the F-104J/DJ Starfighter and F-4EJ Phantom II"
+        ],
+        [
+          "f15j",
+          "in December 1975, the F-15 was announced the winner"
+        ]
+      ]
+    },
+    "rel-japanese-air-self-defense-force-005": {
+      "tree": "japanese-air-self-defense-force",
+      "from": "f-104j",
+      "to": "f-15j",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "F-15J fighters began replacing the F-104J of the 203rd Tactical Fighter Squadron in March 1984."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15j",
+          "In March 1984, new F-15Js began replacing the 203rd Tactical Fighter Squadron's F-104Js at Chitose Air Base"
+        ]
+      ]
+    }
+  }
+}

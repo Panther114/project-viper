@@ -1,0 +1,255 @@
+{
+  "id": "kf-5ef",
+  "create": true,
+  "sources": {
+    "kkf5": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=%EC%A0%9C%EA%B3%B5%ED%98%B8&oldid=39038181"
+    },
+    "f5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Northrop_F-5&oldid=1392647576"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "KF-5E/F Jegong-ho",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Korean Air / Northrop",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "KF-5E/F Jegong-ho",
+      "status": "derived",
+      "evidence": [
+        [
+          "kkf5",
+          "제공호(制空號: KF-5E/F)는 한국 최초로 조립 생산된 전투기"
+        ]
+      ],
+      "note": "Designation and Korean name combined."
+    },
+    "builtScope": {
+      "value": "Korean-assembled KF-5E and KF-5F",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Light multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "F-5E built in South Korea for the Republic of Korea Air Force."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The KF-5E/F Jegong-ho was the first fighter assembled in South Korea, built by Korean Air under licence from Northrop between 1982 and 1986. It first flew in demonstration on 9 September 1982.",
+      "status": "derived",
+      "evidence": [
+        [
+          "kkf5",
+          "한국 최초로 조립 생산된 전투기"
+        ],
+        [
+          "f5",
+          "KF-5 variants were built by Korean Air under license between 1982 and 1986."
+        ],
+        [
+          "kkf5",
+          "1982년 9월 9일에 최초로 시범 비행을 실시한 후"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (KF-5E); 2 (KF-5F)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf5",
+          "승무원: E형 1명, F형 2명"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.64 at 10,975 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf5",
+          "최고속도: M. 1.64 (고도 10,975m에서)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,861 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf5",
+          "항속거리: 2,861km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J85-GE-21",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Powerplant: 2 × General Electric J85-GE-21 afterburning turbojet engines"
+        ]
+      ],
+      "note": "F-5E engine."
+    },
+    "firstFlight": {
+      "value": "1982-09-09",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf5",
+          "1982년 9월 9일에 최초로 시범 비행을 실시한 후"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "The F-5 carries all stores externally."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "Hardpoints: 7 total"
+        ]
+      ],
+      "note": "Station layout taken from the F-5E specification."
+    },
+    "loadout": {
+      "value": "AIM-9P Sidewinder; M39A2 20 mm cannon (E: two, F: one); bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "kkf5",
+          "기본무장: AIM-9P 사이드와인더 2기 + M39A2 20mm 기관포 (E형:2문, F형: 1문)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 68,
+      "status": "derived",
+      "evidence": [
+        [
+          "f5",
+          "First introduction: September 1982; 48 built."
+        ],
+        [
+          "f5",
+          "First introduction: September 1982; 20 built."
+        ]
+      ],
+      "note": "48 KF-5E and 20 KF-5F."
+    },
+    "operatorCountries": {
+      "value": [
+        "South Korea"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "F-5E built in South Korea for the Republic of Korea Air Force."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-republic-of-korea-air-force-kf-5ef": {
+      "tree": "republic-of-korea-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1982,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f5",
+              "First introduction: September 1982; 48 built."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf5",
+              "2005년 8월부터 순차적으로 퇴역이 진행되고 있다."
+            ]
+          ],
+          "note": "Progressive retirement since 2005; a KF-5E crashed in service in 2022."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f5",
+              "F-5E built in South Korea for the Republic of Korea Air Force."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Korean-assembled KF-5E/F Jegong-ho",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf5",
+              "제공호(制空號: KF-5E/F)"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "KF-5E/F Jegong-ho",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-republic-of-korea-air-force-kf-5ef": {
+      "tree": "republic-of-korea-air-force",
+      "from": "f-5ef",
+      "to": "kf-5ef",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The KF-5E/F is the Korean-built version of the F-5E/F."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f5",
+          "KF-5 variants were built by Korean Air under license between 1982 and 1986."
+        ]
+      ]
+    }
+  }
+}

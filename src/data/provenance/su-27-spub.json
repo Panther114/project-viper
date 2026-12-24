@@ -1,0 +1,333 @@
+{
+  "id": "su-27-spub",
+  "sources": {
+    "e27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-27&oldid=1392134025"
+    },
+    "z27": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=%E8%8B%8F-27%E6%88%98%E6%96%97%E6%9C%BA&oldid=95587161"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-27S, Su-27P, and Su-27UB",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "The production Su-27 (sometimes Su-27S, NATO designation 'Flanker-B')"
+        ]
+      ],
+      "note": "Variant designations combined."
+    },
+    "role": {
+      "value": "Long-range air-superiority fighter / interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "The Su-27 was designed for air superiority missions"
+        ],
+        [
+          "e27",
+          "The primary role was long range air defence"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-27 is a twin-engine fighter designed to compete with large American fourth-generation fighters such as the F-15. It was designed for air superiority, with long range, a heavy missile load and high manoeuvrability, and was developed alongside the lighter MiG-29 as its complement. It entered Soviet service in 1985 and formed the basis of the later Su-30, Su-33, Su-34 and Su-35 families.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "intended as a direct competitor for large US fourth-generation jet fighters"
+        ],
+        [
+          "e27",
+          "It was designed with the Mikoyan MiG-29 as its complement."
+        ],
+        [
+          "e27",
+          "The Su-27 entered service with the Soviet Air Forces in 1985."
+        ],
+        [
+          "e27",
+          "The Su-27 was developed into a family of aircraft"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1-2",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Crew: 1"
+        ],
+        [
+          "e27",
+          "Su-27UBK twin-seat trainer"
+        ]
+      ],
+      "note": "Single-seat S and P; two-seat UB."
+    },
+    "speed": {
+      "value": "Mach 2.35 (2,500 km/h) at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Maximum speed: Mach 2.35"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,530 km at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "Range: 3,530 km (2,190 mi, 1,910 nmi) at cruising altitude"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn/Lyulka AL-31F afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "Powerplant: 2 × Saturn AL-31F afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1981-04-20",
+      "status": "estimated",
+      "evidence": [
+        [
+          "e27",
+          "The aircraft underwent a major redesign."
+        ]
+      ],
+      "note": "Date of the first flight of the redesigned T-10S production configuration, as previously recorded; the source gives only the 1977 prototype flight and the redesign. Quote audit: First flight date not in quote; quote only mentions major redesign."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Hardpoints: 10 external pylons"
+        ]
+      ],
+      "note": "Armament is carried on external pylons."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e27",
+          "up to 10 hardpoints for missiles and other weapons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27 and R-73 missiles; bombs and rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "single 30 mm (1.18 in) Gryazev-Shipunov GSh-30-1 cannon"
+        ],
+        [
+          "e27",
+          "a mixture of R-73 (AA-11 Archer) and R-27"
+        ],
+        [
+          "e27",
+          "FAB-500 general purpose bomb"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "8-15 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 680,
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "Number built | 680"
+        ]
+      ],
+      "note": "Family production figure for 1982-2010, including export Su-27SK/UBK; Chinese licence J-11 excluded."
+    },
+    "builtScope": {
+      "value": "Su-27 production 1982-2010 including export SK/UBK",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Ukraine",
+        "Belarus",
+        "Kazakhstan",
+        "Uzbekistan",
+        "China",
+        "Vietnam",
+        "Ethiopia",
+        "Eritrea",
+        "Indonesia",
+        "Angola"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e27",
+          "The Soviet Air Force began receiving Su-27s in June 1985."
+        ],
+        [
+          "e27",
+          "Russian Aerospace Forces – 101 Su-27s in service as of 2021."
+        ],
+        [
+          "e27",
+          "The Ukrainian Air Force inherited about 66-70 Su-27 aircraft"
+        ],
+        [
+          "e27",
+          "Belarusian Air Force − Inherited"
+        ],
+        [
+          "e27",
+          "Received 26 Su-27s from Russia in between 1996 and 2001."
+        ],
+        [
+          "e27",
+          "34 Su-27s in use as of January 2013"
+        ],
+        [
+          "e27",
+          "China was the Su-27's first export customer"
+        ],
+        [
+          "e27",
+          "Vietnam Air Force – 5 Su-27SKs"
+        ],
+        [
+          "e27",
+          "Ethiopian Air Force – up to 17 Su-27S, Su-27P, Su-27UB"
+        ],
+        [
+          "e27",
+          "Bought 2 Su-27's from Ukraine"
+        ],
+        [
+          "e27",
+          "Purchased two Su-27SKs in 2003"
+        ],
+        [
+          "e27",
+          "6 Su-27s in service as of February 2026"
+        ]
+      ],
+      "note": "Combined from the operator list."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-27-spub": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1985,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e27",
+              "The Su-27 entered service with the Soviet Air Forces in 1985."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "Russian Aerospace Forces – 101 Su-27s in service as of 2021."
+            ]
+          ],
+          "note": "Russian Su-27s were still in service in the latest counts."
+        },
+        "operatorRole": {
+          "value": "Long-range air-superiority fighter / interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "The primary role was long range air defence"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-plaaf-su-27-spub": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 1992,
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "The first 12 aircraft - eight Su-27SKs and four Su-27UBKs - were delivered in late-1991. 12 were delivered in 1992."
+            ]
+          ],
+          "note": "Sources give delivery of the first batch in late 1991 or during 1992."
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "z27",
+              "單座型 Su-27S/SK 現已退役，雙座型 Su-27UBK 及本土授權生產之J-11A仍在服役。"
+            ]
+          ],
+          "note": "Single-seat SK aircraft are reported withdrawn, while the UBK trainers remain in service."
+        },
+        "operatorRole": {
+          "value": "Long-range air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e27",
+              "China was the Su-27's first export customer"
+            ],
+            [
+              "e27",
+              "The Su-27 was designed for air superiority missions"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "displayName": {
+          "value": "Su-27SK/UBK",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

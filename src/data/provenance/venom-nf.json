@@ -1,0 +1,267 @@
+{
+  "id": "venom-nf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=De_Havilland_Venom&oldid=1378773328"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an improved Venom, the NF.2 night fighter"
+        ],
+        [
+          "w",
+          "an improved model of the night fighter, the Venom NF.3"
+        ]
+      ],
+      "note": "NF.2, NF.2A and NF.3 marks.",
+      "value": "de Havilland Venom NF.2, NF.2A, and NF.3"
+    },
+    "role": {
+      "value": "All-weather night fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an improved Venom, the NF.2 night fighter"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The Venom night fighter was a two-seat development of the single-seat Venom with side-by-side seating and an interception radar, intended to replace the Vampire NF.10. It entered RAF service in 1953, the NF.3 followed from 1955, and from 1957 the Javelin replaced it. Sweden used an export version as the J 33.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "de Havilland had developed it from the single seat ground attack-oriented Venom to serve as a replacement for the Vampire NF 10."
+        ],
+        [
+          "w",
+          "seated in a side-by-side configuration, and an aircraft interception radar installed in the extended nose"
+        ],
+        [
+          "w",
+          "On 6 May 1953, the first of the Venom night fighters was delivered to the RAF. From 1955 onwards, an improved model of the night fighter, the Venom NF.3"
+        ],
+        [
+          "w",
+          "in 1957, the RAF's night fighter Venoms began to be withdrawn in favour of the newly introduced Gloster Javelin"
+        ],
+        [
+          "w",
+          "given the designation J33"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesigned to accommodate a two-man crew, (pilot and navigator/radar operator)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.80",
+      "status": "estimated",
+      "note": "No night-fighter specification is quoted; commonly about 920 km/h (Mach 0.8)."
+    },
+    "range": {
+      "value": "1,600 km",
+      "status": "estimated",
+      "note": "No night-fighter specification is quoted; commonly about 1,600 km with tanks."
+    },
+    "engine": {
+      "value": "1× de Havilland Ghost 103 (NF.2) or 104 (NF.3)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Ghost 104 engine, AI.21 radar"
+        ]
+      ],
+      "note": "NF.3 engine; NF.2 used Ghost 103."
+    },
+    "firstFlight": {
+      "value": "1950-08-22",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 22 August 1950, an improved Venom, the NF.2 night fighter, performed its first flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "an aircraft interception radar installed in the extended nose."
+        ]
+      ],
+      "note": "No weapon bay on the airframe."
+    },
+    "externalSlots": {
+      "value": "0-2",
+      "status": "estimated",
+      "note": "Drop-tank stations under the wings; count not stated."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; drop tanks",
+      "status": "estimated",
+      "note": "Four 20 mm Hispano cannon as on the FB marks; not stated separately for the night fighter."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "6-11 m²"
+    },
+    "built": {
+      "value": 214,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "interim night fighter developed from a planned export for Egypt; 91 produced."
+        ],
+        [
+          "w",
+          "slightly altered; 123 produced."
+        ]
+      ],
+      "note": "91 (NF.2, later partly NF.2A) + 123 (NF.3) = 214; Swedish NF.51 (62) excluded."
+    },
+    "builtScope": {
+      "value": "RAF NF.2/NF.2A/NF.3 (Swedish NF.51 excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom",
+        "Sweden"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Swedish Air Force adopted the type as their principal night fighter in 1955"
+        ]
+      ],
+      "note": "United Kingdom and Sweden (J 33)."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-venom-nf": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 6 May 1953, the first of the Venom night fighters was delivered to the RAF."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the night fighter Venom had only a relatively brief career with the RAF"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather night fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "an improved Venom, the NF.2 night fighter"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    },
+    "pl-swedish-air-force-de-havilland-j-33-venom": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1953,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "It served 1953–1960 at the dedicated night fighter F1 wing at Västerås."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "It served 1953–1960"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Night interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the Swedish Air Force adopted the type as their principal night fighter"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "J 33 Venom (NF.51, 62 aircraft)",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "given the designation J33"
+            ]
+          ],
+          "note": "Export NF.51."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-004": {
+      "tree": "royal-air-force",
+      "from": "vampire-nf10",
+      "to": "venom-nf",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Venom NF.2 was developed to replace the Vampire NF.10."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "to serve as a replacement for the Vampire NF 10."
+        ]
+      ]
+    }
+  }
+}

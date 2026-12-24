@@ -1,0 +1,515 @@
+{
+  "id": "f-16cd",
+  "sources": {
+    "f16v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_variants&oldid=1392000012"
+    },
+    "f16": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon&oldid=1392579208"
+    },
+    "f16ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=General_Dynamics_F-16_Fighting_Falcon_operators&oldid=1391552072"
+    },
+    "zh16": {
+      "url": "https://zh.wikipedia.org/w/index.php?title=F-16%E6%88%B0%E9%9A%BC%E6%88%B0%E9%AC%A5%E6%A9%9F&oldid=96186308"
+    },
+    "he16": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%92'%D7%A0%D7%A8%D7%9C_%D7%93%D7%99%D7%99%D7%A0%D7%9E%D7%99%D7%A7%D7%A1_F-16_%D7%A4%D7%99%D7%99%D7%98%D7%99%D7%A0%D7%92_%D7%A4%D7%9C%D7%A7%D7%95%D7%9F&oldid=44338090"
+    },
+    "kkf16": {
+      "url": "https://ko.wikipedia.org/w/index.php?title=KF-16&oldid=41852795"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "General Dynamics F-16C/D Fighting Falcon",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "F-16C (single seat) and F-16D (two seat)."
+        ],
+        [
+          "f16",
+          "The F-16 was given its name of \"Fighting Falcon\" on 21 July 1980."
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-16C/D all blocks, including F-16I and KF-16 airframes; E/F excluded",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter and trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "F-16C (single seat) and F-16D (two seat)."
+        ],
+        [
+          "f16v",
+          "Block 40/42 is the improved all-day/all-weather strike variant"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-16C and two-seat F-16D are the main evolution of the Fighting Falcon, introduced with Block 25, which added the AN/APG-68 radar and improved night-attack capability. Later blocks use either General Electric or Pratt & Whitney engines and add precision weapons such as JDAM.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "The Block 25 F-16C first flew in June 1984 and entered USAF service in September."
+        ],
+        [
+          "f16v",
+          "is fitted with the Westinghouse AN/APG-68 radar and has improved precision night-attack capability."
+        ],
+        [
+          "f16v",
+          "From this point on, blocks ending in \"0\" (e.g., Block 30) are powered by GE"
+        ],
+        [
+          "f16v",
+          "provided the capability to use Joint Direct Attack Munition (JDAM)"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-16C) or 2 (F-16D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "F-16C (single seat) and F-16D (two seat)."
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.05 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f16",
+          "Maximum speed: Mach 2.05, 1,176 kn (1,353 mph; 2,178 km/h) at 40,000 feet, clean"
+        ]
+      ]
+    },
+    "range": {
+      "value": "4,217 km ferry with three drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Ferry range: 2,277 nmi (2,620 mi, 4,217 km) with three drop tanks"
+        ]
+      ],
+      "note": "Block 50 specification figure."
+    },
+    "engine": {
+      "value": "1× General Electric F110-GE-100/129 or Pratt & Whitney F100-PW-220/229, by block",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "blocks ending in \"0\" (e.g., Block 30) are powered by GE"
+        ],
+        [
+          "f16",
+          "F110-GE-129 on the Block 50 and 29,160 lbf (129.7 kN) F100-PW-229 on the Block 52."
+        ]
+      ],
+      "note": "Engine depends on block."
+    },
+    "firstFlight": {
+      "value": "1984-06",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f16v",
+          "The Block 25 F-16C first flew in June 1984"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "No internal weapon bay."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "Hardpoints: 2 × wing-tip air-to-air missile launch rails, 6 × under-wing, and 3 × under-fuselage pylon"
+        ]
+      ],
+      "note": "2 wingtip, 6 underwing and 3 fuselage stations."
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-65, AGM-88, AGM-84, AGM-154, AGM-158; JDAM, Paveway; B61",
+      "status": "derived",
+      "evidence": [
+        [
+          "f16",
+          "6 × AIM-120 AMRAAM"
+        ],
+        [
+          "f16",
+          "2 × AGM-88 HARM"
+        ],
+        [
+          "f16",
+          "AGM-158 JASSM (JASSM)"
+        ],
+        [
+          "f16",
+          "4 × AGM-154 Joint Standoff Weapon (JSOW)"
+        ],
+        [
+          "f16",
+          "B61 nuclear bomb"
+        ]
+      ],
+      "note": "Integration varies by block and operator."
+    },
+    "rcsEstimate": {
+      "value": "1-3 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 2850,
+      "status": "estimated",
+      "note": "No C/D total found. More than 4,500 F-16s have been built, of which about 1,736 are A/B and about 80 E/F, leaving roughly 2,600-2,900 C/D.",
+      "evidence": [
+        [
+          "f16v",
+          "Number built | 4,500+ |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Bahrain",
+        "Bulgaria",
+        "Chile",
+        "Egypt",
+        "Greece",
+        "Indonesia",
+        "Iraq",
+        "Israel",
+        "Morocco",
+        "Oman",
+        "Pakistan",
+        "Poland",
+        "Singapore",
+        "Slovakia",
+        "South Korea",
+        "Taiwan",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "With 209 Block 25 C-models and 35 D-models delivered, today the USAF"
+        ],
+        [
+          "f16ops",
+          "eight Block 40 F-16Cs and four F-16Ds"
+        ],
+        [
+          "f16v",
+          "On 4 November 2022, the Bulgarian parliament approved the purchase of 8 more F-16 C/D Block 70/72"
+        ],
+        [
+          "f16ops",
+          "six single-seat F-16Cs and four two-seat F-16Ds"
+        ],
+        [
+          "f16ops",
+          "138 F-16C/D Block 40 fighters had been delivered to the Egyptian Air Force"
+        ],
+        [
+          "f16ops",
+          "Greece's Hellenic Air Force acquired 170 F-16s"
+        ],
+        [
+          "f16ops",
+          "F-16C/D Block 32+s"
+        ],
+        [
+          "f16ops",
+          "The first F-16IQ Block 52 fighter was delivered to Iraq on 5 June 2014"
+        ],
+        [
+          "f16ops",
+          "75 block 30 F-16C/Ds to the IAF"
+        ],
+        [
+          "f16ops",
+          "Morocco 24 F-16C/D fighters"
+        ],
+        [
+          "f16ops",
+          "Sultanate of Oman signed an agreement"
+        ],
+        [
+          "f16ops",
+          "18 new-built F-16C/D Block 52s"
+        ],
+        [
+          "f16ops",
+          "Poland lost one of its 48 F-16"
+        ],
+        [
+          "f16ops",
+          "Singapore ordered eight F-16C and ten F-16D Block 52"
+        ],
+        [
+          "f16ops",
+          "delivered the first jets in January 2024."
+        ],
+        [
+          "f16ops",
+          "Republic of Korea Air Force ordered 36 F-16C/D Block 32 aircraft"
+        ],
+        [
+          "f16v",
+          "66 new F-16 Block 70/72 airframes"
+        ],
+        [
+          "f16ops",
+          "Turkey initially received in total 240 F-16s."
+        ]
+      ],
+      "note": "Operators with delivered or ordered C/D airframes; Thailand operates A/B only."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-16cd": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1984,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f16v",
+              "The Block 25 F-16C first flew in June 1984 and entered USAF service in September."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16",
+              "The F-16 is used by the active duty USAF, Air Force Reserve, and Air National Guard units"
+            ]
+          ],
+          "note": "Current use by USAF units."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter and trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16v",
+              "F-16C (single seat) and F-16D (two seat)."
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    },
+    "pl-israeli-air-force-f-16cd": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1987,
+          "status": "estimated",
+          "note": "Peace Marble II Block 30 deliveries are dated 1986-1988 by the Chinese article; 1987 is the commonly given squadron entry.",
+          "evidence": [
+            [
+              "zh16",
+              "1986~1988年交付以色列首批75架F-16C/D block 30"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "the newer F-16C Block 40 \"Barak II\" fleet remains in service."
+            ]
+          ],
+          "note": "Block 30 single-seat aircraft retired in 2024; other Barak aircraft remain."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter and trainer",
+          "status": "derived",
+          "evidence": [
+            [
+              "he16",
+              "\"ברק\" (דגמים C/D)"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Israeli Block 30 (Barak I) and Block 40 (Barak II) fleet",
+          "status": "sourced",
+          "evidence": [
+            [
+              "he16",
+              "מטוסי הברק מבלוק 30"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F-16C/D Barak",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-pakistan-air-force-f-16cd": {
+      "tree": "pakistan-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2010,
+          "status": "estimated",
+          "note": "First Block 52 aircraft rolled out in October 2009 for delivery; arrival in Pakistan in 2010 is plausible.",
+          "evidence": [
+            [
+              "f16ops",
+              "The first of the Pakistan Air Force's new F-16D Block 52 fighters, rolled out on 13 October 2009"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "estimated",
+          "evidence": [
+            [
+              "f16v",
+              "The Pakistan Air Force bought 12 F-16C and 6 F-16D Block 52+ fighters."
+            ]
+          ],
+          "note": "Block 52 aircraft are in service. Quote audit: Pakistan purchase quote does not state operational status."
+        },
+        "operatorRole": {
+          "value": "Multirole / precision-strike fighter",
+          "status": "estimated",
+          "note": "Role inferred from the Block 52 standard."
+        },
+        "operatorVariant": {
+          "value": "12 F-16C and 6 F-16D Block 52",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16v",
+              "The Pakistan Air Force bought 12 F-16C and 6 F-16D Block 52+ fighters."
+            ]
+          ],
+          "note": "Order figure."
+        },
+        "displayName": {
+          "value": "F-16C/D Block 52",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-republic-of-korea-air-force-f-16cd": {
+      "tree": "republic-of-korea-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1986,
+          "status": "sourced",
+          "evidence": [
+            [
+              "kkf16",
+              "1986년 피스브릿지(Peacebridge) 사업을 통해 도입을 시작"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf16",
+              "F-16PB 40대의 기체 중 5대가 추락 및 1대 원인 불명의 손실로 인하여 34대가 운용 중"
+            ]
+          ],
+          "note": "The direct-purchase fleet is described as in operation."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "kkf16",
+              "F-16PB의 경우 F-16C/D block 30/32의 직도입기이며"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Peace Bridge direct-purchase Block 32 fleet",
+          "status": "derived",
+          "evidence": [
+            [
+              "f16ops",
+              "Republic of Korea Air Force ordered 36 F-16C/D Block 32 aircraft"
+            ]
+          ],
+          "note": "Programme and block combined."
+        },
+        "displayName": {
+          "value": "F-16C/D Block 32",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-011": {
+      "tree": "united-states",
+      "from": "f-16ab",
+      "to": "f-16cd",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F-16C/D, beginning with Block 25, is the improved successor version of the F-16A/B with the AN/APG-68 radar."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f16v",
+          "F-16C (single seat) and F-16D (two seat)."
+        ],
+        [
+          "f16v",
+          "is fitted with the Westinghouse AN/APG-68 radar"
+        ]
+      ],
+      "note": "Inferred from the quoted statements."
+    }
+  }
+}

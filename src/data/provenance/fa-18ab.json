@@ -1,0 +1,266 @@
+{
+  "id": "fa-18ab",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F%2FA-18_Hornet&oldid=1392301441"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F/A-18A/B Hornet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "McDonnell Douglas rolled out the first F/A-18A"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-capable multirole fighter-attack aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "carrier-capable, multirole combat aircraft, designed as both a fighter and ground attack aircraft"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F/A-18A/B Hornet was the first production Hornet, a twin-engine carrier-capable fighter and attack aircraft derived from the YF-17. It entered Marine Corps service in January 1983 and Navy service in 1984, gradually replacing the A-7 Corsair II and F-4 Phantom II. Australia, Canada and Spain also bought A and B models.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the F/A-18 was derived from the YF-17"
+        ],
+        [
+          "w",
+          "entered operational service with Marine Corps squadron VMFA-314 at MCAS El Toro on 7 January 1983, and with Navy squadrons VFA-113 and VFA-25 on 1 July 1984, replacing F-4s and A-7"
+        ],
+        [
+          "w",
+          "The RAAF was to receive 57 F/A-18A fighters and 18 F/A-18B two-seat trainers."
+        ],
+        [
+          "w",
+          "ordered 98 A models"
+        ],
+        [
+          "w",
+          "ordered 60 EF-18A model and 12 EF-18B model Hornets"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1–2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "and the dual-seat TF-18A, which retained full mission capability"
+        ],
+        [
+          "w",
+          "Crew: 1 (C - pilot)/2 (D - pilot and weapon systems officer)"
+        ]
+      ],
+      "note": "Single-seat A; two-seat B."
+    },
+    "speed": {
+      "value": "Mach 1.8 at 12,192 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8, 1,034 kn (1,190 mph; 1,915 km/h) at 40,000 ft"
+        ]
+      ],
+      "note": "Figure published for the F/A-18C/D airframe."
+    },
+    "range": {
+      "value": "2,017 km clean with 2 AIM-9; 3,300 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,089 nmi (1,253 mi, 2,017 km) clean with two AIM-9s"
+        ],
+        [
+          "w",
+          "Ferry range: 1,800 nmi (2,100 mi, 3,300 km) with three external tanks"
+        ]
+      ],
+      "note": "Figures published for the F/A-18C/D airframe."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 9 total: 2 × missile launch rails on wingtips, 4 × under wing, and 3 × under fuselage"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric F404-GE-400",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Its General Electric F404 engines were also innovative"
+        ]
+      ],
+      "note": "F404 engines per the page; the -400 mark for A/B models is the established baseline, the listed -402 being the later engine."
+    },
+    "firstFlight": {
+      "value": "1978-11-18",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 18 November 1978"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-9 Sidewinder; AIM-7 Sparrow; AGM-84 Harpoon; AGM-65E Maverick; AGM-88 HARM; AGM-62 Walleye",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The F/A-18A, single-seat variant, can employ the AGM-84 Harpoon, AGM-65E Maverick, AGM-88 HARM and the AGM-62 Walleye I/II."
+        ],
+        [
+          "w",
+          "2× AIM-7 Sparrow or 2 × AIM-120 AMRAAM"
+        ],
+        [
+          "w",
+          "2 × AIM-9 Sidewinder on wingtips and"
+        ]
+      ]
+    },
+    "built": {
+      "value": 695,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Number built | F/A-18A/B/C/D: 1,480 |"
+        ]
+      ],
+      "note": "The source gives 1,480 for F/A-18A-D together and no A/B split; the order figures for US and export A/B aircraft sum to roughly 680-700."
+    },
+    "builtScope": {
+      "value": "F/A-18A and B, all customers (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia",
+        "Canada",
+        "Spain"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Canada was the first export customer for the Hornet"
+        ],
+        [
+          "w",
+          "The RAAF was to receive 57 F/A-18A fighters"
+        ],
+        [
+          "w",
+          "ordered 60 EF-18A model and 12 EF-18B model Hornets"
+        ],
+        [
+          "w",
+          "Primary users | United States Navy (historical) United States Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "1-3 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-fa-18ab": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "entered operational service with Marine Corps squadron VMFA-314 at MCAS El Toro on 7 January 1983"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "it was retired from active Navy service on 1 February 2019"
+            ],
+            [
+              "w",
+              "operated a fleet of 179 F/A-18C and D Hornets"
+            ]
+          ],
+          "note": "The Navy retired the Hornet from active service in 2019 and the remaining Marine fleet consists of C and D models."
+        },
+        "operatorRole": {
+          "value": "Carrier-capable multirole fighter-attack aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "carrier-capable, multirole combat aircraft, designed as both a fighter and ground attack aircraft"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-031": {
+      "tree": "united-states",
+      "from": "f-4-series",
+      "to": "fa-18ab",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Hornet entered service in 1983, gradually replacing the A-7 Corsair II and the remaining F-4 Phantom IIs."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "gradually replacing the A-7 Corsair II and the remaining F-4 Phantom IIs"
+        ]
+      ],
+      "fromPlacementId": "pl-united-states-f-4-series"
+    }
+  }
+}

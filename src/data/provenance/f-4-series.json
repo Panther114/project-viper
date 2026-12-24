@@ -1,0 +1,379 @@
+{
+  "id": "f-4-series",
+  "sources": {
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    },
+    "f3h": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F3H_Demon&oldid=1388224522"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-4B/C/D/E/J/N/S Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "The McDonnell Douglas F-4 Phantom II is an American tandem two-seat"
+        ]
+      ],
+      "note": "Maker and designations combined."
+    },
+    "builtScope": {
+      "value": "All Phantom II variants",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Multirole fighter, interceptor and fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "supersonic jet interceptor and fighter-bomber"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-4 Phantom II is a two-seat, twin-engine supersonic interceptor and fighter-bomber developed for the US Navy and adopted by the Marine Corps and Air Force. It entered Navy service in 1961, and 5,195 were built. The F-4E added an internal M61 cannon.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "It entered service with the Navy in 1961, then was adopted by the United States Marine Corps and the U.S. Air Force"
+        ],
+        [
+          "f4",
+          "after 5,195 had been built"
+        ],
+        [
+          "f4",
+          "F-4E introduced an internal M61 Vulcan cannon."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.23 (F-4E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,699 km ferry (F-4E)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ],
+      "note": "F-4E specification; other variants differ slightly."
+    },
+    "engine": {
+      "value": "2× General Electric J79 (-8, -10, -15 or -17 by variant)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ],
+        [
+          "f4v",
+          "J79-GE-8A or -8B engines"
+        ],
+        [
+          "f4",
+          "It was equipped with J79-GE-10 engines"
+        ]
+      ],
+      "note": "Engine depends on variant."
+    },
+    "firstFlight": {
+      "value": "1958-05-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "First flight | 27 May 1958;"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "AIM-7, AIM-9; AGM-45, AGM-65, AGM-78, AGM-88; bombs, rockets, nuclear weapons; M61A1 on the F-4E",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "6× AGM-65 Maverick"
+        ],
+        [
+          "f4",
+          "4× AGM-45 Shrike, AGM-88 HARM, AGM-78 Standard ARM"
+        ],
+        [
+          "f4",
+          "including general-purpose bombs, cluster bombs"
+        ],
+        [
+          "f4",
+          "and nuclear weapons"
+        ]
+      ],
+      "note": "Union of variant armament; only the E-model has an internal gun."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 5195,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Number built | 5,195 |"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Australia",
+        "Egypt",
+        "Germany",
+        "Greece",
+        "Iran",
+        "Israel",
+        "Japan",
+        "South Korea",
+        "Spain",
+        "Turkey",
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "German Air Force (RF-4E 1971 to 1994; F-4F 1973 to 2013; F-4E 1978 to 1992)"
+        ],
+        [
+          "f4",
+          "Egyptian F-4Es were retired in 2020"
+        ],
+        [
+          "f4",
+          "Hellenic Air Force (RF-4E 1978 to 2017)"
+        ],
+        [
+          "f4",
+          "Spanish Air Force (F-4C 1971 to 1990; RF-4C 1978 to 2002)"
+        ],
+        [
+          "f4",
+          "Turkish Air Force (RF-4E 1980 to 2015)"
+        ],
+        [
+          "f4",
+          "Fleet Air Arm (F-4K 1968 to 1978)"
+        ],
+        [
+          "f4",
+          "U.S. delivered 225 F-4D, F-4E, and RF-4E Phantoms to Iran"
+        ],
+        [
+          "f4x",
+          "the first of 24 new F-4Es arrived"
+        ],
+        [
+          "f4",
+          "Israeli Air Force (F-4E 1969 to 2004"
+        ],
+        [
+          "f4",
+          "Japan Air Self-Defense Force (F-4EJ 1971 to 2021"
+        ],
+        [
+          "f4",
+          "Republic of Korea Air Force (F-4D 1969 to 2010"
+        ]
+      ],
+      "note": "Operators of the Phantom family."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-4-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "It entered service with the Navy in 1961"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "by 1987 the last F-4Ss were retired from deployable USN squadrons."
+            ],
+            [
+              "f4",
+              "On 18 January 1992, the last Marine Corps"
+            ]
+          ],
+          "note": "Navy and Marine Corps retirement combined."
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter / strike",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "supersonic jet interceptor and fighter-bomber"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-4B/J/N",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "F-4J 1967 to 1984; F-4N 1973 to 1985"
+            ]
+          ],
+          "note": "Navy and Marine variants in service."
+        }
+      }
+    },
+    "pl-united-states-f-4-series-2": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1964,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4C 1964 to 1989"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "F-4E 1967 to 1991"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "the USAF emphasized both an air-to-air and an air-to-ground fighter-bomber role."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "F-4C/D/E",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "F-4C 1964 to 1989; RF-4C 1964 to 1995; F-4D 1965 to 1992"
+            ]
+          ],
+          "note": "USAF fighter variants."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-027": {
+      "tree": "united-states",
+      "from": "f3b",
+      "to": "f-4-series",
+      "value": {
+        "type": "mission_successor",
+        "rationale": "The F3H Demon was the front-line Navy fighter until succeeded by the F-4 Phantom II."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f3h",
+          "at which point it was succeeded by the newer and faster F-4 Phantom II"
+        ]
+      ],
+      "toPlacementId": "pl-united-states-f-4-series"
+    },
+    "rel-united-states-028": {
+      "tree": "united-states",
+      "from": "f8-series",
+      "to": "f-4-series",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "All-weather Phantom fleet fighter following the F-8 day fighter in the naval lane."
+      },
+      "status": "editorial",
+      "toPlacementId": "pl-united-states-f-4-series"
+    }
+  }
+}

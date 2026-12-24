@@ -1,0 +1,243 @@
+{
+  "id": "su-9",
+  "sources": {
+    "e9": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-9&oldid=1387106653"
+    },
+    "r9": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-9&oldid=154482493"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Design Bureau Su-9",
+      "status": "derived",
+      "evidence": [
+        [
+          "e9",
+          "The Sukhoi Su-9 (ASCC reporting name: Fishpot)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "All-weather missile-armed interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "e9",
+          "is a single-engine, all-weather, missile-armed interceptor aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-9 was a single-engine delta-wing interceptor developed at the same time as the swept-wing Su-7. It carried radar and air-to-air missiles but no cannon, and served only with the Soviet air defence forces. About 1,100 aircraft were produced, and the remaining examples were retired during the 1970s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e9",
+          "The Su-9 was developed at the same time as the Su-7 \"Fitter\""
+        ],
+        [
+          "e9",
+          "Su-9 carried no cannon armament"
+        ],
+        [
+          "e9",
+          "None were exported"
+        ],
+        [
+          "e9",
+          "The total production of the Su-9 was about 1,100 aircraft."
+        ],
+        [
+          "e9",
+          "The remaining Su-9s and later Su-11s were retired during the 1970s."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,120 km/h (Mach 2.0) at 13,000 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "Maximum speed: 2,120 km/h (1,320 mph, 1,140 kn) / Mach 2.0 at 13,000 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,350 km internal; 1,800 km ferry with external tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "Range: 1,350 km (840 mi, 730 nmi) internals"
+        ],
+        [
+          "e9",
+          "Ferry range: 1,800 km (1,100 mi, 970 nmi) with external tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Lyulka AL-7F-1-100 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "Powerplant: 1 × Lyulka AL-7F-1-100 afterburning turbojet engine"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1957-09-10",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r9",
+          "Первый серийный образец Су-9 поднял в небо В. С. Ильюшин 10 сентября 1957 года."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r9",
+          "На двух фюзеляжных пилонах располагались подвесные топливные баки."
+        ]
+      ],
+      "note": "All stores are carried on external pylons."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "derived",
+      "evidence": [
+        [
+          "e9",
+          "Hardpoints: 2 × under-fuselage hardpoints for drop tanks and 4 × under-wing hardpoints"
+        ]
+      ],
+      "note": "Two fuselage tank stations plus four underwing stations."
+    },
+    "loadout": {
+      "value": "4× K-5 (RS-2US) missiles, later with R-55 infrared missiles; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r9",
+          "из двух РС-2УС и двух Р-55 с тепловой головкой самонаведения"
+        ],
+        [
+          "e9",
+          "Missiles: 4 × K-5 air-to-air missiles"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 1100,
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "Production variant, about 1,100 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "single-seat Su-9 (about 50 Su-9U trainers excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "None were exported to any of the Soviet Union's client states nor to the Warsaw Pact nations."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-9": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1959,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e9",
+              "The Su-9 achieved initial operational capability in 1959 with the PVO"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e9",
+              "The remaining Su-9s and later Su-11s were retired during the 1970s."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "All-weather missile-armed interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "e9",
+              "is a single-engine, all-weather, missile-armed interceptor aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-017": {
+      "tree": "soviet-russian",
+      "from": "su-7",
+      "to": "su-9",
+      "value": {
+        "type": "technology_influence",
+        "rationale": "The delta-wing Su-9 was developed alongside the Su-7 and shared its fuselage and tail design and AL-7 engine."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e9",
+          "The Su-9's fuselage and tail surfaces resembled those of the Su-7"
+        ],
+        [
+          "e9",
+          "as well as the Su-7's Lyulka AL-7 turbojet engine and nose intake"
+        ]
+      ]
+    }
+  }
+}

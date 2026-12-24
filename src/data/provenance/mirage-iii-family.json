@@ -1,0 +1,218 @@
+{
+  "id": "mirage-iii-family",
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "The Dassault Mirage III"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Mirage IIIC, IIIE, and IIIB"
+    },
+    "role": {
+      "value": "All-weather interceptor / multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "The Mirage IIIC was a single-seat interceptor"
+        ],
+        [
+          "m3",
+          "the development of a multirole/strike variant"
+        ]
+      ],
+      "note": "Combines the IIIC and IIIE roles."
+    },
+    "summary": {
+      "value": "The Mirage III was a family of tailless-delta fighters and the first Western European combat aircraft to exceed Mach 2 in level flight, on 24 October 1958. The IIIC was the interceptor, the IIIE the multirole strike version and the IIIB the two-seat trainer. More than 1,400 aircraft of the wider Mirage III/5/50 family were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "It was the first Western European combat aircraft to exceed Mach 2 in horizontal flight, which it achieved on 24 October 1958."
+        ],
+        [
+          "m3",
+          "The Mirage IIIC was a single-seat interceptor"
+        ],
+        [
+          "m3",
+          "the single-seat Mirage IIIE; a two-seat trainer variant of the aircraft was also developed"
+        ],
+        [
+          "m3",
+          "The Armée de l'Air also placed an order for a two-seat Mirage IIIB operational trainer."
+        ],
+        [
+          "m3",
+          "A total of 1,403 Mirage III/5/50 aircraft of all types were built by Dassault."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (IIIB: 2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Crew: 1"
+        ],
+        [
+          "m3",
+          "The fuselage was stretched about a meter (3 ft 3.5 in), while both cannons were removed to accommodate the second seat."
+        ]
+      ],
+      "note": "Single-seat fighters and two-seat trainer."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Maximum speed: Mach 2.2"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,200 km combat; 3,335 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Combat range: 1,200 km (750 mi, 650 nmi)"
+        ],
+        [
+          "m3",
+          "Ferry range: 3,335 km (2,072 mi, 1,801 nmi)"
+        ]
+      ],
+      "note": "Figures are published for the Mirage IIIE."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09B or 09C afterburning turbojet, by mark",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "with an Atar 09B turbojet engine"
+        ],
+        [
+          "m3",
+          "Powerplant: 1 × SNECMA Atar 09C afterburning turbojet engine"
+        ]
+      ],
+      "note": "IIIC used the 09B, IIIE the 09C."
+    },
+    "firstFlight": {
+      "value": "1959-10-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Prototype (based on the IIIA) first flown on 20 October 1959."
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "IIIC/IIIE: 2× 30 mm DEFA cannon; R.530 and AIM-9 AAMs; bombs; drop tanks. IIIB: no cannon or radar.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "The Mirage IIIC was armed with twin 30 mm DEFA cannon"
+        ],
+        [
+          "m3",
+          "Matra R530 air-to-air missile under the fuselage and two AIM-9 Sidewinder missiles under the wings"
+        ],
+        [
+          "m3",
+          "The IIIB lacked radar and provision for the SEPR rocket was also deleted"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "builtScope": {
+      "value": "Dassault-built IIIB, IIIC and IIIE aircraft, all customers",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 550,
+      "status": "estimated",
+      "note": "No published total for these three marks alone. Summing the listed French and export batches gives roughly 500-600; licence production in Australia and Switzerland is excluded."
+    },
+    "operatorCountries": {
+      "value": [
+        "Argentina",
+        "Australia",
+        "Brazil",
+        "France",
+        "Israel",
+        "Lebanon",
+        "Pakistan",
+        "South Africa",
+        "Spain",
+        "Switzerland",
+        "Venezuela"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Argentina as the Mirage IIIEA, Brazil as the Mirage IIIEBR, Lebanon as the Mirage IIIEL, Pakistan as the Mirage IIIEP, South Africa as the Mirage IIIEZ, Spain as the Mirage IIIEE, and Venezuela as the Mirage IIIEV"
+        ],
+        [
+          "m3",
+          "Australian-built Mirages"
+        ],
+        [
+          "m3",
+          "Switzerland (as the IIIS)"
+        ],
+        [
+          "m3",
+          "their principal variant being the Mirage IIICJ"
+        ]
+      ],
+      "note": "Union of the operators of the listed marks."
+    }
+  },
+  "placements": {},
+  "relationships": {}
+}

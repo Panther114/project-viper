@@ -1,0 +1,239 @@
+{
+  "id": "f6a",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Douglas_F4D_Skyray&oldid=1337716429"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Douglas F4D-1 / F-6A Skyray",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Douglas F4D Skyray (later redesignated F-6 Skyray) is an American carrier-based supersonic fighter/interceptor"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based interceptor",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Skyray was designed exclusively for the high-altitude interception role"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F4D Skyray, redesignated F-6A in 1962, was a delta-wing carrier-based interceptor designed to climb quickly against approaching bombers. It was the first carrier-launched aircraft to hold the world absolute speed record and also set a time-to-altitude record. The first squadron became operational in April 1956; the type was also used by the Marine Corps and by a Navy squadron assigned to NORAD. It never saw combat and was retired in 1964.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the F4D was redesignated as the F-6A Skyray"
+        ],
+        [
+          "w",
+          "delta wing interceptor that could climb quickly enough to intercept approaching bombers"
+        ],
+        [
+          "w",
+          "It was the first carrier-launched aircraft to hold the world's absolute speed record"
+        ],
+        [
+          "w",
+          "The Skyray also set a new time-to-altitude record"
+        ],
+        [
+          "w",
+          "During April 1956, VC-3 became the first squadron to attain operational status"
+        ],
+        [
+          "w",
+          "This unit was later redesignated VFAW-3 and assigned to NORAD"
+        ],
+        [
+          "w",
+          "never saw combat"
+        ],
+        [
+          "w",
+          "Retired | February 1964 |"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,161 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 627 kn (722 mph, 1,161 km/h) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,130 km; 1,930 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 610 nmi (700 mi, 1,130 km)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,040 nmi (1,200 mi, 1,930 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J57-P-8, -8A or -8B",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J57-P-8"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951-01-23",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 23 January 1951"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6 pods of 7 2.75 in (70 mm) unguided rockets"
+        ]
+      ],
+      "note": "No weapon bay; rockets, missiles and bombs are external."
+    },
+    "externalSlots": {
+      "value": "6",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "6 pods of 7 2.75 in (70 mm) unguided rockets"
+        ]
+      ],
+      "note": "Lower bound from the carriage of six rocket pods; the page gives no station count."
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; AIM-9 Sidewinder; 70 mm rockets; bombs",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4 × 20 mm Colt Mk 12 cannon"
+        ],
+        [
+          "w",
+          "Missiles: 4 × AIM-9 Sidewinder air-to-air missiles"
+        ],
+        [
+          "w",
+          "4 pods of 19 2.75 in (70 mm) unguided rockets"
+        ],
+        [
+          "w",
+          "Bombs: 2 × 2,000 lb (907 kg) bombs"
+        ]
+      ]
+    },
+    "built": {
+      "value": 420,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesignated F-6A in 1962, 420 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "production F4D-1; two prototypes excluded",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Primary users | United States Navy United States Marine Corps"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f6a": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1956,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "During April 1956, VC-3 became the first squadron to attain operational status with the F4D-1."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | February 1964 |"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based interceptor",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Skyray was designed exclusively for the high-altitude interception role"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "F4D-1 Skyray (later F-6A)",
+          "status": "editorial"
+        }
+      }
+    }
+  }
+}

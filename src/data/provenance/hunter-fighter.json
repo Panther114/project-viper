@@ -1,0 +1,405 @@
+{
+  "id": "hunter-fighter",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+    },
+    "s": {
+      "url": "https://en.wikipedia.org/w/index.php?title=No._7_Squadron_IAF&oldid=1389286429"
+    },
+    "z": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Supermarine_Swift&oldid=1386155615"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F.2, which used the Armstrong-Siddeley Sapphire engine"
+        ],
+        [
+          "w",
+          "converting into the Hunter FGA.9 variant."
+        ]
+      ],
+      "note": "Mark range F.1-F.6 and FGA.9.",
+      "value": "Hawker Hunter F.1 through F.6 and FGA.9"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Hunter transitioned to being operated as a fighter-bomber"
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "Day fighter / fighter-bomber"
+    },
+    "summary": {
+      "value": "The Hawker Hunter was a British swept-wing jet fighter that first flew in 1951 and entered RAF service in 1954, replacing the Meteor, Sabre and Venom. Early marks suffered engine surge and ammunition-link problems. After the Lightning took over interception, many F.6 aircraft were converted to FGA.9 ground-attack aircraft, which served in the front line until 1971. A total of 1,972 Hunters were manufactured, including licence production.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Hunter F.1 entered service with the Royal Air Force in July 1954."
+        ],
+        [
+          "w",
+          "The Hunter replaced the Gloster Meteor, the Canadair Sabre, and the de Havilland Venom jet fighters in service."
+        ],
+        [
+          "w",
+          "Further problems occurred; ejected cannon ammunition links had a tendency to strike and damage the underside of the fuselage"
+        ],
+        [
+          "w",
+          "converting into the Hunter FGA.9 variant. The FGA.9 saw frontline use from 1960 to 1971"
+        ],
+        [
+          "w",
+          "Overall, 1,972 Hunters were manufactured by Hawker Aircraft"
+        ],
+        [
+          "w",
+          "The P.1067 first flew from RAF Boscombe Down in Wiltshire on 20 July 1951"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 0.94",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 0.94"
+        ]
+      ]
+    },
+    "range": {
+      "value": "620 km combat; 3,100 km ferry (F.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 385 mi (620 km, 335 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 1,900 mi (3,100 km, 1,700 nmi) maximum external fuel"
+        ]
+      ],
+      "note": "F.6 figures."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Avon or Armstrong Siddeley Sapphire, mark-dependent",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Rolls-Royce Avon 207 turbojet engine"
+        ],
+        [
+          "w",
+          "The F.2, which used the Armstrong-Siddeley Sapphire engine"
+        ]
+      ],
+      "note": "Avon or Sapphire depending on mark."
+    },
+    "firstFlight": {
+      "value": "1951-07-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The P.1067 first flew from RAF Boscombe Down in Wiltshire on 20 July 1951"
+        ]
+      ],
+      "note": "Prototype first flight."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 underwing"
+        ]
+      ],
+      "note": "No weapon bay; cannon pack only."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 underwing"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 30 mm ADEN; rockets; bombs; drop tanks; AIM-9 (selected operators)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 4× 30 mm caliber ADEN cannon in a removable gun pack"
+        ],
+        [
+          "w",
+          "4× Matra rocket pods (each with 18 × SNEB 68 mm (2.68 in) rockets)"
+        ],
+        [
+          "w",
+          "two on Swiss Mk 58 Dutch F.6"
+        ]
+      ],
+      "note": "Sidewinder and Maverick fits were operator-specific."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "4-9 m²"
+    },
+    "built": {
+      "value": 1972,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Overall, 1,972 Hunters were manufactured by Hawker Aircraft"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "all Hunter airframes, including two-seat trainers and licence production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Singapore was an enthusiastic operator of the Hunter"
+        ],
+        [
+          "w",
+          "The Lebanese Air Force operated Hawker Hunters from 1958 to 2014."
+        ]
+      ],
+      "note": "Country list follows the operators section headings of the source (Abu Dhabi listed as United Arab Emirates, Rhodesia as Zimbabwe).",
+      "value": [
+        "United Kingdom",
+        "Belgium",
+        "Chile",
+        "Denmark",
+        "India",
+        "Iraq",
+        "Jordan",
+        "Kenya",
+        "Kuwait",
+        "Lebanon",
+        "Netherlands",
+        "Oman",
+        "Peru",
+        "Qatar",
+        "Saudi Arabia",
+        "Singapore",
+        "Somalia",
+        "Sweden",
+        "Switzerland",
+        "Zimbabwe",
+        "United Arab Emirates"
+      ]
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-hunter-fighter": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The Hunter F.1 entered service with the Royal Air Force in July 1954."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the Hunter was replaced in its principal roles by the Lightning"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the Hunter transitioned to being operated as a fighter-bomber"
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    },
+    "pl-indian-air-force-hunter-fighter": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1957,
+          "status": "estimated",
+          "note": "The IAF ordered Hunters in 1954-57 and the first F.56 squadron conversion is dated late 1957 to January 1958; no cited page gives the delivery year exactly."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "In 1996, the last of the IAF's Hunters were phased out of service"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "along with the Folland Gnat, the Hunter was India's primary air defence fighter"
+            ]
+          ],
+          "note": "Also used for ground attack."
+        },
+        "operatorVariant": {
+          "value": "IAF single-seat Hunter F.56 and F.56A (FGA.56A); T.66 trainers excluded",
+          "status": "estimated",
+          "note": "The F.56 and F.56A (FGA.56A) designations and airframe counts (160 and 53) are not quoted from the cited pages."
+        }
+      }
+    },
+    "pl-swedish-air-force-hawker-j-34-hunter": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the first aircraft was delivered on 26 August 1955."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The last of the J 34s was retired from service in 1969."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "saw the need for an interceptor that could reach enemy bombers at higher altitudes"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "operatorVariant": {
+          "value": "J 34 Hunter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The model was designated J 34"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-003": {
+      "tree": "indian-air-force",
+      "from": "vampire-f-fb",
+      "to": "hunter-fighter",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "No. 7 Squadron IAF replaced its Vampires when the Hunter was inducted in January 1958."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "s",
+          "The Vampires were phased out in January 1958, when the new Hawker Hunters were inducted."
+        ]
+      ]
+    },
+    "rel-royal-air-force-006": {
+      "tree": "royal-air-force",
+      "from": "canadair-sabre-raf",
+      "to": "hunter-fighter",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Hunter replaced the Sabre in RAF service."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Hunter replaced the Gloster Meteor, the Canadair Sabre, and the de Havilland Venom jet fighters in service."
+        ]
+      ]
+    },
+    "rel-royal-air-force-007": {
+      "tree": "royal-air-force",
+      "from": "swift-fighter",
+      "to": "hunter-fighter",
+      "value": {
+        "type": "competed_against",
+        "rationale": "The Swift and Hunter were rival swept-wing fighters; the Hunter took over much of the role intended for the Swift."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "z",
+          "Ultimately, the less problematic Hawker Hunter assumed much of the role intended for the Swift"
+        ],
+        [
+          "z",
+          "enter service before the rival Hunter."
+        ]
+      ]
+    }
+  }
+}

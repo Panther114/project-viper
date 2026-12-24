@@ -1,0 +1,258 @@
+{
+  "id": "mig-21-s-sm",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-21S and MiG-21SM"
+    },
+    "role": {
+      "value": "Tactical fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "It had four underwing hardpoints"
+        ]
+      ],
+      "note": "Inferred from the four underwing hardpoints and air and ground weapons."
+    },
+    "summary": {
+      "value": "The MiG-21S introduced the RP-22 radar, four underwing hardpoints and compatibility with the semi-active R-3R missile. The MiG-21SM added the more powerful R-13-300 engine, a built-in GSh-23L cannon and updated avionics. The MiG-21S was delivered only to the Soviet Air Force.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "This was fitted with the RP-22 radar"
+        ],
+        [
+          "m21v",
+          "It had four underwing hardpoints"
+        ],
+        [
+          "m21v",
+          "with the addition of the R-3R (K-13R) missile"
+        ],
+        [
+          "m21v",
+          "Upgrade of the MiG-21S using the R13-300 engine and with a built-in GSh-23L cannon"
+        ],
+        [
+          "m21v",
+          "MiG-21S was produced from 1965 to 1968 and delivered only to the Soviet air force."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "about Mach 2.05",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Family figure (MiG-21bis and PFM tables); MiG-21S/SM performance was not separately documented."
+    },
+    "range": {
+      "value": "1,200-1,800 km",
+      "status": "estimated",
+      "note": "Family range with and without drop tanks; no S/SM figure was verified."
+    },
+    "engine": {
+      "value": "MiG-21S: 1× Tumansky R-11F2S-300; MiG-21SM: 1× Tumansky R-13-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "The MiG-21S had an R11F2S-300 powerplant"
+        ],
+        [
+          "m21v",
+          "Upgrade of the MiG-21S using the R13-300 engine and with a built-in GSh-23L cannon"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "firstFlight": {
+      "value": "1964",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21S (1964; Izdeliye 95; NATO \"Fishbed-J\")"
+        ]
+      ],
+      "note": "Variant year given for the MiG-21S; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Upgrade of the MiG-21S using the R13-300 engine and with a built-in GSh-23L cannon"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21Р и все последующие модификации имели уже 4 пилона."
+        ],
+        [
+          "m21",
+          "Hardpoints: 5 (4 underwing + 1 ventral, reserved for fuel droptanks)"
+        ]
+      ],
+      "note": "Four underwing pylons and one centreline station."
+    },
+    "loadout": {
+      "value": "MiG-21S: GP-9 cannon pod; MiG-21SM: internal 23 mm GSh-23L; R-3S, R-3R and RS-2US missiles; bombs, rockets, drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "The MiG-21S could carry the GP-9 cannon pod."
+        ],
+        [
+          "m21v",
+          "Upgrade of the MiG-21S using the R13-300 engine and with a built-in GSh-23L cannon"
+        ],
+        [
+          "m21v",
+          "It could carry all weapons that the MiG-21PFM could, with the addition of the R-3R (K-13R) missile"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 500,
+      "status": "estimated",
+      "note": "No production total for the S and SM was found; about 350-600 is assumed."
+    },
+    "builtScope": {
+      "value": "MiG-21S and SM",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "delivered only to the Soviet air force"
+        ],
+        [
+          "m21v",
+          "Export version of the MiG-21SM"
+        ]
+      ],
+      "note": "The S was delivered only to the Soviet Air Force; the SM was the domestic counterpart of the export MF."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-21-s-sm": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1965,
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "MiG-21S was produced from 1965 to 1968"
+            ]
+          ],
+          "note": "Year series production of the MiG-21S began."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ],
+          "note": "The Soviet Air Forces are listed as a historical user."
+        },
+        "operatorRole": {
+          "value": "Tactical fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "It had four underwing hardpoints"
+            ]
+          ],
+          "note": "Inferred from the weapon stations and weapons."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-042": {
+      "tree": "soviet-russian",
+      "remove": true,
+      "note": "Redundant with the documented link from the PF family airframe line."
+    },
+    "rel-soviet-russian-066": {
+      "tree": "soviet-russian",
+      "from": "mig-21-pf-family",
+      "to": "mig-21-s-sm",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The MiG-21S (Ye-7S) was a further development of the PFM airframe with a larger saddle tank and the RP-22 radar."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m21v",
+          "The airframe was different from that of the MiG-21PFM by using the same saddle tank as in the MiG-21R."
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

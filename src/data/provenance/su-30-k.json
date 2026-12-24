@@ -1,0 +1,334 @@
+{
+  "id": "su-30-k",
+  "sources": {
+    "e30": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Sukhoi_Su-30&oldid=1392588662"
+    },
+    "r30": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%A1%D1%83-30&oldid=156404439"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Sukhoi Su-30",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Su-30 (Su-27PU) (Flanker-C)"
+        ]
+      ],
+      "note": "Design bureau name combined with the type designation."
+    },
+    "role": {
+      "value": "Long-range two-seat fighter / airborne command post",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "capable of serving as a long-range interceptor or airborne command post"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Su-30 originated as the Su-27PU, a two-seat development of the Su-27UB intended as a long-range interceptor or airborne command post for the Soviet Air Defence Forces. Only a small batch of five entered Russian service in 1994-1996. The export Su-30K was delivered to India in 1997-1998, returned in 2007 and partly resold to Angola.",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "development began in 1986 on the Su-27PU"
+        ],
+        [
+          "e30",
+          "The two-seat Su-27UB combat trainer was selected as the basis for the Su-27PU"
+        ],
+        [
+          "e30",
+          "an initial batch of five original Su-30 (Su-27PU) fighters"
+        ],
+        [
+          "e30",
+          "The Su-30Ks were initially delivered to India in 1997–1998, but were returned to Russia in 2007"
+        ],
+        [
+          "e30",
+          "Angola has ordered 12 out of 18 former Indian Su-30K fighters"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2 (2,120 km/h) at high altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "Maximum speed: Mach 2"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "3,000 km at high altitude; about 5,200 km with aerial refuelling",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "With a normal fuel reserve of 5,270 kg, the Su-30MK is capable of performing a 4.5-hour combat mission with a range of 3,000 km."
+        ],
+        [
+          "e30",
+          "An aerial refuelling system increases the range to 5,200 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Saturn/Lyulka AL-31F afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "the Su-30's powerplant incorporates two Saturn AL-31F afterburning low-bypass turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1989-12-31",
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "The first Su-27PU flew at Irkutsk on 31 December 1989"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ],
+      "note": "Armament is carried externally."
+    },
+    "externalSlots": {
+      "value": "10-12",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "Точки подвески: 12"
+        ]
+      ],
+      "note": "Twelve stations are listed for the family; the early Su-30 is usually cited with fewer."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-30-1 cannon; R-27 and R-73 missiles; unguided bombs and rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "r30",
+          "30-мм встроенная пушка ГШ-30-1"
+        ],
+        [
+          "e30",
+          "R-73E/M"
+        ]
+      ],
+      "note": "Condensed from the specification."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 23,
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "an initial batch of five original Su-30 (Su-27PU) fighters"
+        ],
+        [
+          "r30",
+          "Всего было построено 18 машин."
+        ]
+      ],
+      "note": "5 Russian Su-30 delivered 1994-1996 plus 18 Indian Su-30K."
+    },
+    "builtScope": {
+      "value": "Russian series Su-30 and export Su-30K",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia",
+        "India",
+        "Angola",
+        "Ethiopia"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "e30",
+          "delivered to 54th Guards Fighter Aviation Regiment based at Savasleyka air base"
+        ],
+        [
+          "e30",
+          "initially delivered to India in 1997–1998"
+        ],
+        [
+          "e30",
+          "Angolan Air Force – 12 Su-30K"
+        ],
+        [
+          "e30",
+          "Ethiopian Air Force - 2 Su-30K"
+        ]
+      ],
+      "note": "Ethiopia is listed with two Su-30K."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-su-30-k": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1994,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e30",
+              "In 1994–1996, an initial batch of five original Su-30 (Su-27PU) fighters"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "No withdrawal date for the five early aircraft was found; they are not listed among current operating variants."
+        },
+        "operatorRole": {
+          "value": "Long-range two-seat fighter / airborne command post",
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "capable of serving as a long-range interceptor or airborne command post"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Baseline Russian Su-27PU-derived Su-30; export Su-30K excluded",
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "contracted for the Russian Defence Ministry"
+            ]
+          ],
+          "note": "Scope of this placement."
+        },
+        "displayName": {
+          "value": "Su-30",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-indian-air-force-su-30-k": {
+      "tree": "indian-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1997,
+          "status": "sourced",
+          "evidence": [
+            [
+              "e30",
+              "The Su-30Ks were initially delivered to India in 1997–1998"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "e30",
+              "but were returned to Russia in 2007 in exchange for 18 full-fledged Su-30MKI fighters"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Two-seat long-range fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "Initially 8 + 10 with French avionics were delivered to India"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Initial Su-30K batches with French avionics (18 aircraft)",
+          "status": "derived",
+          "evidence": [
+            [
+              "e30",
+              "Initially 8 + 10 with French avionics were delivered to India"
+            ]
+          ],
+          "note": "Condensed from the variant entry."
+        },
+        "displayName": {
+          "value": "Su-30K",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-052": {
+      "tree": "soviet-russian",
+      "from": "su-27-spub",
+      "to": "su-30-k",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The Su-30 (Su-27PU) was developed from the two-seat Su-27UB."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "e30",
+          "The two-seat Su-27UB combat trainer was selected as the basis for the Su-27PU"
+        ]
+      ]
+    },
+    "rel-indian-air-force-su-30-k": {
+      "tree": "indian-air-force",
+      "from": "mig-29-912-913",
+      "to": "su-30-k",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Introduction of a heavy two-seat Flanker followed the MiG-29 in the Indian Air Force modernization sequence."
+      },
+      "status": "editorial"
+    }
+  }
+}

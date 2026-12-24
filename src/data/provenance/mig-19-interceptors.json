@@ -1,0 +1,294 @@
+{
+  "id": "mig-19-interceptors",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "The all weather fighter entered production as the MiG-19P in 1955."
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Mikoyan-Gurevich Design Bureau MiG-19P and MiG-19PM"
+    },
+    "role": {
+      "value": "Supersonic all-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "design and build a radar-equipped all-weather fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-19P was a radar-equipped all-weather fighter version of the MiG-19 armed with two NR-23 cannon. The MiG-19PM was a missile-armed version with four K-5M beam-riding missiles. Surviving MiG-19P aircraft were upgraded in 1960 to carry R-3S missiles.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "All-weather fighter variant based on the SM-7/3 prototype with RP-5 Izumrud radar"
+        ],
+        [
+          "m19",
+          "armed with two NR-23 cannons in the wings"
+        ],
+        [
+          "m19",
+          "Missile-armed variant based on the SM-7/2M prototype with four K-5M"
+        ],
+        [
+          "m19",
+          "In 1960, surviving MiG-19Ps were upgraded with the capability of launching two R-13A"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "Soviet second generation, single-seat, twinjet fighter aircraft"
+        ]
+      ],
+      "note": "Single-seat MiG-19 airframe."
+    },
+    "speed": {
+      "value": "about Mach 1.30-1.35",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m19",
+          "Maximum speed: Mach 1.35"
+        ]
+      ],
+      "note": "Based on MiG-19S data (1,452 km/h at 10,000 m); variant-specific figures were not found."
+    },
+    "range": {
+      "value": "about 1,390 km; 2,200 km ferry",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m19",
+          "Ferry range: 2,200 km"
+        ]
+      ],
+      "note": "Based on MiG-19S data; variant-specific figures were not found."
+    },
+    "engine": {
+      "value": "2× Tumansky RD-9B afterburning turbojets",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m19",
+          "Powerplant: 2 × Tumansky RD-9B afterburning turbojet engines"
+        ]
+      ],
+      "note": "Engine of the MiG-19 family; not restated for the P and PM."
+    },
+    "firstFlight": {
+      "value": "1954-08-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m19",
+          "with the first prototype SM-7/1 flying for the first time on 28 August 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "armed with two NR-23 cannons in the wings"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; armament is cannon and external stores."
+    },
+    "externalSlots": {
+      "value": "2-4",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m19",
+          "Missile-armed variant based on the SM-7/2M prototype with four K-5M"
+        ]
+      ],
+      "note": "Station count of the MiG-19 family; the PM carried four missiles."
+    },
+    "loadout": {
+      "value": "MiG-19P: 2× 23 mm NR-23 cannon and, from 1960, 2× R-13A/R-3S missiles; MiG-19PM: 4× K-5M (RS-2U) missiles",
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "armed with two NR-23 cannons in the wings"
+        ],
+        [
+          "m19",
+          "upgraded with the capability of launching two R-13A"
+        ],
+        [
+          "m19",
+          "Missile-armed variant based on the SM-7/2M prototype with four K-5M"
+        ],
+        [
+          "rm19",
+          "с четырьмя управляемыми ракетами РС-2У"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "4-8 m²"
+    },
+    "built": {
+      "value": 514,
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "with roughly 200 being built for the Soviet Air Force, 27 for Czechoslovakia, 12 for Poland, and 15 for Bulgaria"
+        ],
+        [
+          "m19",
+          "with a total of about 260 MiG-19PM and MiG-19PML aircraft being built"
+        ]
+      ],
+      "note": "About 200 Soviet-service MiG-19P plus 27, 12 and 15 for export and about 260 MiG-19PM/PML; the total is approximate."
+    },
+    "builtScope": {
+      "value": "Soviet-built MiG-19P, PM and PML",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Albania",
+        "Bulgaria",
+        "China",
+        "Cuba",
+        "Czechoslovakia",
+        "Hungary",
+        "Poland",
+        "Romania"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m19",
+          "being built for the Soviet Air Force, 27 for Czechoslovakia, 12 for Poland, and 15 for Bulgaria"
+        ],
+        [
+          "rm19",
+          "15 МиГ-19ПМ было поставлено Албании"
+        ],
+        [
+          "rm19",
+          "пять МиГ-19П и пять МиГ-19ПМ"
+        ],
+        [
+          "rm19",
+          "первые 8 из 12 перехватчиков МиГ-19П"
+        ],
+        [
+          "rm19",
+          "12 МиГ-19ПМ поступили в 3-ю эскадрилью 31-го ИАП ПВО Венгрии"
+        ],
+        [
+          "rm19",
+          "Румыния приобрела 10 МиГ-19П в 1959 году"
+        ]
+      ],
+      "note": "Users documented for the P and PM versions. East Germany is removed because no variant-specific statement was found."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-19-interceptors": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "derived",
+          "evidence": [
+            [
+              "m19",
+              "The all weather fighter entered production as the MiG-19P in 1955."
+            ]
+          ],
+          "note": "Series production began in November 1955; service entry is placed in the same year."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m19",
+              "Primary users | Soviet Air Forces (historical)"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Supersonic all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m19",
+              "design and build a radar-equipped all-weather fighter"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-022": {
+      "tree": "soviet-russian",
+      "from": "mig-17-interceptors",
+      "to": "mig-19-interceptors",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Both are radar-equipped all-weather interceptor versions of successive Mikoyan-Gurevich fighters."
+      },
+      "status": "editorial"
+    },
+    "rel-soviet-russian-023": {
+      "tree": "soviet-russian",
+      "from": "mig-19-s",
+      "to": "mig-19-interceptors",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-19P was the radar-equipped all-weather fighter developed in parallel with the MiG-19 and MiG-19S day fighters."
+      },
+      "status": "derived",
+      "note": "Relationship type inferred from the quoted statements.",
+      "evidence": [
+        [
+          "m19",
+          "work went on in parallel to design and build a radar-equipped all-weather fighter"
+        ],
+        [
+          "m19",
+          "All-weather fighter variant based on the SM-7/3 prototype with RP-5 Izumrud radar"
+        ]
+      ]
+    }
+  },
+  "sources": {
+    "m19": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-19&oldid=1388868342"
+    },
+    "rm19": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-19&oldid=156403858"
+    }
+  }
+}

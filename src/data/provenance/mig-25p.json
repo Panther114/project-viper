@@ -1,0 +1,237 @@
+{
+  "id": "mig-25p",
+  "sources": {
+    "m25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-25&oldid=1389245640"
+    },
+    "ru25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-25&oldid=156170856"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-25P",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "MiG-25P (Izdeliye 84)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "High-speed high-altitude interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "It is a single-seat all-weather interceptor"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-25P was a single-seat all-weather interceptor built largely of nickel-steel alloy around two Tumansky R-15 turbojets and armed with four R-40 missiles. A defecting pilot landed one in Japan in 1976, after which the MiG-25PD was developed. A total of 460 were built.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "It is a single-seat all-weather interceptor of which 460 were produced since 1971"
+        ],
+        [
+          "m25",
+          "The aircraft was built of a nickel-steel alloy"
+        ],
+        [
+          "m25",
+          "armed with four R-40 air-to-air missiles"
+        ],
+        [
+          "m25",
+          "Lt. Viktor Belenko, defected, landing his MiG-25P at Hakodate Airport in Japan"
+        ],
+        [
+          "m25",
+          "beginning in 1976, the Soviets developed an updated version with a new fire control system, the MiG-25PD"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.83 (3,000 km/h) at altitude, operational limit",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "The maximum speed of Mach 2.83 (3,000 km/h) is allowed for no more than 5 minutes"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,630 km at Mach 2.35; 1,860 km at Mach 0.9; 2,575 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "1,630 km (1,013 mi; 880 nmi) at Mach 2.35"
+        ],
+        [
+          "m25",
+          "Range: 1,860 km (1,160 mi, 1,000 nmi) at Mach 0.9"
+        ],
+        [
+          "m25",
+          "Ferry range: 2,575 km"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Tumansky R-15B-300 afterburning turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "Powerplant: 2 × Tumansky R-15B-300 afterburning turbojet engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1964-09-09",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "The first flight of the interceptor prototype, Ye-155-P1, took place on 9 September 1964"
+        ]
+      ],
+      "note": "Date of the interceptor prototype."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески"
+        ]
+      ],
+      "note": "Weapons and stores are carried on external pylons; no weapon bay exists."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru25",
+          "Точек подвески | 4"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "2× R-40R and 2× R-40T air-to-air missiles; no gun",
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "2 × R-40T air-to-air missiles with 15 g launch overload, only on inboard pylon"
+        ],
+        [
+          "m25",
+          "is armed with four R-40 air-to-air missiles"
+        ]
+      ],
+      "note": "Standard mix of the four listed missiles."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 460,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m25",
+          "460 of this variant were built until production ended in 1982"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "MiG-25P production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Algeria"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m25",
+          "Soviet Air Defence Forces, PVO"
+        ],
+        [
+          "m25",
+          "including at least 18 MiG-25P interceptors"
+        ]
+      ],
+      "note": "Algeria added on the basis of its listed MiG-25P deliveries."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-25p": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m25",
+              "the aircraft entered service in 1970"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "ru25",
+              "разведчик на вооружении России более 40 лет — до 2013 года"
+            ],
+            [
+              "ru25",
+              "Перехватчик на вооружении ПВО СССР более 20 лет — с 1970 и до середины 1990-х годов"
+            ]
+          ],
+          "note": "All Russian MiG-25 versions had left service by 2013."
+        },
+        "operatorRole": {
+          "value": "High-speed high-altitude interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m25",
+              "It is a single-seat all-weather interceptor"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

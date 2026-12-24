@@ -1,0 +1,253 @@
+{
+  "id": "mig-27upg",
+  "sources": {
+    "m27": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-27&oldid=1385484185"
+    },
+    "dare27": {
+      "url": "https://www.livefistdefence.com/dare-completes-iaf-mig-27-upgrade/"
+    }
+  },
+  "create": true,
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-27UPG",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "MiG-27H (MiG-27UPG)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Upgraded tactical strike aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "dare27",
+          "successful completion of avionics upgrade of MiG-27 aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-27UPG was an Indian avionics upgrade of licence-assembled MiG-27ML aircraft, led by the Defence Avionics Research Establishment with HAL and the Indian Air Force from 2002. It added a mission computer, inertial and satellite navigation, new cockpit displays and laser targeting. The last upgraded aircraft were retired in December 2019.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "indigenous Indian upgrade of its license-assembled MiG-27MLs"
+        ],
+        [
+          "dare27",
+          "The project was initiated in the year 2002 through a tripartite MoU between DARE, HAL(Nasik) and Air Force"
+        ],
+        [
+          "dare27",
+          "equipped with Inertial Navigation & Global Positioning System"
+        ],
+        [
+          "dare27",
+          "accurate ranging sensors such as Laser Designator Pod (LDP)"
+        ],
+        [
+          "m27",
+          "the final batch was retired from service on 27 December 2019"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,885 km/h (Mach 1.7) at 8,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Maximum speed: 1,885 km/h (1,171 mph, 1,018 kn) / M1.7 at 8,000 m"
+        ]
+      ],
+      "note": "Base MiG-27 specification; the upgrade changed avionics only."
+    },
+    "range": {
+      "value": "2,500 km ferry; 780 km combat radius with external tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Ferry range: 2,500 km"
+        ],
+        [
+          "m27",
+          "Combat range: 780 km"
+        ]
+      ],
+      "note": "Base MiG-27 specification."
+    },
+    "engine": {
+      "value": "1× Tumansky R-29B-300 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Powerplant: 1 × Tumansky R-29-B-300 afterburning turbojet"
+        ]
+      ],
+      "note": "Base MiG-27 engine."
+    },
+    "firstFlight": {
+      "value": "2004",
+      "status": "estimated",
+      "note": "No dated first flight of an upgraded aircraft was found; two prototypes preceded initial operational clearance in 2006. Range 2003-2004."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Hardpoints: 1 × centerline, 4 × fuselage and 2 × wing glove pylons"
+        ]
+      ],
+      "note": "All listed stores stations are external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "Hardpoints: 1 × centerline, 4 × fuselage and 2 × wing glove pylons"
+        ]
+      ],
+      "note": "Base MiG-27 stations."
+    },
+    "loadout": {
+      "value": "1× 30 mm GSh-6-30 rotary cannon; air-to-surface missiles; guided and unguided bombs; rockets; laser designator pod",
+      "status": "derived",
+      "evidence": [
+        [
+          "m27",
+          "1 × 30 mm Gryazev-Shipunov GSh-6-30 rotary cannon"
+        ],
+        [
+          "dare27",
+          "Laser Designator Pod (LDP)"
+        ]
+      ],
+      "note": "Base armament plus the added designator pod."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 40,
+      "status": "estimated",
+      "note": "No exact official total was found. Commonly reported as about 38-40 upgraded aircraft; one secondary source gives a much larger figure for the upgrade programme. These are conversions, not new airframes."
+    },
+    "builtScope": {
+      "value": "Converted aircraft (estimate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "indigenous Indian upgrade of its license-assembled MiG-27MLs"
+        ]
+      ]
+    },
+    "name": {
+      "value": "MiG-27UPG",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan / HAL",
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-mig-27upg": {
+      "tree": "indian-air-force",
+      "column": "Strike",
+      "fields": {
+        "entryYear": {
+          "value": 2006,
+          "status": "sourced",
+          "evidence": [
+            [
+              "dare27",
+              "The Initial Operational Clearance was accorded in June 2006 which led to the subsequent formation of operational squadrons"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m27",
+              "the final batch was retired from service on 27 December 2019"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Upgraded tactical strike aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "dare27",
+              "transformed the legacy aircraft into a potent weapon delivery platform"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "IAF MiG-27ML upgraded to MiG-27UPG standard",
+          "status": "derived",
+          "evidence": [
+            [
+              "m27",
+              "license-assembled MiG-27MLs"
+            ]
+          ],
+          "note": "Scope statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-mig-27upg": {
+      "tree": "indian-air-force",
+      "from": "mig-27-md",
+      "to": "mig-27upg",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The MiG-27UPG was an avionics upgrade of the licence-assembled MiG-27ML."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m27",
+          "indigenous Indian upgrade of its license-assembled MiG-27MLs"
+        ]
+      ]
+    }
+  }
+}

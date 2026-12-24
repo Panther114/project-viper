@@ -1,0 +1,227 @@
+{
+  "id": "yak-25-m-k",
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "turbojet-powered interceptor and reconnaissance aircraft built by Yakovlev"
+        ]
+      ],
+      "note": "Design bureau and variant names combined.",
+      "value": "Yakovlev Design Bureau Yak-25, Yak-25M, and Yak-25K"
+    },
+    "role": {
+      "value": "Long-range all-weather interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "long-range interceptor aircraft to protect the USSR's northern and eastern territory"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The Yak-25 was a two-seat, twin-engine swept-wing interceptor with airborne radar, built for long-range patrols over the northern and eastern territory of the Soviet Union. The Yak-25M was the basic production version with two 37 mm cannon. A small number of Yak-25K carried four RS-1U beam-riding missiles instead of cannon.",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "long-range interceptor aircraft to protect the USSR's northern and eastern territory"
+        ],
+        [
+          "y25",
+          "The specification for a two-seat, twin-engine jet fighter"
+        ],
+        [
+          "y25",
+          "Basic production version with some minor improvements"
+        ],
+        [
+          "y25",
+          "The aircraft was armed with two 37 mm NL-37L cannon"
+        ],
+        [
+          "y25",
+          "Yak-25M with removed cannon, equipped Yak-25K-5 weapon system"
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, radar intercept operator)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "Crew: 2, pilot and radar intercept operator"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,090 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "Maximum speed: 1,090 km/h (677 mph, 588 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,700 km with drop tank",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r25",
+          "Дальность полёта с ПТБ: 2700 км"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Mikulin AM-5 (RD-5A) turbojets",
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "Powerplant: 2 × Mikulin AM-5 (RD-5A) turbojets"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1952-06-19",
+      "status": "sourced",
+      "evidence": [
+        [
+          "r25",
+          "19 июня 1952 года был выполнен первый полёт самолёта (изделие 120)"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "The aircraft was armed with two 37 mm NL-37L cannon"
+        ]
+      ],
+      "note": "No weapon bay is described; the cannon are mounted on the fuselage sides."
+    },
+    "externalSlots": {
+      "value": "0-4",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "Under the wings was provision for two 212-millimeter (8.3 in) ARS-212 unguided rockets."
+        ],
+        [
+          "y25",
+          "Yak-25M with removed cannon, equipped Yak-25K-5 weapon system"
+        ]
+      ],
+      "note": "Two underwing rocket stations on early aircraft; four missiles on the Yak-25K."
+    },
+    "loadout": {
+      "value": "Yak-25/25M: 2× 37 mm NL-37 cannon, 2× ARS-212 rockets; Yak-25K: 4× RS-1U missiles",
+      "status": "derived",
+      "evidence": [
+        [
+          "y25",
+          "The aircraft was armed with two 37 mm NL-37L cannon"
+        ],
+        [
+          "y25",
+          "Yak-25M with removed cannon, equipped Yak-25K-5 weapon system"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison of size and shaping; no public measurement.",
+      "value": "8-16 m²"
+    },
+    "built": {
+      "value": 483,
+      "status": "derived",
+      "evidence": [
+        [
+          "r25",
+          "Выпущено 77 истребителей на заводе № 292"
+        ],
+        [
+          "r25",
+          "Выпущено 406 истребителей на заводе № 292"
+        ]
+      ],
+      "note": "77 first-series Yak-25 (Russian Wikipedia; English Wikipedia gives 67) plus 406 Yak-25M; reconnaissance RV excluded."
+    },
+    "builtScope": {
+      "value": "Yak-25 and Yak-25M interceptors",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "y25",
+          "the Yak-25M was not exported to the Warsaw Pact or other nations"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-yak-25-m-k": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1955,
+          "status": "sourced",
+          "evidence": [
+            [
+              "y25",
+              "They started to equip air defence units from 1955."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "y25",
+              "The last Yak-25 interceptors were retired by 1967"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Long-range all-weather interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "y25",
+              "long-range interceptor aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "sources": {
+    "y25": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Yakovlev_Yak-25&oldid=1347924463"
+    },
+    "r25": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%AF%D0%BA-25&oldid=156411289"
+    }
+  }
+}

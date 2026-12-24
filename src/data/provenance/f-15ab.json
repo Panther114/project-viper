@@ -1,0 +1,340 @@
+{
+  "id": "f-15ab",
+  "sources": {
+    "f15": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15_Eagle&oldid=1392650395"
+    },
+    "f15ops": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-15_Eagle_operators&oldid=1391931680"
+    },
+    "he15": {
+      "url": "https://he.wikipedia.org/w/index.php?title=%D7%9E%D7%A7%D7%93%D7%95%D7%A0%D7%9C_%D7%93%D7%90%D7%92%D7%9C%D7%A1_F-15_%D7%90%D7%99%D7%92%D7%9C&oldid=44364695"
+    },
+    "f106": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Convair_F-106_Delta_Dart&oldid=1384161635"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-15A/B Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "F-15 Eagle is an American twin-engine, all-weather fighter aircraft designed by McDonnell Douglas"
+        ]
+      ],
+      "note": "Manufacturer, designation and name combined."
+    },
+    "builtScope": {
+      "value": "F-15A (384) and F-15B (61)",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Air-superiority fighter and two-seat trainer",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Single-seat all-weather air-superiority fighter version, 384 built in 1972–1979"
+        ],
+        [
+          "f15",
+          "Two-seat training version, formerly designated TF-15A, 61 built in 1972–1979"
+        ]
+      ],
+      "note": "Role of the single-seat and two-seat versions combined."
+    },
+    "summary": {
+      "value": "The F-15A is the original single-seat Eagle air-superiority fighter and the F-15B its two-seat training counterpart, powered by two F100 turbofans. The USAF received its first combat-squadron aircraft in January 1976 and retired its last F-15A in September 2009. Israel also received the type and has operated it since the 1970s.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "In January 1976, the first Eagle destined for a combat squadron, the 555th TFS, was delivered."
+        ],
+        [
+          "f15",
+          "These versions would be powered by new Pratt & Whitney F100 engines"
+        ],
+        [
+          "f15",
+          "On 16 September 2009, the last F-15A, an Oregon Air National Guard aircraft, was retired"
+        ],
+        [
+          "f15ops",
+          "The Israeli Air Force has operated F-15s since 1977"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (F-15A) or 2 (F-15B)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Single-seat all-weather air-superiority fighter version, 384 built"
+        ],
+        [
+          "f15",
+          "Two-seat training version, formerly designated TF-15A"
+        ]
+      ],
+      "note": "Single-seat and two-seat versions."
+    },
+    "speed": {
+      "value": "Mach 2.5 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Maximum speed: Mach 2.5, 1,650 mph (1,434 kn; 2,655 km/h) at altitude"
+        ]
+      ],
+      "note": "Specification table of the F-15A-D article (F100-PW-220 configuration)."
+    },
+    "range": {
+      "value": "About 4,600 km ferry",
+      "status": "estimated",
+      "note": "No ferry figure for the A/B without conformal tanks was found. The F-15A-D article gives 3,971 km with three external tanks and 5,600 km with conformal and three external tanks, so 4,000-4,800 km is plausible.",
+      "evidence": [
+        [
+          "f15",
+          "Range: 2,144 nmi (2,467 mi, 3,971 km) with three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney F100-PW-100; later F100-PW-220E",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Starting in 1997, original F100-PW-100 engines were upgraded to a similar configuration with the designation F100-PW-220E"
+        ]
+      ],
+      "note": "Original and upgraded engine combined."
+    },
+    "firstFlight": {
+      "value": "1972-07-27",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "First flight | 27 July 1972;"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Hardpoints: Total 9: two under-wing (each with additional two missile launch rails), four under-fuselage (for semi-recessed carriage of AIM-7 or AIM-120) and a single centerline pylon station"
+        ]
+      ],
+      "note": "No internal weapon bay: the listed stations are all external or semi-recessed."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15",
+          "Hardpoints: Total 9: two under-wing (each with additional two missile launch rails), four under-fuselage"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AIM-7 Sparrow; AIM-9 Sidewinder; AIM-120 AMRAAM",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Guns: 1× 20 mm (0.787 in) M61A1 Vulcan 6-barrel rotary cannon, 940 rounds"
+        ],
+        [
+          "f15",
+          "4× AIM-7 Sparrow and 4× AIM-9 Sidewinder or"
+        ],
+        [
+          "f15",
+          "6× AIM-120 AMRAAM and 2× AIM-9 Sidewinder or"
+        ]
+      ],
+      "note": "AIM-120 reached F-15A/B through later upgrades."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 445,
+      "status": "derived",
+      "evidence": [
+        [
+          "f15",
+          "Single-seat all-weather air-superiority fighter version, 384 built in 1972–1979"
+        ],
+        [
+          "f15",
+          "Two-seat training version, formerly designated TF-15A, 61 built in 1972–1979"
+        ]
+      ],
+      "note": "384 F-15A plus 61 F-15B."
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Israel"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f15ops",
+          "The McDonnell Douglas F-15 Eagle has been in service with the United States Air Force since 1976."
+        ],
+        [
+          "f15ops",
+          "The first 25 F-15A/Bs were early USAF production airframes."
+        ]
+      ],
+      "note": "USAF and Israeli Air Force."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-15ab": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15",
+              "In January 1976, the first Eagle destined for a combat squadron, the 555th TFS, was delivered."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15",
+              "marking the end of service for the F-15A and F-15B models in the United States"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-superiority fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15",
+              "Single-seat all-weather air-superiority fighter version, 384 built"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "USAF F-15A/B; last Air Force F-15A retired in 2009",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "On 16 September 2009, the last F-15A"
+            ]
+          ],
+          "note": "Retirement year taken from the final F-15A."
+        },
+        "displayName": {
+          "value": "F-15A/B Eagle",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-israeli-air-force-f-15ab": {
+      "tree": "israeli-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1976,
+          "status": "sourced",
+          "evidence": [
+            [
+              "he15",
+              "שלושת מטוסי ה-F-15A הראשונים נחתו בבסיס חיל האוויר תל נוף ביום שישי 10 בדצמבר 1976"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "The IAF operates 38 F-15As, 6 F-15Bs, 16 F-15Cs and 11 F-15Ds in service as of 2022."
+            ]
+          ],
+          "note": "Latest dated fleet figure found is for 2022."
+        },
+        "operatorRole": {
+          "value": "Air-superiority / multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15",
+              "Israel was the only operator to use and develop the air-to-ground abilities of the air-superiority F-15 variants"
+            ]
+          ],
+          "note": "Air-to-ground use by Israel added to the air-superiority role."
+        },
+        "operatorVariant": {
+          "value": "F-15A/B Baz, flown in two F-15A-D squadrons",
+          "status": "derived",
+          "evidence": [
+            [
+              "he15",
+              "חיל האוויר הישראלי מפעיל כיום שתי טייסות של מטוסי F-15 מדגמי A/B/C/D"
+            ]
+          ],
+          "note": "Squadron count covers the A-D fleet."
+        },
+        "displayName": {
+          "value": "F-15A/B Baz",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-004": {
+      "tree": "united-states",
+      "from": "f-106ab",
+      "to": "f-15ab",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The F-15A Eagle began replacing the F-106 in some units in 1981."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "f106",
+          "The F-15A Eagle started replacing the F-106 for some units in 1981"
+        ]
+      ]
+    },
+    "rel-israeli-air-force-007": {
+      "tree": "israeli-air-force",
+      "from": "f-4e",
+      "to": "f-15ab",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Dedicated air-superiority fighter following the F-4E in the Israeli fighter lane."
+      },
+      "status": "editorial"
+    }
+  }
+}

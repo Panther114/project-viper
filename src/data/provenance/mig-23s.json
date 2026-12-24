@@ -1,0 +1,219 @@
+{
+  "id": "mig-23s",
+  "sources": {
+    "m23": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-23&oldid=1392663698"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-23S",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "MiG-23S (\"Flogger-A\") was the initial production variant"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Variable-geometry fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "variable-sweep wing fighter aircraft"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-23S was the initial production variant of the variable-sweep MiG-23. Because the Sapfir-23 radar was delayed, it carried the RP-22SM radar and lacked an infrared search and track sensor. About 60 were built, and reliability problems limited them to brief front-line service.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "(\"Flogger-A\") was the initial production variant"
+        ],
+        [
+          "m23",
+          "as the Sapfir-23 had been delayed it was equipped with the RP-22SM Sapfir radar and lacked an IRST"
+        ],
+        [
+          "m23",
+          "Around 60 production-standard MiG-23Ss were built between 1969 and the early 1970s"
+        ],
+        [
+          "m23",
+          "these only saw brief front-line service"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "Crew: 1 sat on a Mikoyan KM-1M ejection seat"
+        ]
+      ],
+      "note": "Single-seat type; specification block is for the MiG-23MLD."
+    },
+    "speed": {
+      "value": "Mach 2.2-2.35 at altitude",
+      "status": "estimated",
+      "note": "No MiG-23S figure was found; range bounded by later MiG-23 variants."
+    },
+    "range": {
+      "value": "about 1,500-2,000 km",
+      "status": "estimated",
+      "note": "No MiG-23S figure was found; estimate from the fighter family."
+    },
+    "engine": {
+      "value": "1× R-27F-300 or R-27F2M-300 afterburning turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The first MiG-23Ss were powered by an R-27F-300 turbojet"
+        ],
+        [
+          "m23",
+          "later version used the uprated R-27F2M-300"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1969-05-21",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "The first MiG-23S took flight on 21 May 1969"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "it could carry only four R-3/K-13"
+        ]
+      ],
+      "note": "Listed armament is carried externally or on the fixed gun; no weapon bay is described."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "Estimated from the family arrangement of five combat stations."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; up to four R-3S/R-3R missiles; bombs; rockets; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "it could carry only four R-3/K-13 (AA-2 \"Atoll\") air-to-air missiles"
+        ],
+        [
+          "m23",
+          "typically two SARH R-3Rs and two IR R-3Ss"
+        ],
+        [
+          "m23",
+          "1 × 23 mm Gryazev-Shipunov GSh-23L autocannon"
+        ]
+      ],
+      "note": "Bombs, rockets and tanks follow the family armament listing."
+    },
+    "rcsEstimate": {
+      "value": "5-10 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 60,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m23",
+          "Around 60 production-standard MiG-23Ss were built between 1969 and the early 1970s"
+        ]
+      ],
+      "note": "Approximate. The Russian article gives 195 for MiG-23 and MiG-23S together."
+    },
+    "builtScope": {
+      "value": "Production-standard MiG-23S",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m23",
+          "brief front-line service with the 4th TsBPiPLS and 979th IAP"
+        ]
+      ],
+      "note": "Both units were Soviet."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-23s": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1970,
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "Introduction date | 1970"
+            ]
+          ],
+          "note": "Family introduction year; the MiG-23S was the first variant."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "before the numerous unreliability issues forced their retirement"
+            ]
+          ],
+          "note": "Retired in the early 1970s."
+        },
+        "operatorRole": {
+          "value": "Variable-geometry fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m23",
+              "variable-sweep wing fighter aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-009": {
+      "tree": "soviet-russian",
+      "from": "mig-21-f-f13",
+      "to": "mig-23s",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Successive Mikoyan tactical fighter generations."
+      },
+      "status": "editorial"
+    }
+  }
+}

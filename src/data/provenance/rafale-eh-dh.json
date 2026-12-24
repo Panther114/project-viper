@@ -1,0 +1,238 @@
+{
+  "id": "rafale-eh-dh",
+  "sources": {
+    "fr": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=242309585"
+    },
+    "rf": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Rafale&oldid=1392817817"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "fr",
+          "les Rafale indiens peuvent être « EH » ou « DH »"
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault Rafale EH and DH"
+    },
+    "role": {
+      "value": "Omnirole multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "multirole fighter aircraft designed and built by Dassault Aviation"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "India requested 36 Rafales, designated EH (single-seat) and DH (two-seat). The first five were delivered in July 2020 and the last arrived in April 2022. Indian aircraft have been armed with SCALP missiles and AASM Hammer glide bombs.",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "India requested the swift delivery of 36 Rafales in a fly-away condition"
+        ],
+        [
+          "fr",
+          "les Rafale indiens peuvent être « EH » ou « DH » (Export et Dual Hindustan)"
+        ],
+        [
+          "rf",
+          "The first five Rafales were delivered on 27 July 2020. The last Rafale arrived in April 2022."
+        ],
+        [
+          "rf",
+          "armed with SCALP missiles and AASM Hammer glide bombs"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (DH: 2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "Crew: 1 or 2"
+        ]
+      ],
+      "note": "Single-seat EH and two-seat DH."
+    },
+    "speed": {
+      "value": "Mach 1.8 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Maximum speed: 1,912 km/h (1,188 mph, 1,032 kn) / Mach 1.8 at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,056 km combat; 3,700 km ferry with 3 tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Combat range: 1,056 km (656 mi, 570 nmi) hi-lo-hi"
+        ],
+        [
+          "rf",
+          "Ferry range: 3,700 km (2,300 mi, 2,000 nmi) with 3 drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× SNECMA M88-2 afterburning turbofans (M88-4E available from 2010)",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "The Rafale is fitted with two Snecma M88 engines"
+        ],
+        [
+          "rf",
+          "In May 2010, a Rafale flew for the first time with the M88-4E engine"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "Hardpoints: 14 External hardpoints for Air and Space Force versions (Rafale B/C)"
+        ]
+      ],
+      "note": "No internal weapon bay; all stations are external."
+    },
+    "externalSlots": {
+      "value": "14",
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "Hardpoints: 14 External hardpoints for Air and Space Force versions (Rafale B/C)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "0.5-2 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the reduced-signature shaping and materials of the design."
+    },
+    "firstFlight": {
+      "value": "2018-10-30",
+      "status": "estimated",
+      "note": "Date previously recorded for the first Indian aircraft; not found in the sources consulted. Range 2018-2019, before the handover of October 2019."
+    },
+    "loadout": {
+      "value": "1× 30 mm GIAT 30/M791 cannon; MICA, Meteor; SCALP; AASM Hammer; targeting pods; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "rf",
+          "Guns: 1× 30 mm (1.2 in) GIAT 30/M791 autocannon"
+        ],
+        [
+          "rf",
+          "armed with SCALP missiles and AASM Hammer glide bombs"
+        ],
+        [
+          "rf",
+          "MICA EM and IR (most widely used air-to-air missiles on Rafale"
+        ]
+      ],
+      "note": "Weapons integrated on the Indian aircraft and the common fit."
+    },
+    "built": {
+      "value": 36,
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "The in-service 36 IAF Rafales"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "India"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "rf",
+          "The IAF's Rafale fleet"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-rafale-eh-dh": {
+      "tree": "indian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 2020,
+          "status": "sourced",
+          "evidence": [
+            [
+              "rf",
+              "The first five Rafales were delivered on 27 July 2020."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rf",
+              "The in-service 36 IAF Rafales"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "rf",
+              "multirole fighter aircraft designed and built by Dassault Aviation"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "Indian single-seat EH and two-seat DH aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "fr",
+              "les Rafale indiens peuvent être « EH » ou « DH » (Export et Dual Hindustan)"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-016": {
+      "tree": "indian-air-force",
+      "from": "mirage-2000h",
+      "to": "rafale-eh-dh",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mirage 2000 to the Rafale in the Indian multirole fleet."
+      },
+      "status": "editorial"
+    }
+  }
+}

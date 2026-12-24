@@ -1,0 +1,238 @@
+{
+  "id": "mig-31k-i",
+  "sources": {
+    "m31": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349"
+    },
+    "ru31": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-31K",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Modified MiG-31BM variant able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Air-launched hypersonic missile carrier",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-31K is a modification of the MiG-31BM that carries the Kh-47M2 Kinzhal air-launched ballistic missile. The conversion removed equipment for air-to-air missiles, leaving a strike role only. Ten aircraft had been modified by May 2018.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Modified MiG-31BM variant able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+        ],
+        [
+          "m31",
+          "the aircraft gained a sole role of an attack aircraft"
+        ],
+        [
+          "m31",
+          "Ten aircraft were modified by May 2018"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Crew: 2 (pilot and weapons systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "3,000 km/h (Mach 2.83) at 21,500 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Maximum speed: 3,000 km/h (1,900 mph, 1,600 kn) / Mach 2.83 at 21,500 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km with drop tanks; 5,400 km with one aerial refuelling (interceptor configuration)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) with 4 × R-33E and 2 drop tanks"
+        ],
+        [
+          "m31",
+          "5,400 km (3,400 mi; 2,900 nmi)"
+        ]
+      ],
+      "note": "Base MiG-31 figures; no figure with Kinzhal was found."
+    },
+    "engine": {
+      "value": "2× Soloviev D-30F6 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Powerplant: 2 × Soloviev D-30F6 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "2016",
+      "status": "estimated",
+      "note": "No dated first flight was found; conversion preceded experimental combat duty in December 2017. Range 2016-2017."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ],
+      "note": "Fuselage missiles are carried in semi-recessed external stations; there is no weapon bay."
+    },
+    "externalSlots": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "ru31",
+          "одна аэробаллистическая ракета «Кинжал»"
+        ]
+      ],
+      "note": "One centerline missile station."
+    },
+    "loadout": {
+      "value": "1× Kh-47M2 Kinzhal air-launched ballistic missile",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "One Kh-47M2 Kinzhal high-precision ballistic missile"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 24,
+      "status": "derived",
+      "evidence": [
+        [
+          "ru31",
+          "ВВС РФ — 99 МиГ-31БМ и около 24 МиГ-31К по состоянию на 2026 год"
+        ]
+      ],
+      "note": "Approximate number in service in 2026; these are conversions."
+    },
+    "builtScope": {
+      "value": "Converted MiG-31K (approximate)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Russia"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "ru31",
+          "ВВС РФ — 99 МиГ-31БМ и около 24 МиГ-31К"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-31k-i": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 2017,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru31",
+              "10 МиГ-31К на опытно-боевом дежурстве в Южном военном округе с 1 декабря 2017 года"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru31",
+              "около 24 МиГ-31К по состоянию на 2026 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Air-launched hypersonic missile carrier",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "MiG-31K Kinzhal carrier",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "Modified MiG-31BM variant able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+            ]
+          ],
+          "note": "Scope statement."
+        },
+        "displayName": {
+          "value": "MiG-31K",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-041": {
+      "tree": "soviet-russian",
+      "from": "mig-31bm-bsm",
+      "to": "mig-31k-i",
+      "value": {
+        "type": "converted_from",
+        "rationale": "The MiG-31K is a modified MiG-31BM able to carry the Kinzhal missile."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Modified MiG-31BM variant able to carry the hypersonic Kh-47M2 Kinzhal ALBM"
+        ]
+      ]
+    }
+  }
+}

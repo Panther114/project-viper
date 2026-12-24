@@ -1,0 +1,256 @@
+{
+  "id": "saab-j29",
+  "sources": {
+    "s29": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Saab_29_Tunnan&oldid=1384849473"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Saab J 29 Tunnan",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "Work on what would become the Tunnan commenced in late 1945."
+        ]
+      ],
+      "note": "Type designation and name."
+    },
+    "role": {
+      "value": "Day fighter / fighter-bomber",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "the first model to enter service being the J 29A fighter, the more capable J 29B and J 29E fighters"
+        ],
+        [
+          "s29",
+          "A 29B – attacker, same aircraft as the J 29B, when serving with attack units"
+        ]
+      ],
+      "note": "Summarises the variant roles."
+    },
+    "summary": {
+      "value": "The J 29 was a swept-wing Swedish jet fighter whose first production aircraft reached F 13 in May 1951. The afterburning J 29F was the final fighter variant and carried Rb 24 Sidewinder missiles from 1963. Swedish J 29s flew combat operations with the United Nations in the Congo.",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "A relatively thin swept wing configuration was adopted"
+        ],
+        [
+          "s29",
+          "During May 1951, Bråvalla Wing (F 13) received the first production aircraft."
+        ],
+        [
+          "s29",
+          "From 1963 onwards, all frontline J 29Fs were equipped with AIM-9 Sidewinder"
+        ],
+        [
+          "s29",
+          "The Tunnan was the first Swedish jet aircraft to see combat."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,060 km/h",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Maximum speed: 1,060 km/h (660 mph, 570 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,100 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Range: 1,100 km (680 mi, 590 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Svenska Flygmotor RM2 turbojet (RM2B afterburning in J 29F)",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "powered by the recently developed de Havilland Ghost turbojet engine"
+        ],
+        [
+          "s29",
+          "Powerplant: 1 × Svenska Flygmotor RM2B centrifugal-flow turbojet engine with afterburning"
+        ]
+      ],
+      "note": "Licence-built Ghost in early marks, afterburning version in the J 29F."
+    },
+    "firstFlight": {
+      "value": "1948-09-01",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "The first flight by a Saab 29 prototype was on 1 September 1948"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "8 inner hardpoints for rocket/missile pylons"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "10",
+      "status": "derived",
+      "evidence": [
+        [
+          "s29",
+          "8 inner hardpoints for rocket/missile pylons"
+        ],
+        [
+          "s29",
+          "2 outer hardpoints for drop tanks or incendiary bombs"
+        ]
+      ],
+      "note": "8 inner rocket/missile hardpoints plus 2 outer stations."
+    },
+    "loadout": {
+      "value": "4× 20 mm Hispano cannon; Rb 24 Sidewinder; rockets; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "4 x 20 mm (0.79 in) akan m/47C (license produced Hispano Mark V) autocannon"
+        ],
+        [
+          "s29",
+          "in Swedish service designated as the rb 24"
+        ],
+        [
+          "s29",
+          "2 outer hardpoints for drop tanks or incendiary bombs"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-7 m²",
+      "status": "estimated",
+      "note": "Estimate from airframe size and shaping; no public measurement exists."
+    },
+    "built": {
+      "value": 661,
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Between 1950 and 1956, 661 Tunnans were completed"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "All Tunnan production, including the S 29C; J 29F airframes were converted from earlier marks",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Sweden",
+        "Austria"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "s29",
+          "Primary users | Swedish Air Force Austrian Air Force"
+        ]
+      ]
+    },
+    "aliases": {
+      "value": [
+        "Flygande tunnan",
+        "Flying Barrel",
+        "J 29F"
+      ],
+      "status": "editorial"
+    }
+  },
+  "placements": {
+    "pl-swedish-air-force-saab-j29": {
+      "tree": "swedish-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "sourced",
+          "evidence": [
+            [
+              "s29",
+              "During May 1951, Bråvalla Wing (F 13) received the first production aircraft."
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J 29A/B/E/F Tunnan",
+          "status": "editorial"
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "s29",
+              "In May 1967, the fighter versions of the Tunnan were retired from combat service"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter / fighter-bomber",
+          "status": "derived",
+          "evidence": [
+            [
+              "s29",
+              "A 29B – attacker, same aircraft as the J 29B"
+            ],
+            [
+              "s29",
+              "J 29B – fighter, 332 built 1953–1955"
+            ]
+          ],
+          "note": "Summarises fighter and attack use."
+        },
+        "operatorVariant": {
+          "value": "J 29A/B/E day fighters and J 29F fighter-bombers",
+          "status": "derived",
+          "evidence": [
+            [
+              "s29",
+              "Five principal variants of the Tunnan were produced"
+            ]
+          ],
+          "note": "Variant summary."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

@@ -38,7 +38,6 @@ export type Relationship = {
   type: RelationshipType
   basis: 'direct' | 'inferred' | 'pending'
   rationale: string
-  sourceIds: string[]
 }
 
 export type RelationshipMap = Record<TechTreeId, Relationship[]>

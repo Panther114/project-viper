@@ -1,0 +1,388 @@
+{
+  "id": "rf-4e",
+  "sources": {
+    "f4v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_McDonnell_Douglas_F-4_Phantom_II_variants&oldid=1389533126"
+    },
+    "f4": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II&oldid=1392055292"
+    },
+    "f4x": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-4_Phantom_II_non-U.S._operators&oldid=1390249163"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas RF-4E Phantom II",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Unarmed reconnaissance version for export only."
+        ]
+      ],
+      "note": "Maker, designation and name combined."
+    },
+    "builtScope": {
+      "value": "All RF-4E export aircraft",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Unarmed reconnaissance version for export only."
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The RF-4E was the unarmed export reconnaissance version of the Phantom, based on the F-4E airframe. It first flew in September 1970 and was delivered to West Germany in January 1971; many customers later retrofitted it to carry weapons.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4v",
+          "Unarmed reconnaissance version for export only. Retrofitted to carry weapons by most customers."
+        ],
+        [
+          "f4",
+          "The RF-4E first flew on 15 September 1970, and the West Germans took delivery of their first four aircraft at Bremgarten AB on 20 January 1971."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "Crew: 2"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "About Mach 2.2",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "Maximum speed: Mach 2.23"
+        ]
+      ],
+      "note": "F-4E family figure."
+    },
+    "range": {
+      "value": "About 2,700 km ferry",
+      "status": "estimated",
+      "note": "F-4E figure; no variant-specific value was found.",
+      "evidence": [
+        [
+          "f4",
+          "Ferry range: 1,457 nmi (1,677 mi, 2,699 km)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× General Electric J79-GE-17",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "using the latest F-4E airframe and more-powerful engines."
+        ],
+        [
+          "f4v",
+          "J79-GE-17 engines with 17,900 lbf (80 kN) of afterburner thrust each."
+        ]
+      ],
+      "note": "F-4E-family engines."
+    },
+    "firstFlight": {
+      "value": "1970-09-15",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4",
+          "The RF-4E first flew on 15 September 1970"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay: missiles are carried semi-recessed and other stores on external hardpoints."
+    },
+    "externalSlots": {
+      "value": "9",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "weapons on nine external hardpoints"
+        ]
+      ],
+      "note": "Common F-4 station layout."
+    },
+    "loadout": {
+      "value": "Reconnaissance cameras and sensors; delivered unarmed",
+      "status": "derived",
+      "evidence": [
+        [
+          "f4x",
+          "equipped with four cameras with the ability to cover 180 degrees."
+        ],
+        [
+          "f4v",
+          "Unarmed reconnaissance version for export only."
+        ]
+      ],
+      "note": "Some operators later added weapons."
+    },
+    "rcsEstimate": {
+      "value": "8-16 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 149,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f4v",
+          "Peace Trout program; 149 built."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Germany",
+        "Japan",
+        "Israel",
+        "Iran",
+        "Greece",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "RF-4E 1971 to 1994"
+        ],
+        [
+          "f4",
+          "RF-4E 1974 to 2020"
+        ],
+        [
+          "f4",
+          "RF-4E 1971 to 2004"
+        ],
+        [
+          "f4",
+          "U.S. delivered 225 F-4D, F-4E, and RF-4E Phantoms to Iran"
+        ],
+        [
+          "f4",
+          "Hellenic Air Force (RF-4E 1978 to 2017)"
+        ],
+        [
+          "f4",
+          "Turkish Air Force (RF-4E 1980 to 2015)"
+        ]
+      ],
+      "note": "Operators of the RF-4E."
+    }
+  },
+  "placements": {
+    "pl-german-air-force-f-4-series": {
+      "tree": "german-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1971 to 1994"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1971 to 1994"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "The RF-4Es were employed as a day/night reconnaissance aircraft"
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "German tactical reconnaissance Phantom",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "The West German RF-4E was equipped similarly to the RF-4Cs"
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "RF-4E Phantom II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-japanese-air-self-defense-force-f-4-series-2": {
+      "tree": "japanese-air-self-defense-force",
+      "fields": {
+        "entryYear": {
+          "value": 1974,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1974 to 2020"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1974 to 2020"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "14 unarmed reconnaissance RF-4Es were imported."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "Purpose-built, unarmed JASDF tactical-reconnaissance Phantom",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "14 unarmed reconnaissance RF-4Es were imported."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "displayName": {
+          "value": "RF-4E Phantom II",
+          "status": "editorial"
+        }
+      }
+    },
+    "pl-israeli-air-force-rf-4e": {
+      "tree": "israeli-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1971,
+          "status": "derived",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1971 to 2004"
+            ],
+            [
+              "f4",
+              "were delivered in 1969 under the \"Peace Echo I\" program."
+            ]
+          ],
+          "note": "The service list gives 1971; the same article also says first RF-4Es were delivered in 1969."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f4",
+              "RF-4E 1971 to 2004"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "the RF-4E was called the Orev (Raven)"
+            ],
+            [
+              "f4v",
+              "Unarmed reconnaissance version for export only."
+            ]
+          ],
+          "note": "Role wording condensed."
+        },
+        "operatorVariant": {
+          "value": "RF-4E Orev",
+          "status": "derived",
+          "evidence": [
+            [
+              "f4x",
+              "the RF-4E was called the Orev (Raven)"
+            ]
+          ],
+          "note": "Hebrew name added."
+        },
+        "displayName": {
+          "value": "RF-4E Orev",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-israeli-air-force-rf-4e": {
+      "tree": "israeli-air-force",
+      "from": "f-4e",
+      "to": "rf-4e",
+      "value": {
+        "type": "derived_from",
+        "rationale": "The RF-4E is a reconnaissance development of the F-4E airframe."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "f4",
+          "and the latter an F-4E based equivalent"
+        ]
+      ],
+      "note": "Inferred from the quoted statements."
+    }
+  }
+}

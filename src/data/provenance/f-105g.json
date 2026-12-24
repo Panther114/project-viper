@@ -1,0 +1,252 @@
+{
+  "id": "f-105g",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Republic_F-105_Thunderchief&oldid=1391022995"
+    },
+    "ww": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Wild_Weasel&oldid=1382409679"
+    },
+    "m": {
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196044/republic-f-105g-thunderchief"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Republic F-105G Thunderchief Wild Weasel",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "REPUBLIC F-105G THUNDERCHIEF"
+        ],
+        [
+          "m",
+          "In 1972 the aircraft was modified to the improved F-105G \"Wild Weasel\" configuration."
+        ]
+      ],
+      "note": "Name composed from the museum title and mission name."
+    },
+    "role": {
+      "value": "Two-seat Wild Weasel / suppression of enemy air defenses (SEAD) aircraft",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Two-seat Wild Weasel, improved version of the EF-105F."
+        ],
+        [
+          "w",
+          "the two-seat F-105F and F-105G Wild Weasel variants became the first dedicated SEAD platforms"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F-105G was the improved two-seat Wild Weasel conversion of the F-105F, with upgraded radar homing and warning equipment and AN/ALQ-105 jamming equipment in underside blisters. It suppressed enemy surface-to-air missile sites over Vietnam. Conversion from the earlier EF-105F standard began in late 1967.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "upgraded Radar Homing and Warning (RHAW) system"
+        ],
+        [
+          "w",
+          "AN/ALQ-105 electronic countermeasures were permanently installed in two long blisters"
+        ],
+        [
+          "w",
+          "In the fall of 1967, EF-105Fs began to be upgraded to the definitive Wild Weasel Thunderchief, the F-105G."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Two-seat Wild Weasel, improved version of the EF-105F."
+        ]
+      ],
+      "note": "Two-seat conversion."
+    },
+    "speed": {
+      "value": "About Mach 2 (at altitude)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Maximum speed: 1,386 mph"
+        ]
+      ],
+      "note": "Museum maximum 1,386 mph, which corresponds to about Mach 2.1 at altitude."
+    },
+    "range": {
+      "value": "About 2,400 km (1,500 mi)",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Range: 1,500 miles"
+        ]
+      ],
+      "note": "Museum range figure converted from miles."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J75-P-19W",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m",
+          "Engine: One Pratt & Whitney J75-P-19W of 26,500 lbs. thrust"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1967",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "In the fall of 1967, EF-105Fs began to be upgraded to the definitive Wild Weasel Thunderchief, the F-105G."
+        ]
+      ],
+      "note": "Year conversion of EF-105F airframes to F-105G standard began; no distinct first-flight date is documented. Quote audit: firstFlight 1967 is the F-105G conversion start, not a first flight."
+    },
+    "internalSlots": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "plus an internal bomb bay with a capacity"
+        ]
+      ],
+      "note": "Internal bomb bay inherited from the F-105 airframe."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 5 total: 4 × under-wing, 1 × centerline pylon stations"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1 Vulcan; AGM-45 Shrike; AGM-78 Standard ARM; conventional bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "m",
+          "Armament: One M61 20mm Vulcan cannon and over 12,000 lbs. of ordnance"
+        ],
+        [
+          "w",
+          "AGM-45 Shrike anti-radiation missiles"
+        ]
+      ],
+      "note": "Standard ARM carriage is the documented Wild Weasel armament; the quoted lines cover cannon and Shrike."
+    },
+    "built": {
+      "value": 61,
+      "status": "sourced",
+      "evidence": [
+        [
+          "ww",
+          "61 F-105F units were upgraded to F-105G"
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F-105F airframes upgraded to F-105G",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "served with the United States Air Force from 1958 to 1984"
+        ]
+      ],
+      "note": "The F-105 served only with U.S. services."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "8-16 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f-105g": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1967,
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In the fall of 1967, EF-105Fs began to be upgraded"
+            ]
+          ],
+          "note": "Upgrades to F-105G began in the fall of 1967."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "flew at the F-105 retirement at Hill Air Force Base, Utah on 4 June 1983"
+            ]
+          ],
+          "note": "F-105 retirement ceremony in 1983."
+        },
+        "operatorRole": {
+          "value": "Two-seat Wild Weasel / suppression of enemy air defenses (SEAD) aircraft",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Two-seat Wild Weasel, improved version of the EF-105F."
+            ],
+            [
+              "w",
+              "dedicated SEAD platforms"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-019": {
+      "tree": "united-states",
+      "from": "f-105bdf",
+      "to": "f-105g",
+      "value": {
+        "type": "converted_from",
+        "rationale": "F-105G aircraft were converted from two-seat F-105F airframes of the Thunderchief family."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "ww",
+          "61 F-105F units were upgraded to F-105G"
+        ],
+        [
+          "w",
+          "Two-seat trainer version of F-105D with lengthened forward fuselage."
+        ]
+      ],
+      "note": "Inferred from the quoted statement."
+    }
+  }
+}

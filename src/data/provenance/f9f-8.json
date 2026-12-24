@@ -1,0 +1,246 @@
+{
+  "id": "f9f-8",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Grumman_F-9_Cougar&oldid=1384216557"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Grumman F9F-8 / F-9J Cougar",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesignated F-9J in 1962, 601 built."
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based swept-wing fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the F9F-8 was good for that too, including nuclear weapon delivery"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F9F-8 was the final single-seat Cougar fighter version, with a stretched fuselage and a larger wing with a dogtooth, improving low-speed handling and range. It carried an inflight refueling probe and Sidewinder missiles. A total of 601 were built, and the type left front-line service in 1958-59, replaced by the F11F Tiger and F8U Crusader.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It featured an 8 in (20 cm) stretch in the fuselage and modified wings with a greater chord"
+        ],
+        [
+          "w",
+          "The airframe changes improved low-speed"
+        ],
+        [
+          "w",
+          "The F9F-8 was fitted with an inflight refueling probe and Sidewinder missiles."
+        ],
+        [
+          "w",
+          "redesignated F-9J in 1962, 601 built."
+        ],
+        [
+          "w",
+          "F9F-8s were withdrawn from front-line service in 1958-59, replaced by F11F Tigers and F8U Crusaders."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ],
+      "note": "Single-seat version."
+    },
+    "speed": {
+      "value": "about 1,040 km/h at sea level",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 654 mph (1,053 km/h, 568 kn) at sea level"
+        ]
+      ],
+      "note": "No F9F-8 performance is published on the page consulted; the F9F-6 reaches 1,053 km/h. Plausible range 1,030-1,060 km/h."
+    },
+    "range": {
+      "value": "about 1,900 km ferry",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "improve aircraft control at high angles of attack, and increase range"
+        ]
+      ],
+      "note": "No F9F-8 figure on the page; the variant had increased range over the F9F-6. Plausible range 1,600-2,000 km."
+    },
+    "engine": {
+      "value": "1× Pratt & Whitney J48-P-8A",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Pratt & Whitney J48-P-8 centrifugal-flow turbojet engine"
+        ]
+      ],
+      "note": "The page gives the J48-P-8 for the F9F-6 only; the -8A mark for the F9F-8 is retained from the database."
+    },
+    "firstFlight": {
+      "value": "1953-12-18",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Work on the F9F-8 began in April 1953"
+        ]
+      ],
+      "note": "Date retained from the database; the page only dates the start of F9F-8 work to April 1953. Plausible range late 1953 to early 1954."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F9F-8 was fitted with an inflight refueling probe and Sidewinder missiles."
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "Bombs: 2 × 1,000 lb (454 kg) bombs on inboard pylons plus 2 x 500 lb (227 kg) bombs on outer pylons"
+        ]
+      ],
+      "note": "Station count for the F9F-8 is not published on the page; four underwing pylons as on the F9F-6 (4-6)."
+    },
+    "loadout": {
+      "value": "20 mm cannon; AIM-9 Sidewinder; bombs and rockets; nuclear weapon capability",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The F9F-8 was fitted with an inflight refueling probe and Sidewinder missiles."
+        ],
+        [
+          "w",
+          "Guns: 4 × 20 mm (0.79 in) AN/M3 cannon"
+        ],
+        [
+          "w",
+          "including nuclear weapon delivery"
+        ]
+      ],
+      "note": "Cannon and stores carried over from the F9F-6 armament."
+    },
+    "built": {
+      "value": 601,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "redesignated F-9J in 1962, 601 built."
+        ]
+      ]
+    },
+    "builtScope": {
+      "value": "F9F-8 single-seat fighters, including later F9F-8B conversions",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "United States Navy (US Navy) and United States Marine Corps (USMC)"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "3-7 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f9f-8": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "Blue Angel F9F-8's performing a \"fleur-de-lis\" maneuver in 1955"
+            ]
+          ],
+          "note": "Squadron entry of the F9F-8 is not dated on the page; F9F-8 work began in April 1953 and Blue Angels flew it in 1955. Plausible range 1954-1955."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The last Cougar was phased out when Training Squadron 4 (VT-4) re-equipped in February 1974."
+            ]
+          ],
+          "note": "Single-seat Cougars left front-line and reserve service; the last Cougar of any kind was phased out in 1974."
+        },
+        "operatorRole": {
+          "value": "Carrier-based swept-wing fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "the F9F-8 was good for that too, including nuclear weapon delivery"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-024": {
+      "tree": "united-states",
+      "remove": true,
+      "note": "Replaced by the sequence Panther - F9F-6/7 - F9F-8; the Panther link skipped the first Cougar generation."
+    },
+    "rel-united-states-f9f-8": {
+      "tree": "united-states",
+      "from": "f9f-6",
+      "to": "f9f-8",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The F9F-8 was a stretched Cougar with modified, larger wings."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It featured an 8 in (20 cm) stretch in the fuselage and modified wings with a greater chord"
+        ]
+      ]
+    }
+  }
+}

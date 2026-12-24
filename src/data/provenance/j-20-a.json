@@ -1,0 +1,274 @@
+{
+  "id": "j-20-a",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-20&oldid=1392982441"
+    }
+  },
+  "fields": {
+    "maker": {
+      "value": "Chengdu Aircraft Corporation",
+      "status": "editorial"
+    },
+    "name": {
+      "value": "J-20",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Chengdu J-20 Mighty Dragon",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Chengdu J-20"
+        ],
+        [
+          "w",
+          "lit. 'Mighty Dragon'"
+        ]
+      ],
+      "note": "Designation and popular name."
+    },
+    "role": {
+      "value": "Stealth air-superiority / multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-20 is designed as an air superiority fighter with precision strike capability."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-20 is a twin-engine stealth fighter designed for air superiority with precision strike capability. It first flew on 11 January 2011 and entered service in March 2017, with the first combat unit formed in February 2018. Early aircraft used a Russian AL-31 engine variant, and from 2019 the type was powered by the Shenyang WS-10C.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "twin-engine all-weather stealth fighter"
+        ],
+        [
+          "w",
+          "The J-20 is designed as an air superiority fighter with precision strike capability."
+        ],
+        [
+          "w",
+          "the aircraft made its maiden flight on 11 January 2011"
+        ],
+        [
+          "w",
+          "The aircraft entered service in March 2017 with the first J-20 combat unit formed in February 2018"
+        ],
+        [
+          "w",
+          "on entering service in 2017, the fighter aircraft was powered by an improved Lyulka-Saturn AL-31 variant"
+        ],
+        [
+          "w",
+          "From 2019, the J-20 was powered by the Shenyang WS-10 (the WS-10C model)"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: one (pilot)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.0 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 2.0, 2,130 km/h (1,320 mph) at altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "5,500 km range with two external fuel tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 5,500 km (3,400 mi, 3,000 nmi) with 2 external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Shenyang WS-10C afterburning turbofans (early aircraft: Saturn AL-31FM2)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "From 2019, the J-20 was powered by the Shenyang WS-10 (the WS-10C model)"
+        ],
+        [
+          "w",
+          "reportedly the AL-31FM2 developed by Salyut"
+        ]
+      ],
+      "note": "Engine changed during production."
+    },
+    "firstFlight": {
+      "value": "2011-01-11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the aircraft made its maiden flight on 11 January 2011"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "3 bays",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The main weapon bay is capable of housing"
+        ],
+        [
+          "w",
+          "while the two smaller lateral weapon bays behind the air inlets are intended for short-range AAMs (PL-10)"
+        ]
+      ],
+      "note": "One main bay and two lateral short-range missile bays."
+    },
+    "externalSlots": {
+      "value": "4 optional wing hardpoints (non-stealth carriage or fuel tanks)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The wings include four hardpoints for auxiliary fuel tanks"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "PL-10 short-range and PL-15 long-range air-to-air missiles; precision-guided bombs; external tanks or missiles when signature is not critical",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "(PGM; LS-6/50, LS-6/100, FT-7, CM-506 kg, etc.)"
+        ],
+        [
+          "w",
+          "intended for short-range AAMs (PL-10)"
+        ],
+        [
+          "w",
+          "The J-20 can carry eight PL-15 missiles externally"
+        ]
+      ],
+      "note": "Condensed from the armament description."
+    },
+    "rcsEstimate": {
+      "value": "0.01-0.3 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 450,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "In mid-2026, around 500 J-20 aircraft had been produced and delivered to the PLAAF."
+        ]
+      ],
+      "note": "About 500 J-20 aircraft of all variants had been delivered by mid-2026; the baseline share is estimated at 420-480 after allowing for J-20A and J-20S."
+    },
+    "builtScope": {
+      "value": "single-seat J-20 before the J-20A",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "developed by China's Chengdu Aircraft Corporation between 2011 and 2018 for the People's Liberation Army Air Force"
+        ]
+      ],
+      "note": "Developed for and operated only by the Chinese air force."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-20-a": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2017,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The aircraft entered service in March 2017"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In mid-2026, around 500 J-20 aircraft had been produced and delivered to the PLAAF."
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted service statements."
+        },
+        "operatorRole": {
+          "value": "Stealth air-superiority fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The J-20 is designed as an air superiority fighter"
+            ],
+            [
+              "w",
+              "stealth fighter developed by China"
+            ]
+          ],
+          "note": "Primary design role of a low-observable type."
+        },
+        "operatorVariant": {
+          "value": "Initial J-20; entered service in March 2017 and combat units in February 2018",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The aircraft entered service in March 2017 with the first J-20 combat unit formed in February 2018"
+            ]
+          ]
+        },
+        "displayName": {
+          "value": "J-20",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-022": {
+      "tree": "plaaf",
+      "from": "j-11b-bs",
+      "to": "j-20-a",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the J-11 heavy air-superiority fighter to the J-20 in the same role."
+      },
+      "status": "editorial"
+    }
+  }
+}

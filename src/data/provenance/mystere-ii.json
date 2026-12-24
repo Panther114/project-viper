@@ -1,0 +1,237 @@
+{
+  "id": "mystere-ii",
+  "sources": {
+    "my2": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Myst%C3%A8re&oldid=1368362544"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "my2",
+          "The Dassault MD.452 Mystère is a 1950s French fighter-bomber."
+        ]
+      ],
+      "note": "Manufacturer and designation combined.",
+      "value": "Dassault M.D.452 Mystère IIC"
+    },
+    "role": {
+      "value": "Swept-wing fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "The Dassault MD.452 Mystère is a 1950s French fighter-bomber."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mystère IIC was a swept-wing development of the Ouragan and the production form of the Mystère II. The French Air Force received 150 production aircraft with the Atar 101D turbojet and twin 30 mm cannon from 1954. It was an interim type, superseded by the Mystère IVA, and continued in training until 1963.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "It was a straightforward development of the successful Dassault Ouragan."
+        ],
+        [
+          "my2",
+          "The French Air Force ordered 150 Mystère IICs"
+        ],
+        [
+          "my2",
+          "The production aircraft featured the twin 30 mm (1.181 in) DEFA cannon, an Atar 101D turbojet"
+        ],
+        [
+          "my2",
+          "The Mystère IIC was very much an interim type, though it did persist in the training role until 1963."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,060 km/h maximum (Mach 0.87)",
+      "status": "derived",
+      "evidence": [
+        [
+          "my2",
+          "Maximum speed: 1,060 km/h"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "885 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "Range: 885 km (550 mi, 478 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 101D turbojet",
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "Powerplant: 1 × SNECMA Atar 101D axial flow turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1951-02-23",
+      "status": "estimated",
+      "note": "Date of the first Mystère I prototype flight as previously recorded; not found in the sources consulted. The first IIC production aircraft flew in June 1954.",
+      "evidence": [
+        [
+          "my2",
+          "with the first production machine flying in June 1954"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "my2",
+          "The production aircraft featured the twin 30 mm (1.181 in) DEFA cannon"
+        ]
+      ],
+      "note": "No internal weapon bay is listed; stores are carried externally."
+    },
+    "externalSlots": {
+      "value": "4",
+      "status": "estimated",
+      "note": "External stores details are not published for the IIC; estimated as four underwing stations."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "my2",
+          "The production aircraft featured the twin 30 mm (1.181 in) DEFA cannon"
+        ],
+        [
+          "my2",
+          "is a 1950s French fighter-bomber"
+        ]
+      ],
+      "note": "Cannon documented; external stores estimated from the fighter-bomber role."
+    },
+    "rcsEstimate": {
+      "value": "4-9 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from the size and unshaped subsonic or early supersonic airframe."
+    },
+    "builtScope": {
+      "value": "Production Mystère IIC",
+      "status": "editorial"
+    },
+    "built": {
+      "value": 150,
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "The standard production aircraft for the French Air Force, with 150 delivered from June 1954."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "There were no foreign buyers for the Mystère II."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mystere-ii": {
+      "tree": "french-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1954,
+          "status": "sourced",
+          "evidence": [
+            [
+              "my2",
+              "with the first production machine flying in June 1954, being delivered in October of that year"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my2",
+              "it did persist in the training role until 1963"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Day fighter",
+          "status": "estimated",
+          "note": "The sources consulted call the family a fighter-bomber; day-fighter use of the French IIC is not directly quoted."
+        },
+        "operatorVariant": {
+          "value": "French Mystère II production fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "my2",
+              "The standard production aircraft for the French Air Force, with 150 delivered from June 1954."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-002": {
+      "tree": "french-air-force",
+      "from": "mistral-se535",
+      "to": "mystere-ii",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the Mistral to the swept-wing Mystère IIC."
+      },
+      "status": "editorial"
+    },
+    "rel-french-air-force-003": {
+      "tree": "french-air-force",
+      "from": "ouragan",
+      "to": "mystere-ii",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The Mystère II was a swept-wing development of the Ouragan."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "my2",
+          "It was a straightforward development of the successful Dassault Ouragan."
+        ]
+      ]
+    }
+  }
+}

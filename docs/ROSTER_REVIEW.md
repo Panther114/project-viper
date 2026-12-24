@@ -438,25 +438,8 @@ The following proposals from the `missing-relationship` entries of `tree-merged.
 
 Other `missing-relationship` proposals in `tree-merged.json` target already placed endpoints or identity-split work tracked outside the addition/exclusion roster; they remain in the audit packet for the relationship pass and are not merged into `coverage-candidates.json`.
 
-## Merge Script
+## Disposition
 
-`scripts/review-roster.cjs` merges the recommendations above into `src/data/coverage-candidates.json`.
-
-```text
-node scripts/review-roster.cjs            # dry run, validates and prints summary
-node scripts/review-roster.cjs --apply    # writes src/data/coverage-candidates.json
-```
-
-Optional path overrides exist for testing (`--coverage`, `--tree-merged`, `--rel-adds`). The script validates that every one of the 165 `missing-aircraft` and `exclude-candidate` proposals is mapped exactly once to a roster target, validates the 5 `rel-adds.json` entries as read-only input, validates ledger schema and unique ids, and aborts before writing on mismatch.
-
-Merge behavior:
-
-- Existing candidates with disposition `placed`, `excluded` or `superseded` are preserved byte-for-byte; a recommendation that differs is reported as a conflict rather than applied.
-- Existing `unresolved` candidates matched by explicit id receive the review recommendation (remaining `unresolved` for include/verify items or becoming `excluded` for exclusion items), with updated rationale and notes; their ids, labels, `evidenceClaimIds` arrays and `reviewStatus` are preserved.
-- New ledger candidates are created only where no existing candidate matches by id or by `treeId` + normalized label: `cov-united-states-f3h-2n-f-3c`, `cov-indian-air-force-vampire-pr55`, `cov-royal-canadian-air-force-p-51-mustang-mk-iv`, `cov-royal-canadian-air-force-ef-101b-cf-100-ecm` and `cov-republic-of-korea-air-force-rf-16`. They use the existing candidate schema (`id`, `treeId`, `label`, `disposition`, `rationale`, empty `evidenceClaimIds`, `reviewStatus: "researched"`, `notes`).
-- Duplicate proposals that share a ledger target are grouped, and existing candidates with the same tree/label key are reused rather than duplicated. Existing candidates are never deleted; final ids are checked for uniqueness and candidates are sorted by id as in the current ledger.
-- Top-level `schemaVersion` and `asOf` are preserved.
-- The four scope questions are reported with the current state of their candidate ids and are not written; existing placed decisions remain intact.
-- No evidence claim ids are created or modified.
-
-At the review snapshot, the script's dry-run against a copied ledger mapped 165 proposals to 153 targets, created 5 candidates, updated 144 unresolved candidates, preserved 8 decided candidates and reported 4 preserved conflicts where concurrent work had already placed items (the French F-86K correction, the JASDF F-4EJ/RF-4E identity splits and the ROKAF F-4D/F-4E identity split). Re-running `--apply` on the merged copy produced an identical file.
+Every proposal was subsequently adjudicated against sources. The result of each
+is recorded in `src/data/coverage-candidates.json`, which takes precedence over
+the recommendations above.

@@ -1,0 +1,289 @@
+{
+  "id": "j-10a-as",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Chengdu_J-10&oldid=1393105548"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10A: Single seat variant."
+        ],
+        [
+          "w",
+          "J-10S: Tandem-seated trainer variant of J-10A."
+        ]
+      ],
+      "note": "Designation combined from the variant list.",
+      "value": "Chengdu J-10A and J-10AS Vigorous Dragon"
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-engine, multirole combat aircraft using a delta wing and canard design"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The J-10A is the first single-seat production version of the J-10, a single-engine multirole fighter with a delta wing and canards. It is powered by the Russian AL-31FN and was delivered to training units from 2003. A tandem-seat trainer variant was also produced.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "single-engine, multirole combat aircraft using a delta wing and canard design"
+        ],
+        [
+          "w",
+          "J-10A: Single seat variant."
+        ],
+        [
+          "w",
+          "The J-10A entered production with the Russian Salyut AL-31FN."
+        ],
+        [
+          "w",
+          "The first J-10 was delivered to PLA training units in 2003."
+        ],
+        [
+          "w",
+          "J-10S: Tandem-seated trainer variant of J-10A."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1 or 2",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "J-10A: Single seat variant."
+        ],
+        [
+          "w",
+          "J-10S: Tandem-seated trainer variant of J-10A."
+        ]
+      ],
+      "note": "Single-seat J-10A and tandem-seat J-10S."
+    },
+    "speed": {
+      "value": "Mach 1.8 maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.8"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,850 km range; 2,950 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,850 km (1,150 mi, 1,000 nmi)"
+        ],
+        [
+          "w",
+          "Ferry range: 2,950 km"
+        ]
+      ],
+      "note": "Figures are given for the J-10 type specification and applied to this variant."
+    },
+    "engine": {
+      "value": "1× Saturn AL-31FN afterburning turbofan",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The J-10A entered production with the Russian Salyut AL-31FN."
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1998-03-23",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Lei Qiang flew the first flight on 23 March 1998"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total (6 × under-wing, 2 × under-intake and 3 × under-fuselage)"
+        ]
+      ],
+      "note": "The hardpoint listing covers external stations only."
+    },
+    "externalSlots": {
+      "value": "11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 11 in total"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm cannon; PL-8 and PL-12 air-to-air missiles; KD-88 and anti-radiation missiles; guided and unguided bombs; rockets; targeting pods; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× Gryazev-Shipunov GSh-23"
+        ],
+        [
+          "w",
+          "PL-12 BVR air-to-air missile"
+        ],
+        [
+          "w",
+          "KD-88 standoff land attack missile"
+        ],
+        [
+          "w",
+          "Rockets: 90 mm (3.5 in) unguided rocket pods"
+        ],
+        [
+          "w",
+          "K/JDC01A targeting pod (on J-10A)"
+        ]
+      ],
+      "note": "Condensed from the type armament list, excluding weapons marked as J-10C only."
+    },
+    "rcsEstimate": {
+      "value": "3-7 m²",
+      "status": "estimated",
+      "note": "No public radar cross-section measurement exists; the figure is a rough comparison based on size and shaping."
+    },
+    "built": {
+      "value": 313,
+      "status": "estimated",
+      "evidence": [
+        [
+          "w",
+          "236 J-10A"
+        ],
+        [
+          "w",
+          "77 J-10S"
+        ]
+      ],
+      "note": "Open-source count of 236 J-10A and 77 J-10S in PLAAF service in 2023. Losses and naval airframes are not included; plausible total 310-350."
+    },
+    "builtScope": {
+      "value": "J-10A and J-10S; estimate from in-service counts",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "China"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "People's Liberation Army Air Force (as of 2023"
+        ]
+      ],
+      "note": "Single operator of this standard."
+    }
+  },
+  "placements": {
+    "pl-plaaf-j-10a-as": {
+      "tree": "plaaf",
+      "fields": {
+        "entryYear": {
+          "value": 2003,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The first J-10 was delivered to PLA training units in 2003."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "236 J-10A"
+            ],
+            [
+              "w",
+              "Status | In service |"
+            ]
+          ],
+          "note": "Status as of 2026-07-27, inferred from the quoted current-service statement."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "single-engine, multirole combat aircraft"
+            ]
+          ]
+        },
+        "operatorVariant": {
+          "value": "J-10A/J-10AS",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "J-10A: Single seat variant."
+            ],
+            [
+              "w",
+              "J-10S: Tandem-seated trainer variant of J-10A."
+            ]
+          ],
+          "note": "Variant designations from the source list."
+        },
+        "displayName": {
+          "value": "J-10A/AS",
+          "status": "editorial"
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-plaaf-011": {
+      "tree": "plaaf",
+      "from": "j-7e-g",
+      "to": "j-10a-as",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the late J-7 light fighter to the J-10 single-engine multirole fighter."
+      },
+      "status": "editorial"
+    },
+    "rel-plaaf-012": {
+      "tree": "plaaf",
+      "from": "j-8ii-family",
+      "to": "j-10a-as",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Progression from the J-8II interceptor generation to the J-10 multirole generation."
+      },
+      "status": "editorial"
+    }
+  }
+}

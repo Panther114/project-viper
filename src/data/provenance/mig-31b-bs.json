@@ -1,0 +1,253 @@
+{
+  "id": "mig-31b-bs",
+  "sources": {
+    "m31": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan_MiG-31&oldid=1391544349"
+    },
+    "ru31": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-31&oldid=156656481"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Mikoyan MiG-31B and MiG-31BS",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "MiG-31B (Izdeliye 01B)"
+        ],
+        [
+          "m31",
+          "MiG-31BS (Izdeliye 01BS)"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Improved long-range heavy interceptor",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Second production batch with upgraded avionics"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The MiG-31B was a production version with upgraded avionics, an in-flight refuelling probe and R-33S missiles, introduced in 1990 after the original radar was compromised. MiG-31BS is the designation for MiG-31DZ aircraft converted to the B standard. A final batch of 69 MiG-31B was produced from 1990 to 1994.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Second production batch with upgraded avionics and in-flight refueling probe introduced in 1990"
+        ],
+        [
+          "m31",
+          "integration of improved R-33S missiles"
+        ],
+        [
+          "m31",
+          "Designation applied to type 01DZ when converted to MiG-31B standard"
+        ],
+        [
+          "m31",
+          "The final batch of 69 MiG-31B aircraft was produced between 1990 and 1994"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Crew: 2 (pilot and weapons systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "3,000 km/h (Mach 2.83) at 21,500 m",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Maximum speed: 3,000 km/h (1,900 mph, 1,600 kn) / Mach 2.83 at 21,500 m"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,000 km with two drop tanks; 5,400 km with one aerial refuelling; 720 km combat radius at Mach 2.35",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Range: 3,000 km (1,900 mi, 1,600 nmi) with 4 × R-33E and 2 drop tanks"
+        ],
+        [
+          "m31",
+          "5,400 km (3,400 mi; 2,900 nmi) with 4 × R-33E and 2 drop tanks with one aerial refueling"
+        ],
+        [
+          "m31",
+          "720 km (450 mi; 390 nmi) at Mach 2.35"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Soloviev D-30F6 afterburning turbofans",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Powerplant: 2 × Soloviev D-30F6 afterburning turbofan engines"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1990",
+      "status": "estimated",
+      "note": "No dated first flight was found; the version was introduced in 1990. Range 1985-1990."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ],
+      "note": "Fuselage missiles are carried in semi-recessed external stations; there is no weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Hardpoints: 4 × semi-recessed under the fuselage and 4 × underwing pylons"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-6-23M cannon; R-33S, R-40 and R-60 missiles; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "1 × 23 mm Gryazev-Shipunov GSh-6-23M rotary cannon with 260 rounds"
+        ],
+        [
+          "m31",
+          "integration of improved R-33S missiles"
+        ],
+        [
+          "ru31",
+          "4 УР малой дальности Р-60"
+        ]
+      ],
+      "note": "R-40 and R-60 follow the family armament."
+    },
+    "rcsEstimate": {
+      "value": "10-20 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude estimate from size and shaping comparison; no public measurement exists."
+    },
+    "built": {
+      "value": 69,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "The final batch of 69 MiG-31B aircraft was produced between 1990 and 1994"
+        ]
+      ],
+      "note": "New-build MiG-31B; BS conversions excluded."
+    },
+    "builtScope": {
+      "value": "New-build MiG-31B",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Soviet Union",
+        "Russia",
+        "Kazakhstan"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m31",
+          "introduced in 1990"
+        ],
+        [
+          "ru31",
+          "9 МиГ-31Б/БС"
+        ],
+        [
+          "ru31",
+          "31 МиГ-31Б/БМ"
+        ]
+      ],
+      "note": "Combined from fleet listings."
+    }
+  },
+  "placements": {
+    "pl-soviet-russian-mig-31b-bs": {
+      "tree": "soviet-russian",
+      "fields": {
+        "entryYear": {
+          "value": 1990,
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru31",
+              "поступил на вооружение в 1990 году"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "sourced",
+          "evidence": [
+            [
+              "ru31",
+              "9 МиГ-31Б/БС и 9 МиГ-31БМ по состоянию на 2026 год"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Improved long-range heavy interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "m31",
+              "Second production batch with upgraded avionics"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-soviet-russian-039": {
+      "tree": "soviet-russian",
+      "from": "mig-31",
+      "to": "mig-31b-bs",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The MiG-31B was the second production version with upgraded avionics and a refuelling probe."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "m31",
+          "Second production batch with upgraded avionics and in-flight refueling probe introduced in 1990"
+        ]
+      ]
+    }
+  }
+}

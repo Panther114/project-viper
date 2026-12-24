@@ -1,0 +1,284 @@
+{
+  "id": "f2h-series",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F2H_Banshee&oldid=1374799728"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell F2H Banshee",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The McDonnell F2H Banshee (company designation McDonnell Model 24) is a single-seat carrier-based jet fighter aircraft"
+        ]
+      ]
+    },
+    "role": {
+      "value": "Carrier-based fighter / fighter-bomber",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "is a single-seat carrier-based jet fighter aircraft"
+        ],
+        [
+          "w",
+          "Single-seat fighter-bomber version, strengthened portside weapons pylon"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The F2H Banshee was a larger and more heavily armed derivative of the FH Phantom and one of the main early jet fighters of the U.S. Navy and Marine Corps. The F2H-2 served as an escort fighter over Korea, and the radar-equipped F2H-3 and F2H-4 provided all-weather fleet defense afterwards. The Royal Canadian Navy acquired second-hand F2H-3s. Production ended in 1953 after 895 aircraft of all versions.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It was a derivative of the earlier FH Phantom, although the resulting aircraft would be considerably larger, more heavily armed"
+        ],
+        [
+          "w",
+          "The F2H-2 initially proved its worth as an escort fighter"
+        ],
+        [
+          "w",
+          "The USN deployed the radar-equipped F2H-3 and F2H-4 for all-weather fleet defense after the Korean War"
+        ],
+        [
+          "w",
+          "the RCN acquired 39 second-hand US Navy F2H-3s"
+        ],
+        [
+          "w",
+          "production of the Banshee was ended following the delivery of 895 aircraft"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "930 km/h at sea level",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 580 mph (930 km/h, 500 kn) at sea level"
+        ]
+      ]
+    },
+    "range": {
+      "value": "1,880 km combat; 2,760 km ferry",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 1,168 mi (1,880 km, 1,015 nmi) on internal fuel"
+        ],
+        [
+          "w",
+          "Ferry range: 1,710 mi (2,760 km, 1,490 nmi) with two 170-gal drop tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Westinghouse J34 (F2H-1: -22; F2H-2/3: -34; F2H-4: -38)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "two 3,000 lbf (1,400 kgf) Westinghouse J34-WE-22 turbojet engines"
+        ],
+        [
+          "w",
+          "Powerplant: 2 × Westinghouse J34-WE-34 turbojet engines"
+        ],
+        [
+          "w",
+          "slightly more powerful Westinghouse J34-WE-38"
+        ]
+      ],
+      "note": "Variant engines combined."
+    },
+    "firstFlight": {
+      "value": "1947-01-11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "On 11 January 1947, the first prototype performed its maiden flight"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "eight underwing weapons pylons"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "8",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "eight underwing weapons pylons for 1,580 lb"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "4× 20 mm Colt Mk 12 cannon; 27 kg rockets; 230 kg bombs; AIM-9 Sidewinder",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "4 × 20 mm (0.787 in) Colt Mk 12 cannon, 220 rounds/gun"
+        ],
+        [
+          "w",
+          "8 × 60 lb (27 kg) High Explosive rockets"
+        ],
+        [
+          "w",
+          "6 × 500 lb (230 kg) bombs"
+        ],
+        [
+          "w",
+          "2 × AIM-9 Sidewinder missiles"
+        ]
+      ]
+    },
+    "built": {
+      "value": 764,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "delivery of 895 aircraft"
+        ],
+        [
+          "w",
+          "Initial production version, 56 built."
+        ],
+        [
+          "w",
+          "Second production version, 308 built."
+        ],
+        [
+          "w",
+          "strengthened portside weapons pylon for 3,230 lb (1,465 kg) Mark 8 nuclear bomb, 25 built."
+        ],
+        [
+          "w",
+          "with APS-19 radar housed in lengthened nose, 14 built."
+        ],
+        [
+          "w",
+          "housing six cameras, 89 built."
+        ]
+      ],
+      "note": "F2H-1 56 + F2H-2 308 + F2H-3 250 + F2H-4 150 (895 less 3 prototypes, 25 F2H-2B, 14 F2H-2N and 89 F2H-2P)."
+    },
+    "builtScope": {
+      "value": "F2H-1, -2, -3 and -4",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United States",
+        "Canada"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was an early jet fighter operated by United States Navy and United States Marine Corps, as well as being the only jet-powered fighter to ever be deployed by the Royal Canadian Na"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement. Indicative order of magnitude only.",
+      "value": "4-9 m²"
+    }
+  },
+  "placements": {
+    "pl-united-states-f2h-series": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1949,
+          "status": "estimated",
+          "evidence": [
+            [
+              "w",
+              "| August 1948 |"
+            ],
+            [
+              "w",
+              "Upon its introduction in late 1948"
+            ]
+          ],
+          "note": "Introduced August 1948 for service evaluation and late 1948 to fleet; first squadron service is placed in 1949. Quote audit: Entry 1949 conflicts with quoted late-1948 introduction."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "Retired | 30 September 1959 USN"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Carrier-based fighter / fighter-bomber",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "is a single-seat carrier-based jet fighter aircraft"
+            ],
+            [
+              "w",
+              "Single-seat fighter-bomber version, strengthened portside weapons pylon"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-united-states-022": {
+      "tree": "united-states",
+      "from": "fh-1",
+      "to": "f2h-series",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F2H was developed as a larger, more heavily armed derivative of the FH Phantom."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "It was a derivative of the earlier FH Phantom"
+        ]
+      ]
+    }
+  }
+}

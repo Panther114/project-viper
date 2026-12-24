@@ -1,0 +1,254 @@
+{
+  "id": "cf-104",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_CF-104_Starfighter&oldid=1389925636"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The Canadair CF-104 Starfighter (CF-111, CL-90) is a modified version of the Lockheed F-104 Starfighter"
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "Canadair CF-104 Starfighter"
+    },
+    "role": {
+      "value": "Strike fighter and reconnaissance aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the CF-104 was optimized for the nuclear strike/reconnaissance role"
+        ]
+      ],
+      "note": "Condensed or inferred from the quoted statement."
+    },
+    "summary": {
+      "value": "The CF-104 was a licence-built Canadian version of the Lockheed F-104 Starfighter, based on the F-104G and built by Canadair. It was optimized for nuclear strike and reconnaissance and was mainly used for low-level work by RCAF squadrons in Europe from 1962. The role later changed to conventional attack, and the CF-18 began replacing it in 1982.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "built in Canada by Canadair under licence."
+        ],
+        [
+          "w",
+          "Based on the F-104G, the CF-104 was optimized for the nuclear strike/reconnaissance role"
+        ],
+        [
+          "w",
+          "The CF-104 entered Canadian service in March 1962."
+        ],
+        [
+          "w",
+          "When the CAF later discontinued the strike/reconnaissance role for conventional attack"
+        ],
+        [
+          "w",
+          "which began to replace the CF-104 in 1982."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1 (CF-104); 2 (CF-104D)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ],
+        [
+          "w",
+          "Two-seat training version for the RCAF."
+        ]
+      ],
+      "note": "Single-seat CF-104; two-seat CF-104D trainer."
+    },
+    "speed": {
+      "value": "1,844 km/h maximum",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 1,146 mph (1,844 km/h, 996 kn)"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,630 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,630 mi (2,630 km, 1,420 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "1× Orenda-built J79-OEL-7",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Orenda J79-OEL-7 afterburning turbojet"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1961-05-26",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 26 May 1961 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "estimated",
+      "note": "F-104 series has no internal weapon bay; the cited page does not say so explicitly."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "estimated",
+      "note": "The F-104G-derived airframe is usually credited with five to seven stations; the cited page gives no count."
+    },
+    "loadout": {
+      "value": "M61A1 cannon (conventional phase); nuclear or Mk 82 bombs; BL755; CRV7; reconnaissance pod",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 1× 20 mm (0.79 in) M61A1 Vulcan cannon"
+        ],
+        [
+          "w",
+          "along with U.S. Mk. 82 Snakeye \"iron\" bombs, British BL755 cluster bombs and Canadian-designed CRV7 rocket pods."
+        ],
+        [
+          "w",
+          "could carry a ventral reconnaissance pod with four Vinten cameras."
+        ]
+      ],
+      "note": "Conventional-phase fit plus reconnaissance pod; nuclear weapons in the strike phase."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 200,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Canadair was selected to manufacture 200 aircraft for the RCAF under licence"
+        ],
+        [
+          "w",
+          "Number built | 200 |"
+        ]
+      ],
+      "note": "Canadair single-seat CF-104s only; Lockheed-built CF-104D trainers excluded."
+    },
+    "builtScope": {
+      "value": "Canadair-built CF-104 (two-seat CF-104D trainers excluded)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Canada",
+        "Denmark",
+        "Norway",
+        "Turkey"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "with most of the remaining aircraft given to Turkey."
+        ],
+        [
+          "w",
+          "examples provided to other air forces, such as Norway and Denmark"
+        ]
+      ],
+      "note": "Canada plus the later recipients of ex-Canadian aircraft."
+    }
+  },
+  "placements": {
+    "pl-royal-canadian-air-force-cf-104": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1962,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "The CF-104 entered Canadian service in March 1962."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "All of the CF-104s were retired from service by the Canadian Forces by 1987"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Fighter, strike, and photo-reconnaissance aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "it was used primarily for low-level strike and reconnaissance by the RCAF."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "CF-104/CF-104D",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Two-seat training version for the RCAF."
+            ]
+          ],
+          "note": "CF-104 and CF-104D."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-canadian-air-force-004": {
+      "tree": "royal-canadian-air-force",
+      "from": "canadair-sabre-rcaf",
+      "to": "cf-104",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The CF-104 was chosen as the replacement for the Sabre in RCAF NATO service."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "the RCAF began to consider a replacement for the Canadair F-86 Sabre series"
+        ]
+      ]
+    }
+  }
+}

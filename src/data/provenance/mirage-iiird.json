@@ -1,0 +1,224 @@
+{
+  "id": "mirage-iiird",
+  "create": true,
+  "sources": {
+    "m3": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=1388228193"
+    },
+    "fm3": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_III&oldid=241758107"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "Dassault Mirage IIIRD",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRD : Single-seat all-weather reconnaissance aircraft for the French Air Force"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "name": {
+      "value": "Mirage IIIRD",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "French IIIRD production",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical photo-reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRD : Single-seat all-weather reconnaissance aircraft for the French Air Force"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage IIIRD was a French reconnaissance version with improved avionics, including an undernose Doppler radar. It could carry infrared linescan, Doppler navigation radar or side-looking airborne radar in an interchangeable pod. Twenty were built.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "equipped with improved avionics, including undernose doppler radar as in the Mirage IIIE"
+        ],
+        [
+          "m3",
+          "Provision to carry infrared linescan, Doppler navigation radar or side looking airborne radar (SLAR) in interchangeable pod. 20 built."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRD : Single-seat all-weather reconnaissance aircraft"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.1 at altitude",
+      "status": "estimated",
+      "note": "No variant-specific figure published; estimated slightly below the Mach 2.2 of the IIIE airframe."
+    },
+    "range": {
+      "value": "1,200 km combat; 3,000 km ferry",
+      "status": "estimated",
+      "note": "No variant-specific figure published; based on IIIE figures (1,200 km combat, 3,335 km ferry)."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "estimated",
+      "note": "Assumed from the IIIE airframe on which the variant is based.",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "These aircraft possessed a Mirage IIIE airframe but were furnished with avionics from the Mirage IIIC variant, along with a purpose-developed camera nose"
+        ],
+        [
+          "m3",
+          "4,000 kg (8,800 lb) of payload on five external hardpoints"
+        ]
+      ],
+      "note": "Same airframe stations as the IIIE."
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement exists; estimated from airframe size, delta planform and untreated intakes of a Mirage-class fighter."
+    },
+    "firstFlight": {
+      "value": "1967",
+      "status": "estimated",
+      "note": "No dated first flight found; range 1964-1968 between the IIIR entry and the IIIRD service date."
+    },
+    "loadout": {
+      "value": "2× 30 mm DEFA cannon; cameras; infrared linescan or side-looking radar pod; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "the aircraft retained the twin DEFA cannons"
+        ],
+        [
+          "m3",
+          "Provision to carry infrared linescan, Doppler navigation radar or side looking airborne radar (SLAR) in interchangeable pod."
+        ]
+      ],
+      "note": "Cannon retained as on the IIIR."
+    },
+    "built": {
+      "value": 20,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m3",
+          "the service later ordered a further 20 Mirage IIIRDs as well"
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "Mirage IIIRD : Single-seat all-weather reconnaissance aircraft for the French Air Force"
+        ]
+      ],
+      "note": "French Air Force variant."
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-iiird": {
+      "tree": "french-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1968,
+          "status": "estimated",
+          "note": "No dated source found for first delivery; range 1967-1969."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "estimated",
+          "note": "French Mirage III retirement is dated 1994.",
+          "evidence": [
+            [
+              "fm3",
+              "France, Armée de l'air française : retiré en 1994"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical photo-reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m3",
+              "Mirage IIIRD : Single-seat all-weather reconnaissance aircraft for the French Air Force"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-mirage-iiird": {
+      "tree": "french-air-force",
+      "from": "mirage-iiir",
+      "to": "mirage-iiird",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The IIIRD followed the IIIR with improved avionics and sensor provision."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "m3",
+          "the service later ordered a further 20 Mirage IIIRDs as well"
+        ],
+        [
+          "m3",
+          "equipped with improved avionics, including undernose doppler radar as in the Mirage IIIE"
+        ]
+      ],
+      "note": "Inferred from the follow-on order of an improved reconnaissance version."
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "id": "harrier-gr1-gr3",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Siddeley_Harrier&oldid=1389216782"
+    },
+    "t": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Hawker_Hunter&oldid=1391873172"
+    },
+    "u": {
+      "url": "https://en.wikipedia.org/w/index.php?title=British_Aerospace_Harrier_II&oldid=1387874951"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Harrier GR.1 and GR.3 variants were ordered by the British government"
+        ]
+      ],
+      "note": "Maker name added.",
+      "value": "Hawker Siddeley Harrier GR.1 and GR.3"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "In RAF service, the Harrier was used in close air support (CAS), reconnaissance, and other ground-attack roles."
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "V/STOL ground-attack and reconnaissance aircraft"
+    },
+    "summary": {
+      "value": "The Harrier GR.1 and GR.3 were the RAF's first-generation V/STOL aircraft, developed from the Hawker Siddeley Kestrel. The GR.1 first flew in December 1967 and entered RAF service in April 1969. They flew close air support, reconnaissance and other ground-attack missions, including from HMS Hermes during the 1982 Falklands War, and the GR.3 introduced the more powerful Pegasus 11 engine.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "being developed directly from the Hawker Siddeley Kestrel prototype aircraft"
+        ],
+        [
+          "w",
+          "The Harrier GR.1 made its first flight on 28 December 1967, and it officially entered service with the RAF on 1 April 1969."
+        ],
+        [
+          "w",
+          "In RAF service, the Harrier was used in close air support (CAS), reconnaissance, and other ground-attack roles."
+        ],
+        [
+          "w",
+          "10 Harrier GR.3s of No. 1 Squadron operated from the aircraft carrier HMS Hermes."
+        ],
+        [
+          "w",
+          "replaced by the more powerful Pegasus 11 during the Harrier GR.1 to GR.3 upgrade process."
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "1,176 km/h at sea level (GR.3)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 635 kn (731 mph, 1,176 km/h) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "670 km combat (GR.3, hi-lo-hi); 3,430 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Combat range: 360 nmi (410 mi, 670 km) ho-lo-hi with 4,400 lb (1,996 kg) payload"
+        ],
+        [
+          "w",
+          "Ferry range: 1,850 nmi (2,130 mi, 3,430 km)"
+        ]
+      ],
+      "note": "Combat figure hi-lo-hi; ferry with drop tanks."
+    },
+    "engine": {
+      "value": "1× Rolls-Royce Pegasus (GR.3: Pegasus 103)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 1 × Rolls-Royce Pegasus 103 vectored-thrust high-bypass turbofan engine"
+        ]
+      ],
+      "note": "GR.1 used earlier Pegasus 6-series engines."
+    },
+    "firstFlight": {
+      "value": "1967-12-28",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "The Harrier GR.1 made its first flight on 28 December 1967"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4× under-wing & 1× under-fuselage pylon stations"
+        ]
+      ],
+      "note": "No weapon bay listed."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4× under-wing & 1× under-fuselage pylon stations"
+        ]
+      ],
+      "note": "4 under-wing plus 1 under-fuselage."
+    },
+    "loadout": {
+      "value": "2× 30 mm ADEN pods; SNEB rocket pods; AIM-9 Sidewinder; iron, BL755 and laser-guided bombs; reconnaissance pod; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 2× 30 mm (1.18 in) ADEN cannon pods under the fuselage"
+        ],
+        [
+          "w",
+          "Rockets: 4× Matra rocket pods with 18× SNEB 68 mm rockets each"
+        ],
+        [
+          "w",
+          "Missiles: 2× AIM-9 Sidewinders Air-to-air missiles"
+        ],
+        [
+          "w",
+          "Bombs: A variety of unguided iron bombs, BL755 cluster bombs or laser-guided bombs"
+        ],
+        [
+          "w",
+          "1× Reconnaissance pod"
+        ]
+      ],
+      "note": "Condensed."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "Engineering estimate pending v1 method review"
+    },
+    "built": {
+      "value": 122,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The RAF ordered 118 of the GR.1/GR.3 series, with the last production aircraft delivery in December 1986. 122 built."
+        ]
+      ],
+      "note": "The source gives 118 ordered and 122 built; 122 is used (range 118-122)."
+    },
+    "builtScope": {
+      "value": "single-seat RAF GR.1/GR.1A/GR.3 production",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "United Kingdom"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "the Harrier GR.1 and GR.3 variants were ordered by the British government for the Roy"
+        ]
+      ],
+      "note": "GR.1/GR.3 served only the United Kingdom."
+    }
+  },
+  "placements": {
+    "pl-royal-air-force-harrier-gr1-gr3": {
+      "tree": "royal-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1969,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "it officially entered service with the RAF on 1 April 1969."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "u",
+              "In 1994, the last of the RAF's first generation Harriers was retired"
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Ground attack / reconnaissance / close air support",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "In RAF service, the Harrier was used in close air support (CAS), reconnaissance, and other ground-attack roles."
+            ]
+          ],
+          "note": "Condensed."
+        },
+        "operatorVariant": {
+          "value": "GR.1 and GR.3",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "the Harrier GR.1 and GR.3 variants were ordered"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-air-force-hunter-to-harrier": {
+      "tree": "royal-air-force",
+      "from": "hunter-fighter",
+      "to": "harrier-gr1-gr3",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The Harrier was one of the types that took over the principal roles of the Hunter in British service."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "t",
+          "the Hunter was replaced in its principal roles by the Lightning, the Hawker Siddeley Harrier and the McDonnell Douglas F-4 Phantom II."
+        ]
+      ]
+    }
+  }
+}

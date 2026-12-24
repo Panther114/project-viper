@@ -1,0 +1,245 @@
+{
+  "id": "f-15e",
+  "sources": {
+    "f15e": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_Douglas_F-15E_Strike_Eagle&oldid=1392155107"
+    },
+    "af15e": {
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104499/f-15e-strike-eagle/"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "value": "McDonnell Douglas F-15E Strike Eagle",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "The McDonnell Douglas (now Boeing) F-15E Strike Eagle is an American all-weather multirole strike fighter"
+        ]
+      ],
+      "note": "Manufacturer and name combined."
+    },
+    "builtScope": {
+      "value": "USAF F-15E only; export derivatives have separate counts",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Dual-role strike fighter and interdiction aircraft",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "the F-15E was designed in the 1980s for long-range, high-speed interdiction"
+        ],
+        [
+          "af15e",
+          "the \"E\" model is a dual-role fighter"
+        ]
+      ],
+      "note": "Role wording condensed."
+    },
+    "summary": {
+      "value": "The F-15E Strike Eagle is a two-seat strike derivative of the Eagle designed for long-range, high-speed interdiction while retaining air-to-air capability. The first aircraft was delivered to operational units in 1988 and it can carry B61 Mod 12 nuclear bombs.",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "derived from the McDonnell Douglas F-15 Eagle"
+        ],
+        [
+          "f15e",
+          "the F-15E was designed in the 1980s for long-range, high-speed interdiction"
+        ],
+        [
+          "f15e",
+          "The F-15E was first delivered to the U.S. Air Force operational units in 1988."
+        ],
+        [
+          "f15e",
+          "able to carry up to five B61 Mod 12 nuclear bombs."
+        ],
+        [
+          "af15e",
+          "the \"E\" model is a dual-role fighter"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2 (pilot, WSO)",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "Crew: 2 (pilot and weapon systems officer)"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 2.5 at high altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "Maximum speed: Mach 2.5, 1,650 mph (2,655 km/h) at high altitude"
+        ]
+      ]
+    },
+    "range": {
+      "value": "3,900 km ferry with conformal and external tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "Ferry range: 2,100 nmi (2,400 mi, 3,900 km) with conformal fuel tanks and three external fuel tanks"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney F100-PW-220 or F100-PW-229",
+      "status": "sourced",
+      "evidence": [
+        [
+          "af15e",
+          "Two Pratt & Whitney F100-PW-220 or 229 turbofan engines with afterburners"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1986-12-11",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "First flight | 11 December 1986;"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ],
+      "note": "No internal weapon bay; carriage is on pylons and conformal tank racks."
+    },
+    "externalSlots": {
+      "value": "17",
+      "status": "estimated",
+      "note": "The source lists four wing pylons, fuselage pylons and conformal tank racks without a total; 11 to 19 stations are plausible depending on how racks are counted.",
+      "evidence": [
+        [
+          "f15e",
+          "Hardpoints: 4 wing pylons, fuselage pylons, bomb racks on CFTs"
+        ]
+      ]
+    },
+    "loadout": {
+      "value": "20 mm M61A1; AIM-9, AIM-120; AGM-65, AGM-130, AGM-154, AGM-158; JDAM, Paveway, SDB; B61 nuclear bombs",
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Guns: 1× 20 mm (0.787 in) M61A1 Vulcan 6-barreled rotary cannon"
+        ],
+        [
+          "f15e",
+          "4× AIM-9 Sidewinder or IRIS-T"
+        ],
+        [
+          "f15e",
+          "8× AIM-120 AMRAAM"
+        ],
+        [
+          "f15e",
+          "6× AGM-65 Maverick"
+        ],
+        [
+          "f15e",
+          "AGM-158 JASSM"
+        ],
+        [
+          "f15e",
+          "able to carry up to five B61 Mod 12 nuclear bombs."
+        ]
+      ],
+      "note": "Condensed from the armament list."
+    },
+    "rcsEstimate": {
+      "value": "15-30 m²",
+      "status": "estimated",
+      "note": "Order-of-magnitude comparison by size and shaping; no official public radar cross-section measurement exists."
+    },
+    "built": {
+      "value": 236,
+      "status": "sourced",
+      "evidence": [
+        [
+          "f15e",
+          "with 236 produced for the USAF through 2001."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "United States"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f15e",
+          "Production continued into the 2000s with 236 produced for the USAF through 2001."
+        ]
+      ],
+      "note": "The record counts USAF F-15E aircraft only; export derivatives are separate variants."
+    }
+  },
+  "placements": {
+    "pl-united-states-f-15e": {
+      "tree": "united-states",
+      "fields": {
+        "entryYear": {
+          "value": 1988,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f15e",
+              "The F-15E was first delivered to the U.S. Air Force operational units in 1988."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "f15e",
+              "the F-15E is USAF's most capable tactical nuclear weapon delivery aircraft"
+            ]
+          ],
+          "note": "The article describes current 2026 use."
+        },
+        "operatorRole": {
+          "value": "Dual-role strike fighter and interdiction aircraft",
+          "status": "derived",
+          "evidence": [
+            [
+              "af15e",
+              "the \"E\" model is a dual-role fighter"
+            ],
+            [
+              "f15e",
+              "long-range, high-speed interdiction"
+            ]
+          ],
+          "note": "Role wording condensed."
+        }
+      }
+    }
+  },
+  "relationships": {}
+}

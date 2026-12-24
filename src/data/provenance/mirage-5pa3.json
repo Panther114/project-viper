@@ -1,0 +1,241 @@
+{
+  "id": "mirage-5pa3",
+  "create": true,
+  "sources": {
+    "m5": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_5&oldid=1391858018"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Mirage 5PA3",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Dassault Mirage 5PA3",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "New-build Mirage 5PA3 for Pakistan",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Maritime strike",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage 5PA3 was a new-built anti-shipping version of the Mirage 5 for Pakistan with the Agave radar and Exocet capability. Twelve were built.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Crew: 1"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "2,350 km/h at 12,000 m",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Maximum speed: 2,350 km/h"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "1,250 km combat (hi-lo-hi); 4,000 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Combat range: 1,250 km (780 mi, 670 nmi) hi-lo-hi profile"
+        ],
+        [
+          "m5",
+          "Ferry range: 4,000 km (2,500 mi, 2,200 nmi)"
+        ]
+      ],
+      "note": "Figures published for the Mirage 5F."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 09C afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Powerplant: 1 × SNECMA Atar 9C afterburning turbojet"
+        ]
+      ],
+      "note": "Engine published for the Mirage 5."
+    },
+    "firstFlight": {
+      "value": "1980",
+      "status": "estimated",
+      "note": "No variant first flight documented; fabrication began in 1979, so the range is 1979-1981.",
+      "evidence": [
+        [
+          "m5",
+          "whose fabrication began in 1979"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "but added two additional pylons, for a total of seven"
+        ]
+      ],
+      "note": "Mirage 5 station count."
+    },
+    "loadout": {
+      "value": "AM39 Exocet anti-ship missiles; 30 mm DEFA cannon; bombs; drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "with the 5PA3s being equipped with the AM-39 Exocet missiles"
+        ],
+        [
+          "m5",
+          "The Mirage 5 retained the IIIE's twin DEFA guns"
+        ],
+        [
+          "m5",
+          "including a variety of bombs, reconnaissance pods or Drop tanks"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, delta planform and untreated intakes."
+    },
+    "built": {
+      "value": 12,
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ]
+    },
+    "operatorCountries": {
+      "value": [
+        "Pakistan"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-pakistan-air-force-mirage-5pa3": {
+      "tree": "pakistan-air-force",
+      "column": "Multirole & strike",
+      "fields": {
+        "entryYear": {
+          "value": 1982,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "later No. 8 Squadron at Masroor in 1982"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Operational",
+          "status": "derived",
+          "evidence": [
+            [
+              "m5",
+              "about 90 Mirage 5EF, 5F, 5PA in different ROSE Configurations are in active service with the PAF"
+            ]
+          ],
+          "note": "Mirage 5 aircraft remain in PAF service; variant-specific numbers are not published."
+        },
+        "operatorRole": {
+          "value": "Maritime strike",
+          "status": "sourced",
+          "evidence": [
+            [
+              "m5",
+              "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-pakistan-air-force-mirage-5pa3": {
+      "tree": "pakistan-air-force",
+      "from": "mirage-5pa2",
+      "to": "mirage-5pa3",
+      "value": {
+        "type": "variant_of",
+        "rationale": "The 5PA3 added anti-shipping capability to the Agave-equipped Mirage 5 line."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "m5",
+          "Mirage 5PA2 : New-build aircraft for Pakistan, fitted with the Agave radar; 18 built."
+        ],
+        [
+          "m5",
+          "Mirage 5PA3 : New-build anti-shipping aircraft for Pakistan, also fitted with the Agave radar and compatible with the Exocet anti-ship missile. 12 built."
+        ]
+      ],
+      "note": "Both are Agave-equipped new-build variants; the 5PA3 is described as also fitted with that radar."
+    }
+  }
+}

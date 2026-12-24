@@ -1,0 +1,238 @@
+{
+  "id": "cf-101",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_CF-101_Voodoo&oldid=1391970424"
+    },
+    "f": {
+      "url": "https://en.wikipedia.org/w/index.php?title=McDonnell_F-101_Voodoo&oldid=1389940116"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The McDonnell CF-101 Voodoo is an all-weather interceptor aircraft"
+        ]
+      ],
+      "note": "CF-101B/F marks.",
+      "value": "McDonnell CF-101B/F Voodoo"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The McDonnell CF-101 Voodoo is an all-weather interceptor aircraft"
+        ]
+      ],
+      "note": "Condensed.",
+      "value": "All-weather interceptor"
+    },
+    "summary": {
+      "value": "The CF-101 Voodoo was an all-weather interceptor built by McDonnell that Canada acquired from the United States after the cancellation of the CF-105 Arrow. It replaced the CF-100 Canuck, with the first aircraft transferred in July 1961. It carried AIM-4 Falcon missiles and, after a 1963 agreement, nuclear AIR-2 Genie rockets, and the fleet was exchanged for replacement airframes between 1970 and 1972.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "They were manufactured by the McDonnell Aircraft Corporation"
+        ],
+        [
+          "w",
+          "CF-101s replaced the obsolete Avro CF-100 Canuck"
+        ],
+        [
+          "w",
+          "After the cancellation of the CF-105 Arrow program in February 1959"
+        ],
+        [
+          "w",
+          "On 24 July 1961, the first two Voodoos were transferred to Canada"
+        ],
+        [
+          "w",
+          "signed an agreement with the United States concerning nuclear arms for Canada on 16 August 1963."
+        ],
+        [
+          "w",
+          "Between 1970 and 1972, Canada traded the 56 survivors of the original CF-101 fleet back to the USAF for 66 replacements"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "2",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Crew: Two"
+        ]
+      ]
+    },
+    "speed": {
+      "value": "Mach 1.72 at altitude",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: Mach 1.72"
+        ]
+      ]
+    },
+    "range": {
+      "value": "2,450 km",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,520 mi (2,450 km, 1,320 nmi)"
+        ]
+      ]
+    },
+    "engine": {
+      "value": "2× Pratt & Whitney J57-P-55",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Powerplant: 2 × Pratt & Whitney J57-P-55 afterburning turbojets"
+        ]
+      ]
+    },
+    "firstFlight": {
+      "value": "1957",
+      "status": "estimated",
+      "note": "The F-101B interceptor variant is generally dated to March 1957; the cited pages do not state the date."
+    },
+    "internalSlots": {
+      "value": "4",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "a new weapons bay using a rotating door that held its four AIM-4 Falcon missiles or two AIR-2 Ge"
+        ]
+      ],
+      "note": "Four missile positions on the rotating door."
+    },
+    "externalSlots": {
+      "value": "2 (drop tanks)",
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "internals plus 2 x optional 450 US gal (370 imp gal; 1,700 L) drop-tanks"
+        ]
+      ],
+      "note": "Two drop-tank stations."
+    },
+    "loadout": {
+      "value": "AIM-4 Falcon missiles; AIR-2A Genie nuclear rockets",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Rockets: two AIR-2A Genie unguided nuclear rockets"
+        ],
+        [
+          "w",
+          "Missiles: Two AIM-4D Falcon heat-seeking air-to-air missiles"
+        ]
+      ],
+      "note": "Falcon variants changed over service."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "8-15 m²"
+    },
+    "built": {
+      "value": 132,
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "Number built | 132 (two batches of 66) |"
+        ]
+      ],
+      "note": "132 airframes supplied to Canada over both batches."
+    },
+    "builtScope": {
+      "value": "airframes supplied to Canada (two batches of 66)",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "Canada"
+      ],
+      "status": "derived",
+      "evidence": [
+        [
+          "f",
+          "The only foreign customer for the F-101B was Canada"
+        ]
+      ],
+      "note": "CF-101 record covers Canadian service."
+    }
+  },
+  "placements": {
+    "pl-royal-canadian-air-force-cf-101": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1961,
+          "status": "sourced",
+          "evidence": [
+            [
+              "w",
+              "On 24 July 1961, the first two Voodoos were transferred to Canada"
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "between 1961 and 1984"
+            ]
+          ],
+          "note": "Front-line service ended 1984."
+        },
+        "operatorRole": {
+          "value": "All-weather fighter-interceptor",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "The McDonnell CF-101 Voodoo is an all-weather interceptor aircraft"
+            ]
+          ],
+          "note": "Condensed."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-canadian-air-force-003": {
+      "tree": "royal-canadian-air-force",
+      "from": "cf-100",
+      "to": "cf-101",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "The CF-101 replaced the CF-100 as the RCAF all-weather interceptor."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "CF-101s replaced the obsolete Avro CF-100 Canuck"
+        ]
+      ]
+    }
+  }
+}

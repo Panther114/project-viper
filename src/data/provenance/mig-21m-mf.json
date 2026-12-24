@@ -1,0 +1,314 @@
+{
+  "id": "mig-21m-mf",
+  "create": true,
+  "fields": {
+    "name": {
+      "value": "MiG-21M/MF",
+      "status": "editorial"
+    },
+    "maker": {
+      "value": "Mikoyan-Gurevich / Hindustan Aeronautics Limited",
+      "status": "editorial"
+    },
+    "aliases": {
+      "value": [
+        "Type 96",
+        "Type 88"
+      ],
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Mikoyan-Gurevich MiG-21M and MiG-21MF",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21",
+          "designed by the Mikoyan-Gurevich Design Bureau in the Soviet Union"
+        ],
+        [
+          "m21v",
+          "Export variant of the MiG-21S with two major differences"
+        ]
+      ],
+      "note": "Design bureau and variant names combined."
+    },
+    "role": {
+      "value": "Multirole fighter",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "on its four pylons"
+        ],
+        [
+          "m21v",
+          "The choice of weapons loads was increased"
+        ]
+      ],
+      "note": "Four-pylon export versions with air and ground weapons."
+    },
+    "summary": {
+      "value": "The MiG-21M was the export version of the MiG-21S with a built-in GSh-23L cannon and the older RP-21MA radar. The MiG-21MF was the export version of the MiG-21SM with the RP-22 radar and R-13-300 engine. Hindustan Aeronautics built 158 MiG-21M as the Type 88.",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "Export variant of the MiG-21S with two major differences"
+        ],
+        [
+          "m21v",
+          "featured a built-in GSh-23L cannon instead of a cannon pod"
+        ],
+        [
+          "m21v",
+          "Export version of the MiG-21SM, with RP-22 radar and R13-300 turbojet."
+        ],
+        [
+          "m21v",
+          "The first Type 88 MiG-21M was delivered to the IAF on 14 February 1973 and the last on 12 November 1981, with a total of 158 built."
+        ]
+      ],
+      "note": "Condensed from quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "Экипаж: 1 человек (кроме двухместных учебных модификаций)"
+        ]
+      ],
+      "note": "Single-seat combat versions."
+    },
+    "speed": {
+      "value": "about Mach 2.05",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21",
+          "/ M2.05 at 13,000 m (43,000 ft)"
+        ]
+      ],
+      "note": "Family figure (MiG-21bis and PFM tables); MiG-21M/MF performance was not separately documented."
+    },
+    "range": {
+      "value": "1,200-1,800 km",
+      "status": "estimated",
+      "note": "Family range with and without drop tanks; no M/MF figure was verified."
+    },
+    "engine": {
+      "value": "MiG-21M: 1× Tumansky R-11F2S-300; MiG-21MF: 1× Tumansky R-13-300",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "он также имел 4 подкрыльевых пилона и такой же двигатель Р-11Ф2С-300"
+        ],
+        [
+          "m21v",
+          "Export version of the MiG-21SM, with RP-22 radar and R13-300 turbojet."
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "firstFlight": {
+      "value": "1968",
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21v",
+          "MiG-21M (1968; Izdeliye 96; NATO \"Fishbed-J\")"
+        ]
+      ],
+      "note": "Variant year of the MiG-21M; no first-flight date was verified."
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "featured a built-in GSh-23L cannon"
+        ]
+      ],
+      "note": "No internal weapon bay is described; all stores are external or pod-mounted."
+    },
+    "externalSlots": {
+      "value": "5",
+      "status": "derived",
+      "evidence": [
+        [
+          "r21",
+          "МиГ-21Р и все последующие модификации имели уже 4 пилона."
+        ],
+        [
+          "m21",
+          "Hardpoints: 5 (4 underwing + 1 ventral, reserved for fuel droptanks)"
+        ]
+      ],
+      "note": "Four underwing pylons and one centreline station."
+    },
+    "loadout": {
+      "value": "1× 23 mm GSh-23L cannon; R-3S missiles (MF also R-60); bombs, rockets, drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "m21v",
+          "featured a built-in GSh-23L cannon instead of a cannon pod"
+        ],
+        [
+          "m21v",
+          "with the addition of the R-60 (NATO: AA-8 \"Aphid\")"
+        ]
+      ],
+      "note": "Combined from variant statements."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Carried over from the related MiG-21S/SM; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 3000,
+      "status": "estimated",
+      "evidence": [
+        [
+          "m21v",
+          "The first Type 88 MiG-21M was delivered to the IAF on 14 February 1973 and the last on 12 November 1981, with a total of 158 built."
+        ]
+      ],
+      "note": "No worldwide total for M and MF was found. 158 were built in India; the worldwide figure is a rough order of magnitude (2,000-3,000 or more)."
+    },
+    "builtScope": {
+      "value": "MiG-21M and MF including Indian Type 88",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "value": [
+        "India",
+        "Afghanistan",
+        "Bangladesh",
+        "Egypt",
+        "Syria",
+        "Hungary",
+        "Poland",
+        "Bulgaria"
+      ],
+      "status": "estimated",
+      "evidence": [
+        [
+          "r21",
+          "70 МиГ-21МФ (изд. 96Ф)"
+        ],
+        [
+          "m21",
+          "12 MiG-21MFs (Project 96F) delivered"
+        ],
+        [
+          "r21",
+          "египетские МиГ-21МФ сбили два израильских F-4E"
+        ],
+        [
+          "r21",
+          "сирийский МиГ-21МФ"
+        ],
+        [
+          "r21",
+          "первые из 48 МиГ-21МФ"
+        ],
+        [
+          "m21v",
+          "The first Type 88 MiG-21M was delivered to the IAF on 14 February 1973 and the last on 12 November 1981, with a total of 158 built."
+        ]
+      ],
+      "note": "Listed users have documentary mentions; the list of export operators is not exhaustive."
+    }
+  },
+  "placements": {
+    "pl-indian-air-force-mig-21m-mf": {
+      "tree": "indian-air-force",
+      "column": "Multirole",
+      "fields": {
+        "entryYear": {
+          "value": 1973,
+          "status": "sourced",
+          "evidence": [
+            [
+              "m21v",
+              "The first Type 88 MiG-21M was delivered to the IAF on 14 February 1973 and the last on 12 November 1981, with a total of 158 built."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "remaining MiG-21Ms (Type 88) were scheduled to be retired by 2015"
+            ],
+            [
+              "m21",
+              "Indian Air Force – retired from operational service on 26 September 2025"
+            ]
+          ],
+          "note": "The MiG-21M was scheduled to retire by 2015 and the whole MiG-21 fleet had been retired by 2025."
+        },
+        "operatorRole": {
+          "value": "Multirole fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "on its four pylons"
+            ],
+            [
+              "m21v",
+              "The first Type 88 MiG-21M was delivered to the IAF on 14 February 1973 and the last on 12 November 1981, with a total of 158 built."
+            ]
+          ],
+          "note": "Four-pylon versions with air and ground weapons."
+        },
+        "operatorVariant": {
+          "value": "MiG-21M/MF (Type 96); HAL-built MiG-21M designated Type 88",
+          "status": "derived",
+          "evidence": [
+            [
+              "m21v",
+              "designated Type 88 by HAL"
+            ],
+            [
+              "m21v",
+              "MiG-21M (1968; Izdeliye 96; NATO \"Fishbed-J\")"
+            ]
+          ],
+          "note": "Type numbers combine the Soviet product code and the HAL designation."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-indian-air-force-mig-21m-mf": {
+      "tree": "indian-air-force",
+      "from": "mig-21fl",
+      "to": "mig-21m-mf",
+      "value": {
+        "type": "logical_progression",
+        "rationale": "Hindustan Aeronautics production moved from the MiG-21FL to the MiG-21M."
+      },
+      "status": "editorial"
+    }
+  },
+  "sources": {
+    "m21": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Mikoyan-Gurevich_MiG-21&oldid=1391019993"
+    },
+    "m21v": {
+      "url": "https://en.wikipedia.org/w/index.php?title=List_of_Mikoyan-Gurevich_MiG-21_variants&oldid=1386751890"
+    },
+    "r21": {
+      "url": "https://ru.wikipedia.org/w/index.php?title=%D0%9C%D0%B8%D0%93-21&oldid=156800658"
+    }
+  }
+}

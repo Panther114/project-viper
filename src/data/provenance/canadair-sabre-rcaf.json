@@ -1,0 +1,298 @@
+{
+  "id": "canadair-sabre-rcaf",
+  "sources": {
+    "w": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Canadair_Sabre&oldid=1390310727"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Canadair produced six versions of the CL-13 Sabre."
+        ]
+      ],
+      "note": "Marks 2, 4, 5 and 6 served in quantity.",
+      "value": "Canadair CL-13 Sabre Mk.2 through Mk.6"
+    },
+    "role": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Most RCAF Mk.2 Sabres were utilized in the air defence role"
+        ],
+        [
+          "w",
+          "Bombs: 5,300 lb (2,400 kg) of payload on four external hardpoints"
+        ]
+      ],
+      "note": "Fighter with secondary bombing capability.",
+      "value": "Day fighter and fighter-bomber"
+    },
+    "summary": {
+      "value": "Canadair built the CL-13 Sabre under licence from North American Aviation as a variant of the F-86. Royal Canadian Air Force Sabres served mainly in Europe for NATO air defence, and Auxiliary units in Canada used them to replace Vampires. Later marks used Canadian Orenda engines, and the slatted-wing Mk.6 was the final and most capable variant.",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "is a jet fighter aircraft built by Canadair under licence from North American Aviation."
+        ],
+        [
+          "w",
+          "Though the main use of the Sabre by the RCAF was in Europe, they were also used by RCAF Auxiliary part-time units in Canada, replacing de Havilland Vampire jets."
+        ],
+        [
+          "w",
+          "The Canadair Sabre Mk.6 was the final variant and was considered to be the best production Sabre ever built."
+        ],
+        [
+          "w",
+          "It was equipped with a two-stage Orenda engine"
+        ]
+      ],
+      "note": "Condensed from the quoted statements."
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "The sole Sabre Mk.1 was essentially the same as the North American Sabre F-86A"
+        ]
+      ],
+      "note": "Single-seat fighter."
+    },
+    "speed": {
+      "value": "1,122 km/h at sea level (Mk.6)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Maximum speed: 697 mph (1,122 km/h, 606 kn) at sea level"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "range": {
+      "value": "2,384 km ferry (Mk.6, 2× drop tanks)",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Range: 1,481 mi (2,384 km, 1,287 nmi) ferry range with 2 x 200 gal drop tanks"
+        ]
+      ],
+      "note": "Not every figure in the value appears in the quoted text (unit conversion or added condition)."
+    },
+    "engine": {
+      "value": "1× General Electric J47 or Avro Canada Orenda turbojet, mark-dependent",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "It had a General Electric J47-GE-13 turbojet"
+        ],
+        [
+          "w",
+          "655 built with 7,275 lbf (32,360 N) Orenda 14 (static thrust)."
+        ]
+      ],
+      "note": "Mark-dependent."
+    },
+    "firstFlight": {
+      "value": "1950-08-09",
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "First flight | 9 August 1950 |"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 , with provisions to carry combinations of:"
+        ]
+      ],
+      "note": "No weapon bay."
+    },
+    "externalSlots": {
+      "value": "4 (Mk.6); 2 on early marks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Hardpoints: 4 , with provisions to carry combinations of:"
+        ]
+      ],
+      "note": "Four stations is the Mk.6 figure; early marks had two."
+    },
+    "loadout": {
+      "value": "6× .50 cal machine guns; 2× AIM-9B (Mk.6); rockets; bombs; drop tanks",
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Guns: 6 x 0.50 in (12.7 mm) M3 Browning machine guns"
+        ],
+        [
+          "w",
+          "Missiles: 2 x infrared AIM-9B Sidewinders (Mk.6 only)"
+        ]
+      ],
+      "note": "Bombs and tanks per the Mk.6 specification."
+    },
+    "rcsEstimate": {
+      "status": "estimated",
+      "note": "Size and shaping comparison with contemporaries; no public measurement.",
+      "value": "2-5 m²"
+    },
+    "built": {
+      "value": 1813,
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "350 built, based on F-86E with all flying tailplane"
+        ],
+        [
+          "w",
+          "438 built with extensive detail modifications from Mk.2."
+        ],
+        [
+          "w",
+          "370 built with more powerful"
+        ],
+        [
+          "w",
+          "655 built with 7,275 lbf"
+        ]
+      ],
+      "note": "350 + 438 + 370 + 655 = 1,813; the single Mk.1 and Mk.3 airframes are excluded (1,815 in total)."
+    },
+    "builtScope": {
+      "value": "Mk.2, Mk.4, Mk.5 and Mk.6 production, all customers",
+      "status": "editorial"
+    },
+    "operatorCountries": {
+      "status": "derived",
+      "evidence": [
+        [
+          "w",
+          "Turkish Air Force acquired ex-RCAF 107 Canadair CL-13 Sabre Mk.2"
+        ],
+        [
+          "w",
+          "Honduran Air Force Received 10 Ex-Yugoslav Air Force Sabres in 1976."
+        ],
+        [
+          "w",
+          "Royal Hellenic Air Force 120 used Canadair CL-13 Mk.4"
+        ],
+        [
+          "w",
+          "Italian Air Force operated 179 former Royal Air Force Canadair CL-13 Sabre Mk.4"
+        ],
+        [
+          "w",
+          "JRV Yugoslav Air Force Received 46 former RAF Canadair CL-13 Mk.IV"
+        ],
+        [
+          "w",
+          "United States Air Force - Acquired 60 CL-13 Sabre Mk.2"
+        ]
+      ],
+      "note": "Country list follows the operators section of the source (Bangladesh listed there as a successor operator).",
+      "value": [
+        "Bangladesh",
+        "Canada",
+        "Colombia",
+        "Germany",
+        "Greece",
+        "Honduras",
+        "Italy",
+        "Pakistan",
+        "South Africa",
+        "Turkey",
+        "United Kingdom",
+        "United States",
+        "Yugoslavia"
+      ]
+    }
+  },
+  "placements": {
+    "pl-royal-canadian-air-force-canadair-sabre-rcaf": {
+      "tree": "royal-canadian-air-force",
+      "fields": {
+        "entryYear": {
+          "value": 1951,
+          "status": "estimated",
+          "note": "The source gives 1950 as the type introduction year; RCAF squadron service is conventionally dated 1951."
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "used primarily by the Royal Canadian Air Force (RCAF) until replaced with the Canadair CF-104 in 1962."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorRole": {
+          "value": "Fighter",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "Most RCAF Mk.2 Sabres were utilized in the air defence role"
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        },
+        "operatorVariant": {
+          "value": "CL-13 Sabre Mk.2, Mk.4, Mk.5 and Mk.6",
+          "status": "derived",
+          "evidence": [
+            [
+              "w",
+              "350 built, based on F-86E with all flying tailplane"
+            ],
+            [
+              "w",
+              "Ten built for the RCAF, and 428 to RAF as the Sabre F.4."
+            ]
+          ],
+          "note": "Condensed or inferred from the quoted statement."
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-royal-canadian-air-force-001": {
+      "tree": "royal-canadian-air-force",
+      "from": "vampire-f-fb",
+      "to": "canadair-sabre-rcaf",
+      "value": {
+        "type": "operational_replacement",
+        "rationale": "RCAF Auxiliary squadrons replaced their Vampires with Sabres."
+      },
+      "status": "sourced",
+      "evidence": [
+        [
+          "w",
+          "they were also used by RCAF Auxiliary part-time units in Canada, replacing de Havilland Vampire jets."
+        ]
+      ]
+    }
+  }
+}

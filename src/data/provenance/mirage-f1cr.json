@@ -1,0 +1,260 @@
+{
+  "id": "mirage-f1cr",
+  "create": true,
+  "sources": {
+    "f1": {
+      "url": "https://en.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=1391713203"
+    },
+    "ff1": {
+      "url": "https://fr.wikipedia.org/w/index.php?title=Dassault_Mirage_F1&oldid=241258027"
+    }
+  },
+  "fields": {
+    "name": {
+      "value": "Mirage F1CR",
+      "status": "editorial"
+    },
+    "fullName": {
+      "value": "Dassault Mirage F1CR",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Tactical reconnaissance version for the French Air Force"
+        ]
+      ],
+      "note": "Manufacturer and designation combined."
+    },
+    "maker": {
+      "value": "Dassault Aviation",
+      "status": "editorial"
+    },
+    "builtScope": {
+      "value": "French F1CR production",
+      "status": "editorial"
+    },
+    "role": {
+      "value": "Tactical reconnaissance",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Tactical reconnaissance version for the French Air Force"
+        ]
+      ]
+    },
+    "summary": {
+      "value": "The Mirage F1CR was the French tactical reconnaissance version of the Mirage F1, bought to replace the Mirage IIIR. It first flew on 20 November 1981, and 64 were ordered. The first unit became operational in September 1983, and the type was retired in June 2014.",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Tactical reconnaissance version for the French Air Force, bought to replace the Mirage IIIR."
+        ],
+        [
+          "f1",
+          "the first Mirage F1CR flew on 20 November 1981"
+        ],
+        [
+          "f1",
+          "A total of 64 Mirage F1CRs were ordered by the French Air Force."
+        ],
+        [
+          "f1",
+          "became operational in September 1983"
+        ],
+        [
+          "f1",
+          "were retired from operational service on 13 June 2014"
+        ]
+      ]
+    },
+    "crew": {
+      "value": "1",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "11 single-seat Mirage F1CRs"
+        ]
+      ],
+      "note": "Single-seat type."
+    },
+    "speed": {
+      "value": "Mach 2.2 at altitude",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Maximum speed: Mach 2.2"
+        ]
+      ],
+      "note": "Family figure; external reconnaissance stores reduce it."
+    },
+    "range": {
+      "value": "3,300 km ferry",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Ferry range: 3,300 km (2,100 mi, 1,800 nmi) with maximum external fuel"
+        ]
+      ],
+      "note": "Family ferry figure."
+    },
+    "engine": {
+      "value": "1× SNECMA Atar 9K-50 afterburning turbojet",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Powerplant: 1 × SNECMA Atar 9K-50 afterburning turbojet engine"
+        ]
+      ],
+      "note": "Family engine."
+    },
+    "firstFlight": {
+      "value": "1981-11-20",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "the first Mirage F1CR flew on 20 November 1981"
+        ]
+      ]
+    },
+    "internalSlots": {
+      "value": "0",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "No internal weapon bay; the listed stores stations are all external."
+    },
+    "externalSlots": {
+      "value": "7",
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "Hardpoints: 1 centreline pylon, four underwing and two wingtip pylons"
+        ]
+      ],
+      "note": "One centreline, four underwing and two wingtip pylons."
+    },
+    "loadout": {
+      "value": "Internal and external reconnaissance sensors and pods; one 30 mm cannon (right gun replaced by an infrared sensor); AAMs, bombs and drop tanks",
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "The Mirage F1CR carries reconnaissance equipment, internally and externally"
+        ],
+        [
+          "ff1",
+          "Le canon droit est remplacé par un capteur infrarouge."
+        ],
+        [
+          "f1",
+          "with a secondary mission of ground-attack"
+        ]
+      ]
+    },
+    "rcsEstimate": {
+      "value": "3-8 m²",
+      "status": "estimated",
+      "note": "No public measurement; estimated from airframe size, conventional swept wing and untreated intakes."
+    },
+    "built": {
+      "value": 64,
+      "status": "derived",
+      "evidence": [
+        [
+          "f1",
+          "A total of 64 Mirage F1CRs were ordered by the French Air Force."
+        ],
+        [
+          "ff1",
+          "et 64 Mirage F1-CR de reconnaissance"
+        ]
+      ],
+      "note": "Ordered quantity, matched by the French intake of 64 F1CR."
+    },
+    "operatorCountries": {
+      "value": [
+        "France"
+      ],
+      "status": "sourced",
+      "evidence": [
+        [
+          "f1",
+          "Tactical reconnaissance version for the French Air Force"
+        ]
+      ]
+    }
+  },
+  "placements": {
+    "pl-french-air-force-mirage-f1cr": {
+      "tree": "french-air-force",
+      "column": "Reconnaissance",
+      "fields": {
+        "entryYear": {
+          "value": 1983,
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "The first air force unit equipped with the CR was Escadron de Reconnaissance 2/33 which became operational in September 1983."
+            ]
+          ]
+        },
+        "operatorStatus": {
+          "value": "Retired",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "The French Air Force's last Mirage F1 fighters were retired from operational service on 13 June 2014."
+            ]
+          ]
+        },
+        "operatorRole": {
+          "value": "Tactical reconnaissance",
+          "status": "sourced",
+          "evidence": [
+            [
+              "f1",
+              "The unit's primary mission was tactical reconnaissance"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "relationships": {
+    "rel-french-air-force-mirage-f1cr": {
+      "tree": "french-air-force",
+      "from": "mirage-f1c",
+      "to": "mirage-f1cr",
+      "value": {
+        "type": "direct_development",
+        "rationale": "The F1CR was a reconnaissance development of the Mirage F1 airframe with added sensors."
+      },
+      "status": "derived",
+      "evidence": [
+        [
+          "ff1",
+          "le Mirage F1 CR, appareil monoplace de reconnaissance tactique destiné à remplacer les Mirage III R et RD."
+        ],
+        [
+          "ff1",
+          "Mirage F1 CR : version modifiée pour la reconnaissance tactique"
+        ]
+      ],
+      "note": "Described as a modified version of the F1."
+    }
+  }
+}
