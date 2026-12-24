@@ -51,9 +51,9 @@ j-20s|j-20-a|two-seat tandem J-20S stealth canard delta, long two-seat canopy, P
 j-35a|-|Shenyang J-35A land based twin engine stealth fighter, trapezoidal wing, twin canted fins, single seat, PLAAF roundel
 j-5a|j-5|J-5A radar nose lip on the intake (MiG-17PF copy), swept wing with fences, PLAAF roundel
 j-6a|j-6|J-6A radar equipped MiG-19 copy with small radome on the intake lip, highly swept wing, twin engines, PLAAF roundel
-jz-6|j-6|JZ-6 reconnaissance J-6 with camera fairings under forward fuselage, no radar, PLAAF roundel
+jz-6|j-6|JZ-6 reconnaissance J-6, a Chinese MiG-19: very sharply swept wings (about 55 degrees) with one tall full-chord wing fence on each side, NO wingtip tanks, one round nose intake with a vertical splitter and no side intakes, twin engine nozzles side by side, large swept tail fin, camera windows under the forward fuselage, no radar, PLAAF roundel
 jz-8|j-8-i-family|JZ-8F reconnaissance J-8, large centreline camera pod, delta wing, twin engines, PLAAF roundel
-kf-5ef|f-5ef|Korean assembled F-5E Tiger II, small leading edge extensions, twin engines, ROKAF roundel
+kf-5ef|f-5ef|Korean assembled single-seat F-5E Tiger II with exactly ONE vertical tail fin, small leading edge extensions, twin engines, ROKAF roundel
 meteor-fr-pr|meteor-f-family|Meteor FR.9 with camera nose ports, straight wing, two engine nacelles mid-wing, RAF roundel
 mig-15rbis|mig-15-bis|photo reconnaissance MiG-15, camera fairing, two drop tanks, Soviet red star
 mig-21fl|mig-21-pf-family|MiG-21FL, narrow spine, nose intake with shock cone, delta wing, Indian roundel
@@ -101,30 +101,80 @@ by_id = {a['id']: a for a in library['aircraft']}
 specs = [line.split('|', 2) for line in SPEC.strip().splitlines()]
 lock = threading.Lock()
 failures = 0
+MODEL = os.environ.get('CODEX_IMAGE_MODEL', 'gpt-6-luna')
 
-def views(aircraft_id):
-    """The PNG (or WebP) top view of an existing aircraft."""
-    path = by_id[aircraft_id]['images']['top']
+def views(aircraft_id, view='top'):
+    """A PNG (or WebP) view of an existing aircraft."""
+    path = by_id[aircraft_id]['images'][view]
     png = f'{REPO}/public{path}'.replace('.webp', '.png')
     return png if os.path.exists(png) else f'{REPO}/public{path}'
+
+
+def usage(session):
+    """Codex quota use (5-hour %, weekly %) recorded in a session log."""
+    for path in glob.glob(f'{HOME}/.codex/sessions/**/rollout-*{session}.jsonl', recursive=True):
+        found = re.findall(r'"used_percent":([0-9.]+),"window_minutes":(\d+)', open(path, encoding='utf-8', errors='replace').read())
+        latest = {int(minutes): float(percent) for percent, minutes in found}
+        return latest.get(300), latest.get(10080)
+    return None, None
+
+
+def reference(name, top, quarter):
+    """One image showing both views in the layout the output must follow."""
+    sheet = Image.new('RGBA', (1536, 768), (0, 0, 0, 0))
+    for path, left, width in ((top, 0, 512), (quarter, 512, 1024)):
+        view = Image.open(path).convert('RGBA')
+        view.thumbnail((width - 24, 744))
+        sheet.paste(view, (left + (width - view.width) // 2, (768 - view.height) // 2), view)
+    target = f'{HERE}/ref-{name}.png'
+    sheet.save(target)
+    return target
+
+
+def split(source, out):
+    """Cut a composite at the emptiest column near the boundary between views."""
+    image = Image.open(source).convert('RGBA')
+    mask = image.getchannel('A').point(lambda a: 255 if a > 24 else 0)
+    weight = {x: mask.crop((x, 0, x + 1, image.height)).histogram()[255]
+              for x in range(int(image.width * 0.22), int(image.width * 0.55))}
+    empty = min(weight.values())
+    if empty > 2:
+        return False  # the views overlap, so the composite cannot be used
+    runs, run_ = [], []
+    for x, value in weight.items():
+        if value <= 2:
+            run_.append(x)
+        elif run_:
+            runs, run_ = runs + [run_], []
+    widest = max(runs + [run_], key=len)
+    cut = widest[len(widest) // 2]
+    image.crop((0, 0, cut, image.height)).save(f'{out}_top.png')
+    image.crop((cut, 0, image.width, image.height)).save(f'{out}_3q.png')
+    return True
+
 
 def run(spec):
     global failures
     aid, ref, features = spec
     out = f'{HERE}/{aid}'
-    if os.path.exists(f'{out}_3q.png') or by_id[aid]['images']['top'] or failures >= 6:
+    if os.path.exists(f'{out}_3q.png') or by_id[aid]['images']['top'] or failures >= 4:
         return
-    style = [f'{REPO}/public/aircraft/009_F-86A-E-F_Sabre_Top_View.png', f'{REPO}/public/aircraft/010_F-86A-E-F_Sabre_Front_View.png']
-    images = style + ([views(ref)] if ref != '-' else [])
-    note = 'The third attached image is a closely related airframe: keep the shared geometry consistent with it and change what the subject description requires. ' if ref != '-' else ''
-    prompt = ('Use the built-in image_gen tool exactly twice. Do not run shell commands and do not copy files. '
-              'The first two attached images are STYLE references only: detailed grayscale technical illustration with fine panel lines, '
-              'transparent background, no ground, no shadow, no captions, whole aircraft in frame with a small margin. ' + note +
-              f"Subject: {by_id[aid]['fullName']}. {features}. "
-              'Image 1: exact top-down plan view, nose pointing up, symmetrical, landing gear retracted. '
-              'Image 2: front-left three-quarter view standing on extended landing gear, nose pointing left, like the second reference. '
-              'Keep correct geometry for this exact variant. Reply only: DONE.')
-    args = CODEX + ['exec', '--skip-git-repo-check', '-s', 'read-only', '-c', 'model_reasoning_effort="low"']
+    images = [STYLE]
+    if ref != '-':
+        with lock:
+            images.append(reference(ref, views(ref), views(ref, 'threeQuarter')))
+    note = ('The second image is a closely related airframe: keep the shared geometry consistent with it and change what the '
+            'subject requires. ' if ref != '-' else '')
+    prompt = ('Call the built-in image_gen tool exactly once, then reply DONE. Run no commands. '
+              'Make ONE wide 2:1 image with a fully transparent background, laid out like the first reference: '
+              'LEFT third, exact top-down plan view, nose up, gear retracted; RIGHT two thirds, front-left three-quarter view, '
+              'gear extended, nose pointing left. A wide empty gap separates the two views; neither may cross it. '
+              'Style as the first reference: detailed grayscale technical illustration with fine panel lines. '
+              'No text, captions, frame, ground or shadow. The first reference shows a different aircraft. ' + note +
+              f"Subject: {by_id[aid]['fullName']}. {features}."
+              + (' This is a SINGLE-SEAT aircraft: one short canopy with exactly one ejection seat in both views.'
+                 if by_id[aid]['crew'].startswith('1') and 'KF-5' not in by_id[aid]['fullName'] else ''))
+    args = CODEX + ['exec', '--skip-git-repo-check', '-s', 'read-only', '-m', MODEL, '-c', 'model_reasoning_effort="low"']
     for image in images:
         args += ['-i', image]
     try:
@@ -136,15 +186,19 @@ def run(spec):
     session = re.search(r'session id: (\S+)', log)
     made = sorted(glob.glob(f'{HOME}/.codex/generated_images/{session[1]}/*.png'), key=os.path.getmtime) if session else []
     with lock:
-        if len(made) >= 2:
-            shutil.copy(made[-2], f'{out}_top.png')
-            shutil.copy(made[-1], f'{out}_3q.png')
+        if made and split(made[-1], out):
             failures = 0
-            print('ok', aid, flush=True)
+            print('ok', aid, 'usage(5h%, week%)', usage(session[1]), flush=True)
+        elif 'usage limit' in log:
+            failures = 99
+            print('LIMIT', aid, log[-250:].replace('\n', ' '), flush=True)
         else:
             failures += 1
-            print('FAIL', aid, log[-400:].replace('\n', ' '), flush=True)
+            print('FAIL', aid, made[-1] if made else log[-400:].replace('\n', ' '), flush=True)
 
+
+STYLE = reference('style', f'{REPO}/public/aircraft/009_F-86A-E-F_Sabre_Top_View.png',
+                  f'{REPO}/public/aircraft/010_F-86A-E-F_Sabre_Front_View.png')
 wanted = sys.argv[1:]
 with ThreadPoolExecutor(4) as pool:
     list(pool.map(run, [s for s in specs if not wanted or s[0] in wanted]))

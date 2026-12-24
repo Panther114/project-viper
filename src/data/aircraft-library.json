@@ -9476,9 +9476,9 @@
     {
       "id": "f9f-8p",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/f9f-8p_Top_View.webp",
+        "threeQuarter": "/aircraft/f9f-8p_Front_View.webp"
       },
       "configurations": [
         {
@@ -9511,9 +9511,9 @@
     {
       "id": "fiat-g91y",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/fiat-g91y_Top_View.webp",
+        "threeQuarter": "/aircraft/fiat-g91y_Front_View.webp"
       },
       "configurations": [
         {
@@ -9546,9 +9546,9 @@
     {
       "id": "fj-1",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/fj-1_Top_View.webp",
+        "threeQuarter": "/aircraft/fj-1_Front_View.webp"
       },
       "configurations": [
         {
@@ -9581,9 +9581,9 @@
     {
       "id": "fj-2",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/fj-2_Top_View.webp",
+        "threeQuarter": "/aircraft/fj-2_Front_View.webp"
       },
       "configurations": [
         {
@@ -9616,9 +9616,9 @@
     {
       "id": "fj-4",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/fj-4_Top_View.webp",
+        "threeQuarter": "/aircraft/fj-4_Front_View.webp"
       },
       "configurations": [
         {
@@ -9651,9 +9651,9 @@
     {
       "id": "hal-ajeet",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/hal-ajeet_Top_View.webp",
+        "threeQuarter": "/aircraft/hal-ajeet_Front_View.webp"
       },
       "configurations": [
         {
@@ -9686,9 +9686,9 @@
     {
       "id": "hunter-fr10",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/hunter-fr10_Top_View.webp",
+        "threeQuarter": "/aircraft/hunter-fr10_Front_View.webp"
       },
       "configurations": [
         {
@@ -9721,9 +9721,9 @@
     {
       "id": "iai-kfir-c2",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/iai-kfir-c2_Top_View.webp",
+        "threeQuarter": "/aircraft/iai-kfir-c2_Front_View.webp"
       },
       "configurations": [
         {
@@ -9759,9 +9759,9 @@
     {
       "id": "iai-kfir-c7",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/iai-kfir-c7_Top_View.webp",
+        "threeQuarter": "/aircraft/iai-kfir-c7_Front_View.webp"
       },
       "configurations": [
         {
@@ -9796,9 +9796,9 @@
     {
       "id": "j-20a-ws15",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/j-20a-ws15_Top_View.webp",
+        "threeQuarter": "/aircraft/j-20a-ws15_Front_View.webp"
       },
       "configurations": [
         {
@@ -9831,9 +9831,9 @@
     {
       "id": "j-20s",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/j-20s_Top_View.webp",
+        "threeQuarter": "/aircraft/j-20s_Front_View.webp"
       },
       "configurations": [
         {
@@ -9866,9 +9866,9 @@
     {
       "id": "j-35a",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/j-35a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-35a_Front_View.webp"
       },
       "configurations": [
         {
@@ -9901,9 +9901,9 @@
     {
       "id": "j-5a",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/j-5a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-5a_Front_View.webp"
       },
       "configurations": [
         {
@@ -9936,9 +9936,9 @@
     {
       "id": "j-6a",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/j-6a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-6a_Front_View.webp"
       },
       "configurations": [
         {
@@ -9971,9 +9971,9 @@
     {
       "id": "jz-6",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/jz-6_Top_View.webp",
+        "threeQuarter": "/aircraft/jz-6_Front_View.webp"
       },
       "configurations": [
         {
@@ -10006,9 +10006,9 @@
     {
       "id": "jz-8",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/jz-8_Top_View.webp",
+        "threeQuarter": "/aircraft/jz-8_Front_View.webp"
       },
       "configurations": [
         {
@@ -10041,9 +10041,9 @@
     {
       "id": "kf-5ef",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/kf-5ef_Top_View.webp",
+        "threeQuarter": "/aircraft/kf-5ef_Front_View.webp"
       },
       "configurations": [
         {
@@ -10076,9 +10076,9 @@
     {
       "id": "meteor-fr-pr",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/meteor-fr-pr_Top_View.webp",
+        "threeQuarter": "/aircraft/meteor-fr-pr_Front_View.webp"
       },
       "configurations": [
         {
@@ -10114,9 +10114,9 @@
     {
       "id": "mig-15rbis",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-15rbis_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-15rbis_Front_View.webp"
       },
       "configurations": [
         {
@@ -10153,9 +10153,9 @@
     {
       "id": "mig-21fl",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-21fl_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-21fl_Front_View.webp"
       },
       "configurations": [
         {
@@ -10193,9 +10193,9 @@
     {
       "id": "mig-21m-mf",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-21m-mf_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-21m-mf_Front_View.webp"
       },
       "configurations": [
         {
@@ -10239,9 +10239,9 @@
     {
       "id": "mig-21r",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-21r_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-21r_Front_View.webp"
       },
       "configurations": [
         {
@@ -10281,9 +10281,9 @@
     {
       "id": "mig-25r",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-25r_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-25r_Front_View.webp"
       },
       "configurations": [
         {
@@ -10319,9 +10319,9 @@
     {
       "id": "mig-27upg",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mig-27upg_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-27upg_Front_View.webp"
       },
       "configurations": [
         {
@@ -10354,9 +10354,9 @@
     {
       "id": "mirage-2000i-ti",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-2000i-ti_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000i-ti_Front_View.webp"
       },
       "configurations": [
         {
@@ -10389,9 +10389,9 @@
     {
       "id": "mirage-5f-rose-2",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-5f-rose-2_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-5f-rose-2_Front_View.webp"
       },
       "configurations": [
         {
@@ -10424,9 +10424,9 @@
     {
       "id": "mirage-5f-rose-3",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-5f-rose-3_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-5f-rose-3_Front_View.webp"
       },
       "configurations": [
         {
@@ -10459,9 +10459,9 @@
     {
       "id": "mirage-5pa2",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-5pa2_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-5pa2_Front_View.webp"
       },
       "configurations": [
         {
@@ -10494,9 +10494,9 @@
     {
       "id": "mirage-5pa3",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-5pa3_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-5pa3_Front_View.webp"
       },
       "configurations": [
         {
@@ -10529,9 +10529,9 @@
     {
       "id": "mirage-f1cr",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-f1cr_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-f1cr_Front_View.webp"
       },
       "configurations": [
         {
@@ -10564,9 +10564,9 @@
     {
       "id": "mirage-iiio-rose-1",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-iiio-rose-1_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiio-rose-1_Front_View.webp"
       },
       "configurations": [
         {
@@ -10599,9 +10599,9 @@
     {
       "id": "mirage-iiir",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-iiir_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiir_Front_View.webp"
       },
       "configurations": [
         {
@@ -10634,9 +10634,9 @@
     {
       "id": "mirage-iiird",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-iiird_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiird_Front_View.webp"
       },
       "configurations": [
         {
@@ -10669,9 +10669,9 @@
     {
       "id": "mirage-iiirj",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-iiirj_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiirj_Front_View.webp"
       },
       "configurations": [
         {
@@ -10707,9 +10707,9 @@
     {
       "id": "mirage-iiirp",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/mirage-iiirp_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiirp_Front_View.webp"
       },
       "configurations": [
         {
@@ -10742,9 +10742,9 @@
     {
       "id": "rf-101",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-101_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-101_Front_View.webp"
       },
       "configurations": [
         {
@@ -10778,9 +10778,9 @@
     {
       "id": "rf-104g",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-104g_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-104g_Front_View.webp"
       },
       "configurations": [
         {
@@ -10819,9 +10819,9 @@
     {
       "id": "rf-4c",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-4c_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-4c_Front_View.webp"
       },
       "configurations": [
         {
@@ -10856,9 +10856,9 @@
     {
       "id": "rf-4ej",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-4ej_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-4ej_Front_View.webp"
       },
       "configurations": [
         {
@@ -10891,9 +10891,9 @@
     {
       "id": "rf-5a",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-5a_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-5a_Front_View.webp"
       },
       "configurations": [
         {
@@ -10932,9 +10932,9 @@
     {
       "id": "rf-5e",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-5e_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-5e_Front_View.webp"
       },
       "configurations": [
         {
@@ -10967,9 +10967,9 @@
     {
       "id": "rf-8",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-8_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-8_Front_View.webp"
       },
       "configurations": [
         {
@@ -11002,9 +11002,9 @@
     {
       "id": "rf-80",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-80_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-80_Front_View.webp"
       },
       "configurations": [
         {
@@ -11037,9 +11037,9 @@
     {
       "id": "rf-84f",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-84f_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-84f_Front_View.webp"
       },
       "configurations": [
         {
@@ -11082,9 +11082,9 @@
     {
       "id": "rf-86f",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/rf-86f_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-86f_Front_View.webp"
       },
       "configurations": [
         {
@@ -11120,9 +11120,9 @@
     {
       "id": "saab-j21r",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/saab-j21r_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-j21r_Front_View.webp"
       },
       "configurations": [
         {
@@ -11159,9 +11159,9 @@
     {
       "id": "saab-j32e",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/saab-j32e_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-j32e_Front_View.webp"
       },
       "configurations": [
         {
@@ -11194,9 +11194,9 @@
     {
       "id": "saab-jas39e",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/saab-jas39e_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-jas39e_Front_View.webp"
       },
       "configurations": [
         {
@@ -11230,9 +11230,9 @@
     {
       "id": "saab-s29c",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/saab-s29c_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-s29c_Front_View.webp"
       },
       "configurations": [
         {
@@ -11265,9 +11265,9 @@
     {
       "id": "saab-s35e",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/saab-s35e_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-s35e_Front_View.webp"
       },
       "configurations": [
         {
@@ -11300,9 +11300,9 @@
     {
       "id": "su-17m2r-m3r",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/su-17m2r-m3r_Top_View.webp",
+        "threeQuarter": "/aircraft/su-17m2r-m3r_Front_View.webp"
       },
       "configurations": [
         {
@@ -11336,9 +11336,9 @@
     {
       "id": "su-17m3p",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/su-17m3p_Top_View.webp",
+        "threeQuarter": "/aircraft/su-17m3p_Front_View.webp"
       },
       "configurations": [
         {
@@ -11372,9 +11372,9 @@
     {
       "id": "super-mystere-saar",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/super-mystere-saar_Top_View.webp",
+        "threeQuarter": "/aircraft/super-mystere-saar_Front_View.webp"
       },
       "configurations": [
         {
@@ -11412,9 +11412,9 @@
     {
       "id": "supermarine-attacker",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/supermarine-attacker_Top_View.webp",
+        "threeQuarter": "/aircraft/supermarine-attacker_Front_View.webp"
       },
       "configurations": [
         {
@@ -11447,9 +11447,9 @@
     {
       "id": "swift-fr5",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/swift-fr5_Top_View.webp",
+        "threeQuarter": "/aircraft/swift-fr5_Front_View.webp"
       },
       "configurations": [
         {
@@ -11482,9 +11482,9 @@
     {
       "id": "yak-25rv",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/yak-25rv_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-25rv_Front_View.webp"
       },
       "configurations": [
         {
@@ -11520,9 +11520,9 @@
     {
       "id": "yak-27r",
       "images": {
-        "status": "pending",
-        "top": null,
-        "threeQuarter": null
+        "status": "available",
+        "top": "/aircraft/yak-27r_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-27r_Front_View.webp"
       },
       "configurations": [
         {
