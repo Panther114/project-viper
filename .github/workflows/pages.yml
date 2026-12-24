@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [main, phase1-tree-structure]
+    branches: [main]
   workflow_dispatch:
 
 permissions:
