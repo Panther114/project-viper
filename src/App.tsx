@@ -97,10 +97,20 @@ function Value({ item, field, children }: { item: Aircraft; field: string; child
   )
 }
 
+// Fetch an aircraft's illustrations before it is opened.
+const preloaded = new Set<string>()
+function preload(images: Aircraft['images']) {
+  for (const src of [images.threeQuarter, images.top]) {
+    if (!src || preloaded.has(src)) continue
+    preloaded.add(src)
+    new Image().src = src
+  }
+}
+
 function Picture({ src, alt, className }: { src: string | null; alt: string; className?: string }) {
   const [failed, setFailed] = useState<string | null>(null)
   if (!src || failed === src) return <div className={`picture-empty ${className ?? ''}`}>No illustration</div>
-  return <img className={className} src={src} alt={alt} loading="lazy" decoding="async" onError={() => setFailed(src)} />
+  return <img className={className} src={src} alt={alt} fetchPriority="high" decoding="async" onError={() => setFailed(src)} />
 }
 
 function Relatives({ sheet, item, onPick }: { sheet: LineageSheet; item: Aircraft; onPick: (a: Aircraft) => void }) {
@@ -242,6 +252,8 @@ function Tree({ sheet, layout, visible, selected, related, onSelect }: {
               style={{ left: `${(layout.xFor(a.category) / CANVAS_WIDTH) * 100}%`, top: layout.nodeY.get(key), width: `${layout.nodeWidthPct}%` }}
               title={`${a.fullName}\n${a.entryYear} · ${a.operatorStatus} · ${a.operatorRole}`}
               aria-pressed={isSelected}
+              onPointerEnter={() => preload(a.images)}
+              onFocus={() => preload(a.images)}
               onClick={(e) => {
                 e.stopPropagation()
                 onSelect(a)

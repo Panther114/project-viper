@@ -24,8 +24,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/039_AF-1E_Fury_Top_View.webp",
-        "threeQuarter": "/aircraft/040_AF-1E_Fury_Front_View.webp"
+        "top": "/aircraft/af-1e_Top_View.webp",
+        "threeQuarter": "/aircraft/af-1e_Front_View.webp"
       },
       "built": 222,
       "operatorCountries": [
@@ -72,8 +72,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
-        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+        "top": "/aircraft/canadair-sabre-mk56_Top_View.webp",
+        "threeQuarter": "/aircraft/canadair-sabre-mk56_Front_View.webp"
       },
       "configurations": [
         {
@@ -87,8 +87,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
-        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+        "top": "/aircraft/canadair-sabre-mk56_Top_View.webp",
+        "threeQuarter": "/aircraft/canadair-sabre-mk56_Front_View.webp"
       },
       "id": "canadair-sabre-raf",
       "name": "Sabre F.2/F.4",
@@ -165,8 +165,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
-        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+        "top": "/aircraft/canadair-sabre-mk56_Top_View.webp",
+        "threeQuarter": "/aircraft/canadair-sabre-mk56_Front_View.webp"
       },
       "configurations": [
         {
@@ -207,8 +207,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Avro_CF100_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Avro_CF100_Front_View.webp"
+        "top": "/aircraft/cf-100_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-100_Front_View.webp"
       },
       "configurations": [
         {
@@ -247,8 +247,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/049_F-101A-B-C_Voodoo_Top_View.webp",
-        "threeQuarter": "/aircraft/050_F-101A-B-C_Voodoo_Front_View.webp"
+        "top": "/aircraft/cf-101_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-101_Front_View.webp"
       },
       "configurations": [
         {
@@ -290,8 +290,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
@@ -327,8 +327,8 @@
       "rcsEstimate": "1-3 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/083_F-A-18A-B_Hornet_Top_View.webp",
-        "threeQuarter": "/aircraft/084_F-A-18A-B_Hornet_Front_View.webp"
+        "top": "/aircraft/cf-188_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-188_Front_View.webp"
       },
       "built": 138,
       "operatorCountries": [
@@ -373,8 +373,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/059_F-5A-E_Freedom_Fighter-Tiger_II_Top_View.webp",
-        "threeQuarter": "/aircraft/060_F-5A-E_Freedom_Fighter-Tiger_II_Front_View.webp"
+        "top": "/aircraft/cf-5_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-5_Front_View.webp"
       },
       "configurations": [
         {
@@ -443,8 +443,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/031_EF-10B_Skyknight_Top_View.webp",
-        "threeQuarter": "/aircraft/032_EF-10B_Skyknight_Front_View.webp"
+        "top": "/aircraft/ef-10b_Top_View.webp",
+        "threeQuarter": "/aircraft/ef-10b_Front_View.webp"
       },
       "built": 35,
       "operatorCountries": [
@@ -487,8 +487,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
+        "top": "/aircraft/eurofighter-ami_Top_View.webp",
+        "threeQuarter": "/aircraft/eurofighter-ami_Front_View.webp"
       },
       "configurations": [
         {
@@ -526,8 +526,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
+        "top": "/aircraft/eurofighter-luftwaffe_Top_View.webp",
+        "threeQuarter": "/aircraft/eurofighter-luftwaffe_Front_View.webp"
       },
       "configurations": [
         {
@@ -607,8 +607,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/049_F-101A-B-C_Voodoo_Top_View.webp",
-        "threeQuarter": "/aircraft/050_F-101A-B-C_Voodoo_Front_View.webp"
+        "top": "/aircraft/cf-101_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-101_Front_View.webp"
       },
       "built": 603,
       "operatorCountries": [
@@ -684,8 +684,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "built": 230,
       "operatorCountries": [
@@ -730,8 +730,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
@@ -771,8 +771,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
@@ -812,8 +812,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
@@ -848,8 +848,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/055_F-105B-D-F-G_Thunderchief_Top_View.webp",
-        "threeQuarter": "/aircraft/056_F-105B-D-F-G_Thunderchief_Front_View.webp"
+        "top": "/aircraft/f-105bdf_Top_View.webp",
+        "threeQuarter": "/aircraft/f-105bdf_Front_View.webp"
       },
       "built": 833,
       "operatorCountries": [
@@ -883,8 +883,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/055_F-105B-D-F-G_Thunderchief_Top_View.webp",
-        "threeQuarter": "/aircraft/056_F-105B-D-F-G_Thunderchief_Front_View.webp"
+        "top": "/aircraft/f-105bdf_Top_View.webp",
+        "threeQuarter": "/aircraft/f-105bdf_Front_View.webp"
       },
       "built": 61,
       "operatorCountries": [
@@ -922,8 +922,8 @@
       "rcsEstimate": "4-9 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/057_F-106A-B_Delta_Dart_Top_View.webp",
-        "threeQuarter": "/aircraft/058_F-106A-B_Delta_Dart_Front_View.webp"
+        "top": "/aircraft/f-106ab_Top_View.webp",
+        "threeQuarter": "/aircraft/f-106ab_Front_View.webp"
       },
       "built": 340,
       "operatorCountries": [
@@ -960,8 +960,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/045_F-11A_Tiger_Top_View.webp",
-        "threeQuarter": "/aircraft/046_F-11A_Tiger_Front_View.webp"
+        "top": "/aircraft/f-11a_Top_View.webp",
+        "threeQuarter": "/aircraft/f-11a_Front_View.webp"
       },
       "built": 199,
       "operatorCountries": [
@@ -1196,8 +1196,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/075_F-15E_Strike_Eagle_Top_View.webp",
-        "threeQuarter": "/aircraft/076_F-15E_Strike_Eagle_Front_View.webp"
+        "top": "/aircraft/f-15i_Top_View.webp",
+        "threeQuarter": "/aircraft/f-15i_Front_View.webp"
       },
       "configurations": [
         {
@@ -1235,8 +1235,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/073_F-15C-D_Eagle_Top_View.webp",
-        "threeQuarter": "/aircraft/074_F-15C-D_Eagle_Front_View.webp"
+        "top": "/aircraft/f-15j_Top_View.webp",
+        "threeQuarter": "/aircraft/f-15j_Front_View.webp"
       },
       "configurations": [
         {
@@ -1274,8 +1274,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/075_F-15E_Strike_Eagle_Top_View.webp",
-        "threeQuarter": "/aircraft/076_F-15E_Strike_Eagle_Front_View.webp"
+        "top": "/aircraft/f-15k_Top_View.webp",
+        "threeQuarter": "/aircraft/f-15k_Front_View.webp"
       },
       "configurations": [
         {
@@ -1427,8 +1427,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
-        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+        "top": "/aircraft/f-16i_Top_View.webp",
+        "threeQuarter": "/aircraft/f-16i_Front_View.webp"
       },
       "configurations": [
         {
@@ -1620,8 +1620,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/095_F-35A_Lightning_II_Top_View.webp",
-        "threeQuarter": "/aircraft/096_F-35A_Lightning_II_Front_View.webp"
+        "top": "/aircraft/f-35i_Top_View.webp",
+        "threeQuarter": "/aircraft/f-35i_Front_View.webp"
       },
       "configurations": [
         {
@@ -1661,8 +1661,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4-series_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4-series_Front_View.webp"
       },
       "built": 5195,
       "operatorCountries": [
@@ -1707,8 +1707,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4-series_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4-series_Front_View.webp"
       },
       "built": 134,
       "operatorCountries": [
@@ -1746,8 +1746,8 @@
       "rcsEstimate": "1-3 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/059_F-5A-E_Freedom_Fighter-Tiger_II_Top_View.webp",
-        "threeQuarter": "/aircraft/060_F-5A-E_Freedom_Fighter-Tiger_II_Front_View.webp"
+        "top": "/aircraft/cf-5_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-5_Front_View.webp"
       },
       "built": 1204,
       "operatorCountries": [
@@ -1830,8 +1830,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/059_F-5A-E_Freedom_Fighter-Tiger_II_Top_View.webp",
-        "threeQuarter": "/aircraft/060_F-5A-E_Freedom_Fighter-Tiger_II_Front_View.webp"
+        "top": "/aircraft/cf-5_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-5_Front_View.webp"
       },
       "configurations": [
         {
@@ -1964,8 +1964,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/007_F-84F_Thunderstreak_Top_View.webp",
-        "threeQuarter": "/aircraft/008_F-84F_Thunderstreak_Front_View.webp"
+        "top": "/aircraft/f-84f_Top_View.webp",
+        "threeQuarter": "/aircraft/f-84f_Front_View.webp"
       },
       "built": 2711,
       "operatorCountries": [
@@ -2012,8 +2012,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/009_F-86A-E-F_Sabre_Top_View.webp",
-        "threeQuarter": "/aircraft/010_F-86A-E-F_Sabre_Front_View.webp"
+        "top": "/aircraft/canadair-sabre-mk56_Top_View.webp",
+        "threeQuarter": "/aircraft/canadair-sabre-mk56_Front_View.webp"
       },
       "built": 3249,
       "operatorCountries": [
@@ -2074,8 +2074,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/011_F-86D-L_Sabre_Dog_Top_View.webp",
-        "threeQuarter": "/aircraft/012_F-86D-L_Sabre_Dog_Front_View.webp"
+        "top": "/aircraft/f-86dl_Top_View.webp",
+        "threeQuarter": "/aircraft/f-86dl_Front_View.webp"
       },
       "built": 2506,
       "operatorCountries": [
@@ -2166,8 +2166,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/011_F-86D-L_Sabre_Dog_Top_View.webp",
-        "threeQuarter": "/aircraft/012_F-86D-L_Sabre_Dog_Front_View.webp"
+        "top": "/aircraft/f-86dl_Top_View.webp",
+        "threeQuarter": "/aircraft/f-86dl_Front_View.webp"
       },
       "configurations": [
         {
@@ -2205,8 +2205,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/015_F-89A-B-C-D-H-J_Scorpion_Top_View.webp",
-        "threeQuarter": "/aircraft/016_F-89A-B-C-D-H-J_Scorpion_Front_View.webp"
+        "top": "/aircraft/f-89-series_Top_View.webp",
+        "threeQuarter": "/aircraft/f-89-series_Front_View.webp"
       },
       "built": 1050,
       "operatorCountries": [
@@ -2289,8 +2289,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/AIDC_FCK1_Top_View.webp",
-        "threeQuarter": "/aircraft/global/AIDC_FCK1_Front_View.webp"
+        "top": "/aircraft/f-ck-1_Top_View.webp",
+        "threeQuarter": "/aircraft/f-ck-1_Front_View.webp"
       },
       "configurations": [
         {
@@ -2323,8 +2323,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/029_F-10B_Skyknight_Top_View.webp",
-        "threeQuarter": "/aircraft/030_F-10B_Skyknight_Front_View.webp"
+        "top": "/aircraft/f10b_Top_View.webp",
+        "threeQuarter": "/aircraft/f10b_Front_View.webp"
       },
       "built": 237,
       "operatorCountries": [
@@ -2361,8 +2361,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/037_F-1C_Fury_Top_View.webp",
-        "threeQuarter": "/aircraft/038_F-1C_Fury_Front_View.webp"
+        "top": "/aircraft/f1c_Top_View.webp",
+        "threeQuarter": "/aircraft/f1c_Front_View.webp"
       },
       "built": 538,
       "operatorCountries": [
@@ -2404,8 +2404,8 @@
       "rcsEstimate": "4-9 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/021_F2H-1-2-3-4_Banshee_Top_View.webp",
-        "threeQuarter": "/aircraft/022_F2H-1-2-3-4_Banshee_Front_View.webp"
+        "top": "/aircraft/f2h-series_Top_View.webp",
+        "threeQuarter": "/aircraft/f2h-series_Front_View.webp"
       },
       "built": 764,
       "operatorCountries": [
@@ -2443,8 +2443,8 @@
       "rcsEstimate": "5-11 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/033_F-3B_Demon_Top_View.webp",
-        "threeQuarter": "/aircraft/034_F-3B_Demon_Front_View.webp"
+        "top": "/aircraft/f3b_Top_View.webp",
+        "threeQuarter": "/aircraft/f3b_Front_View.webp"
       },
       "built": 239,
       "operatorCountries": [
@@ -2481,8 +2481,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/041_F-6A_Skyray_Top_View.webp",
-        "threeQuarter": "/aircraft/042_F-6A_Skyray_Front_View.webp"
+        "top": "/aircraft/f6a_Top_View.webp",
+        "threeQuarter": "/aircraft/f6a_Front_View.webp"
       },
       "built": 420,
       "operatorCountries": [
@@ -2609,8 +2609,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/025_F9F-8_Cougar_Top_View.webp",
-        "threeQuarter": "/aircraft/026_F9F-8_Cougar_Front_View.webp"
+        "top": "/aircraft/f9f-8_Top_View.webp",
+        "threeQuarter": "/aircraft/f9f-8_Front_View.webp"
       },
       "built": 601,
       "operatorCountries": [
@@ -2649,8 +2649,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/023_F9F-2-4-5_Panther_Top_View.webp",
-        "threeQuarter": "/aircraft/024_F9F-2-4-5_Panther_Front_View.webp"
+        "top": "/aircraft/f9f-panther_Top_View.webp",
+        "threeQuarter": "/aircraft/f9f-panther_Front_View.webp"
       },
       "built": 1308,
       "operatorCountries": [
@@ -2690,8 +2690,8 @@
       "rcsEstimate": "1-3 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/083_F-A-18A-B_Hornet_Top_View.webp",
-        "threeQuarter": "/aircraft/084_F-A-18A-B_Hornet_Front_View.webp"
+        "top": "/aircraft/cf-188_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-188_Front_View.webp"
       },
       "built": 695,
       "operatorCountries": [
@@ -2815,8 +2815,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/019_FH-1_Phantom_Top_View.webp",
-        "threeQuarter": "/aircraft/020_FH-1_Phantom_Front_View.webp"
+        "top": "/aircraft/fh-1_Top_View.webp",
+        "threeQuarter": "/aircraft/fh-1_Front_View.webp"
       },
       "built": 60,
       "operatorCountries": [
@@ -2861,8 +2861,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Fiat_G91R_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Fiat_G91R_Front_View.webp"
+        "top": "/aircraft/fiat-g91r_Top_View.webp",
+        "threeQuarter": "/aircraft/fiat-g91r_Front_View.webp"
       },
       "configurations": [
         {
@@ -2902,8 +2902,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Folland_Gnat_Ajeet_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Folland_Gnat_Ajeet_Front_View.webp"
+        "top": "/aircraft/gnat-ajeet_Top_View.webp",
+        "threeQuarter": "/aircraft/gnat-ajeet_Front_View.webp"
       },
       "configurations": [
         {
@@ -3023,8 +3023,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/HAL_HF24_Marut_Top_View.webp",
-        "threeQuarter": "/aircraft/global/HAL_HF24_Marut_Front_View.webp"
+        "top": "/aircraft/hf-24-marut_Top_View.webp",
+        "threeQuarter": "/aircraft/hf-24-marut_Front_View.webp"
       },
       "configurations": [
         {
@@ -3038,8 +3038,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Hawker_Hunter_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Hawker_Hunter_Front_View.webp"
+        "top": "/aircraft/hunter-fighter_Top_View.webp",
+        "threeQuarter": "/aircraft/hunter-fighter_Front_View.webp"
       },
       "id": "hunter-fighter",
       "name": "Hunter F.1-6/FGA.9",
@@ -3121,8 +3121,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/IAI_Kfir_Top_View.webp",
-        "threeQuarter": "/aircraft/global/IAI_Kfir_Front_View.webp"
+        "top": "/aircraft/iai-kfir_Top_View.webp",
+        "threeQuarter": "/aircraft/iai-kfir_Front_View.webp"
       },
       "configurations": [
         {
@@ -3162,8 +3162,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+        "top": "/aircraft/iai-nesher_Top_View.webp",
+        "threeQuarter": "/aircraft/iai-nesher_Front_View.webp"
       },
       "configurations": [
         {
@@ -3177,8 +3177,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
+        "top": "/aircraft/j-10a-as_Top_View.webp",
+        "threeQuarter": "/aircraft/j-10a-as_Front_View.webp"
       },
       "id": "j-10a-as",
       "name": "J-10A/AS",
@@ -3217,8 +3217,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
+        "top": "/aircraft/j-10b_Top_View.webp",
+        "threeQuarter": "/aircraft/j-10b_Front_View.webp"
       },
       "id": "j-10b",
       "name": "J-10B",
@@ -3255,8 +3255,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Chengdu_J10_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Chengdu_J10_Front_View.webp"
+        "top": "/aircraft/j-10c_Top_View.webp",
+        "threeQuarter": "/aircraft/j-10c_Front_View.webp"
       },
       "id": "j-10c",
       "name": "J-10C/CE",
@@ -3296,8 +3296,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/015_Su-27S-P-UB_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/015_Su-27S-P-UB_Front_View.webp"
+        "top": "/aircraft/j-11a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-11a_Front_View.webp"
       },
       "id": "j-11a",
       "name": "J-11A",
@@ -3335,8 +3335,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/015_Su-27S-P-UB_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/015_Su-27S-P-UB_Front_View.webp"
+        "top": "/aircraft/j-11a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-11a_Front_View.webp"
       },
       "id": "j-11b-bs",
       "name": "J-11B/BS",
@@ -3373,8 +3373,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/051_Su-30MKK-MK2_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/051_Su-30MKK-MK2_Front_View.webp"
+        "top": "/aircraft/su-30mkk-mk2_Top_View.webp",
+        "threeQuarter": "/aircraft/su-30mkk-mk2_Front_View.webp"
       },
       "id": "j-16",
       "name": "J-16",
@@ -3412,8 +3412,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/051_Su-30MKK-MK2_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/051_Su-30MKK-MK2_Front_View.webp"
+        "top": "/aircraft/su-30mkk-mk2_Top_View.webp",
+        "threeQuarter": "/aircraft/su-30mkk-mk2_Front_View.webp"
       },
       "id": "j-16d",
       "name": "J-16D",
@@ -3450,8 +3450,8 @@
       "internalSlots": "3 bays",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Chengdu_J20_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Chengdu_J20_Front_View.webp"
+        "top": "/aircraft/j-20-a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-20-a_Front_View.webp"
       },
       "id": "j-20-a",
       "name": "J-20",
@@ -3517,8 +3517,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/007_MiG-17-F_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/007_MiG-17-F_Front_View.webp"
+        "top": "/aircraft/j-5_Top_View.webp",
+        "threeQuarter": "/aircraft/j-5_Front_View.webp"
       },
       "id": "j-5",
       "name": "J-5",
@@ -3573,8 +3573,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/008_MiG-19-S_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/008_MiG-19-S_Front_View.webp"
+        "top": "/aircraft/j-6_Top_View.webp",
+        "threeQuarter": "/aircraft/j-6_Front_View.webp"
       },
       "id": "j-6",
       "name": "J-6",
@@ -3595,8 +3595,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/010_MiG-21F-F-13_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/010_MiG-21F-F-13_Front_View.webp"
+        "top": "/aircraft/j-7-i-ii_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7-i-ii_Front_View.webp"
       },
       "id": "j-7-i-ii",
       "name": "J-7I/II",
@@ -3646,8 +3646,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
+        "top": "/aircraft/j-7c-d_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7c-d_Front_View.webp"
       },
       "id": "j-7c-d",
       "name": "J-7C/D",
@@ -3685,8 +3685,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
+        "top": "/aircraft/j-7c-d_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7c-d_Front_View.webp"
       },
       "id": "j-7e-g",
       "name": "J-7E/G",
@@ -3730,8 +3730,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Shenyang_J8I_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Shenyang_J8I_Front_View.webp"
+        "top": "/aircraft/j-8-i-family_Top_View.webp",
+        "threeQuarter": "/aircraft/j-8-i-family_Front_View.webp"
       },
       "id": "j-8-i-family",
       "name": "J-8/J-8I",
@@ -3769,8 +3769,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Shenyang_J8II_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Shenyang_J8II_Front_View.webp"
+        "top": "/aircraft/j-8ii-family_Top_View.webp",
+        "threeQuarter": "/aircraft/j-8ii-family_Front_View.webp"
       },
       "id": "j-8ii-family",
       "name": "J-8II/B/D/F/H",
@@ -3811,8 +3811,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Gloster_Javelin_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Gloster_Javelin_Front_View.webp"
+        "top": "/aircraft/javelin_Top_View.webp",
+        "threeQuarter": "/aircraft/javelin_Front_View.webp"
       },
       "id": "javelin",
       "name": "Javelin FAW.1-9",
@@ -3877,8 +3877,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/PAC_JF17_Top_View.webp",
-        "threeQuarter": "/aircraft/global/PAC_JF17_Front_View.webp"
+        "top": "/aircraft/jf-17_Top_View.webp",
+        "threeQuarter": "/aircraft/jf-17_Front_View.webp"
       },
       "configurations": [
         {
@@ -3916,8 +3916,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
-        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+        "top": "/aircraft/kf-16_Top_View.webp",
+        "threeQuarter": "/aircraft/kf-16_Front_View.webp"
       },
       "configurations": [
         {
@@ -3970,8 +3970,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/EE_Lightning_Top_View.webp",
-        "threeQuarter": "/aircraft/global/EE_Lightning_Front_View.webp"
+        "top": "/aircraft/lightning-f-family_Top_View.webp",
+        "threeQuarter": "/aircraft/lightning-f-family_Front_View.webp"
       },
       "id": "lightning-f-family",
       "name": "Lightning F.1-6",
@@ -4010,8 +4010,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Gloster_Meteor_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Gloster_Meteor_Front_View.webp"
+        "top": "/aircraft/meteor-f-family_Top_View.webp",
+        "threeQuarter": "/aircraft/meteor-f-family_Front_View.webp"
       },
       "id": "meteor-f-family",
       "name": "Meteor F.1/3/4/8",
@@ -4058,8 +4058,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Gloster_Meteor_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Gloster_Meteor_Front_View.webp"
+        "top": "/aircraft/meteor-nf_Top_View.webp",
+        "threeQuarter": "/aircraft/meteor-nf_Front_View.webp"
       },
       "id": "meteor-nf",
       "name": "Meteor NF.11-14",
@@ -4121,8 +4121,8 @@
       "rcsEstimate": "5-11 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/035_MF-3B_Demon_Top_View.webp",
-        "threeQuarter": "/aircraft/036_MF-3B_Demon_Front_View.webp"
+        "top": "/aircraft/mf-3b_Top_View.webp",
+        "threeQuarter": "/aircraft/mf-3b_Front_View.webp"
       },
       "built": 80,
       "operatorCountries": [
@@ -4238,8 +4238,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/007_MiG-17-F_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/007_MiG-17-F_Front_View.webp"
+        "top": "/aircraft/j-5_Top_View.webp",
+        "threeQuarter": "/aircraft/j-5_Front_View.webp"
       },
       "built": 7152,
       "operatorCountries": [
@@ -4313,8 +4313,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/016_MiG-17P-PF-PFU_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/016_MiG-17P-PF-PFU_Front_View.webp"
+        "top": "/aircraft/mig-17-interceptors_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-17-interceptors_Front_View.webp"
       },
       "built": 893,
       "operatorCountries": [
@@ -4365,8 +4365,8 @@
       "rcsEstimate": "4-8 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/018_MiG-19P-PM_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/018_MiG-19P-PM_Front_View.webp"
+        "top": "/aircraft/mig-19-interceptors_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-19-interceptors_Front_View.webp"
       },
       "built": 514,
       "operatorCountries": [
@@ -4413,8 +4413,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/008_MiG-19-S_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/008_MiG-19-S_Front_View.webp"
+        "top": "/aircraft/j-6_Top_View.webp",
+        "threeQuarter": "/aircraft/j-6_Front_View.webp"
       },
       "built": 1700,
       "operatorCountries": [
@@ -4469,8 +4469,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/010_MiG-21F-F-13_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/010_MiG-21F-F-13_Front_View.webp"
+        "top": "/aircraft/j-7-i-ii_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7-i-ii_Front_View.webp"
       },
       "built": 800,
       "operatorCountries": [
@@ -4529,8 +4529,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/020_MiG-21PF-PFS-PFM_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/020_MiG-21PF-PFS-PFM_Front_View.webp"
+        "top": "/aircraft/mig-21-pf-family_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-21-pf-family_Front_View.webp"
       },
       "built": 1700,
       "operatorCountries": [
@@ -4625,8 +4625,8 @@
       "rcsEstimate": "2-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
+        "top": "/aircraft/j-7c-d_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7c-d_Front_View.webp"
       },
       "built": 2519,
       "operatorCountries": [
@@ -4696,8 +4696,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/032_MiG-21SMT-bis_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/032_MiG-21SMT-bis_Front_View.webp"
+        "top": "/aircraft/j-7c-d_Top_View.webp",
+        "threeQuarter": "/aircraft/j-7c-d_Front_View.webp"
       },
       "configurations": [
         {
@@ -5014,8 +5014,8 @@
       "rcsEstimate": "15-30 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/026_MiG-25P_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/026_MiG-25P_Front_View.webp"
+        "top": "/aircraft/mig-25p_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-25p_Front_View.webp"
       },
       "built": 460,
       "operatorCountries": [
@@ -5110,8 +5110,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/026_MiG-25P_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/026_MiG-25P_Front_View.webp"
+        "top": "/aircraft/mig-25p_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-25p_Front_View.webp"
       },
       "id": "mig-25rb",
       "name": "MiG-25RB",
@@ -5154,8 +5154,8 @@
       "rcsEstimate": "5-10 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/039_MiG-27-M-D_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/039_MiG-27-M-D_Front_View.webp"
+        "top": "/aircraft/mig-27-md_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-27-md_Front_View.webp"
       },
       "built": 732,
       "operatorCountries": [
@@ -5200,8 +5200,8 @@
       "rcsEstimate": "5-10 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/040_MiG-27K_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/040_MiG-27K_Front_View.webp"
+        "top": "/aircraft/mig-27k_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-27k_Front_View.webp"
       },
       "built": 197,
       "operatorCountries": [
@@ -5358,8 +5358,8 @@
       "rcsEstimate": "2-6 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/046_MiG-29M-M2_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/046_MiG-29M-M2_Front_View.webp"
+        "top": "/aircraft/mig-29m-m2_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-29m-m2_Front_View.webp"
       },
       "built": 60,
       "operatorCountries": [
@@ -5446,8 +5446,8 @@
       "rcsEstimate": "3-8 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/045_MiG-29SMT-UBT-UPG_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/045_MiG-29SMT-UBT-UPG_Front_View.webp"
+        "top": "/aircraft/mig-29smt-ubt-upg_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-29smt-ubt-upg_Front_View.webp"
       },
       "built": 138,
       "operatorCountries": [
@@ -5652,8 +5652,8 @@
       "rcsEstimate": "1-5 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/047_MiG-35S-UB_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/047_MiG-35S-UB_Front_View.webp"
+        "top": "/aircraft/mig-35s-ub_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-35s-ub_Front_View.webp"
       },
       "built": 6,
       "operatorCountries": [
@@ -5691,8 +5691,8 @@
       "rcsEstimate": "3-7 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/004_MiG-9_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/004_MiG-9_Front_View.webp"
+        "top": "/aircraft/mig-9_Top_View.webp",
+        "threeQuarter": "/aircraft/mig-9_Front_View.webp"
       },
       "built": 610,
       "operatorCountries": [
@@ -5735,8 +5735,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000-5ei_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000-5ei_Front_View.webp"
       },
       "configurations": [
         {
@@ -5775,8 +5775,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000-5f_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000-5f_Front_View.webp"
       },
       "configurations": [
         {
@@ -5814,8 +5814,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000c_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000c_Front_View.webp"
       },
       "configurations": [
         {
@@ -5854,8 +5854,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000h_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000h_Front_View.webp"
       },
       "configurations": [
         {
@@ -5888,8 +5888,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+        "top": "/aircraft/mirage-5f_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-5f_Front_View.webp"
       },
       "id": "mirage-5f",
       "name": "Mirage 5F",
@@ -5946,8 +5946,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_F1_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_F1_Front_View.webp"
+        "top": "/aircraft/mirage-f1c_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-f1c_Front_View.webp"
       },
       "configurations": [
         {
@@ -5984,8 +5984,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_F1_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_F1_Front_View.webp"
+        "top": "/aircraft/mirage-f1c_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-f1c_Front_View.webp"
       },
       "configurations": [
         {
@@ -6033,8 +6033,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+        "top": "/aircraft/mirage-iii-family_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iii-family_Front_View.webp"
       },
       "configurations": [
         {
@@ -6069,8 +6069,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+        "top": "/aircraft/mirage-iiic_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiic_Front_View.webp"
       },
       "id": "mirage-iiic",
       "name": "Mirage IIIC",
@@ -6117,8 +6117,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_III_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_III_Front_View.webp"
+        "top": "/aircraft/mirage-iiie_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-iiie_Front_View.webp"
       },
       "id": "mirage-iiie",
       "name": "Mirage IIIE",
@@ -6157,8 +6157,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
-        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
+        "top": "/aircraft/mistral-se535_Top_View.webp",
+        "threeQuarter": "/aircraft/mistral-se535_Front_View.webp"
       },
       "id": "mistral-se535",
       "name": "Mistral (SE.535)",
@@ -6203,8 +6203,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/081_F-16C-D_Fighting_Falcon_Top_View.webp",
-        "threeQuarter": "/aircraft/082_F-16C-D_Fighting_Falcon_Front_View.webp"
+        "top": "/aircraft/mitsubishi-f2_Top_View.webp",
+        "threeQuarter": "/aircraft/mitsubishi-f2_Front_View.webp"
       },
       "configurations": [
         {
@@ -6242,8 +6242,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mystere_II_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mystere_II_Front_View.webp"
+        "top": "/aircraft/mystere-ii_Top_View.webp",
+        "threeQuarter": "/aircraft/mystere-ii_Front_View.webp"
       },
       "configurations": [
         {
@@ -6283,8 +6283,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mystere_IV_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mystere_IV_Front_View.webp"
+        "top": "/aircraft/mystere-iv_Top_View.webp",
+        "threeQuarter": "/aircraft/mystere-iv_Front_View.webp"
       },
       "configurations": [
         {
@@ -6325,8 +6325,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Ouragan_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Ouragan_Front_View.webp"
+        "top": "/aircraft/ouragan_Top_View.webp",
+        "threeQuarter": "/aircraft/ouragan_Front_View.webp"
       },
       "configurations": [
         {
@@ -6359,8 +6359,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/001_F-59A-B_Airacomet_Top_View.webp",
-        "threeQuarter": "/aircraft/002_F-59A-B_Airacomet_Front_View.webp"
+        "top": "/aircraft/p-59_Top_View.webp",
+        "threeQuarter": "/aircraft/p-59_Front_View.webp"
       },
       "id": "p-59",
       "name": "P-59A/B Airacomet",
@@ -6381,8 +6381,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/phantom-f3_Top_View.webp",
+        "threeQuarter": "/aircraft/phantom-f3_Front_View.webp"
       },
       "id": "phantom-f3",
       "name": "Phantom F.3",
@@ -6419,8 +6419,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/phantom-fg1_Top_View.webp",
+        "threeQuarter": "/aircraft/phantom-fg1_Front_View.webp"
       },
       "id": "phantom-fg1",
       "name": "Phantom FG.1",
@@ -6457,8 +6457,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/phantom-fgr2_Top_View.webp",
+        "threeQuarter": "/aircraft/phantom-fgr2_Front_View.webp"
       },
       "id": "phantom-fgr2",
       "name": "Phantom FGR.2",
@@ -6495,8 +6495,8 @@
       "internalSlots": "1 weapons bay on early variants",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Nanchang_Q5_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Nanchang_Q5_Front_View.webp"
+        "top": "/aircraft/q-5-family_Top_View.webp",
+        "threeQuarter": "/aircraft/q-5-family_Front_View.webp"
       },
       "id": "q-5-family",
       "name": "Q-5/I/IA/D/E/F",
@@ -6566,8 +6566,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Rafale_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Rafale_Front_View.webp"
+        "top": "/aircraft/rafale-c-b_Top_View.webp",
+        "threeQuarter": "/aircraft/rafale-c-b_Front_View.webp"
       },
       "configurations": [
         {
@@ -6606,8 +6606,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Rafale_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Rafale_Front_View.webp"
+        "top": "/aircraft/rafale-eh-dh_Top_View.webp",
+        "threeQuarter": "/aircraft/rafale-eh-dh_Front_View.webp"
       },
       "configurations": [
         {
@@ -6647,8 +6647,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Saab_J29_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Saab_J29_Front_View.webp"
+        "top": "/aircraft/saab-j29_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-j29_Front_View.webp"
       },
       "configurations": [
         {
@@ -6686,8 +6686,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Saab_J32B_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Saab_J32B_Front_View.webp"
+        "top": "/aircraft/saab-j32b_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-j32b_Front_View.webp"
       },
       "configurations": [
         {
@@ -6729,8 +6729,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Saab_J35_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Saab_J35_Front_View.webp"
+        "top": "/aircraft/saab-j35_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-j35_Front_View.webp"
       },
       "configurations": [
         {
@@ -6768,8 +6768,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Saab_JA37_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Saab_JA37_Front_View.webp"
+        "top": "/aircraft/saab-ja37_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-ja37_Front_View.webp"
       },
       "configurations": [
         {
@@ -6812,8 +6812,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Saab_JAS39_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Saab_JAS39_Front_View.webp"
+        "top": "/aircraft/saab-jas39-ad_Top_View.webp",
+        "threeQuarter": "/aircraft/saab-jas39-ad_Front_View.webp"
       },
       "configurations": [
         {
@@ -6887,8 +6887,8 @@
       "rcsEstimate": "6-12 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/024_Su-15_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/024_Su-15_Front_View.webp"
+        "top": "/aircraft/su-15_Top_View.webp",
+        "threeQuarter": "/aircraft/su-15_Front_View.webp"
       },
       "built": 560,
       "operatorCountries": [
@@ -7122,8 +7122,8 @@
       "rcsEstimate": "8-15 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/015_Su-27S-P-UB_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/015_Su-27S-P-UB_Front_View.webp"
+        "top": "/aircraft/j-11a_Top_View.webp",
+        "threeQuarter": "/aircraft/j-11a_Front_View.webp"
       },
       "built": 680,
       "operatorCountries": [
@@ -7173,8 +7173,8 @@
       "rcsEstimate": "8-15 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/048_Su-27SM-SM3-SKM_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/048_Su-27SM-SM3-SKM_Front_View.webp"
+        "top": "/aircraft/su-27sm-sm3-skm_Top_View.webp",
+        "threeQuarter": "/aircraft/su-27sm-sm3-skm_Front_View.webp"
       },
       "built": 72,
       "operatorCountries": [
@@ -7255,8 +7255,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/052_Su-30M2_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/052_Su-30M2_Front_View.webp"
+        "top": "/aircraft/su-30m2_Top_View.webp",
+        "threeQuarter": "/aircraft/su-30m2_Front_View.webp"
       },
       "built": 20,
       "operatorCountries": [
@@ -7336,8 +7336,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/051_Su-30MKK-MK2_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/051_Su-30MKK-MK2_Front_View.webp"
+        "top": "/aircraft/su-30mkk-mk2_Top_View.webp",
+        "threeQuarter": "/aircraft/su-30mkk-mk2_Front_View.webp"
       },
       "built": 175,
       "operatorCountries": [
@@ -7378,8 +7378,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/053_Su-30SM-SME_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/053_Su-30SM-SME_Front_View.webp"
+        "top": "/aircraft/su-30sm-sme_Top_View.webp",
+        "threeQuarter": "/aircraft/su-30sm-sme_Front_View.webp"
       },
       "built": 170,
       "operatorCountries": [
@@ -7502,8 +7502,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/russia/059_Su-34_Top_View.webp",
-        "threeQuarter": "/aircraft/russia/059_Su-34_Front_View.webp"
+        "top": "/aircraft/su-34_Top_View.webp",
+        "threeQuarter": "/aircraft/su-34_Front_View.webp"
       },
       "built": 212,
       "operatorCountries": [
@@ -7762,8 +7762,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Super_Mystere_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Super_Mystere_Front_View.webp"
+        "top": "/aircraft/super-mystere-b2_Top_View.webp",
+        "threeQuarter": "/aircraft/super-mystere-b2_Front_View.webp"
       },
       "configurations": [
         {
@@ -7777,8 +7777,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Supermarine_Swift_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Supermarine_Swift_Front_View.webp"
+        "top": "/aircraft/swift-fighter_Top_View.webp",
+        "threeQuarter": "/aircraft/swift-fighter_Front_View.webp"
       },
       "id": "swift-fighter",
       "name": "Swift F.1/2/4",
@@ -7839,8 +7839,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/HAL_Tejas_Top_View.webp",
-        "threeQuarter": "/aircraft/global/HAL_Tejas_Front_View.webp"
+        "top": "/aircraft/tejas-mk1_Top_View.webp",
+        "threeQuarter": "/aircraft/tejas-mk1_Front_View.webp"
       },
       "configurations": [
         {
@@ -7854,8 +7854,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Tornado_ADV_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Tornado_ADV_Front_View.webp"
+        "top": "/aircraft/tornado-f_Top_View.webp",
+        "threeQuarter": "/aircraft/tornado-f_Front_View.webp"
       },
       "id": "tornado-f",
       "name": "Tornado F.2/3",
@@ -7934,8 +7934,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Eurofighter_Typhoon_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Eurofighter_Typhoon_Front_View.webp"
+        "top": "/aircraft/typhoon-f2-fgr4_Top_View.webp",
+        "threeQuarter": "/aircraft/typhoon-f2-fgr4_Front_View.webp"
       },
       "id": "typhoon-f2-fgr4",
       "name": "Typhoon F.2/FGR.4",
@@ -7973,8 +7973,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
-        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
+        "top": "/aircraft/vampire-f-fb_Top_View.webp",
+        "threeQuarter": "/aircraft/vampire-f-fb_Front_View.webp"
       },
       "id": "vampire-f-fb",
       "name": "Vampire F.1/3/5/9",
@@ -8035,8 +8035,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/DH_Vampire_Top_View.webp",
-        "threeQuarter": "/aircraft/global/DH_Vampire_Front_View.webp"
+        "top": "/aircraft/vampire-nf10_Top_View.webp",
+        "threeQuarter": "/aircraft/vampire-nf10_Front_View.webp"
       },
       "id": "vampire-nf10",
       "name": "Vampire NF.10",
@@ -8095,8 +8095,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Sud_Vautour_IIN_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Sud_Vautour_IIN_Front_View.webp"
+        "top": "/aircraft/vautour-iin_Top_View.webp",
+        "threeQuarter": "/aircraft/vautour-iin_Front_View.webp"
       },
       "id": "vautour-iin",
       "name": "Vautour IIN",
@@ -8117,8 +8117,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/DH_Venom_Top_View.webp",
-        "threeQuarter": "/aircraft/global/DH_Venom_Front_View.webp"
+        "top": "/aircraft/venom-fb_Top_View.webp",
+        "threeQuarter": "/aircraft/venom-fb_Front_View.webp"
       },
       "id": "venom-fb",
       "name": "Venom FB.1/4",
@@ -8160,8 +8160,8 @@
       "internalSlots": "0",
       "images": {
         "status": "available",
-        "top": "/aircraft/global/DH_Venom_Top_View.webp",
-        "threeQuarter": "/aircraft/global/DH_Venom_Front_View.webp"
+        "top": "/aircraft/venom-nf_Top_View.webp",
+        "threeQuarter": "/aircraft/venom-nf_Front_View.webp"
       },
       "id": "venom-nf",
       "name": "Venom NF.2/3",
@@ -8348,8 +8348,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/017_Yak-25-M-K_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/017_Yak-25-M-K_Front_View.webp"
+        "top": "/aircraft/yak-25-m-k_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-25-m-k_Front_View.webp"
       },
       "built": 483,
       "operatorCountries": [
@@ -8388,8 +8388,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/034_Yak-28B-L-I_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/034_Yak-28B-L-I_Front_View.webp"
+        "top": "/aircraft/yak-28-bli_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-28-bli_Front_View.webp"
       },
       "built": 371,
       "operatorCountries": [
@@ -8427,8 +8427,8 @@
       "rcsEstimate": "8-16 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/022_Yak-28P_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/022_Yak-28P_Front_View.webp"
+        "top": "/aircraft/yak-28p_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-28p_Front_View.webp"
       },
       "built": 435,
       "operatorCountries": [
@@ -8467,8 +8467,8 @@
       "rcsEstimate": "10-20 m²",
       "images": {
         "status": "available",
-        "top": "/aircraft/soviet/041_Yak-28PP_Top_View.webp",
-        "threeQuarter": "/aircraft/soviet/041_Yak-28PP_Front_View.webp"
+        "top": "/aircraft/yak-28pp_Top_View.webp",
+        "threeQuarter": "/aircraft/yak-28pp_Front_View.webp"
       },
       "built": 84,
       "operatorCountries": [
@@ -8675,8 +8675,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
@@ -8714,8 +8714,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4ej_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4ej_Front_View.webp"
       },
       "configurations": [
         {
@@ -8758,8 +8758,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/rf-4e_Top_View.webp",
+        "threeQuarter": "/aircraft/rf-4e_Front_View.webp"
       },
       "configurations": [
         {
@@ -8796,8 +8796,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000n_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000n_Front_View.webp"
       },
       "configurations": [
         {
@@ -8834,8 +8834,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/global/Dassault_Mirage_2000_Top_View.webp",
-        "threeQuarter": "/aircraft/global/Dassault_Mirage_2000_Front_View.webp"
+        "top": "/aircraft/mirage-2000d_Top_View.webp",
+        "threeQuarter": "/aircraft/mirage-2000d_Front_View.webp"
       },
       "configurations": [
         {
@@ -8874,8 +8874,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4f_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4f_Front_View.webp"
       },
       "configurations": [
         {
@@ -8915,8 +8915,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4d_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4d_Front_View.webp"
       },
       "configurations": [
         {
@@ -8963,8 +8963,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/067_F-4B-C-D-E-G-J-N-S_Phantom_II_Top_View.webp",
-        "threeQuarter": "/aircraft/068_F-4B-C-D-E-G-J-N-S_Phantom_II_Front_View.webp"
+        "top": "/aircraft/f-4e_Top_View.webp",
+        "threeQuarter": "/aircraft/f-4e_Front_View.webp"
       },
       "configurations": [
         {
@@ -9003,8 +9003,8 @@
       ],
       "images": {
         "status": "available",
-        "top": "/aircraft/053_F-104A-C_Starfighter_Top_View.webp",
-        "threeQuarter": "/aircraft/054_F-104A-C_Starfighter_Front_View.webp"
+        "top": "/aircraft/cf-104_Top_View.webp",
+        "threeQuarter": "/aircraft/cf-104_Front_View.webp"
       },
       "configurations": [
         {
