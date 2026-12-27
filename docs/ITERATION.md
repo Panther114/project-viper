@@ -15,7 +15,7 @@ Concise context for the next pass. Prefer small diffs; do not rewrite core data 
 | UI chrome / theme / layout | `App.tsx`, `styles.css` |
 | Shared aircraft facts / asset paths | `src/data/aircraft-library.json` |
 | Sheet metadata / columns / aircraft placement | `src/data/tech-trees.json` |
-| All sheet-specific lineage links | `src/relationships.ts` |
+| All sheet-specific lineage links | `src/data/relationships.json` |
 | Library/tree resolver | `src/data.ts`, `src/sheets.ts` |
 | Flag-code mapping | `fleet-facts.ts` |
 | Assets | `public/aircraft/`, `public/brand/` |
@@ -48,4 +48,6 @@ python scripts/remove-aircraft-background.py   # optional asset pipeline
 
 ## Deploy
 
-Railway builds via Nixpacks/Docker; `npm start` serves `dist`. Set `PORT` in the host; default 4200.
+A push to `main` publishes the site to https://panther114.github.io/project-viper/ through `.github/workflows/pages.yml`, which builds with the repository name as the base path.
+
+The `Dockerfile`, `railway.toml` and `nixpacks.toml` support container or Railway hosting; `npm start` serves `dist` on `PORT` (default 4200).

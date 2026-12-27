@@ -57,6 +57,7 @@ docs/*
 !docs/COVERAGE_STANDARD.md
 !docs/ROSTER_REVIEW.md
 !docs/research/
+!docs/images/
 
 # local QA screenshots / experimental outputs (not source)
 qa/
